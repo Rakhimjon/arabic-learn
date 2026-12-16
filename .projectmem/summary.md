@@ -25,6 +25,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - New feature: Add SectionFooter widget and update UI components for consistency [lib/presentation/pages/lessons/lessons_page.dart]
 - TTS lab lives in ~/tts-lab (uv venv, Python 3.12). Findings: facebook/mms-tts-ara has no harakat in its vocab (ignores tanween); Piper ar_JO-kareem reads harakat via espeak but uses pausal forms (بَيْتٌ -> bayt); ArTST (MBZUAI) is trained without diacritics, CC-BY-NC. XTTS-v2 needs CPML acceptance. [~/tts-lab]
 - gotcha: flutter_gemma web needs web/cache_api.js and web/opfs_helper.js (not shipped in the pub package; vendored from flutter_gemma@0.12.7 web/). The 2 GB Gemma 4 E2B web model fails in the Claude Chrome profile with QuotaExceededError in both Cache API and OPFS (streaming) modes, although the disk has 140 GB free. [web/index.html]
+- New feature: Add OPFS helper for large model storage and update dependencies [lib/infrastructure/services/tutor/tutor_service.dart]
 
 ## Key files
 - `.env.dev.json`
