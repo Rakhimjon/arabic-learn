@@ -1,0 +1,73 @@
+import 'dart:convert';
+
+import 'package:dartz/dartz.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+import 'package:injectable/injectable.dart';
+
+import '../../domain/facades/content_facade.dart';
+import '../../domain/models/content/course_model.dart';
+import '../../domain/models/content/lesson_model.dart';
+
+/// Lessons bundled with the app (copied from the iOS app's Resources).
+/// Each file is read once and kept in memory: ~400 KB in total.
+@Singleton(as: ContentFacade)
+class ContentRepository implements ContentFacade {
+  static const _dir = 'assets/content';
+
+  final AssetBundle _bundle;
+  List<CourseModel>? _courses;
+  final _lessons = <String, List<LessonModel>>{};
+
+  ContentRepository() : _bundle = rootBundle;
+
+  @visibleForTesting
+  ContentRepository.withBundle(this._bundle);
+
+  @override
+  Future<Either<dynamic, List<CourseModel>>> courses() async {
+    try {
+      return right(await _loadCourses());
+    } catch (e) {
+      return left(e);
+    }
+  }
+
+  @override
+  Future<Either<dynamic, List<LessonModel>>> lessons(String courseId) async {
+    try {
+      final course = (await _loadCourses()).firstWhere((c) => c.id == courseId);
+      return right(await _loadLessons(course));
+    } catch (e) {
+      return left(e);
+    }
+  }
+
+  @override
+  Future<Either<dynamic, LessonModel>> lesson(int lessonId) async {
+    try {
+      for (final course in await _loadCourses()) {
+        final found = (await _loadLessons(
+          course,
+        )).where((l) => l.id == lessonId);
+        if (found.isNotEmpty) return right(found.first);
+      }
+      return left('Lesson $lessonId not found');
+    } catch (e) {
+      return left(e);
+    }
+  }
+
+  Future<List<CourseModel>> _loadCourses() async => _courses ??=
+      (await _readList('courses')).map(CourseModel.fromJson).toList();
+
+  Future<List<LessonModel>> _loadLessons(CourseModel course) async =>
+      _lessons[course.id] ??= (await _readList(
+        course.file,
+      )).map(LessonModel.fromJson).toList();
+
+  Future<List<Map<String, dynamic>>> _readList(String name) async {
+    final raw = await _bundle.loadString('$_dir/$name.json');
+    return (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
+  }
+}

@@ -10,9 +10,15 @@
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 
+import 'package:arabic_learn/application/courses/courses_cubit.dart' as _i543;
 import 'package:arabic_learn/application/device_info/device_info_cubit.dart'
     as _i870;
+import 'package:arabic_learn/application/lesson/lesson_cubit.dart' as _i101;
+import 'package:arabic_learn/application/lessons/lessons_cubit.dart' as _i321;
 import 'package:arabic_learn/application/theme/theme_cubit.dart' as _i113;
+import 'package:arabic_learn/domain/facades/content_facade.dart' as _i369;
+import 'package:arabic_learn/infrastructure/repositories/content_repository.dart'
+    as _i685;
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart'
     as _i490;
 import 'package:arabic_learn/infrastructure/services/cache/cache_service.dart'
@@ -35,6 +41,16 @@ extension GetItInjectableX on _i174.GetIt {
       return i.init().then((_) => i);
     }, preResolve: true);
     gh.singleton<_i826.SpeechService>(() => _i826.SpeechService());
+    gh.singleton<_i369.ContentFacade>(() => _i685.ContentRepository());
+    gh.factory<_i543.CoursesCubit>(
+      () => _i543.CoursesCubit(gh<_i369.ContentFacade>()),
+    );
+    gh.factory<_i101.LessonCubit>(
+      () => _i101.LessonCubit(gh<_i369.ContentFacade>()),
+    );
+    gh.factory<_i321.LessonsCubit>(
+      () => _i321.LessonsCubit(gh<_i369.ContentFacade>()),
+    );
     gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
     gh.factory<_i113.ThemeCubit>(() => _i113.ThemeCubit(gh<_i490.AppCache>()));
     return this;

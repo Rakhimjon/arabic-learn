@@ -57,7 +57,13 @@ class MyApp extends StatelessWidget {
         // hide keyboard
         onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
         behavior: HitTestBehavior.translucent,
-        child: EasyLoading.init()(context, child),
+        // Wide web/desktop windows: keep a readable column, not a 1600px line.
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 720),
+            child: EasyLoading.init()(context, child),
+          ),
+        ),
       ),
       theme: AppTheme.theme(.light),
       darkTheme: AppTheme.theme(.dark),

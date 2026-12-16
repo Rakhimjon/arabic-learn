@@ -1,0 +1,1129 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
+// ignore_for_file: type=lint
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
+
+part of 'lesson_model.dart';
+
+// **************************************************************************
+// FreezedGenerator
+// **************************************************************************
+
+// dart format off
+T _$identity<T>(T value) => value;
+
+/// @nodoc
+mixin _$LessonModel {
+
+/// Madinah N: N*100+1.., Bayna Yadayk N: N*1000+1..
+ int get id;/// Arabic title, e.g. هٰذَا
+ String get title;/// English topic, e.g. "This is…"
+ String get topic; String get explanation; List<WordModel> get words; List<ExampleModel> get examples; List<QuizQuestionModel> get quiz;
+/// Create a copy of LessonModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$LessonModelCopyWith<LessonModel> get copyWith => _$LessonModelCopyWithImpl<LessonModel>(this as LessonModel, _$identity);
+
+  /// Serializes this LessonModel to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.explanation, explanation) || other.explanation == explanation)&&const DeepCollectionEquality().equals(other.words, words)&&const DeepCollectionEquality().equals(other.examples, examples)&&const DeepCollectionEquality().equals(other.quiz, quiz));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,title,topic,explanation,const DeepCollectionEquality().hash(words),const DeepCollectionEquality().hash(examples),const DeepCollectionEquality().hash(quiz));
+
+@override
+String toString() {
+  return 'LessonModel(id: $id, title: $title, topic: $topic, explanation: $explanation, words: $words, examples: $examples, quiz: $quiz)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $LessonModelCopyWith<$Res>  {
+  factory $LessonModelCopyWith(LessonModel value, $Res Function(LessonModel) _then) = _$LessonModelCopyWithImpl;
+@useResult
+$Res call({
+ int id, String title, String topic, String explanation, List<WordModel> words, List<ExampleModel> examples, List<QuizQuestionModel> quiz
+});
+
+
+
+
+}
+/// @nodoc
+class _$LessonModelCopyWithImpl<$Res>
+    implements $LessonModelCopyWith<$Res> {
+  _$LessonModelCopyWithImpl(this._self, this._then);
+
+  final LessonModel _self;
+  final $Res Function(LessonModel) _then;
+
+/// Create a copy of LessonModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? topic = null,Object? explanation = null,Object? words = null,Object? examples = null,Object? quiz = null,}) {
+  return _then(_self.copyWith(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,topic: null == topic ? _self.topic : topic // ignore: cast_nullable_to_non_nullable
+as String,explanation: null == explanation ? _self.explanation : explanation // ignore: cast_nullable_to_non_nullable
+as String,words: null == words ? _self.words : words // ignore: cast_nullable_to_non_nullable
+as List<WordModel>,examples: null == examples ? _self.examples : examples // ignore: cast_nullable_to_non_nullable
+as List<ExampleModel>,quiz: null == quiz ? _self.quiz : quiz // ignore: cast_nullable_to_non_nullable
+as List<QuizQuestionModel>,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [LessonModel].
+extension LessonModelPatterns on LessonModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _LessonModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _LessonModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _LessonModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _LessonModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _LessonModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _LessonModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String title,  String topic,  String explanation,  List<WordModel> words,  List<ExampleModel> examples,  List<QuizQuestionModel> quiz)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _LessonModel() when $default != null:
+return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.words,_that.examples,_that.quiz);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String title,  String topic,  String explanation,  List<WordModel> words,  List<ExampleModel> examples,  List<QuizQuestionModel> quiz)  $default,) {final _that = this;
+switch (_that) {
+case _LessonModel():
+return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.words,_that.examples,_that.quiz);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String title,  String topic,  String explanation,  List<WordModel> words,  List<ExampleModel> examples,  List<QuizQuestionModel> quiz)?  $default,) {final _that = this;
+switch (_that) {
+case _LessonModel() when $default != null:
+return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.words,_that.examples,_that.quiz);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _LessonModel extends LessonModel {
+  const _LessonModel({required this.id, required this.title, required this.topic, required this.explanation, final  List<WordModel> words = const [], final  List<ExampleModel> examples = const [], final  List<QuizQuestionModel> quiz = const []}): _words = words,_examples = examples,_quiz = quiz,super._();
+  factory _LessonModel.fromJson(Map<String, dynamic> json) => _$LessonModelFromJson(json);
+
+/// Madinah N: N*100+1.., Bayna Yadayk N: N*1000+1..
+@override final  int id;
+/// Arabic title, e.g. هٰذَا
+@override final  String title;
+/// English topic, e.g. "This is…"
+@override final  String topic;
+@override final  String explanation;
+ final  List<WordModel> _words;
+@override@JsonKey() List<WordModel> get words {
+  if (_words is EqualUnmodifiableListView) return _words;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_words);
+}
+
+ final  List<ExampleModel> _examples;
+@override@JsonKey() List<ExampleModel> get examples {
+  if (_examples is EqualUnmodifiableListView) return _examples;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_examples);
+}
+
+ final  List<QuizQuestionModel> _quiz;
+@override@JsonKey() List<QuizQuestionModel> get quiz {
+  if (_quiz is EqualUnmodifiableListView) return _quiz;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_quiz);
+}
+
+
+/// Create a copy of LessonModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$LessonModelCopyWith<_LessonModel> get copyWith => __$LessonModelCopyWithImpl<_LessonModel>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$LessonModelToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.explanation, explanation) || other.explanation == explanation)&&const DeepCollectionEquality().equals(other._words, _words)&&const DeepCollectionEquality().equals(other._examples, _examples)&&const DeepCollectionEquality().equals(other._quiz, _quiz));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,title,topic,explanation,const DeepCollectionEquality().hash(_words),const DeepCollectionEquality().hash(_examples),const DeepCollectionEquality().hash(_quiz));
+
+@override
+String toString() {
+  return 'LessonModel(id: $id, title: $title, topic: $topic, explanation: $explanation, words: $words, examples: $examples, quiz: $quiz)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$LessonModelCopyWith<$Res> implements $LessonModelCopyWith<$Res> {
+  factory _$LessonModelCopyWith(_LessonModel value, $Res Function(_LessonModel) _then) = __$LessonModelCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String title, String topic, String explanation, List<WordModel> words, List<ExampleModel> examples, List<QuizQuestionModel> quiz
+});
+
+
+
+
+}
+/// @nodoc
+class __$LessonModelCopyWithImpl<$Res>
+    implements _$LessonModelCopyWith<$Res> {
+  __$LessonModelCopyWithImpl(this._self, this._then);
+
+  final _LessonModel _self;
+  final $Res Function(_LessonModel) _then;
+
+/// Create a copy of LessonModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? topic = null,Object? explanation = null,Object? words = null,Object? examples = null,Object? quiz = null,}) {
+  return _then(_LessonModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,topic: null == topic ? _self.topic : topic // ignore: cast_nullable_to_non_nullable
+as String,explanation: null == explanation ? _self.explanation : explanation // ignore: cast_nullable_to_non_nullable
+as String,words: null == words ? _self._words : words // ignore: cast_nullable_to_non_nullable
+as List<WordModel>,examples: null == examples ? _self._examples : examples // ignore: cast_nullable_to_non_nullable
+as List<ExampleModel>,quiz: null == quiz ? _self._quiz : quiz // ignore: cast_nullable_to_non_nullable
+as List<QuizQuestionModel>,
+  ));
+}
+
+
+}
+
+
+/// @nodoc
+mixin _$WordModel {
+
+ String get arabic; String get english;
+/// Create a copy of WordModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$WordModelCopyWith<WordModel> get copyWith => _$WordModelCopyWithImpl<WordModel>(this as WordModel, _$identity);
+
+  /// Serializes this WordModel to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WordModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,arabic,english);
+
+@override
+String toString() {
+  return 'WordModel(arabic: $arabic, english: $english)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $WordModelCopyWith<$Res>  {
+  factory $WordModelCopyWith(WordModel value, $Res Function(WordModel) _then) = _$WordModelCopyWithImpl;
+@useResult
+$Res call({
+ String arabic, String english
+});
+
+
+
+
+}
+/// @nodoc
+class _$WordModelCopyWithImpl<$Res>
+    implements $WordModelCopyWith<$Res> {
+  _$WordModelCopyWithImpl(this._self, this._then);
+
+  final WordModel _self;
+  final $Res Function(WordModel) _then;
+
+/// Create a copy of WordModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? arabic = null,Object? english = null,}) {
+  return _then(_self.copyWith(
+arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
+as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [WordModel].
+extension WordModelPatterns on WordModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _WordModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _WordModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _WordModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _WordModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _WordModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _WordModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String arabic,  String english)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _WordModel() when $default != null:
+return $default(_that.arabic,_that.english);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String arabic,  String english)  $default,) {final _that = this;
+switch (_that) {
+case _WordModel():
+return $default(_that.arabic,_that.english);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String arabic,  String english)?  $default,) {final _that = this;
+switch (_that) {
+case _WordModel() when $default != null:
+return $default(_that.arabic,_that.english);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _WordModel implements WordModel {
+  const _WordModel({required this.arabic, required this.english});
+  factory _WordModel.fromJson(Map<String, dynamic> json) => _$WordModelFromJson(json);
+
+@override final  String arabic;
+@override final  String english;
+
+/// Create a copy of WordModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$WordModelCopyWith<_WordModel> get copyWith => __$WordModelCopyWithImpl<_WordModel>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$WordModelToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WordModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,arabic,english);
+
+@override
+String toString() {
+  return 'WordModel(arabic: $arabic, english: $english)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$WordModelCopyWith<$Res> implements $WordModelCopyWith<$Res> {
+  factory _$WordModelCopyWith(_WordModel value, $Res Function(_WordModel) _then) = __$WordModelCopyWithImpl;
+@override @useResult
+$Res call({
+ String arabic, String english
+});
+
+
+
+
+}
+/// @nodoc
+class __$WordModelCopyWithImpl<$Res>
+    implements _$WordModelCopyWith<$Res> {
+  __$WordModelCopyWithImpl(this._self, this._then);
+
+  final _WordModel _self;
+  final $Res Function(_WordModel) _then;
+
+/// Create a copy of WordModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? arabic = null,Object? english = null,}) {
+  return _then(_WordModel(
+arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
+as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+
+/// @nodoc
+mixin _$ExampleModel {
+
+ String get arabic; String get english;
+/// Create a copy of ExampleModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ExampleModelCopyWith<ExampleModel> get copyWith => _$ExampleModelCopyWithImpl<ExampleModel>(this as ExampleModel, _$identity);
+
+  /// Serializes this ExampleModel to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExampleModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,arabic,english);
+
+@override
+String toString() {
+  return 'ExampleModel(arabic: $arabic, english: $english)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $ExampleModelCopyWith<$Res>  {
+  factory $ExampleModelCopyWith(ExampleModel value, $Res Function(ExampleModel) _then) = _$ExampleModelCopyWithImpl;
+@useResult
+$Res call({
+ String arabic, String english
+});
+
+
+
+
+}
+/// @nodoc
+class _$ExampleModelCopyWithImpl<$Res>
+    implements $ExampleModelCopyWith<$Res> {
+  _$ExampleModelCopyWithImpl(this._self, this._then);
+
+  final ExampleModel _self;
+  final $Res Function(ExampleModel) _then;
+
+/// Create a copy of ExampleModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? arabic = null,Object? english = null,}) {
+  return _then(_self.copyWith(
+arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
+as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ExampleModel].
+extension ExampleModelPatterns on ExampleModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ExampleModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ExampleModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ExampleModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _ExampleModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ExampleModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ExampleModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String arabic,  String english)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ExampleModel() when $default != null:
+return $default(_that.arabic,_that.english);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String arabic,  String english)  $default,) {final _that = this;
+switch (_that) {
+case _ExampleModel():
+return $default(_that.arabic,_that.english);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String arabic,  String english)?  $default,) {final _that = this;
+switch (_that) {
+case _ExampleModel() when $default != null:
+return $default(_that.arabic,_that.english);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _ExampleModel implements ExampleModel {
+  const _ExampleModel({required this.arabic, required this.english});
+  factory _ExampleModel.fromJson(Map<String, dynamic> json) => _$ExampleModelFromJson(json);
+
+@override final  String arabic;
+@override final  String english;
+
+/// Create a copy of ExampleModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ExampleModelCopyWith<_ExampleModel> get copyWith => __$ExampleModelCopyWithImpl<_ExampleModel>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ExampleModelToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExampleModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,arabic,english);
+
+@override
+String toString() {
+  return 'ExampleModel(arabic: $arabic, english: $english)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ExampleModelCopyWith<$Res> implements $ExampleModelCopyWith<$Res> {
+  factory _$ExampleModelCopyWith(_ExampleModel value, $Res Function(_ExampleModel) _then) = __$ExampleModelCopyWithImpl;
+@override @useResult
+$Res call({
+ String arabic, String english
+});
+
+
+
+
+}
+/// @nodoc
+class __$ExampleModelCopyWithImpl<$Res>
+    implements _$ExampleModelCopyWith<$Res> {
+  __$ExampleModelCopyWithImpl(this._self, this._then);
+
+  final _ExampleModel _self;
+  final $Res Function(_ExampleModel) _then;
+
+/// Create a copy of ExampleModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? arabic = null,Object? english = null,}) {
+  return _then(_ExampleModel(
+arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
+as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+
+/// @nodoc
+mixin _$QuizQuestionModel {
+
+ String get question; String? get arabic; List<String> get options; int get answerIndex;
+/// Create a copy of QuizQuestionModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$QuizQuestionModelCopyWith<QuizQuestionModel> get copyWith => _$QuizQuestionModelCopyWithImpl<QuizQuestionModel>(this as QuizQuestionModel, _$identity);
+
+  /// Serializes this QuizQuestionModel to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QuizQuestionModel&&(identical(other.question, question) || other.question == question)&&(identical(other.arabic, arabic) || other.arabic == arabic)&&const DeepCollectionEquality().equals(other.options, options)&&(identical(other.answerIndex, answerIndex) || other.answerIndex == answerIndex));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,question,arabic,const DeepCollectionEquality().hash(options),answerIndex);
+
+@override
+String toString() {
+  return 'QuizQuestionModel(question: $question, arabic: $arabic, options: $options, answerIndex: $answerIndex)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $QuizQuestionModelCopyWith<$Res>  {
+  factory $QuizQuestionModelCopyWith(QuizQuestionModel value, $Res Function(QuizQuestionModel) _then) = _$QuizQuestionModelCopyWithImpl;
+@useResult
+$Res call({
+ String question, String? arabic, List<String> options, int answerIndex
+});
+
+
+
+
+}
+/// @nodoc
+class _$QuizQuestionModelCopyWithImpl<$Res>
+    implements $QuizQuestionModelCopyWith<$Res> {
+  _$QuizQuestionModelCopyWithImpl(this._self, this._then);
+
+  final QuizQuestionModel _self;
+  final $Res Function(QuizQuestionModel) _then;
+
+/// Create a copy of QuizQuestionModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? question = null,Object? arabic = freezed,Object? options = null,Object? answerIndex = null,}) {
+  return _then(_self.copyWith(
+question: null == question ? _self.question : question // ignore: cast_nullable_to_non_nullable
+as String,arabic: freezed == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
+as String?,options: null == options ? _self.options : options // ignore: cast_nullable_to_non_nullable
+as List<String>,answerIndex: null == answerIndex ? _self.answerIndex : answerIndex // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [QuizQuestionModel].
+extension QuizQuestionModelPatterns on QuizQuestionModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _QuizQuestionModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _QuizQuestionModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _QuizQuestionModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _QuizQuestionModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _QuizQuestionModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _QuizQuestionModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String question,  String? arabic,  List<String> options,  int answerIndex)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _QuizQuestionModel() when $default != null:
+return $default(_that.question,_that.arabic,_that.options,_that.answerIndex);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String question,  String? arabic,  List<String> options,  int answerIndex)  $default,) {final _that = this;
+switch (_that) {
+case _QuizQuestionModel():
+return $default(_that.question,_that.arabic,_that.options,_that.answerIndex);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String question,  String? arabic,  List<String> options,  int answerIndex)?  $default,) {final _that = this;
+switch (_that) {
+case _QuizQuestionModel() when $default != null:
+return $default(_that.question,_that.arabic,_that.options,_that.answerIndex);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _QuizQuestionModel implements QuizQuestionModel {
+  const _QuizQuestionModel({required this.question, this.arabic, required final  List<String> options, required this.answerIndex}): _options = options;
+  factory _QuizQuestionModel.fromJson(Map<String, dynamic> json) => _$QuizQuestionModelFromJson(json);
+
+@override final  String question;
+@override final  String? arabic;
+ final  List<String> _options;
+@override List<String> get options {
+  if (_options is EqualUnmodifiableListView) return _options;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_options);
+}
+
+@override final  int answerIndex;
+
+/// Create a copy of QuizQuestionModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$QuizQuestionModelCopyWith<_QuizQuestionModel> get copyWith => __$QuizQuestionModelCopyWithImpl<_QuizQuestionModel>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$QuizQuestionModelToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QuizQuestionModel&&(identical(other.question, question) || other.question == question)&&(identical(other.arabic, arabic) || other.arabic == arabic)&&const DeepCollectionEquality().equals(other._options, _options)&&(identical(other.answerIndex, answerIndex) || other.answerIndex == answerIndex));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,question,arabic,const DeepCollectionEquality().hash(_options),answerIndex);
+
+@override
+String toString() {
+  return 'QuizQuestionModel(question: $question, arabic: $arabic, options: $options, answerIndex: $answerIndex)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$QuizQuestionModelCopyWith<$Res> implements $QuizQuestionModelCopyWith<$Res> {
+  factory _$QuizQuestionModelCopyWith(_QuizQuestionModel value, $Res Function(_QuizQuestionModel) _then) = __$QuizQuestionModelCopyWithImpl;
+@override @useResult
+$Res call({
+ String question, String? arabic, List<String> options, int answerIndex
+});
+
+
+
+
+}
+/// @nodoc
+class __$QuizQuestionModelCopyWithImpl<$Res>
+    implements _$QuizQuestionModelCopyWith<$Res> {
+  __$QuizQuestionModelCopyWithImpl(this._self, this._then);
+
+  final _QuizQuestionModel _self;
+  final $Res Function(_QuizQuestionModel) _then;
+
+/// Create a copy of QuizQuestionModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? question = null,Object? arabic = freezed,Object? options = null,Object? answerIndex = null,}) {
+  return _then(_QuizQuestionModel(
+question: null == question ? _self.question : question // ignore: cast_nullable_to_non_nullable
+as String,arabic: freezed == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
+as String?,options: null == options ? _self._options : options // ignore: cast_nullable_to_non_nullable
+as List<String>,answerIndex: null == answerIndex ? _self.answerIndex : answerIndex // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
+}
+
+
+}
+
+// dart format on
