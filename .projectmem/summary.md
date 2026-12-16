@@ -17,7 +17,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Arabic TTS picks the saved voice, else the best quality one (iOS premium/enhanced, Android very high/high, web Google/Natural); iOS audio category is playback so the silent switch does not mute it; default speed 0.85, long press on listen plays at 0.7x. [lib/infrastructure/services/speech/speech_service.dart]
 
 ## Notes
-- Start from ddd_clean_template: go_router, uz/en, web-safe deps, Arabic TTS spike
 - New feature: Add courses, lessons and lesson pages with Listen [lib/application/courses/courses_cubit.dart]
 - Merge: Merge GitHub initial commit
 - New feature: add working [lib/application/lesson/lesson_cubit.dart]
@@ -26,6 +25,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - TTS lab lives in ~/tts-lab (uv venv, Python 3.12). Findings: facebook/mms-tts-ara has no harakat in its vocab (ignores tanween); Piper ar_JO-kareem reads harakat via espeak but uses pausal forms (بَيْتٌ -> bayt); ArTST (MBZUAI) is trained without diacritics, CC-BY-NC. XTTS-v2 needs CPML acceptance. [~/tts-lab]
 - gotcha: flutter_gemma web needs web/cache_api.js and web/opfs_helper.js (not shipped in the pub package; vendored from flutter_gemma@0.12.7 web/). The 2 GB Gemma 4 E2B web model fails in the Claude Chrome profile with QuotaExceededError in both Cache API and OPFS (streaming) modes, although the disk has 140 GB free. [web/index.html]
 - New feature: Add OPFS helper for large model storage and update dependencies [lib/infrastructure/services/tutor/tutor_service.dart]
+- New feature: Add OPFS helper for large model storage and update dependencies
 - New feature: Add OPFS helper for large model storage and update dependencies
 
 ## Key files
