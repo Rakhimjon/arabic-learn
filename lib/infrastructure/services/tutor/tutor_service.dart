@@ -27,13 +27,18 @@ class TutorService {
 
   InferenceChat? _chat;
 
+  /// The 2 GB web model does not fit the Cache API quota: stream it into OPFS.
+  static Future<void> _init() => FlutterGemma.initialize(
+    webStorageMode: WebStorageMode.streaming,
+  );
+
   Future<bool> isInstalled() async {
-    await FlutterGemma.initialize();
+    await _init();
     return FlutterGemma.isModelInstalled(_file);
   }
 
   Future<void> download(void Function(int percent) onProgress) async {
-    await FlutterGemma.initialize();
+    await _init();
     await FlutterGemma.installModel(
       modelType: ModelType.gemmaIt,
     ).fromNetwork('$_repo/$_file').withProgress(onProgress).install();

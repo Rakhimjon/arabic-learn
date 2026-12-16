@@ -31,8 +31,9 @@
 
   <title>arabic_learn</title>
   <link rel="manifest" href="manifest.json">
-  <!-- On-device tutor (flutter_gemma). cache_api.js is vendored from flutter_gemma 0.12.7 web/. -->
+  <!-- On-device tutor (flutter_gemma). cache_api.js and opfs_helper.js are vendored from flutter_gemma 0.12.7 web/. -->
   <script src="cache_api.js"></script>
+  <script src="opfs_helper.js"></script>
   <script type="module">
     import { FilesetResolver, LlmInference } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-genai@0.10.27';
     window.FilesetResolver = FilesetResolver;
