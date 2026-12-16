@@ -105,3 +105,16 @@ class SectionHeader extends StatelessWidget {
     ),
   );
 }
+
+/// iOS grouped list section footer: small grey note.
+class SectionFooter extends StatelessWidget {
+  final String text;
+
+  const SectionFooter(this.text, {super.key});
+
+  @override
+  Widget build(BuildContext context) => Text(
+    text,
+    style: TextStyle(fontSize: 13, color: context.appColors.textSecondary),
+  );
+}

@@ -63,7 +63,7 @@ class SettingsPage extends StatelessWidget {
             ),
             CupertinoListSection.insetGrouped(
               header: SectionHeader(Words.progress.str),
-              footer: Text(Words.progressFooter.str),
+              footer: SectionFooter(Words.progressFooter.str),
               children: [
                 CupertinoListTile(
                   title: Text(

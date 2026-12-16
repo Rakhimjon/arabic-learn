@@ -27,7 +27,7 @@ class LessonsPage extends StatelessWidget {
           SliverToBoxAdapter(
             child: CupertinoListSection.insetGrouped(
               header: SectionHeader(Words.lessons.str),
-              footer: Text(
+              footer: SectionFooter(
                 Words.lessonsDone.tr(
                   args: ['${state.passedCount}', '${state.lessons.length}'],
                 ),
