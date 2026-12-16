@@ -19,7 +19,7 @@ class PhraseTile extends StatelessWidget {
         ListenButton(arabic: arabic),
         Expanded(child: Text(meaning, style: context.textStyles.secondary)),
         const SizedBox(width: 12),
-        Flexible(flex: 2, child: ArabicText(arabic)),
+        Expanded(flex: 2, child: ArabicText(arabic)),
       ],
     ),
   );
