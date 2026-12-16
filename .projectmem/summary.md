@@ -21,6 +21,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Merge: Merge GitHub initial commit
 - New feature: add working [lib/application/lesson/lesson_cubit.dart]
 - gotcha: Flutter CupertinoSliverNavigationBar shows the large title only in portrait; in landscape (wide web window) it shows a small middle title and keeps the first one, so IosPage keys the bar by title. [lib/presentation/widgets/ios_page.dart]
+- New feature: Add SectionFooter widget and update UI components for consistency [lib/presentation/pages/lessons/lessons_page.dart]
 
 ## Key files
 - `.env.dev.json`
