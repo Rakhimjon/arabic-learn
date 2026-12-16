@@ -1,0 +1,4090 @@
+[
+  {
+    "id": 301,
+    "title": "مُعْرَبٌ · مَبْنِيٌّ",
+    "topic": "Declinable and Fixed Words",
+    "explanation": "A مُعْرَبٌ word changes its last vowel when its job in the sentence changes: جَاءَ الطَّالِبُ، رَأَيْتُ الطَّالِبَ، سَلَّمْتُ عَلَى الطَّالِبِ. A مَبْنِيٌّ word never changes its ending, like هٰذَا، الَّذِي، هُوَ، مَنْ. Most nouns are مُعْرَبٌ. The past verb and most small particles are مَبْنِيٌّ. Don't worry, you will see this again and again.",
+    "words": [
+      {
+        "arabic": "مُعْرَبٌ",
+        "english": "declinable (its ending changes)"
+      },
+      {
+        "arabic": "مَبْنِيٌّ",
+        "english": "fixed (its ending never changes)"
+      },
+      {
+        "arabic": "رَفْعٌ",
+        "english": "nominative case (usually -u)"
+      },
+      {
+        "arabic": "نَصْبٌ",
+        "english": "accusative case (usually -a)"
+      },
+      {
+        "arabic": "جَرٌّ",
+        "english": "genitive case (usually -i)"
+      },
+      {
+        "arabic": "جَزْمٌ",
+        "english": "jussive (sukūn, for present verbs)"
+      },
+      {
+        "arabic": "حَرَكَةٌ",
+        "english": "a short vowel"
+      },
+      {
+        "arabic": "آخِرٌ",
+        "english": "the end, the last"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "جَاءَ الطَّالِبُ.",
+        "english": "The student came."
+      },
+      {
+        "arabic": "رَأَيْتُ الطَّالِبَ.",
+        "english": "I saw the student."
+      },
+      {
+        "arabic": "سَلَّمْتُ عَلَى الطَّالِبِ.",
+        "english": "I greeted the student."
+      },
+      {
+        "arabic": "رَأَيْتُ هٰذَا الرَّجُلَ.",
+        "english": "I saw this man. (هٰذَا does not change.)"
+      },
+      {
+        "arabic": "مَرَرْتُ بِهٰذَا الرَّجُلِ.",
+        "english": "I passed by this man."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is مَبْنِيٌّ (its ending never changes)?",
+        "arabic": null,
+        "options": [
+          "كِتَابٌ",
+          "بَيْتٌ",
+          "هٰذَا",
+          "قَلَمٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the case of الطَّالِبَ here?",
+        "arabic": "رَأَيْتُ الطَّالِبَ.",
+        "options": [
+          "رَفْعٌ",
+          "نَصْبٌ",
+          "جَرٌّ",
+          "جَزْمٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مُعْرَبٌ",
+        "options": [
+          "a word whose ending changes",
+          "a word whose ending never changes",
+          "a verb in the past",
+          "a short vowel"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which case comes after a preposition like فِي or عَلَى?",
+        "arabic": null,
+        "options": [
+          "رَفْعٌ",
+          "نَصْبٌ",
+          "جَزْمٌ",
+          "جَرٌّ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْتُ إِلَى الْمَسْجِدُ.",
+          "ذَهَبْتُ إِلَى الْمَسْجِدِ.",
+          "ذَهَبْتُ إِلَى الْمَسْجِدَ.",
+          "ذَهَبْتُ إِلَى الْمَسْجِدْ."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "جَزْمٌ (sukūn ending) is found in…",
+        "arabic": null,
+        "options": [
+          "nouns only",
+          "particles only",
+          "present verbs only",
+          "past verbs only"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "title": "وَهُوَ · لَعَلَّ",
+    "topic": "The Wāw of State, لَعَلَّ",
+    "explanation": "وَ can start a small sentence that shows someone's state while something happens: جَاءَ الْوَلَدُ وَهُوَ يَضْحَكُ means \"The boy came while he was laughing.\" لَعَلَّ means \"perhaps\" or \"I hope\". It works like إِنَّ: the noun after it is مَنْصُوبٌ: لَعَلَّ الْمُدَرِّسَ مَرِيضٌ.",
+    "words": [
+      {
+        "arabic": "لَعَلَّ",
+        "english": "perhaps, I hope"
+      },
+      {
+        "arabic": "وَهُوَ",
+        "english": "while he (is)"
+      },
+      {
+        "arabic": "يَضْحَكُ",
+        "english": "he laughs"
+      },
+      {
+        "arabic": "يَبْكِي",
+        "english": "he cries"
+      },
+      {
+        "arabic": "مَرِيضٌ",
+        "english": "sick"
+      },
+      {
+        "arabic": "غَائِبٌ",
+        "english": "absent"
+      },
+      {
+        "arabic": "نَائِمٌ",
+        "english": "sleeping"
+      },
+      {
+        "arabic": "طَالِعَةٌ",
+        "english": "risen (the sun)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "دَخَلَ الطِّفْلُ وَهُوَ يَبْكِي.",
+        "english": "The child came in while he was crying."
+      },
+      {
+        "arabic": "خَرَجْتُ مِنَ الْبَيْتِ وَالشَّمْسُ طَالِعَةٌ.",
+        "english": "I left the house when the sun was up."
+      },
+      {
+        "arabic": "لَا تَأْكُلْ وَأَنْتَ تَمْشِي.",
+        "english": "Don't eat while you are walking."
+      },
+      {
+        "arabic": "لَعَلَّ الْمُدَرِّسَ مَرِيضٌ.",
+        "english": "Perhaps the teacher is sick."
+      },
+      {
+        "arabic": "لَعَلَّكَ تَنْجَحُ.",
+        "english": "I hope you succeed."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "لَعَلَّ",
+        "options": [
+          "never",
+          "perhaps / I hope",
+          "because",
+          "while"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Choose the correct word: لَعَلَّ ___ غَائِبٌ.",
+        "arabic": null,
+        "options": [
+          "الطَّالِبُ",
+          "الطَّالِبِ",
+          "طَالِبٌ",
+          "الطَّالِبَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَاءَ الْوَلَدُ وَهُوَ يَضْحَكُ.",
+        "options": [
+          "The boy came while he was laughing.",
+          "The boy laughed and went.",
+          "The boy did not come.",
+          "Perhaps the boy will laugh."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "نَائِمٌ",
+        "options": [
+          "sick",
+          "absent",
+          "sleeping",
+          "riding"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "In دَخَلَ الطِّفْلُ وَهُوَ يَبْكِي, what does وَ mean?",
+        "arabic": null,
+        "options": [
+          "by (an oath)",
+          "and then",
+          "with",
+          "while"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "title": "كُتِبَ · مِصْرِيٌّ",
+    "topic": "The Passive Verb, Nisba",
+    "explanation": "To make a past verb passive, use the vowels u–i: كَتَبَ (he wrote) → كُتِبَ (it was written). For the present, use u–a: يَكْتُبُ → يُكْتَبُ. The object becomes the new subject (نَائِبُ الْفَاعِلِ), and it is مَرْفُوعٌ: كُتِبَ الدَّرْسُ. To say \"from a place\", add ـِيٌّ: مِصْرُ → مِصْرِيٌّ, and for a woman مِصْرِيَّةٌ.",
+    "words": [
+      {
+        "arabic": "كُتِبَ",
+        "english": "it was written"
+      },
+      {
+        "arabic": "فُتِحَ",
+        "english": "it was opened"
+      },
+      {
+        "arabic": "سُرِقَ",
+        "english": "it was stolen"
+      },
+      {
+        "arabic": "يُقْرَأُ",
+        "english": "it is read"
+      },
+      {
+        "arabic": "نَائِبُ الْفَاعِلِ",
+        "english": "the subject of a passive verb"
+      },
+      {
+        "arabic": "مِصْرِيٌّ",
+        "english": "Egyptian"
+      },
+      {
+        "arabic": "عَرَبِيٌّ",
+        "english": "Arab, Arabic"
+      },
+      {
+        "arabic": "هِنْدِيٌّ",
+        "english": "Indian"
+      },
+      {
+        "arabic": "يَابَانِيٌّ",
+        "english": "Japanese"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فُتِحَ الْبَابُ.",
+        "english": "The door was opened."
+      },
+      {
+        "arabic": "سُرِقَتِ السَّيَّارَةُ.",
+        "english": "The car was stolen."
+      },
+      {
+        "arabic": "كُتِبَتِ الرِّسَالَةُ بِالْقَلَمِ.",
+        "english": "The letter was written with the pen."
+      },
+      {
+        "arabic": "يُقْرَأُ الْقُرْآنُ فِي الْمَسْجِدِ.",
+        "english": "The Qur'an is read in the mosque."
+      },
+      {
+        "arabic": "هٰذَا طَالِبٌ هِنْدِيٌّ، وَذٰلِكَ مُدَرِّسٌ مِصْرِيٌّ.",
+        "english": "This is an Indian student, and that is an Egyptian teacher."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the passive of فَتَحَ?",
+        "arabic": null,
+        "options": [
+          "فَتَّحَ",
+          "فُتِحَ",
+          "فَاتِحٌ",
+          "يَفْتَحُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the passive of يَكْتُبُ?",
+        "arabic": null,
+        "options": [
+          "يُكْتَبُ",
+          "يَكْتُبُ",
+          "كَتَبَ",
+          "يُكَاتِبُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سُرِقَ",
+        "options": [
+          "he stole",
+          "it was stolen",
+          "a thief",
+          "it was opened"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "A man from الْعِرَاقُ is…",
+        "arabic": null,
+        "options": [
+          "عِرَاقُونَ",
+          "عِرَاقَةٌ",
+          "مُعَرَّقٌ",
+          "عِرَاقِيٌّ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "After a passive verb, the new subject is…",
+        "arabic": null,
+        "options": [
+          "مَنْصُوبٌ",
+          "مَجْرُورٌ",
+          "مَرْفُوعٌ",
+          "مَجْزُومٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"an Egyptian woman\"?",
+        "arabic": null,
+        "options": [
+          "مِصْرِيٌّ",
+          "مِصْرُ",
+          "مِصْرِيُّونَ",
+          "مِصْرِيَّةٌ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 304,
+    "title": "فَاعِلٌ",
+    "topic": "The Active Participle",
+    "explanation": "اسْمُ الْفَاعِلِ is the word for the doer. From a three-letter verb the pattern is فَاعِلٌ: كَتَبَ → كَاتِبٌ (a writer). From longer verbs, put مُـ at the start and i before the last letter: دَرَّسَ → مُدَرِّسٌ، سَافَرَ → مُسَافِرٌ. It can also mean \"doing now\": أَنَا ذَاهِبٌ (I am going).",
+    "words": [
+      {
+        "arabic": "كَاتِبٌ",
+        "english": "a writer"
+      },
+      {
+        "arabic": "سَاكِنٌ",
+        "english": "living (in a place)"
+      },
+      {
+        "arabic": "جَالِسٌ",
+        "english": "sitting"
+      },
+      {
+        "arabic": "ذَاهِبٌ",
+        "english": "going"
+      },
+      {
+        "arabic": "مُدَرِّسٌ",
+        "english": "a teacher"
+      },
+      {
+        "arabic": "مُسْلِمٌ",
+        "english": "a Muslim"
+      },
+      {
+        "arabic": "مُسَافِرٌ",
+        "english": "a traveller, travelling"
+      },
+      {
+        "arabic": "مُسْتَمِعٌ",
+        "english": "a listener"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَنَا ذَاهِبٌ إِلَى السُّوقِ.",
+        "english": "I am going to the market."
+      },
+      {
+        "arabic": "أَبِي مُسَافِرٌ إِلَى مَكَّةَ.",
+        "english": "My father is travelling to Makkah."
+      },
+      {
+        "arabic": "الطَّالِبُ جَالِسٌ فِي الْفَصْلِ.",
+        "english": "The student is sitting in the class."
+      },
+      {
+        "arabic": "مَنْ كَاتِبُ هٰذِهِ الرِّسَالَةِ؟",
+        "english": "Who is the writer of this letter?"
+      },
+      {
+        "arabic": "أَنَا سَاكِنٌ فِي الْمَدِينَةِ.",
+        "english": "I live in Madinah."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is اسْمُ الْفَاعِلِ of كَتَبَ?",
+        "arabic": null,
+        "options": [
+          "مَكْتُوبٌ",
+          "كِتَابٌ",
+          "كَاتِبٌ",
+          "مَكْتَبٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is اسْمُ الْفَاعِلِ of سَافَرَ?",
+        "arabic": null,
+        "options": [
+          "مُسَافِرٌ",
+          "سَفَرٌ",
+          "مُسَافَرٌ",
+          "سَافِرٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَالِسٌ",
+        "options": [
+          "going",
+          "sitting",
+          "writing",
+          "living"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "From a three-letter verb, the doer has the pattern…",
+        "arabic": null,
+        "options": [
+          "مَفْعُولٌ",
+          "مِفْعَالٌ",
+          "مَفْعَلٌ",
+          "فَاعِلٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is اسْمُ الْفَاعِلِ of عَلَّمَ?",
+        "arabic": null,
+        "options": [
+          "عَالِمٌ",
+          "مُعَلَّمٌ",
+          "مُعَلِّمٌ",
+          "تَعْلِيمٌ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "title": "مَفْعُولٌ",
+    "topic": "The Passive Participle, مَا like لَيْسَ",
+    "explanation": "اسْمُ الْمَفْعُولِ is the thing the action happens to. From a three-letter verb the pattern is مَفْعُولٌ: كَتَبَ → مَكْتُوبٌ (written). From longer verbs, use مُـ and a before the last letter: أَغْلَقَ → مُغْلَقٌ (closed). Also, مَا can work like لَيْسَ, so its خَبَر is مَنْصُوبٌ: مَا الْبَابُ مَفْتُوحًا (The door is not open).",
+    "words": [
+      {
+        "arabic": "مَكْتُوبٌ",
+        "english": "written"
+      },
+      {
+        "arabic": "مَفْتُوحٌ",
+        "english": "open, opened"
+      },
+      {
+        "arabic": "مُغْلَقٌ",
+        "english": "closed"
+      },
+      {
+        "arabic": "مَشْغُولٌ",
+        "english": "busy"
+      },
+      {
+        "arabic": "مَعْرُوفٌ",
+        "english": "well-known"
+      },
+      {
+        "arabic": "مَكْسُورٌ",
+        "english": "broken"
+      },
+      {
+        "arabic": "مَفْهُومٌ",
+        "english": "understood, clear"
+      },
+      {
+        "arabic": "مُرْسَلٌ",
+        "english": "sent"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "الْبَابُ مَفْتُوحٌ وَالنَّافِذَةُ مُغْلَقَةٌ.",
+        "english": "The door is open and the window is closed."
+      },
+      {
+        "arabic": "الْقَلَمُ مَكْسُورٌ.",
+        "english": "The pen is broken."
+      },
+      {
+        "arabic": "هٰذَا الدَّرْسُ مَفْهُومٌ.",
+        "english": "This lesson is clear."
+      },
+      {
+        "arabic": "مَا الْبَابُ مَفْتُوحًا.",
+        "english": "The door is not open."
+      },
+      {
+        "arabic": "مَا أَخِي مَشْغُولًا الْيَوْمَ.",
+        "english": "My brother is not busy today."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is اسْمُ الْمَفْعُولِ of كَسَرَ?",
+        "arabic": null,
+        "options": [
+          "كَاسِرٌ",
+          "مَكْسُورٌ",
+          "كَسْرٌ",
+          "مِكْسَرٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَشْغُولٌ",
+        "options": [
+          "busy",
+          "open",
+          "broken",
+          "famous"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Choose the correct word: مَا الطَّالِبُ ___.",
+        "arabic": null,
+        "options": [
+          "غَائِبٌ",
+          "غَائِبٍ",
+          "غَائِبًا",
+          "الْغَائِبُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is اسْمُ الْمَفْعُولِ of أَغْلَقَ?",
+        "arabic": null,
+        "options": [
+          "مُغْلِقٌ",
+          "غَالِقٌ",
+          "إِغْلَاقٌ",
+          "مُغْلَقٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "From a three-letter verb, اسْمُ الْمَفْعُولِ has the pattern…",
+        "arabic": null,
+        "options": [
+          "فَاعِلٌ",
+          "مَفْعُولٌ",
+          "فَعِيلٌ",
+          "مِفْعَلٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 306,
+    "title": "مَفْعَلٌ · مَفْعِلٌ",
+    "topic": "Nouns of Place and Time",
+    "explanation": "Some nouns tell where or when an action happens. From a three-letter verb the pattern is مَفْعَلٌ: دَخَلَ → مَدْخَلٌ (entrance), لَعِبَ → مَلْعَبٌ (playground). If the present verb has i (يَجْلِسُ), use مَفْعِلٌ: مَجْلِسٌ. From longer verbs it looks like اسْمُ الْمَفْعُولِ: مُسْتَشْفًى (hospital).",
+    "words": [
+      {
+        "arabic": "مَدْخَلٌ",
+        "english": "an entrance"
+      },
+      {
+        "arabic": "مَخْرَجٌ",
+        "english": "an exit"
+      },
+      {
+        "arabic": "مَلْعَبٌ",
+        "english": "a playground, a stadium"
+      },
+      {
+        "arabic": "مَطْبَخٌ",
+        "english": "a kitchen"
+      },
+      {
+        "arabic": "مَطْعَمٌ",
+        "english": "a restaurant"
+      },
+      {
+        "arabic": "مَجْلِسٌ",
+        "english": "a sitting place, a council"
+      },
+      {
+        "arabic": "مَوْعِدٌ",
+        "english": "an appointment time"
+      },
+      {
+        "arabic": "مُسْتَشْفًى",
+        "english": "a hospital"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ الْمَخْرَجُ؟",
+        "english": "Where is the exit?"
+      },
+      {
+        "arabic": "أُمِّي فِي الْمَطْبَخِ.",
+        "english": "My mother is in the kitchen."
+      },
+      {
+        "arabic": "يَلْعَبُ الْأَوْلَادُ فِي الْمَلْعَبِ.",
+        "english": "The boys play in the playground."
+      },
+      {
+        "arabic": "مَوْعِدُ الدَّرْسِ بَعْدَ الْعَصْرِ.",
+        "english": "The lesson time is after ʿAṣr."
+      },
+      {
+        "arabic": "ذَهَبْنَا إِلَى الْمَطْعَمِ مَسَاءً.",
+        "english": "We went to the restaurant in the evening."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is the place of دَخَلَ?",
+        "arabic": null,
+        "options": [
+          "دَاخِلٌ",
+          "مَدْخُولٌ",
+          "دُخُولٌ",
+          "مَدْخَلٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَطْبَخٌ",
+        "options": [
+          "a kitchen",
+          "a restaurant",
+          "a bedroom",
+          "an office"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "يَجْلِسُ has i, so its place noun is…",
+        "arabic": null,
+        "options": [
+          "مَجْلَسٌ",
+          "مَجْلِسٌ",
+          "جَالِسٌ",
+          "مِجْلَاسٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مُسْتَشْفًى",
+        "options": [
+          "a school",
+          "a market",
+          "a hospital",
+          "an airport"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيْنَ الْمَخْرَجُ؟",
+        "options": [
+          "Where is the entrance?",
+          "Where is the kitchen?",
+          "When is the lesson?",
+          "Where is the exit?"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 307,
+    "title": "مِفْعَالٌ · مِفْعَلَةٌ",
+    "topic": "Nouns of Tools",
+    "explanation": "اسْمُ الْآلَةِ is the name of a tool. The old patterns start with مِـ (with kasra): مِفْعَالٌ (مِفْتَاحٌ, a key), مِفْعَلٌ (مِقَصٌّ, scissors) and مِفْعَلَةٌ (مِلْعَقَةٌ, a spoon). New tools often use فَعَّالَةٌ: ثَلَّاجَةٌ (a fridge), غَسَّالَةٌ (a washing machine).",
+    "words": [
+      {
+        "arabic": "مِفْتَاحٌ",
+        "english": "a key"
+      },
+      {
+        "arabic": "مِنْشَارٌ",
+        "english": "a saw"
+      },
+      {
+        "arabic": "مِقَصٌّ",
+        "english": "scissors"
+      },
+      {
+        "arabic": "مِكْنَسَةٌ",
+        "english": "a broom"
+      },
+      {
+        "arabic": "مِلْعَقَةٌ",
+        "english": "a spoon"
+      },
+      {
+        "arabic": "مِسْطَرَةٌ",
+        "english": "a ruler"
+      },
+      {
+        "arabic": "ثَلَّاجَةٌ",
+        "english": "a fridge"
+      },
+      {
+        "arabic": "غَسَّالَةٌ",
+        "english": "a washing machine"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فَتَحْتُ الْبَابَ بِالْمِفْتَاحِ.",
+        "english": "I opened the door with the key."
+      },
+      {
+        "arabic": "قَطَعَ النَّجَّارُ الْخَشَبَ بِالْمِنْشَارِ.",
+        "english": "The carpenter cut the wood with the saw."
+      },
+      {
+        "arabic": "آكُلُ الْأَرُزَّ بِالْمِلْعَقَةِ.",
+        "english": "I eat rice with a spoon."
+      },
+      {
+        "arabic": "اللَّبَنُ فِي الثَّلَّاجَةِ.",
+        "english": "The milk is in the fridge."
+      },
+      {
+        "arabic": "أَعْطِنِي الْمِقَصَّ مِنْ فَضْلِكَ.",
+        "english": "Give me the scissors, please."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مِلْعَقَةٌ",
+        "options": [
+          "a fork",
+          "a spoon",
+          "a cup",
+          "a knife"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word is a tool (اسْمُ آلَةٍ)?",
+        "arabic": null,
+        "options": [
+          "مَكْتَبٌ",
+          "كَاتِبٌ",
+          "مِكْنَسَةٌ",
+          "مَلْعَبٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the pattern of مِفْتَاحٌ?",
+        "arabic": null,
+        "options": [
+          "مِفْعَالٌ",
+          "مَفْعُولٌ",
+          "فَاعِلٌ",
+          "مَفْعَلٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "ثَلَّاجَةٌ",
+        "options": [
+          "a car",
+          "a washing machine",
+          "a stove",
+          "a fridge"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"a ruler\" (for drawing lines)?",
+        "arabic": null,
+        "options": [
+          "مِنْشَارٌ",
+          "مِسْطَرَةٌ",
+          "مِقَصٌّ",
+          "مِفْتَاحٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 308,
+    "title": "مَعْرِفَةٌ · نَكِرَةٌ",
+    "topic": "Definite and Indefinite Nouns",
+    "explanation": "A نَكِرَةٌ is any one thing, not a known one: كِتَابٌ (a book). A مَعْرِفَةٌ is a known, special one. There are six kinds: pronouns (هُوَ), names (خَالِدٌ), pointing words (هٰذَا), relative words (الَّذِي), nouns with اَلْ (الْكِتَابُ), and a noun added to one of these (كِتَابُ الطَّالِبِ).",
+    "words": [
+      {
+        "arabic": "نَكِرَةٌ",
+        "english": "indefinite (not known)"
+      },
+      {
+        "arabic": "مَعْرِفَةٌ",
+        "english": "definite (known)"
+      },
+      {
+        "arabic": "ضَمِيرٌ",
+        "english": "a pronoun"
+      },
+      {
+        "arabic": "عَلَمٌ",
+        "english": "a proper name"
+      },
+      {
+        "arabic": "اسْمُ إِشَارَةٍ",
+        "english": "a pointing word"
+      },
+      {
+        "arabic": "اسْمٌ مَوْصُولٌ",
+        "english": "a relative word"
+      },
+      {
+        "arabic": "الَّذِي",
+        "english": "who, which (masculine)"
+      },
+      {
+        "arabic": "الَّتِي",
+        "english": "who, which (feminine)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "رَأَيْتُ رَجُلًا فِي السُّوقِ.",
+        "english": "I saw a man in the market."
+      },
+      {
+        "arabic": "الرَّجُلُ الَّذِي رَأَيْتُهُ تَاجِرٌ.",
+        "english": "The man whom I saw is a merchant."
+      },
+      {
+        "arabic": "الْبِنْتُ الَّتِي فِي الْفَصْلِ أُخْتِي.",
+        "english": "The girl who is in the class is my sister."
+      },
+      {
+        "arabic": "هٰذِهِ سَيَّارَةُ الْمُدِيرِ.",
+        "english": "This is the director's car."
+      },
+      {
+        "arabic": "خَالِدٌ طَالِبٌ مُجْتَهِدٌ.",
+        "english": "Khalid is a hard-working student."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is نَكِرَةٌ?",
+        "arabic": null,
+        "options": [
+          "الْقَلَمُ",
+          "هُوَ",
+          "قَلَمٌ",
+          "مَكَّةُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word is a proper name (عَلَمٌ)?",
+        "arabic": null,
+        "options": [
+          "مَكَّةُ",
+          "مَدِينَةٌ",
+          "الَّذِي",
+          "هٰذَا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word do you use for a girl: \"the girl ___ is in the class\"?",
+        "arabic": null,
+        "options": [
+          "الَّذِي",
+          "الَّذِينَ",
+          "هٰذَا",
+          "الَّتِي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Why is كِتَابُ الْمُدَرِّسِ definite?",
+        "arabic": null,
+        "options": [
+          "It has tanwīn.",
+          "It is added to a definite noun.",
+          "It is a pronoun.",
+          "It is a name."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What kind of word is هُوَ?",
+        "arabic": null,
+        "options": [
+          "a pointing word",
+          "a proper name",
+          "a pronoun",
+          "a relative word"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 309,
+    "title": "ـَانِ · ـُونَ",
+    "topic": "Dual and Masculine Plural",
+    "explanation": "The dual (two) ends in ـَانِ when مَرْفُوعٌ and ـَيْنِ when مَنْصُوبٌ or مَجْرُورٌ: كِتَابَانِ، كِتَابَيْنِ. The sound masculine plural ends in ـُونَ or ـِينَ: مُسْلِمُونَ، مُسْلِمِينَ. When they are the first part of an iḍāfa, the نُون falls: كِتَابَا الطَّالِبِ، مُدَرِّسُو الْمَدْرَسَةِ.",
+    "words": [
+      {
+        "arabic": "مُهَنْدِسٌ",
+        "english": "an engineer"
+      },
+      {
+        "arabic": "مُهَنْدِسَانِ",
+        "english": "two engineers"
+      },
+      {
+        "arabic": "مُهَنْدِسُونَ",
+        "english": "engineers"
+      },
+      {
+        "arabic": "يَدَانِ",
+        "english": "two hands"
+      },
+      {
+        "arabic": "عَيْنَانِ",
+        "english": "two eyes"
+      },
+      {
+        "arabic": "وَالِدَانِ",
+        "english": "parents"
+      },
+      {
+        "arabic": "مُعَلِّمُونَ",
+        "english": "teachers"
+      },
+      {
+        "arabic": "فَلَّاحُونَ",
+        "english": "farmers"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فِي الْفَصْلِ طَالِبَانِ جَدِيدَانِ.",
+        "english": "There are two new students in the class."
+      },
+      {
+        "arabic": "رَأَيْتُ طَالِبَيْنِ جَدِيدَيْنِ.",
+        "english": "I saw two new students."
+      },
+      {
+        "arabic": "الْمُهَنْدِسُونَ فِي الْمَصْنَعِ.",
+        "english": "The engineers are in the factory."
+      },
+      {
+        "arabic": "هٰذَانِ كِتَابَا الطَّالِبِ.",
+        "english": "These are the student's two books."
+      },
+      {
+        "arabic": "سَلَّمْتُ عَلَى مُدَرِّسِي الْمَدْرَسَةِ.",
+        "english": "I greeted the school's teachers."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "\"Two houses\" (مَرْفُوعٌ) is…",
+        "arabic": null,
+        "options": [
+          "بُيُوتٌ",
+          "بَيْتَانِ",
+          "بَيْتَيْنِ",
+          "بَيْتُونَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Choose the correct word: أَنَا فِي ___.",
+        "arabic": null,
+        "options": [
+          "الْبَيْتَانِ",
+          "بَيْتَانِ",
+          "الْبَيْتَيْنِ",
+          "الْبَيْتَا"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is مُسْلِمُونَ after a preposition?",
+        "arabic": null,
+        "options": [
+          "مُسْلِمِينَ",
+          "مُسْلِمُونَ",
+          "مُسْلِمَانِ",
+          "مُسْلِمَاتٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "\"The teachers of the school\" is…",
+        "arabic": null,
+        "options": [
+          "مُدَرِّسُونَ الْمَدْرَسَةِ",
+          "الْمُدَرِّسُونَ الْمَدْرَسَةُ",
+          "مُدَرِّسِينَ الْمَدْرَسَةِ",
+          "مُدَرِّسُو الْمَدْرَسَةِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "وَالِدَانِ",
+        "options": [
+          "two boys",
+          "two brothers",
+          "parents",
+          "two hands"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 310,
+    "title": "كَادَ · بَدَأَ · عَسَى",
+    "topic": "Almost, Began, Maybe",
+    "explanation": "A sentence that starts with a noun is اسْمِيَّةٌ; one that starts with a verb is فِعْلِيَّةٌ. كَادَ means \"almost\": كَادَ الْوَلَدُ يَسْقُطُ. بَدَأَ and أَخَذَ mean \"began\": بَدَأَ الطِّفْلُ يَمْشِي. عَسَى means \"maybe, hopefully\" and usually takes أَنْ: عَسَى الْمَرِيضُ أَنْ يُشْفَى. After these verbs comes a present verb.",
+    "words": [
+      {
+        "arabic": "كَادَ",
+        "english": "almost (did)"
+      },
+      {
+        "arabic": "بَدَأَ",
+        "english": "began"
+      },
+      {
+        "arabic": "أَخَذَ",
+        "english": "began (also: took)"
+      },
+      {
+        "arabic": "شَرَعَ",
+        "english": "started"
+      },
+      {
+        "arabic": "عَسَى",
+        "english": "maybe, hopefully"
+      },
+      {
+        "arabic": "جُمْلَةٌ اسْمِيَّةٌ",
+        "english": "a nominal sentence"
+      },
+      {
+        "arabic": "جُمْلَةٌ فِعْلِيَّةٌ",
+        "english": "a verbal sentence"
+      },
+      {
+        "arabic": "يَسْقُطُ",
+        "english": "he falls"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "كَادَ الْوَلَدُ يَسْقُطُ.",
+        "english": "The boy almost fell."
+      },
+      {
+        "arabic": "كَادَتِ الشَّمْسُ تَغْرُبُ.",
+        "english": "The sun had almost set."
+      },
+      {
+        "arabic": "بَدَأَ الطِّفْلُ يَمْشِي.",
+        "english": "The child began to walk."
+      },
+      {
+        "arabic": "أَخَذَ الْمَطَرُ يَنْزِلُ.",
+        "english": "The rain began to fall."
+      },
+      {
+        "arabic": "عَسَى الْمَرِيضُ أَنْ يُشْفَى.",
+        "english": "Hopefully the sick man will get well."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "كَادَ",
+        "options": [
+          "almost",
+          "began",
+          "never",
+          "still"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Choose the correct word: بَدَأَ الطِّفْلُ ___.",
+        "arabic": null,
+        "options": [
+          "مَشَى",
+          "مَاشٍ",
+          "الْمَشْيُ",
+          "يَمْشِي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What kind of sentence is الطَّالِبُ مُجْتَهِدٌ?",
+        "arabic": null,
+        "options": [
+          "فِعْلِيَّةٌ",
+          "اسْمِيَّةٌ",
+          "a question",
+          "an order"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "عَسَى",
+        "options": [
+          "almost",
+          "began",
+          "maybe, hopefully",
+          "not"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَادَ الْوَلَدُ يَسْقُطُ.",
+        "options": [
+          "The boy fell.",
+          "The boy began to fall.",
+          "The boy did not fall.",
+          "The boy almost fell."
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 311,
+    "title": "مُبْتَدَأٌ · خَبَرٌ",
+    "topic": "Subject and Predicate",
+    "explanation": "The مُبْتَدَأٌ is the topic, and the خَبَرٌ tells us about it. Both are مَرْفُوعٌ: الْجَوُّ حَارٌّ. The خَبَر can be one word, a sentence (الطَّالِبُ يَقْرَأُ), or a place phrase (الْكِتَابُ عَلَى الْمَكْتَبِ). If the مُبْتَدَأ is نَكِرَةٌ, the place phrase comes first: فِي الْبَيْتِ ضَيْفٌ.",
+    "words": [
+      {
+        "arabic": "مُبْتَدَأٌ",
+        "english": "subject (the topic)"
+      },
+      {
+        "arabic": "خَبَرٌ",
+        "english": "predicate (the news about it)"
+      },
+      {
+        "arabic": "الْجَوُّ",
+        "english": "the weather"
+      },
+      {
+        "arabic": "حَارٌّ",
+        "english": "hot"
+      },
+      {
+        "arabic": "بَارِدٌ",
+        "english": "cold"
+      },
+      {
+        "arabic": "جَمِيلٌ",
+        "english": "beautiful"
+      },
+      {
+        "arabic": "ضَيْفٌ",
+        "english": "a guest"
+      },
+      {
+        "arabic": "حَدِيقَةٌ",
+        "english": "a garden"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "الْجَوُّ بَارِدٌ الْيَوْمَ.",
+        "english": "The weather is cold today."
+      },
+      {
+        "arabic": "الطُّلَّابُ يَدْرُسُونَ فِي الْمَكْتَبَةِ.",
+        "english": "The students study in the library."
+      },
+      {
+        "arabic": "الْبَيْتُ بَابُهُ كَبِيرٌ.",
+        "english": "The house has a big door."
+      },
+      {
+        "arabic": "الْحَدِيقَةُ أَمَامَ الْمَسْجِدِ.",
+        "english": "The garden is in front of the mosque."
+      },
+      {
+        "arabic": "فِي الْبَيْتِ ضَيْفٌ.",
+        "english": "There is a guest in the house."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the case of the مُبْتَدَأ?",
+        "arabic": null,
+        "options": [
+          "مَنْصُوبٌ",
+          "مَجْرُورٌ",
+          "مَرْفُوعٌ",
+          "مَجْزُومٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word is the خَبَر?",
+        "arabic": "الْجَوُّ حَارٌّ.",
+        "options": [
+          "الْجَوُّ",
+          "حَارٌّ",
+          "both",
+          "none"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "فِي الْفَصْلِ طَالِبٌ.",
+          "الْفَصْلِ فِي طَالِبٌ.",
+          "فِي الْفَصْلِ طَالِبًا.",
+          "فِي الْفَصْلُ طَالِبٌ."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "ضَيْفٌ",
+        "options": [
+          "a garden",
+          "a neighbour",
+          "a friend",
+          "a guest"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "In الطَّالِبُ يَكْتُبُ, the خَبَر is…",
+        "arabic": null,
+        "options": [
+          "one word",
+          "a place phrase",
+          "a verb sentence",
+          "a name"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "title": "قَبْلُ · بَعْدُ · لَوْ",
+    "topic": "Adverbs, Before/After, If Only",
+    "explanation": "A ظَرْفٌ tells time or place, and it is مَنْصُوبٌ: سَافَرْنَا صَبَاحًا، جَلَسْتُ أَمَامَ الْمُدَرِّسِ. قَبْلُ and بَعْدُ end in ḍamma when nothing comes after them: زُرْتُ مَكَّةَ مِنْ قَبْلُ. لَوْ means \"if\" for something that did not happen. Its answer often starts with لَـ: لَوْ دَرَسْتَ لَنَجَحْتَ.",
+    "words": [
+      {
+        "arabic": "ظَرْفٌ",
+        "english": "an adverb of time or place"
+      },
+      {
+        "arabic": "أَمَامَ",
+        "english": "in front of"
+      },
+      {
+        "arabic": "خَلْفَ",
+        "english": "behind"
+      },
+      {
+        "arabic": "قَبْلَ",
+        "english": "before"
+      },
+      {
+        "arabic": "بَعْدَ",
+        "english": "after"
+      },
+      {
+        "arabic": "صَبَاحًا",
+        "english": "in the morning"
+      },
+      {
+        "arabic": "لَيْلًا",
+        "english": "at night"
+      },
+      {
+        "arabic": "لَوْ",
+        "english": "if (it did not happen)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "وَقَفَ الطَّالِبُ أَمَامَ السَّبُّورَةِ.",
+        "english": "The student stood in front of the board."
+      },
+      {
+        "arabic": "سَافَرْنَا صَبَاحًا.",
+        "english": "We travelled in the morning."
+      },
+      {
+        "arabic": "زُرْتُ مَكَّةَ مِنْ قَبْلُ.",
+        "english": "I have visited Makkah before."
+      },
+      {
+        "arabic": "لَوْ دَرَسْتَ لَنَجَحْتَ.",
+        "english": "If you had studied, you would have passed."
+      },
+      {
+        "arabic": "لَوْ جِئْتَ أَمْسِ لَرَأَيْتَ صَدِيقِي.",
+        "english": "If you had come yesterday, you would have seen my friend."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the case of a ظَرْف?",
+        "arabic": null,
+        "options": [
+          "مَنْصُوبٌ",
+          "مَرْفُوعٌ",
+          "مَجْرُورٌ",
+          "مَجْزُومٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "خَلْفَ",
+        "options": [
+          "in front of",
+          "under",
+          "behind",
+          "between"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: لَوْ دَرَسْتَ ___.",
+        "arabic": null,
+        "options": [
+          "لَنْ تَنْجَحَ",
+          "لَنَجَحْتَ",
+          "تَنْجَحُ",
+          "فَانْجَحْ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: زُرْتُ مَكَّةَ مِنْ ___. (nothing after it)",
+        "arabic": null,
+        "options": [
+          "قَبْلَ",
+          "قَبْلٍ",
+          "قَبْلِ",
+          "قَبْلُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَيْلًا",
+        "options": [
+          "in the morning",
+          "at noon",
+          "every day",
+          "at night"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 313,
+    "title": "لَمْ · لَا تَفْعَلْ · لِيَفْعَلْ",
+    "topic": "The Jussive: لَمْ, Don't, Let",
+    "explanation": "Some small words make the present verb مَجْزُومٌ (it ends in sukūn). لَمْ makes it a negative past: لَمْ يَذْهَبْ (he did not go). لَا النَّاهِيَةُ forbids: لَا تَكْذِبْ (don't lie). لَامُ الْأَمْرِ gives an order: لِيَجْلِسْ (let him sit). In the five verbs, the نُون falls: لَمْ يَكْتُبُوا.",
+    "words": [
+      {
+        "arabic": "لَمْ",
+        "english": "did not"
+      },
+      {
+        "arabic": "لَمَّا",
+        "english": "not yet"
+      },
+      {
+        "arabic": "لَا تَكْذِبْ",
+        "english": "don't lie"
+      },
+      {
+        "arabic": "لِيَذْهَبْ",
+        "english": "let him go"
+      },
+      {
+        "arabic": "لَا تَنْسَ",
+        "english": "don't forget"
+      },
+      {
+        "arabic": "لَمْ يَأْكُلْ",
+        "english": "he did not eat"
+      },
+      {
+        "arabic": "نَسِيَ",
+        "english": "he forgot"
+      },
+      {
+        "arabic": "تَأَخَّرَ",
+        "english": "he was late"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لَمْ أَذْهَبْ إِلَى السُّوقِ أَمْسِ.",
+        "english": "I did not go to the market yesterday."
+      },
+      {
+        "arabic": "الطُّلَّابُ لَمْ يَكْتُبُوا الدَّرْسَ.",
+        "english": "The students did not write the lesson."
+      },
+      {
+        "arabic": "لَمَّا يَرْجِعْ أَبِي.",
+        "english": "My father has not come back yet."
+      },
+      {
+        "arabic": "لَا تَتَأَخَّرْ عَنِ الدَّرْسِ.",
+        "english": "Don't be late for the lesson."
+      },
+      {
+        "arabic": "لِيَجْلِسْ كُلُّ طَالِبٍ فِي مَكَانِهِ.",
+        "english": "Let every student sit in his place."
+      },
+      {
+        "arabic": "لَا تَنْسَ كِتَابَكَ.",
+        "english": "Don't forget your book."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Choose the correct word: لَمْ ___ إِلَى الْمَدْرَسَةِ.",
+        "arabic": null,
+        "options": [
+          "يَذْهَبُ",
+          "يَذْهَبَ",
+          "يَذْهَبْ",
+          "ذَهَبَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَمْ يَأْكُلْ.",
+        "options": [
+          "He will not eat.",
+          "He did not eat.",
+          "Don't eat.",
+          "Let him eat."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا تَكْذِبْ.",
+        "options": [
+          "Don't lie.",
+          "He does not lie.",
+          "He did not lie.",
+          "Let him lie."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is يَكْتُبُونَ after لَمْ?",
+        "arabic": null,
+        "options": [
+          "يَكْتُبُونَ",
+          "يَكْتُبُونْ",
+          "يَكْتُبُوا",
+          "يَكْتُبْنَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which is correct for \"Don't forget\"?",
+        "arabic": null,
+        "options": [
+          "لَا تَنْسَى",
+          "لَا تَنْسَ",
+          "لَا تَنْسِ",
+          "لَا نَسِيَ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 314,
+    "title": "إِذَا · فَـ",
+    "topic": "Conditional إِذَا and فَـ",
+    "explanation": "إِذَا means \"when\" or \"if\" for something that will likely happen. A past verb usually comes after it: إِذَا جَاءَ رَمَضَانُ صُمْنَا. The answer needs فَـ when it is an order, a \"don't\", a nominal sentence, or starts with لَنْ، قَدْ or سَـ: إِذَا مَرِضْتَ فَاذْهَبْ إِلَى الطَّبِيبِ.",
+    "words": [
+      {
+        "arabic": "إِذَا",
+        "english": "when, if"
+      },
+      {
+        "arabic": "فَـ",
+        "english": "then (in the answer)"
+      },
+      {
+        "arabic": "جَاعَ",
+        "english": "he got hungry"
+      },
+      {
+        "arabic": "عَطِشَ",
+        "english": "he got thirsty"
+      },
+      {
+        "arabic": "كُلْ",
+        "english": "eat!"
+      },
+      {
+        "arabic": "اِشْرَبْ",
+        "english": "drink!"
+      },
+      {
+        "arabic": "طَبِيبٌ",
+        "english": "a doctor"
+      },
+      {
+        "arabic": "مَرِضَ",
+        "english": "he got sick"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "إِذَا جُعْتَ فَكُلْ.",
+        "english": "If you get hungry, eat."
+      },
+      {
+        "arabic": "إِذَا عَطِشْتَ فَاشْرَبْ مَاءً.",
+        "english": "If you get thirsty, drink water."
+      },
+      {
+        "arabic": "إِذَا مَرِضْتَ فَاذْهَبْ إِلَى الطَّبِيبِ.",
+        "english": "If you get sick, go to the doctor."
+      },
+      {
+        "arabic": "إِذَا جَاءَ رَمَضَانُ صُمْنَا.",
+        "english": "When Ramadan comes, we fast."
+      },
+      {
+        "arabic": "إِذَا اجْتَهَدْتَ فَأَنْتَ نَاجِحٌ.",
+        "english": "If you work hard, you will succeed."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "إِذَا",
+        "options": [
+          "when, if",
+          "because",
+          "but",
+          "until"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: إِذَا عَطِشْتَ ___ مَاءً.",
+        "arabic": null,
+        "options": [
+          "شَرِبْتُ",
+          "لَنْ تَشْرَبَ",
+          "فَاشْرَبْ",
+          "تَشْرَبُونَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which answer needs فَـ?",
+        "arabic": null,
+        "options": [
+          "a past verb",
+          "an order (like اِذْهَبْ)",
+          "no answer",
+          "a single letter"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "After إِذَا we usually find…",
+        "arabic": null,
+        "options": [
+          "a noun with اَلْ",
+          "a past verb",
+          "لَمْ",
+          "an adverb"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "طَبِيبٌ",
+        "options": [
+          "a teacher",
+          "a patient",
+          "a pharmacy",
+          "a doctor"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 315,
+    "title": "إِنْ · مَنْ · كَمْ",
+    "topic": "If, Whoever, How Many",
+    "explanation": "Some words make two verbs مَجْزُومٌ: the condition and its answer. They include إِنْ (if), مَنْ (whoever), مَا (whatever), مَتَى (whenever) and أَيْنَمَا (wherever): إِنْ تَدْرُسْ تَنْجَحْ. كَمْ asks \"how many?\", and the noun after it is singular and مَنْصُوبٌ: كَمْ كِتَابًا عِنْدَكَ؟ When كَمْ shows surprise, the noun is مَجْرُورٌ: كَمْ كِتَابٍ قَرَأْتُ!",
+    "words": [
+      {
+        "arabic": "إِنْ",
+        "english": "if"
+      },
+      {
+        "arabic": "مَنْ",
+        "english": "whoever"
+      },
+      {
+        "arabic": "مَا",
+        "english": "whatever"
+      },
+      {
+        "arabic": "مَتَى",
+        "english": "whenever"
+      },
+      {
+        "arabic": "أَيْنَمَا",
+        "english": "wherever"
+      },
+      {
+        "arabic": "كَمْ",
+        "english": "how many"
+      },
+      {
+        "arabic": "تَزْرَعْ",
+        "english": "you plant"
+      },
+      {
+        "arabic": "تَحْصُدْ",
+        "english": "you harvest"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "إِنْ تَدْرُسْ تَنْجَحْ.",
+        "english": "If you study, you will pass."
+      },
+      {
+        "arabic": "مَنْ يَجْتَهِدْ يَنْجَحْ.",
+        "english": "Whoever works hard succeeds."
+      },
+      {
+        "arabic": "مَا تَزْرَعْ تَحْصُدْ.",
+        "english": "Whatever you plant, you will harvest."
+      },
+      {
+        "arabic": "أَيْنَمَا تَجْلِسْ أَجْلِسْ.",
+        "english": "Wherever you sit, I will sit."
+      },
+      {
+        "arabic": "كَمْ طَالِبًا فِي الْفَصْلِ؟",
+        "english": "How many students are in the class?"
+      },
+      {
+        "arabic": "كَمْ كِتَابٍ قَرَأْتُ!",
+        "english": "How many books I have read!"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: إِنْ ___ تَنْجَحْ.",
+        "arabic": null,
+        "options": [
+          "تَدْرُسُ",
+          "تَدْرُسْ",
+          "دَرَسَ",
+          "تَدْرُسَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: كَمْ ___ عِنْدَكَ؟",
+        "arabic": null,
+        "options": [
+          "كِتَابٌ",
+          "كُتُبٌ",
+          "كِتَابٍ",
+          "كِتَابًا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَنْ يَجْتَهِدْ يَنْجَحْ.",
+        "options": [
+          "Who worked hard?",
+          "Whoever works hard succeeds.",
+          "He did not work hard.",
+          "Work hard and succeed!"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How many verbs does إِنْ make مَجْزُومٌ?",
+        "arabic": null,
+        "options": [
+          "two",
+          "one",
+          "three",
+          "none"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيْنَمَا",
+        "options": [
+          "whenever",
+          "whatever",
+          "wherever",
+          "however"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 316,
+    "title": "مُجَرَّدٌ · مَزِيدٌ",
+    "topic": "Bare and Extended Verbs",
+    "explanation": "A مُجَرَّدٌ verb has only its root letters, like خَرَجَ or جَلَسَ. A مَزِيدٌ verb has extra letters added to the root: أَخْرَجَ، عَلَّمَ، اِسْتَخْرَجَ. The extra letters change the meaning a little. To find the root, take the extra letters away: اِسْتَخْرَجَ → خ ر ج.",
+    "words": [
+      {
+        "arabic": "مُجَرَّدٌ",
+        "english": "bare (root letters only)"
+      },
+      {
+        "arabic": "مَزِيدٌ",
+        "english": "with extra letters"
+      },
+      {
+        "arabic": "جَذْرٌ",
+        "english": "a root"
+      },
+      {
+        "arabic": "خَرَجَ",
+        "english": "he went out"
+      },
+      {
+        "arabic": "أَخْرَجَ",
+        "english": "he took out"
+      },
+      {
+        "arabic": "اِسْتَخْرَجَ",
+        "english": "he extracted, he got out"
+      },
+      {
+        "arabic": "عَلِمَ",
+        "english": "he knew"
+      },
+      {
+        "arabic": "عَلَّمَ",
+        "english": "he taught"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "خَرَجَ الطَّالِبُ مِنَ الْفَصْلِ.",
+        "english": "The student went out of the class."
+      },
+      {
+        "arabic": "أَخْرَجَ الطَّالِبُ الْكِتَابَ مِنَ الْحَقِيبَةِ.",
+        "english": "The student took the book out of the bag."
+      },
+      {
+        "arabic": "اِسْتَخْرَجُوا الْمَاءَ مِنَ الْبِئْرِ.",
+        "english": "They got water out of the well."
+      },
+      {
+        "arabic": "عَلِمْتُ الْخَبَرَ.",
+        "english": "I learned the news."
+      },
+      {
+        "arabic": "عَلَّمَنِي أَبِي الْقِرَاءَةَ.",
+        "english": "My father taught me to read."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which verb is مُجَرَّدٌ?",
+        "arabic": null,
+        "options": [
+          "أَكْرَمَ",
+          "عَلَّمَ",
+          "اِسْتَغْفَرَ",
+          "جَلَسَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the root of اِسْتَخْرَجَ?",
+        "arabic": null,
+        "options": [
+          "س ت خ",
+          "خ ر ج",
+          "ت خ ر",
+          "س خ ر"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَخْرَجَ",
+        "options": [
+          "he took out",
+          "he went out",
+          "he came in",
+          "he wrote"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which verb is مَزِيدٌ?",
+        "arabic": null,
+        "options": [
+          "كَتَبَ",
+          "ذَهَبَ",
+          "عَلَّمَ",
+          "فَتَحَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَذْرٌ",
+        "options": [
+          "a pattern",
+          "a root",
+          "a vowel",
+          "a sentence"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 317,
+    "title": "أَفْعَلَ",
+    "topic": "Verb Pattern أَفْعَلَ",
+    "explanation": "أَفْعَلَ adds أَ before the root. It often makes a verb take an object: جَلَسَ (he sat) → أَجْلَسَ (he made someone sit). The present is يُفْعِلُ (يُجْلِسُ), the maṣdar is إِفْعَالٌ (إِكْرَامٌ، إِسْلَامٌ), and the doer is مُفْعِلٌ (مُسْلِمٌ).",
+    "words": [
+      {
+        "arabic": "أَجْلَسَ",
+        "english": "he seated (someone)"
+      },
+      {
+        "arabic": "أَدْخَلَ",
+        "english": "he brought in"
+      },
+      {
+        "arabic": "أَرْسَلَ",
+        "english": "he sent"
+      },
+      {
+        "arabic": "أَكْرَمَ",
+        "english": "he honoured"
+      },
+      {
+        "arabic": "أَسْلَمَ",
+        "english": "he became Muslim"
+      },
+      {
+        "arabic": "إِسْلَامٌ",
+        "english": "Islam (submission)"
+      },
+      {
+        "arabic": "أَغْلَقَ",
+        "english": "he closed"
+      },
+      {
+        "arabic": "يُغْلِقُ",
+        "english": "he closes"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَجْلَسَتِ الْأُمُّ طِفْلَهَا عَلَى الْكُرْسِيِّ.",
+        "english": "The mother seated her child on the chair."
+      },
+      {
+        "arabic": "أَرْسَلْتُ رِسَالَةً إِلَى صَدِيقِي.",
+        "english": "I sent a letter to my friend."
+      },
+      {
+        "arabic": "أَكْرِمِ الضَّيْفَ.",
+        "english": "Honour the guest."
+      },
+      {
+        "arabic": "يُغْلِقُ الْحَارِسُ الْبَابَ لَيْلًا.",
+        "english": "The guard closes the door at night."
+      },
+      {
+        "arabic": "أَسْلَمَ الرَّجُلُ أَمْسِ.",
+        "english": "The man became Muslim yesterday."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the أَفْعَلَ form of دَخَلَ?",
+        "arabic": null,
+        "options": [
+          "دَخَّلَ",
+          "تَدَاخَلَ",
+          "أَدْخَلَ",
+          "اِدَّخَلَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the present of أَرْسَلَ?",
+        "arabic": null,
+        "options": [
+          "يُرْسِلُ",
+          "يَرْسِلُ",
+          "يُرْسَلُ",
+          "يَتَرَسَّلُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the maṣdar of أَكْرَمَ?",
+        "arabic": null,
+        "options": [
+          "كَرَمٌ",
+          "تَكْرِيمٌ",
+          "مُكْرِمٌ",
+          "إِكْرَامٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَجْلَسَ",
+        "options": [
+          "he sat",
+          "he seated someone",
+          "he sat with",
+          "he stood up"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the doer of أَسْلَمَ?",
+        "arabic": null,
+        "options": [
+          "سَالِمٌ",
+          "مُسْلِمٌ",
+          "إِسْلَامٌ",
+          "مُسْلَمٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 318,
+    "title": "فَعَّلَ · إِنَّمَا",
+    "topic": "Transitive Verbs, فَعَّلَ, إِنَّمَا",
+    "explanation": "A لَازِمٌ verb has no object: نَامَ الطِّفْلُ. A مُتَعَدٍّ verb has an object: قَرَأَ الطَّالِبُ الْكِتَابَ. The pattern فَعَّلَ (with shadda) often gives a verb an object: فَرِحَ (he was happy) → فَرَّحَ (he made someone happy). Its present is يُفَعِّلُ and its maṣdar is تَفْعِيلٌ. إِنَّمَا means \"only\": إِنَّمَا أَنَا طَالِبٌ.",
+    "words": [
+      {
+        "arabic": "لَازِمٌ",
+        "english": "intransitive (no object)"
+      },
+      {
+        "arabic": "مُتَعَدٍّ",
+        "english": "transitive (has an object)"
+      },
+      {
+        "arabic": "فَرَّحَ",
+        "english": "he made (someone) happy"
+      },
+      {
+        "arabic": "نَظَّفَ",
+        "english": "he cleaned"
+      },
+      {
+        "arabic": "عَلَّمَ",
+        "english": "he taught"
+      },
+      {
+        "arabic": "ذَكَّرَ",
+        "english": "he reminded"
+      },
+      {
+        "arabic": "تَعْلِيمٌ",
+        "english": "teaching"
+      },
+      {
+        "arabic": "إِنَّمَا",
+        "english": "only"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "نَامَ الطِّفْلُ.",
+        "english": "The child slept."
+      },
+      {
+        "arabic": "نَظَّفَ الْعَامِلُ الْغُرْفَةَ.",
+        "english": "The worker cleaned the room."
+      },
+      {
+        "arabic": "فَرَّحَنَا خَبَرُ نَجَاحِكَ.",
+        "english": "The news of your success made us happy."
+      },
+      {
+        "arabic": "ذَكَّرَنِي صَدِيقِي بِالْمَوْعِدِ.",
+        "english": "My friend reminded me of the appointment."
+      },
+      {
+        "arabic": "إِنَّمَا أَنَا طَالِبٌ جَدِيدٌ.",
+        "english": "I am only a new student."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which verb is لَازِمٌ (no object)?",
+        "arabic": null,
+        "options": [
+          "قَرَأَ",
+          "نَامَ",
+          "كَتَبَ",
+          "فَتَحَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the فَعَّلَ form of فَرِحَ?",
+        "arabic": null,
+        "options": [
+          "فَرَّحَ",
+          "أَفْرَحَ",
+          "تَفَرَّحَ",
+          "فَارَحَ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "إِنَّمَا",
+        "options": [
+          "because",
+          "only",
+          "perhaps",
+          "never"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the present of نَظَّفَ?",
+        "arabic": null,
+        "options": [
+          "يَنْظُفُ",
+          "يُنَظَّفُ",
+          "يَتَنَظَّفُ",
+          "يُنَظِّفُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the maṣdar of عَلَّمَ?",
+        "arabic": null,
+        "options": [
+          "عِلْمٌ",
+          "مُعَلِّمٌ",
+          "تَعْلِيمٌ",
+          "تَعَلُّمٌ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 319,
+    "title": "فَاعَلَ · قَدْ",
+    "topic": "Verb Pattern فَاعَلَ, and قَدْ",
+    "explanation": "فَاعَلَ adds ا after the first root letter. It often means doing something with another person: سَاعَدَ (he helped), شَارَكَ (he took part). The present is يُفَاعِلُ and the maṣdar is مُفَاعَلَةٌ (مُسَاعَدَةٌ). قَدْ with a past verb means \"already, surely\": قَدْ وَصَلَ. قَدْ with a present verb means \"sometimes\": قَدْ يَتَأَخَّرُ.",
+    "words": [
+      {
+        "arabic": "سَاعَدَ",
+        "english": "he helped"
+      },
+      {
+        "arabic": "شَارَكَ",
+        "english": "he took part"
+      },
+      {
+        "arabic": "سَافَرَ",
+        "english": "he travelled"
+      },
+      {
+        "arabic": "جَالَسَ",
+        "english": "he sat with"
+      },
+      {
+        "arabic": "نَاقَشَ",
+        "english": "he discussed"
+      },
+      {
+        "arabic": "مُسَاعَدَةٌ",
+        "english": "help"
+      },
+      {
+        "arabic": "مُسَابَقَةٌ",
+        "english": "a competition"
+      },
+      {
+        "arabic": "قَدْ",
+        "english": "already / sometimes"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "سَاعَدْتُ أَبِي فِي الْحَدِيقَةِ.",
+        "english": "I helped my father in the garden."
+      },
+      {
+        "arabic": "شَارَكَ الطُّلَّابُ فِي الْمُسَابَقَةِ.",
+        "english": "The students took part in the competition."
+      },
+      {
+        "arabic": "يُجَالِسُ الطَّالِبُ الْعُلَمَاءَ.",
+        "english": "The student sits with the scholars."
+      },
+      {
+        "arabic": "قَدْ وَصَلَ الْقِطَارُ.",
+        "english": "The train has already arrived."
+      },
+      {
+        "arabic": "قَدْ يَتَأَخَّرُ الْبَاصُ فِي الصَّبَاحِ.",
+        "english": "The bus is sometimes late in the morning."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the present of سَاعَدَ?",
+        "arabic": null,
+        "options": [
+          "يَسْعَدُ",
+          "يُسَاعِدُ",
+          "يُسَاعَدُ",
+          "يَتَسَاعَدُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "قَدْ وَصَلَ الْقِطَارُ.",
+        "options": [
+          "The train has already arrived.",
+          "The train may arrive.",
+          "The train did not arrive.",
+          "Will the train arrive?"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "قَدْ يَتَأَخَّرُ الْبَاصُ.",
+        "options": [
+          "The bus was late.",
+          "The bus is never late.",
+          "The bus is sometimes late.",
+          "Don't be late for the bus."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the maṣdar of سَاعَدَ?",
+        "arabic": null,
+        "options": [
+          "سَعَادَةٌ",
+          "مُسَاعِدٌ",
+          "تَسَاعُدٌ",
+          "مُسَاعَدَةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which verb is on the pattern فَاعَلَ?",
+        "arabic": null,
+        "options": [
+          "شَرِبَ",
+          "شَارَكَ",
+          "أَشْرَكَ",
+          "اِشْتَرَكَ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 320,
+    "title": "تَفَعَّلَ · لَمَّا",
+    "topic": "Verb Pattern تَفَعَّلَ, and لَمَّا",
+    "explanation": "تَفَعَّلَ adds تَ before فَعَّلَ. It often shows what happens to you after فَعَّلَ: عَلَّمَ (he taught) → تَعَلَّمَ (he learned). The present is يَتَفَعَّلُ (يَتَعَلَّمُ) and the maṣdar is تَفَعُّلٌ (تَعَلُّمٌ). لَمَّا with a past verb means \"when\": لَمَّا دَخَلَ الْمُدَرِّسُ قَامَ الطُّلَّابُ.",
+    "words": [
+      {
+        "arabic": "تَعَلَّمَ",
+        "english": "he learned"
+      },
+      {
+        "arabic": "تَكَلَّمَ",
+        "english": "he spoke"
+      },
+      {
+        "arabic": "تَأَخَّرَ",
+        "english": "he was late"
+      },
+      {
+        "arabic": "تَوَضَّأَ",
+        "english": "he made wuḍūʾ"
+      },
+      {
+        "arabic": "تَخَرَّجَ",
+        "english": "he graduated"
+      },
+      {
+        "arabic": "تَكَسَّرَ",
+        "english": "it broke into pieces"
+      },
+      {
+        "arabic": "تَعَلُّمٌ",
+        "english": "learning"
+      },
+      {
+        "arabic": "لَمَّا",
+        "english": "when (+ past)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "تَعَلَّمْتُ الْعَرَبِيَّةَ فِي الْمَدِينَةِ.",
+        "english": "I learned Arabic in Madinah."
+      },
+      {
+        "arabic": "يَتَكَلَّمُ أَخِي ثَلَاثَ لُغَاتٍ.",
+        "english": "My brother speaks three languages."
+      },
+      {
+        "arabic": "تَوَضَّأْتُ ثُمَّ صَلَّيْتُ.",
+        "english": "I made wuḍūʾ, then I prayed."
+      },
+      {
+        "arabic": "لَمَّا دَخَلَ الْمُدَرِّسُ قَامَ الطُّلَّابُ.",
+        "english": "When the teacher came in, the students stood up."
+      },
+      {
+        "arabic": "لَمَّا تَأَخَّرَ الْبَاصُ ذَهَبْنَا مَشْيًا.",
+        "english": "When the bus was late, we went on foot."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the تَفَعَّلَ form of عَلَّمَ?",
+        "arabic": null,
+        "options": [
+          "عَالَمَ",
+          "أَعْلَمَ",
+          "تَعَلَّمَ",
+          "اِسْتَعْلَمَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the present of تَكَلَّمَ?",
+        "arabic": null,
+        "options": [
+          "يَتَكَلَّمُ",
+          "يُكَلِّمُ",
+          "يَتَكَلَّمَ",
+          "يَكْلِمُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the maṣdar of تَعَلَّمَ?",
+        "arabic": null,
+        "options": [
+          "تَعْلِيمٌ",
+          "عِلْمٌ",
+          "مُتَعَلِّمٌ",
+          "تَعَلُّمٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "لَمَّا with a past verb means…",
+        "arabic": null,
+        "options": [
+          "not yet",
+          "when",
+          "if only",
+          "until"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "تَوَضَّأَ",
+        "options": [
+          "he prayed",
+          "he washed clothes",
+          "he made wuḍūʾ",
+          "he was late"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 321,
+    "title": "تَفَاعَلَ · لَا رَجُلَ",
+    "topic": "Verb Pattern تَفَاعَلَ, \"There is no…\"",
+    "explanation": "تَفَاعَلَ adds تَ before فَاعَلَ. It shows two or more people doing something to each other: تَعَاوَنَ (they helped each other), تَقَابَلَ (they met). The present is يَتَفَاعَلُ and the maṣdar is تَفَاعُلٌ (تَعَاوُنٌ). لَا can mean \"there is no … at all\". Its noun is مَنْصُوبٌ with one fatḥa and no tanwīn: لَا رَجُلَ فِي الْبَيْتِ.",
+    "words": [
+      {
+        "arabic": "تَعَاوَنَ",
+        "english": "he cooperated"
+      },
+      {
+        "arabic": "تَقَابَلَ",
+        "english": "he met (each other)"
+      },
+      {
+        "arabic": "تَشَاوَرَ",
+        "english": "he consulted (each other)"
+      },
+      {
+        "arabic": "تَبَادَلَ",
+        "english": "he exchanged"
+      },
+      {
+        "arabic": "تَعَاوُنٌ",
+        "english": "cooperation"
+      },
+      {
+        "arabic": "لَا شَكَّ",
+        "english": "no doubt"
+      },
+      {
+        "arabic": "لَا بَأْسَ",
+        "english": "no problem"
+      },
+      {
+        "arabic": "هَدِيَّةٌ",
+        "english": "a gift"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "تَعَاوَنَ الطُّلَّابُ عَلَى تَنْظِيفِ الْفَصْلِ.",
+        "english": "The students worked together to clean the class."
+      },
+      {
+        "arabic": "تَقَابَلْنَا فِي الْمَطَارِ.",
+        "english": "We met at the airport."
+      },
+      {
+        "arabic": "يَتَبَادَلُ الْأَصْدِقَاءُ الْهَدَايَا.",
+        "english": "The friends exchange gifts."
+      },
+      {
+        "arabic": "لَا طَالِبَ فِي الْفَصْلِ.",
+        "english": "There is no student at all in the class."
+      },
+      {
+        "arabic": "لَا شَكَّ فِي ذٰلِكَ.",
+        "english": "There is no doubt about that."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "تَعَاوَنَ",
+        "options": [
+          "he cooperated",
+          "he helped himself",
+          "he fought",
+          "he learned"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Choose the correct word: لَا ___ فِي الْبَيْتِ.",
+        "arabic": null,
+        "options": [
+          "رَجُلٌ",
+          "رَجُلًا",
+          "رَجُلٍ",
+          "رَجُلَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the maṣdar of تَعَاوَنَ?",
+        "arabic": null,
+        "options": [
+          "مُعَاوَنَةٌ",
+          "تَعَاوُنٌ",
+          "عَوْنٌ",
+          "تَعَوُّنٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا بَأْسَ",
+        "options": [
+          "no doubt",
+          "no way",
+          "no problem",
+          "no one"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the present of تَقَابَلَ?",
+        "arabic": null,
+        "options": [
+          "يُقَابِلُ",
+          "يَقْبَلُ",
+          "يَتَقَبَّلُ",
+          "يَتَقَابَلُ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 322,
+    "title": "اِنْفَعَلَ · لَوْلَا",
+    "topic": "Verb Pattern اِنْفَعَلَ, and لَوْلَا",
+    "explanation": "اِنْفَعَلَ adds اِنْـ before the root. It shows something that happens to a thing, and it has no object: كَسَرَ (he broke) → اِنْكَسَرَ (it got broken). The present is يَنْفَعِلُ and the maṣdar is اِنْفِعَالٌ. لَوْلَا means \"if it were not for\". The noun after it is مَرْفُوعٌ, and the answer often starts with لَـ: لَوْلَا الْمَطَرُ لَخَرَجْنَا.",
+    "words": [
+      {
+        "arabic": "اِنْكَسَرَ",
+        "english": "it got broken"
+      },
+      {
+        "arabic": "اِنْفَتَحَ",
+        "english": "it opened (by itself)"
+      },
+      {
+        "arabic": "اِنْقَطَعَ",
+        "english": "it was cut off"
+      },
+      {
+        "arabic": "اِنْطَلَقَ",
+        "english": "he set off"
+      },
+      {
+        "arabic": "اِنْصَرَفَ",
+        "english": "he left, went away"
+      },
+      {
+        "arabic": "اِنْقِطَاعٌ",
+        "english": "a cut, a stop"
+      },
+      {
+        "arabic": "الْكَهْرَبَاءُ",
+        "english": "electricity"
+      },
+      {
+        "arabic": "لَوْلَا",
+        "english": "if it were not for"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اِنْكَسَرَ الْكُوبُ.",
+        "english": "The cup broke."
+      },
+      {
+        "arabic": "اِنْفَتَحَ الْبَابُ بِسَبَبِ الرِّيحِ.",
+        "english": "The door opened because of the wind."
+      },
+      {
+        "arabic": "اِنْقَطَعَتِ الْكَهْرَبَاءُ لَيْلًا.",
+        "english": "The electricity was cut off at night."
+      },
+      {
+        "arabic": "اِنْصَرَفَ الطُّلَّابُ بَعْدَ الدَّرْسِ.",
+        "english": "The students left after the lesson."
+      },
+      {
+        "arabic": "لَوْلَا الْمَطَرُ لَخَرَجْنَا.",
+        "english": "If it were not for the rain, we would have gone out."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the اِنْفَعَلَ form of كَسَرَ?",
+        "arabic": null,
+        "options": [
+          "كَسَّرَ",
+          "اِنْكَسَرَ",
+          "تَكَسَّرَ",
+          "اِكْتَسَرَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the present of اِنْطَلَقَ?",
+        "arabic": null,
+        "options": [
+          "يَنْطَلِقُ",
+          "يُطْلِقُ",
+          "يَطْلُقُ",
+          "يَتَطَلَّقُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the maṣdar of اِنْقَطَعَ?",
+        "arabic": null,
+        "options": [
+          "قَطْعٌ",
+          "تَقْطِيعٌ",
+          "اِنْقِطَاعٌ",
+          "مُنْقَطِعٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَوْلَا",
+        "options": [
+          "if only",
+          "unless",
+          "although",
+          "if it were not for"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Choose the correct word: لَوْلَا ___ لَسَافَرْتُ.",
+        "arabic": null,
+        "options": [
+          "الْمَرَضَ",
+          "الْمَرَضُ",
+          "الْمَرَضِ",
+          "مَرَضًا"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 323,
+    "title": "اِفْتَعَلَ · ظَنَّ",
+    "topic": "Verb Pattern اِفْتَعَلَ, and ظَنَّ",
+    "explanation": "اِفْتَعَلَ adds اِ before the root and تَ after the first letter: جَمَعَ → اِجْتَمَعَ (they gathered). The present is يَفْتَعِلُ and the maṣdar is اِفْتِعَالٌ (اِجْتِمَاعٌ). After ز the تَ changes to د: اِزْدَحَمَ. ظَنَّ (he thought) takes two objects, and both are مَنْصُوبٌ: ظَنَنْتُ الدَّرْسَ صَعْبًا.",
+    "words": [
+      {
+        "arabic": "اِجْتَمَعَ",
+        "english": "he gathered, met"
+      },
+      {
+        "arabic": "اِسْتَمَعَ",
+        "english": "he listened"
+      },
+      {
+        "arabic": "اِنْتَظَرَ",
+        "english": "he waited"
+      },
+      {
+        "arabic": "اِشْتَرَى",
+        "english": "he bought"
+      },
+      {
+        "arabic": "اِزْدَحَمَ",
+        "english": "it was crowded"
+      },
+      {
+        "arabic": "اِجْتِمَاعٌ",
+        "english": "a meeting"
+      },
+      {
+        "arabic": "ظَنَّ",
+        "english": "he thought"
+      },
+      {
+        "arabic": "حَسِبَ",
+        "english": "he supposed"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اِجْتَمَعَ الطُّلَّابُ فِي الْقَاعَةِ.",
+        "english": "The students gathered in the hall."
+      },
+      {
+        "arabic": "اِنْتَظَرْتُكَ سَاعَةً.",
+        "english": "I waited for you for an hour."
+      },
+      {
+        "arabic": "اِشْتَرَى أَبِي سَيَّارَةً جَدِيدَةً.",
+        "english": "My father bought a new car."
+      },
+      {
+        "arabic": "اِزْدَحَمَ السُّوقُ بِالنَّاسِ.",
+        "english": "The market was crowded with people."
+      },
+      {
+        "arabic": "ظَنَنْتُ الدَّرْسَ صَعْبًا فَوَجَدْتُهُ سَهْلًا.",
+        "english": "I thought the lesson was hard, but I found it easy."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the اِفْتَعَلَ form of جَمَعَ?",
+        "arabic": null,
+        "options": [
+          "جَمَّعَ",
+          "أَجْمَعَ",
+          "اِجْتَمَعَ",
+          "تَجَمَّعَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the maṣdar of اِنْتَظَرَ?",
+        "arabic": null,
+        "options": [
+          "اِنْتِظَارٌ",
+          "نَظَرٌ",
+          "مُنْتَظِرٌ",
+          "تَنْظِيرٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Choose the correct word: ظَنَنْتُ الْجَوَّ ___.",
+        "arabic": null,
+        "options": [
+          "بَارِدٌ",
+          "بَارِدٍ",
+          "الْبَارِدُ",
+          "بَارِدًا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اِسْتَمَعَ",
+        "options": [
+          "he listened",
+          "he gathered",
+          "he waited",
+          "he bought"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the اِفْتَعَلَ form of زَحَمَ?",
+        "arabic": null,
+        "options": [
+          "اِزْتَحَمَ",
+          "اِزْدَحَمَ",
+          "تَزَاحَمَ",
+          "زَاحَمَ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "title": "اِفْعَلَّ · رَأَى",
+    "topic": "Verb Pattern اِفْعَلَّ, and رَأَى",
+    "explanation": "اِفْعَلَّ is used for colours and body marks, and it means \"became\": اِحْمَرَّ (became red), اِخْضَرَّ (became green). Its present is يَفْعَلُّ (يَحْمَرُّ). رَأَى with the eyes means \"saw\" and takes one object: رَأَيْتُ الْهِلَالَ. رَأَى with the mind means \"thought, found\" and takes two objects: رَأَيْتُ الْعِلْمَ نَافِعًا.",
+    "words": [
+      {
+        "arabic": "اِحْمَرَّ",
+        "english": "it became red"
+      },
+      {
+        "arabic": "اِصْفَرَّ",
+        "english": "it became yellow"
+      },
+      {
+        "arabic": "اِخْضَرَّ",
+        "english": "it became green"
+      },
+      {
+        "arabic": "اِبْيَضَّ",
+        "english": "it became white"
+      },
+      {
+        "arabic": "اِسْوَدَّ",
+        "english": "it became black"
+      },
+      {
+        "arabic": "اِعْوَجَّ",
+        "english": "it became crooked"
+      },
+      {
+        "arabic": "رَأَى",
+        "english": "he saw / he thought"
+      },
+      {
+        "arabic": "الْهِلَالُ",
+        "english": "the new moon"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اِحْمَرَّ وَجْهُ الطِّفْلِ مِنَ الْخَجَلِ.",
+        "english": "The child's face turned red from shyness."
+      },
+      {
+        "arabic": "اِصْفَرَّتْ أَوْرَاقُ الشَّجَرَةِ فِي الْخَرِيفِ.",
+        "english": "The leaves of the tree turned yellow in autumn."
+      },
+      {
+        "arabic": "تَخْضَرُّ الْأَرْضُ بَعْدَ الْمَطَرِ.",
+        "english": "The land becomes green after the rain."
+      },
+      {
+        "arabic": "رَأَيْتُ الْهِلَالَ الْبَارِحَةَ.",
+        "english": "I saw the new moon last night."
+      },
+      {
+        "arabic": "رَأَيْتُ الْعِلْمَ نَافِعًا.",
+        "english": "I found knowledge useful."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "اِخْضَرَّ",
+        "options": [
+          "it became red",
+          "it became green",
+          "it became white",
+          "it became black"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the present of اِحْمَرَّ?",
+        "arabic": null,
+        "options": [
+          "يُحْمِرُ",
+          "يَحْمَرُّ",
+          "يَتَحَمَّرُ",
+          "يَحْمُرُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Choose the correct word: رَأَيْتُ الصِّدْقَ ___.",
+        "arabic": null,
+        "options": [
+          "نَافِعٌ",
+          "النَّافِعُ",
+          "نَافِعًا",
+          "نَافِعٍ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "The pattern اِفْعَلَّ is mostly used for…",
+        "arabic": null,
+        "options": [
+          "tools",
+          "places",
+          "asking for something",
+          "colours"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اِبْيَضَّ",
+        "options": [
+          "it became white",
+          "it became yellow",
+          "it became crooked",
+          "it became black"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 325,
+    "title": "اِسْتَفْعَلَ · أَنْ · لَنْ",
+    "topic": "Verb Pattern اِسْتَفْعَلَ, and the Subjunctive",
+    "explanation": "اِسْتَفْعَلَ adds اِسْتَـ before the root. It often means asking for something: غَفَرَ (he forgave) → اِسْتَغْفَرَ (he asked for forgiveness). The present is يَسْتَفْعِلُ and the maṣdar is اِسْتِفْعَالٌ. Some words make the present verb مَنْصُوبٌ (it ends in fatḥa): أَنْ، لَنْ، كَيْ، حَتَّى. Example: لَنْ أَتَأَخَّرَ (I will not be late).",
+    "words": [
+      {
+        "arabic": "اِسْتَغْفَرَ",
+        "english": "he asked for forgiveness"
+      },
+      {
+        "arabic": "اِسْتَخْدَمَ",
+        "english": "he used"
+      },
+      {
+        "arabic": "اِسْتَقْبَلَ",
+        "english": "he welcomed"
+      },
+      {
+        "arabic": "اِسْتَيْقَظَ",
+        "english": "he woke up"
+      },
+      {
+        "arabic": "اِسْتِقْبَالٌ",
+        "english": "a welcome, reception"
+      },
+      {
+        "arabic": "لَنْ",
+        "english": "will not"
+      },
+      {
+        "arabic": "أَنْ",
+        "english": "to, that"
+      },
+      {
+        "arabic": "كَيْ",
+        "english": "so that"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَسْتَغْفِرُ اللّٰهَ.",
+        "english": "I ask Allah for forgiveness."
+      },
+      {
+        "arabic": "اِسْتَقْبَلْنَا الضُّيُوفَ فِي الْمَطَارِ.",
+        "english": "We welcomed the guests at the airport."
+      },
+      {
+        "arabic": "أَسْتَيْقِظُ قَبْلَ الْفَجْرِ.",
+        "english": "I wake up before dawn."
+      },
+      {
+        "arabic": "لَنْ أَتَأَخَّرَ غَدًا.",
+        "english": "I will not be late tomorrow."
+      },
+      {
+        "arabic": "أُرِيدُ أَنْ أَشْرَبَ مَاءً.",
+        "english": "I want to drink water."
+      },
+      {
+        "arabic": "جِئْتُ كَيْ أَتَعَلَّمَ.",
+        "english": "I came so that I could learn."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "اِسْتَغْفَرَ",
+        "options": [
+          "he forgave",
+          "he asked for forgiveness",
+          "he forgot",
+          "he was forgiven"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Choose the correct word: لَنْ ___ إِلَى السُّوقِ.",
+        "arabic": null,
+        "options": [
+          "أَذْهَبَ",
+          "أَذْهَبُ",
+          "أَذْهَبْ",
+          "ذَهَبْتُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the maṣdar of اِسْتَقْبَلَ?",
+        "arabic": null,
+        "options": [
+          "قَبُولٌ",
+          "مُسْتَقْبَلٌ",
+          "تَقَبُّلٌ",
+          "اِسْتِقْبَالٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the present of اِسْتَخْدَمَ?",
+        "arabic": null,
+        "options": [
+          "يَخْدُمُ",
+          "يُخْدِمُ",
+          "يَسْتَخْدِمُ",
+          "يَسْتَخْدَمُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word makes the present verb مَنْصُوبٌ?",
+        "arabic": null,
+        "options": [
+          "لَمْ",
+          "أَنْ",
+          "لَا (don't)",
+          "قَدْ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 326,
+    "title": "فَعْلَلَ · هُوَ",
+    "topic": "Four-Letter Verbs, Pronoun of Separation",
+    "explanation": "Some verbs have four root letters. Their pattern is فَعْلَلَ: تَرْجَمَ (he translated), دَحْرَجَ (he rolled something). The present is يُفَعْلِلُ (يُتَرْجِمُ) and the maṣdar is فَعْلَلَةٌ (تَرْجَمَةٌ). With تَـ added it has no object: تَدَحْرَجَ (it rolled). A pronoun like هُوَ between the مُبْتَدَأ and the خَبَر adds focus: أَبِي هُوَ الطَّبِيبُ.",
+    "words": [
+      {
+        "arabic": "تَرْجَمَ",
+        "english": "he translated"
+      },
+      {
+        "arabic": "يُتَرْجِمُ",
+        "english": "he translates"
+      },
+      {
+        "arabic": "تَرْجَمَةٌ",
+        "english": "a translation"
+      },
+      {
+        "arabic": "مُتَرْجِمٌ",
+        "english": "a translator"
+      },
+      {
+        "arabic": "دَحْرَجَ",
+        "english": "he rolled (something)"
+      },
+      {
+        "arabic": "تَدَحْرَجَ",
+        "english": "it rolled"
+      },
+      {
+        "arabic": "زَلْزَلَ",
+        "english": "he shook (something) hard"
+      },
+      {
+        "arabic": "بَعْثَرَ",
+        "english": "he scattered"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "تَرْجَمَ الطَّالِبُ الْقِصَّةَ إِلَى الْإِنْجِلِيزِيَّةِ.",
+        "english": "The student translated the story into English."
+      },
+      {
+        "arabic": "يُتَرْجِمُ أَخِي الْكُتُبَ.",
+        "english": "My brother translates books."
+      },
+      {
+        "arabic": "دَحْرَجَ الْوَلَدُ الْكُرَةَ.",
+        "english": "The boy rolled the ball."
+      },
+      {
+        "arabic": "تَدَحْرَجَتِ الْكُرَةُ تَحْتَ السَّيَّارَةِ.",
+        "english": "The ball rolled under the car."
+      },
+      {
+        "arabic": "أَبِي هُوَ الطَّبِيبُ.",
+        "english": "My father is the doctor."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many root letters does تَرْجَمَ have?",
+        "arabic": null,
+        "options": [
+          "three",
+          "five",
+          "four",
+          "six"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the present of تَرْجَمَ?",
+        "arabic": null,
+        "options": [
+          "يُتَرْجِمُ",
+          "يَتَرْجَمُ",
+          "يَتَتَرْجَمُ",
+          "يُرْجِمُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the maṣdar of تَرْجَمَ?",
+        "arabic": null,
+        "options": [
+          "مُتَرْجِمٌ",
+          "تَرْجِيمٌ",
+          "رَجْمٌ",
+          "تَرْجَمَةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Who translates? (the doer)",
+        "arabic": null,
+        "options": [
+          "مُتَرْجَمٌ",
+          "مُتَرْجِمٌ",
+          "تَرْجَمَةٌ",
+          "مَتْرُوجٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "تَدَحْرَجَتِ الْكُرَةُ.",
+        "options": [
+          "The ball rolled.",
+          "He rolled the ball.",
+          "The ball broke.",
+          "The ball is round."
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 327,
+    "title": "ضَمِيرٌ",
+    "topic": "Pronouns: Separate and Attached",
+    "explanation": "A ضَمِيرٌ stands in place of a noun. Some pronouns stand alone (مُنْفَصِلٌ): أَنَا، أَنْتَ، هُوَ، نَحْنُ، إِيَّاكَ. Others are attached (مُتَّصِلٌ) to a verb, noun or particle: كِتَابُهُ، رَأَيْتُكَ، مِنْهُ. Use the attached one when you can: say رَأَيْتُكَ, not رَأَيْتُ إِيَّاكَ. إِيَّا is used when the object comes first for focus: إِيَّاكَ أَعْنِي.",
+    "words": [
+      {
+        "arabic": "ضَمِيرٌ",
+        "english": "a pronoun"
+      },
+      {
+        "arabic": "مُنْفَصِلٌ",
+        "english": "separate"
+      },
+      {
+        "arabic": "مُتَّصِلٌ",
+        "english": "attached"
+      },
+      {
+        "arabic": "نَحْنُ",
+        "english": "we"
+      },
+      {
+        "arabic": "هُمْ",
+        "english": "they"
+      },
+      {
+        "arabic": "إِيَّايَ",
+        "english": "me (stand-alone object)"
+      },
+      {
+        "arabic": "إِيَّاكَ",
+        "english": "you (stand-alone object)"
+      },
+      {
+        "arabic": "ـهُ",
+        "english": "him, his"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هُوَ أَخِي.",
+        "english": "He is my brother."
+      },
+      {
+        "arabic": "قَرَأْتُ كِتَابَهُ.",
+        "english": "I read his book."
+      },
+      {
+        "arabic": "رَأَيْتُكَ فِي الْمَسْجِدِ.",
+        "english": "I saw you in the mosque."
+      },
+      {
+        "arabic": "نَحْنُ طُلَّابٌ وَهُمْ مُدَرِّسُونَ.",
+        "english": "We are students and they are teachers."
+      },
+      {
+        "arabic": "إِيَّاكَ أَعْنِي.",
+        "english": "It is you I mean."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which pronoun stands alone (مُنْفَصِلٌ)?",
+        "arabic": null,
+        "options": [
+          "ـهُ",
+          "ـكَ",
+          "نَحْنُ",
+          "ـنِي"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"I saw him\"?",
+        "arabic": null,
+        "options": [
+          "رَأَيْتُ هُوَ",
+          "رَأَيْتُهُ",
+          "رَأَيْتُ إِيَّاهُ",
+          "هُوَ رَأَيْتُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "إِيَّاكَ",
+        "options": [
+          "you (stand-alone object)",
+          "your",
+          "we",
+          "me"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the attached pronoun in قَلَمُكِ?",
+        "arabic": null,
+        "options": [
+          "قَ",
+          "ـمُ",
+          "لَ",
+          "ـكِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هُمْ",
+        "options": [
+          "he",
+          "we",
+          "they",
+          "you"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 328,
+    "title": "الْمَفْعُولُ الْمُطْلَقُ",
+    "topic": "The Absolute Object",
+    "explanation": "The مَفْعُولٌ مُطْلَقٌ is the maṣdar of the same verb, and it is مَنْصُوبٌ. It can make the action strong: شَكَرْتُهُ شُكْرًا. It can show the kind: نَامَ نَوْمًا عَمِيقًا. It can show how many times: قَرَأْتُ الْقِصَّةَ قِرَاءَتَيْنِ (I read it twice).",
+    "words": [
+      {
+        "arabic": "فَرَحٌ",
+        "english": "joy"
+      },
+      {
+        "arabic": "نَوْمٌ",
+        "english": "sleep"
+      },
+      {
+        "arabic": "عَمِيقٌ",
+        "english": "deep"
+      },
+      {
+        "arabic": "جُلُوسٌ",
+        "english": "sitting"
+      },
+      {
+        "arabic": "شُكْرٌ",
+        "english": "thanks"
+      },
+      {
+        "arabic": "قِرَاءَةٌ",
+        "english": "reading, one reading"
+      },
+      {
+        "arabic": "سَرِيعٌ",
+        "english": "fast"
+      },
+      {
+        "arabic": "مُؤَدَّبٌ",
+        "english": "polite"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فَرِحْتُ بِنَجَاحِكَ فَرَحًا كَبِيرًا.",
+        "english": "I was very happy about your success."
+      },
+      {
+        "arabic": "نَامَ الطِّفْلُ نَوْمًا عَمِيقًا.",
+        "english": "The child slept deeply."
+      },
+      {
+        "arabic": "شَكَرْتُهُ شُكْرًا.",
+        "english": "I truly thanked him."
+      },
+      {
+        "arabic": "جَلَسَ الطَّالِبُ جُلُوسَ الْمُؤَدَّبِ.",
+        "english": "The student sat like a polite person."
+      },
+      {
+        "arabic": "قَرَأْتُ الْقِصَّةَ قِرَاءَتَيْنِ.",
+        "english": "I read the story twice."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is the مَفْعُولٌ مُطْلَقٌ?",
+        "arabic": "نَامَ الطِّفْلُ نَوْمًا عَمِيقًا.",
+        "options": [
+          "نَامَ",
+          "الطِّفْلُ",
+          "عَمِيقًا",
+          "نَوْمًا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the case of the مَفْعُولٌ مُطْلَقٌ?",
+        "arabic": null,
+        "options": [
+          "مَنْصُوبٌ",
+          "مَرْفُوعٌ",
+          "مَجْرُورٌ",
+          "مَجْزُومٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: جَلَسْتُ ___.",
+        "arabic": null,
+        "options": [
+          "جَالِسًا",
+          "جُلُوسًا",
+          "مَجْلِسًا",
+          "جُلُوسٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "عَمِيقٌ",
+        "options": [
+          "fast",
+          "long",
+          "deep",
+          "polite"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which shows \"how many times\"?",
+        "arabic": null,
+        "options": [
+          "قِرَاءَتَيْنِ",
+          "قِرَاءَةً جَمِيلَةً",
+          "قِرَاءَةً",
+          "قَارِئًا"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 329,
+    "title": "الْمَفْعُولُ لِأَجْلِهِ · هَلَّا",
+    "topic": "Object of Reason, هَلَّا",
+    "explanation": "The مَفْعُولٌ لِأَجْلِهِ is a maṣdar that tells why you did something. It is مَنْصُوبٌ and it answers لِمَاذَا؟: قُمْتُ احْتِرَامًا لِلْمُدَرِّسِ. هَلَّا with a present verb urges someone kindly: هَلَّا تَزُورُنَا! (Why don't you visit us!). With a past verb it shows regret: هَلَّا ذَاكَرْتَ! (If only you had studied!).",
+    "words": [
+      {
+        "arabic": "اِحْتِرَامٌ",
+        "english": "respect"
+      },
+      {
+        "arabic": "خَوْفٌ",
+        "english": "fear"
+      },
+      {
+        "arabic": "طَلَبٌ",
+        "english": "seeking"
+      },
+      {
+        "arabic": "حُبٌّ",
+        "english": "love"
+      },
+      {
+        "arabic": "رَغْبَةٌ",
+        "english": "wish, desire"
+      },
+      {
+        "arabic": "لِمَاذَا",
+        "english": "why"
+      },
+      {
+        "arabic": "هَلَّا",
+        "english": "why don't you / if only"
+      },
+      {
+        "arabic": "ذَاكَرَ",
+        "english": "he studied, revised"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "قُمْتُ احْتِرَامًا لِلْمُدَرِّسِ.",
+        "english": "I stood up out of respect for the teacher."
+      },
+      {
+        "arabic": "سَافَرْتُ إِلَى الْمَدِينَةِ طَلَبًا لِلْعِلْمِ.",
+        "english": "I travelled to Madinah to seek knowledge."
+      },
+      {
+        "arabic": "هَرَبَ الْقِطُّ خَوْفًا مِنَ الْكَلْبِ.",
+        "english": "The cat ran away out of fear of the dog."
+      },
+      {
+        "arabic": "هَلَّا تَزُورُنَا غَدًا!",
+        "english": "Why don't you visit us tomorrow!"
+      },
+      {
+        "arabic": "هَلَّا ذَاكَرْتَ قَبْلَ الِامْتِحَانِ!",
+        "english": "If only you had studied before the exam!"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word tells the reason?",
+        "arabic": "سَافَرْتُ طَلَبًا لِلْعِلْمِ.",
+        "options": [
+          "سَافَرْتُ",
+          "طَلَبًا",
+          "لِلْعِلْمِ",
+          "none"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "The مَفْعُولٌ لِأَجْلِهِ answers which question?",
+        "arabic": null,
+        "options": [
+          "مَتَى؟",
+          "أَيْنَ؟",
+          "كَيْفَ؟",
+          "لِمَاذَا؟"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the case of the مَفْعُولٌ لِأَجْلِهِ?",
+        "arabic": null,
+        "options": [
+          "مَرْفُوعٌ",
+          "مَجْرُورٌ",
+          "مَنْصُوبٌ",
+          "مَجْزُومٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هَرَبَ الْقِطُّ خَوْفًا مِنَ الْكَلْبِ.",
+        "options": [
+          "The cat ran away out of fear of the dog.",
+          "The dog was afraid of the cat.",
+          "The cat ran after the dog.",
+          "The cat is not afraid."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "هَلَّا with a past verb shows…",
+        "arabic": null,
+        "options": [
+          "an order",
+          "regret",
+          "a question about time",
+          "a reason"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 330,
+    "title": "التَّمْيِيزُ · مَا أَجْمَلَ",
+    "topic": "Specification, How Beautiful!",
+    "explanation": "The تَمْيِيزٌ is a noun that makes an unclear word clear. It is مَنْصُوبٌ and indefinite: عِنْدِي عِشْرُونَ كِتَابًا، أَخِي أَكْبَرُ مِنِّي سِنًّا. To show surprise, say مَا أَفْعَلَ: مَا أَجْمَلَ السَّمَاءَ! (How beautiful the sky is!). Another way is أَفْعِلْ بِـ: أَحْسِنْ بِالصِّدْقِ!",
+    "words": [
+      {
+        "arabic": "تَمْيِيزٌ",
+        "english": "specification"
+      },
+      {
+        "arabic": "عِشْرُونَ",
+        "english": "twenty"
+      },
+      {
+        "arabic": "سِنٌّ",
+        "english": "age"
+      },
+      {
+        "arabic": "اِمْتَلَأَ",
+        "english": "it became full"
+      },
+      {
+        "arabic": "أَكْثَرُ",
+        "english": "more"
+      },
+      {
+        "arabic": "مَا أَجْمَلَ",
+        "english": "how beautiful"
+      },
+      {
+        "arabic": "مَا أَحْسَنَ",
+        "english": "how good"
+      },
+      {
+        "arabic": "أَحْسِنْ بِـ",
+        "english": "how good is…"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فِي الْفَصْلِ عِشْرُونَ طَالِبًا.",
+        "english": "There are twenty students in the class."
+      },
+      {
+        "arabic": "أَخِي أَكْبَرُ مِنِّي سِنًّا.",
+        "english": "My brother is older than me."
+      },
+      {
+        "arabic": "اِمْتَلَأَ الْكُوبُ مَاءً.",
+        "english": "The cup became full of water."
+      },
+      {
+        "arabic": "مَا أَجْمَلَ السَّمَاءَ!",
+        "english": "How beautiful the sky is!"
+      },
+      {
+        "arabic": "أَحْسِنْ بِالصِّدْقِ!",
+        "english": "How good honesty is!"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is the تَمْيِيز?",
+        "arabic": "عِنْدِي ثَلَاثُونَ قَلَمًا.",
+        "options": [
+          "عِنْدِي",
+          "ثَلَاثُونَ",
+          "قَلَمًا",
+          "none"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: مَا أَجْمَلَ ___!",
+        "arabic": null,
+        "options": [
+          "الْحَدِيقَةُ",
+          "الْحَدِيقَةَ",
+          "الْحَدِيقَةِ",
+          "حَدِيقَةٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the case of the تَمْيِيز?",
+        "arabic": null,
+        "options": [
+          "مَرْفُوعٌ",
+          "مَجْرُورٌ",
+          "مَجْزُومٌ",
+          "مَنْصُوبٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: اِمْتَلَأَ الْكُوبُ ___.",
+        "arabic": null,
+        "options": [
+          "مَاءً",
+          "الْمَاءُ",
+          "مَاءٌ",
+          "مَاءٍ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا أَحْسَنَ الْخُلُقَ!",
+        "options": [
+          "What is good character?",
+          "How good good character is!",
+          "Character is not good.",
+          "Be of good character!"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 331,
+    "title": "الْحَالُ",
+    "topic": "The Circumstantial State (Ḥāl)",
+    "explanation": "The حَالٌ tells the state of someone at the time of the action. It is مَنْصُوبٌ and usually indefinite: جَاءَ الطَّالِبُ مُسْرِعًا (The student came in a hurry). It answers the question كَيْفَ؟. It agrees with its owner: دَخَلَتِ الْبِنْتُ ضَاحِكَةً. A ḥāl can also be a sentence, as you saw with وَهُوَ in lesson 2.",
+    "words": [
+      {
+        "arabic": "حَالٌ",
+        "english": "state, circumstance"
+      },
+      {
+        "arabic": "مُسْرِعًا",
+        "english": "in a hurry"
+      },
+      {
+        "arabic": "ضَاحِكًا",
+        "english": "laughing"
+      },
+      {
+        "arabic": "رَاكِبًا",
+        "english": "riding"
+      },
+      {
+        "arabic": "مَاشِيًا",
+        "english": "on foot"
+      },
+      {
+        "arabic": "غَاضِبًا",
+        "english": "angry"
+      },
+      {
+        "arabic": "مَسْرُورًا",
+        "english": "happy"
+      },
+      {
+        "arabic": "كَيْفَ",
+        "english": "how"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "جَاءَ الطَّالِبُ مُسْرِعًا.",
+        "english": "The student came in a hurry."
+      },
+      {
+        "arabic": "دَخَلَتِ الْبِنْتُ ضَاحِكَةً.",
+        "english": "The girl came in laughing."
+      },
+      {
+        "arabic": "ذَهَبَ أَبِي إِلَى الْعَمَلِ رَاكِبًا.",
+        "english": "My father went to work riding."
+      },
+      {
+        "arabic": "رَجَعَ الْأَطْفَالُ مِنَ الْمَدْرَسَةِ مَاشِينَ.",
+        "english": "The children came back from school on foot."
+      },
+      {
+        "arabic": "خَرَجَ الْمُدِيرُ غَاضِبًا.",
+        "english": "The director went out angry."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is the حَال?",
+        "arabic": "جَاءَ الطَّالِبُ مُسْرِعًا.",
+        "options": [
+          "جَاءَ",
+          "مُسْرِعًا",
+          "الطَّالِبُ",
+          "none"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "The حَال answers which question?",
+        "arabic": null,
+        "options": [
+          "كَيْفَ؟",
+          "مَنْ؟",
+          "لِمَاذَا؟",
+          "كَمْ؟"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the case of the حَال?",
+        "arabic": null,
+        "options": [
+          "مَرْفُوعٌ",
+          "مَجْرُورٌ",
+          "مَنْصُوبٌ",
+          "مَجْزُومٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: دَخَلَتِ الْبِنْتُ ___.",
+        "arabic": null,
+        "options": [
+          "ضَاحِكٌ",
+          "ضَاحِكَةٌ",
+          "ضَاحِكًا",
+          "ضَاحِكَةً"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَاشِيًا",
+        "options": [
+          "riding",
+          "running",
+          "on foot",
+          "sitting"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 332,
+    "title": "إِلَّا · غَيْرُ · سِوَى",
+    "topic": "Exception: Except",
+    "explanation": "To say \"except\", use إِلَّا. In a full positive sentence, the noun after إِلَّا is مَنْصُوبٌ: حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا. In a negative sentence with no \"whole\" before إِلَّا, the noun takes its normal case, and the meaning is \"only\": مَا حَضَرَ إِلَّا خَالِدٌ (Only Khalid came). غَيْرُ and سِوَى also mean \"except\", and the noun after them is مَجْرُورٌ.",
+    "words": [
+      {
+        "arabic": "إِلَّا",
+        "english": "except"
+      },
+      {
+        "arabic": "غَيْرُ",
+        "english": "except, other than"
+      },
+      {
+        "arabic": "سِوَى",
+        "english": "except, other than"
+      },
+      {
+        "arabic": "حَضَرَ",
+        "english": "he attended, came"
+      },
+      {
+        "arabic": "الْمُسْتَثْنَى",
+        "english": "the excepted noun"
+      },
+      {
+        "arabic": "كُلُّ",
+        "english": "all, every"
+      },
+      {
+        "arabic": "وَاحِدٌ",
+        "english": "one"
+      },
+      {
+        "arabic": "دِرْهَمٌ",
+        "english": "a dirham (coin)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "حَضَرَ الطُّلَّابُ إِلَّا طَالِبًا وَاحِدًا.",
+        "english": "The students came, except one student."
+      },
+      {
+        "arabic": "نَجَحَ الطُّلَّابُ إِلَّا عَلِيًّا.",
+        "english": "The students passed, except Ali."
+      },
+      {
+        "arabic": "مَا حَضَرَ إِلَّا خَالِدٌ.",
+        "english": "Only Khalid came."
+      },
+      {
+        "arabic": "قَرَأْتُ الْكُتُبَ غَيْرَ كِتَابٍ وَاحِدٍ.",
+        "english": "I read the books except one book."
+      },
+      {
+        "arabic": "مَا عِنْدِي سِوَى دِرْهَمٍ.",
+        "english": "I have nothing but one dirham."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: حَضَرَ الطُّلَّابُ إِلَّا ___.",
+        "arabic": null,
+        "options": [
+          "خَالِدٌ",
+          "خَالِدٍ",
+          "خَالِدًا",
+          "الْخَالِدُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: مَا جَاءَ إِلَّا ___.",
+        "arabic": null,
+        "options": [
+          "زَيْدٌ",
+          "زَيْدًا",
+          "زَيْدٍ",
+          "زَيْدَ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "After غَيْرُ and سِوَى, the noun is…",
+        "arabic": null,
+        "options": [
+          "مَرْفُوعٌ",
+          "مَنْصُوبٌ",
+          "مَجْزُومٌ",
+          "مَجْرُورٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا حَضَرَ إِلَّا خَالِدٌ.",
+        "options": [
+          "Khalid did not come.",
+          "Only Khalid came.",
+          "Everyone came except Khalid.",
+          "Khalid came first."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word does NOT mean \"except\"?",
+        "arabic": null,
+        "options": [
+          "إِلَّا",
+          "غَيْرُ",
+          "سِوَى",
+          "كُلُّ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "title": "لَأَفْعَلَنَّ",
+    "topic": "The Nūn of Emphasis",
+    "explanation": "To make a present verb or an order very strong, add نُونُ التَّوْكِيدِ: ـَنَّ (heavy) or ـَنْ (light). لَأَذْهَبَنَّ means \"I will surely go\". It is needed after an oath with لَـ: وَاللّٰهِ لَأَجْتَهِدَنَّ. You can use it with orders and \"don't\": لَا تَكْسَلَنَّ. It is never used with the past verb.",
+    "words": [
+      {
+        "arabic": "وَاللّٰهِ",
+        "english": "by Allah"
+      },
+      {
+        "arabic": "قَسَمٌ",
+        "english": "an oath"
+      },
+      {
+        "arabic": "تَوْكِيدٌ",
+        "english": "emphasis"
+      },
+      {
+        "arabic": "لَأَجْتَهِدَنَّ",
+        "english": "I will surely work hard"
+      },
+      {
+        "arabic": "لَأَزُورَنَّكَ",
+        "english": "I will surely visit you"
+      },
+      {
+        "arabic": "لَيَنْجَحَنَّ",
+        "english": "he will surely succeed"
+      },
+      {
+        "arabic": "اُكْتُبَنَّ",
+        "english": "do write!"
+      },
+      {
+        "arabic": "لَا تَكْسَلَنَّ",
+        "english": "never be lazy"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "وَاللّٰهِ لَأَجْتَهِدَنَّ فِي دُرُوسِي.",
+        "english": "By Allah, I will surely work hard in my lessons."
+      },
+      {
+        "arabic": "لَأَزُورَنَّكَ غَدًا إِنْ شَاءَ اللّٰهُ.",
+        "english": "I will surely visit you tomorrow, if Allah wills."
+      },
+      {
+        "arabic": "لَيَنْجَحَنَّ الْمُجْتَهِدُ.",
+        "english": "The hard-working one will surely succeed."
+      },
+      {
+        "arabic": "اُكْتُبَنَّ الدَّرْسَ.",
+        "english": "Do write the lesson!"
+      },
+      {
+        "arabic": "لَا تَكْسَلَنَّ يَا بُنَيَّ.",
+        "english": "Never be lazy, my dear son."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "لَأَذْهَبَنَّ",
+        "options": [
+          "I went.",
+          "I will surely go.",
+          "Don't go.",
+          "I did not go."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "نُونُ التَّوْكِيدِ is never used with…",
+        "arabic": null,
+        "options": [
+          "the present verb",
+          "an order",
+          "\"don't\" (لَا)",
+          "the past verb"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: وَاللّٰهِ ___ فِي عَمَلِي.",
+        "arabic": null,
+        "options": [
+          "اِجْتَهَدْتُ",
+          "لَأَجْتَهِدَنَّ",
+          "لَمْ أَجْتَهِدْ",
+          "اِجْتَهِدْ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "قَسَمٌ",
+        "options": [
+          "an oath",
+          "a lesson",
+          "a question",
+          "an answer"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا تَكْسَلَنَّ.",
+        "options": [
+          "He is never lazy.",
+          "Be lazy.",
+          "Never be lazy.",
+          "I was lazy."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 334,
+    "title": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+    "topic": "Diptotes (No Tanwīn)",
+    "explanation": "A مَمْنُوعٌ مِنَ الصَّرْفِ noun never takes tanwīn, and in جَرّ it takes fatḥa: سَلَّمْتُ عَلَى أَحْمَدَ. Many names are like this (أَحْمَدُ، فَاطِمَةُ، مَكَّةُ), and so are colours and comparisons on أَفْعَلُ (أَحْمَرُ، أَكْبَرُ), words on فَعْلَانُ (غَضْبَانُ), words ending in ـَاءُ (صَحْرَاءُ), and plurals like مَسَاجِدُ and مَفَاتِيحُ. With اَلْ or in iḍāfa they take kasra again: فِي الْمَسَاجِدِ.",
+    "words": [
+      {
+        "arabic": "أَحْمَدُ",
+        "english": "Ahmad"
+      },
+      {
+        "arabic": "مَسَاجِدُ",
+        "english": "mosques"
+      },
+      {
+        "arabic": "مَفَاتِيحُ",
+        "english": "keys"
+      },
+      {
+        "arabic": "مَدَارِسُ",
+        "english": "schools"
+      },
+      {
+        "arabic": "صَحْرَاءُ",
+        "english": "a desert"
+      },
+      {
+        "arabic": "أَحْمَرُ",
+        "english": "red"
+      },
+      {
+        "arabic": "غَضْبَانُ",
+        "english": "angry"
+      },
+      {
+        "arabic": "أَكْبَرُ",
+        "english": "bigger"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "سَلَّمْتُ عَلَى أَحْمَدَ.",
+        "english": "I greeted Ahmad."
+      },
+      {
+        "arabic": "فِي مَدِينَتِنَا مَسَاجِدُ كَثِيرَةٌ.",
+        "english": "There are many mosques in our city."
+      },
+      {
+        "arabic": "صَلَّيْتُ فِي مَسَاجِدَ كَثِيرَةٍ.",
+        "english": "I prayed in many mosques."
+      },
+      {
+        "arabic": "صَلَّيْتُ فِي مَسَاجِدِ الْمَدِينَةِ.",
+        "english": "I prayed in the mosques of the city."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ قَمِيصًا أَحْمَرَ.",
+        "english": "I bought a red shirt."
+      },
+      {
+        "arabic": "سَافَرْنَا إِلَى مَكَّةَ.",
+        "english": "We travelled to Makkah."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: مَرَرْتُ بِـ___.",
+        "arabic": null,
+        "options": [
+          "أَحْمَدٍ",
+          "أَحْمَدِ",
+          "أَحْمَدَ",
+          "أَحْمَدٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word is مَمْنُوعٌ مِنَ الصَّرْفِ?",
+        "arabic": null,
+        "options": [
+          "كِتَابٌ",
+          "صَحْرَاءُ",
+          "بَيْتٌ",
+          "رَجُلٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: صَلَّيْتُ فِي ___ كَثِيرَةٍ.",
+        "arabic": null,
+        "options": [
+          "مَسَاجِدَ",
+          "مَسَاجِدٍ",
+          "مَسَاجِدِ",
+          "مَسَاجِدُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which is correct?",
+        "arabic": null,
+        "options": [
+          "فِي الْمَسَاجِدَ",
+          "فِي الْمَسَاجِدٍ",
+          "فِي الْمَسَاجِدُ",
+          "فِي الْمَسَاجِدِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "A diptote noun never takes…",
+        "arabic": null,
+        "options": [
+          "fatḥa",
+          "ḍamma",
+          "tanwīn",
+          "a pronoun"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  }
+]

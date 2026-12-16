@@ -1,0 +1,4120 @@
+[
+  {
+    "id": 201,
+    "title": "إِنَّ",
+    "topic": "Indeed (inna), I hope, or",
+    "explanation": "إِنَّ means \"indeed, truly\". Put it before a sentence that starts with a noun. The first noun after إِنَّ ends in fatha: اَلْبَيْتُ كَبِيرٌ → إِنَّ الْبَيْتَ كَبِيرٌ. With a pronoun, join them: إِنَّهُ، إِنَّكَ، إِنِّي. لَعَلَّ (I hope / maybe) works the same way: لَعَلَّ الْجَوَّ جَمِيلٌ. أَمْ means \"or\" in a question, and ذُو means \"having\": ذُو عِلْمٍ (having knowledge).",
+    "words": [
+      {
+        "arabic": "إِنَّ",
+        "english": "indeed, truly"
+      },
+      {
+        "arabic": "لَعَلَّ",
+        "english": "I hope / maybe"
+      },
+      {
+        "arabic": "أَمْ",
+        "english": "or (in a question)"
+      },
+      {
+        "arabic": "ذُو عِلْمٍ",
+        "english": "having knowledge, learned"
+      },
+      {
+        "arabic": "جَوٌّ",
+        "english": "weather"
+      },
+      {
+        "arabic": "جَمِيلٌ",
+        "english": "beautiful, nice"
+      },
+      {
+        "arabic": "مُهَنْدِسٌ",
+        "english": "an engineer"
+      },
+      {
+        "arabic": "مَرِيضٌ",
+        "english": "sick"
+      },
+      {
+        "arabic": "مُجْتَهِدٌ",
+        "english": "hard-working"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "إِنَّ الْمَسْجِدَ كَبِيرٌ.",
+        "english": "Indeed, the mosque is big."
+      },
+      {
+        "arabic": "إِنَّكَ طَالِبٌ مُجْتَهِدٌ.",
+        "english": "Truly, you are a hard-working student."
+      },
+      {
+        "arabic": "لَعَلَّ الْجَوَّ جَمِيلٌ الْيَوْمَ.",
+        "english": "I hope the weather is nice today."
+      },
+      {
+        "arabic": "أَأَنْتَ طَبِيبٌ أَمْ مُهَنْدِسٌ؟",
+        "english": "Are you a doctor or an engineer?"
+      },
+      {
+        "arabic": "أَخِي ذُو عِلْمٍ.",
+        "english": "My brother is a learned man."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "إِنَّ الْبَيْتُ كَبِيرٌ",
+          "إِنَّ الْبَيْتَ كَبِيرٌ",
+          "إِنَّ الْبَيْتِ كَبِيرٌ",
+          "إِنَّ الْبَيْتَ كَبِيرًا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَعَلَّ",
+        "options": [
+          "indeed",
+          "or",
+          "I hope / maybe",
+          "not"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَهٰذَا قَلَمٌ أَمْ مِفْتَاحٌ؟",
+        "options": [
+          "Is this a pen or a key?",
+          "This is a pen and a key.",
+          "This is not a pen.",
+          "Where is the pen?"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "إِنَّ + أَنَا becomes…",
+        "arabic": null,
+        "options": [
+          "إِنَّهُ",
+          "إِنَّكَ",
+          "إِنَّهَا",
+          "إِنِّي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "ذُو عِلْمٍ",
+        "options": [
+          "having knowledge",
+          "a rich man",
+          "a sick man",
+          "a new book"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word means \"or\" in a question?",
+        "arabic": null,
+        "options": [
+          "إِنَّ",
+          "لَعَلَّ",
+          "أَمْ",
+          "ذُو"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "title": "لَيْسَ",
+    "topic": "Is not (laysa)",
+    "explanation": "لَيْسَ means \"is not\". Use it in a sentence without a verb. The word after the subject often takes بِـ and ends in kasra: لَيْسَ الْبَيْتُ بِجَدِيدٍ. Without بِـ it ends in fatha: لَيْسَ الْبَيْتُ جَدِيدًا. For feminine say لَيْسَتْ. With \"I\" and \"you\" it changes: لَسْتُ (I am not), لَسْتَ (you are not).",
+    "words": [
+      {
+        "arabic": "لَيْسَ",
+        "english": "is not (masculine)"
+      },
+      {
+        "arabic": "لَيْسَتْ",
+        "english": "is not (feminine)"
+      },
+      {
+        "arabic": "لَسْتُ",
+        "english": "I am not"
+      },
+      {
+        "arabic": "لَسْتَ",
+        "english": "you are not (to a man)"
+      },
+      {
+        "arabic": "لَسْتِ",
+        "english": "you are not (to a woman)"
+      },
+      {
+        "arabic": "جَدِيدٌ",
+        "english": "new"
+      },
+      {
+        "arabic": "قَدِيمٌ",
+        "english": "old"
+      },
+      {
+        "arabic": "بَعِيدٌ",
+        "english": "far"
+      },
+      {
+        "arabic": "قَرِيبٌ",
+        "english": "near"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لَيْسَ الْبَيْتُ بِجَدِيدٍ.",
+        "english": "The house is not new."
+      },
+      {
+        "arabic": "لَيْسَتِ السَّيَّارَةُ قَدِيمَةً.",
+        "english": "The car is not old."
+      },
+      {
+        "arabic": "لَسْتُ مُدَرِّسًا، أَنَا طَالِبٌ.",
+        "english": "I am not a teacher; I am a student."
+      },
+      {
+        "arabic": "اَلْمَسْجِدُ لَيْسَ بَعِيدًا.",
+        "english": "The mosque is not far."
+      },
+      {
+        "arabic": "لَيْسَتْ زَيْنَبُ فِي الْبَيْتِ.",
+        "english": "Zaynab is not at home."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "لَيْسَ",
+        "options": [
+          "is not",
+          "was",
+          "where",
+          "but"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "لَيْسَ الْبَابُ بِكَبِيرٌ",
+          "لَيْسَ الْبَابَ كَبِيرٌ",
+          "لَيْسَ الْبَابُ بِكَبِيرٍ",
+          "لَيْسَ الْبَابُ كَبِيرٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"I am not\"?",
+        "arabic": null,
+        "options": [
+          "لَيْسَ",
+          "لَسْتُ",
+          "لَيْسَتْ",
+          "لَسْتِ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"___ الْبِنْتُ مَرِيضَةً.\"",
+        "arabic": null,
+        "options": [
+          "لَيْسَ",
+          "لَسْتَ",
+          "لَيْسَتِ",
+          "لَسْتُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَسْتُ مُدَرِّسًا.",
+        "options": [
+          "I am not a teacher.",
+          "He is not a teacher.",
+          "I am a teacher.",
+          "You are not a teacher."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word is the opposite of قَدِيمٌ?",
+        "arabic": null,
+        "options": [
+          "قَرِيبٌ",
+          "بَعِيدٌ",
+          "كَبِيرٌ",
+          "جَدِيدٌ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "title": "أَكْبَرُ مِنْ",
+    "topic": "Bigger than (comparing)",
+    "explanation": "To compare, use the pattern أَفْعَلُ + مِنْ: كَبِيرٌ → أَكْبَرُ مِنْ (bigger than). This word has no tanween, and it stays the same for men, women and plurals. With a noun after it in kasra, it means \"the most\": أَكْبَرُ مَسْجِدٍ (the biggest mosque). لٰكِنَّ (but) and كَأَنَّ (as if) work like إِنَّ: the noun after them ends in fatha.",
+    "words": [
+      {
+        "arabic": "أَكْبَرُ",
+        "english": "bigger, biggest"
+      },
+      {
+        "arabic": "أَصْغَرُ",
+        "english": "smaller, younger"
+      },
+      {
+        "arabic": "أَجْمَلُ",
+        "english": "more beautiful"
+      },
+      {
+        "arabic": "أَطْوَلُ",
+        "english": "taller, longer"
+      },
+      {
+        "arabic": "أَحْسَنُ",
+        "english": "better, best"
+      },
+      {
+        "arabic": "أَقْرَبُ",
+        "english": "nearer"
+      },
+      {
+        "arabic": "لٰكِنَّ",
+        "english": "but"
+      },
+      {
+        "arabic": "كَأَنَّ",
+        "english": "as if"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "حَامِدٌ أَطْوَلُ مِنْ بِلَالٍ.",
+        "english": "Hamid is taller than Bilal."
+      },
+      {
+        "arabic": "فَاطِمَةُ أَصْغَرُ مِنْ أَخِيهَا.",
+        "english": "Fatima is younger than her brother."
+      },
+      {
+        "arabic": "هٰذَا أَكْبَرُ مَسْجِدٍ فِي الْمَدِينَةِ.",
+        "english": "This is the biggest mosque in the city."
+      },
+      {
+        "arabic": "أَنْتَ أَحْسَنُ مِنِّي.",
+        "english": "You are better than me."
+      },
+      {
+        "arabic": "اَلْبَيْتُ قَدِيمٌ، لٰكِنَّهُ جَمِيلٌ.",
+        "english": "The house is old, but it is beautiful."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"bigger\"?",
+        "arabic": null,
+        "options": [
+          "كِبَارٌ",
+          "كَبُرَ",
+          "كَبِيرَةٌ",
+          "أَكْبَرُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "زَيْنَبُ أَطْوَلُ مِنْ أُخْتِهَا.",
+        "options": [
+          "Zaynab is taller than her sister.",
+          "Zaynab is shorter than her sister.",
+          "Her sister is taller than Zaynab.",
+          "Zaynab is tall."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"Fatima is bigger than Bilal\"?",
+        "arabic": null,
+        "options": [
+          "فَاطِمَةُ كَبِيرَةٌ بِلَالٌ",
+          "فَاطِمَةُ أَكْبَرُ مِنْ بِلَالٍ",
+          "فَاطِمَةُ أَكْبَرَةٌ مِنْ بِلَالٍ",
+          "فَاطِمَةُ أَكْبَرُ بِلَالٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لٰكِنَّ",
+        "options": [
+          "as if",
+          "indeed",
+          "but",
+          "than"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"smaller than me\"?",
+        "arabic": null,
+        "options": [
+          "أَصْغَرُ مِنْكَ",
+          "أَكْبَرُ مِنِّي",
+          "صَغِيرٌ أَنَا",
+          "أَصْغَرُ مِنِّي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَحْسَنُ طَالِبٍ",
+        "options": [
+          "a good student",
+          "the best student",
+          "better than a student",
+          "good students"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "title": "ذَهَبُوا",
+    "topic": "Past tense with pronouns",
+    "explanation": "ذَهَبَ means \"he went\". The ending shows who did it: ذَهَبَتْ (she went), ذَهَبُوا (they went, men), ذَهَبْنَ (they went, women), ذَهَبْتَ (you went), ذَهَبْتُ (I went). To say \"did not\", put مَا before the verb: مَا ذَهَبْتُ (I did not go). بَلَى means \"yes\" when the question has \"not\" in it.",
+    "words": [
+      {
+        "arabic": "ذَهَبَ",
+        "english": "he went"
+      },
+      {
+        "arabic": "خَرَجَ",
+        "english": "he went out"
+      },
+      {
+        "arabic": "رَجَعَ",
+        "english": "he came back"
+      },
+      {
+        "arabic": "دَخَلَ",
+        "english": "he entered"
+      },
+      {
+        "arabic": "جَلَسَ",
+        "english": "he sat"
+      },
+      {
+        "arabic": "كَتَبَ",
+        "english": "he wrote"
+      },
+      {
+        "arabic": "مَا",
+        "english": "not (with the past)"
+      },
+      {
+        "arabic": "بَلَى",
+        "english": "yes (to a \"not\" question)"
+      },
+      {
+        "arabic": "سُوقٌ",
+        "english": "a market"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "ذَهَبَتْ آمِنَةُ إِلَى الْمَدْرَسَةِ.",
+        "english": "Amina went to school."
+      },
+      {
+        "arabic": "أَيْنَ الطُّلَّابُ؟ خَرَجُوا مِنَ الْفَصْلِ.",
+        "english": "Where are the students? They went out of the classroom."
+      },
+      {
+        "arabic": "اَلْبَنَاتُ رَجَعْنَ مِنَ السُّوقِ.",
+        "english": "The girls came back from the market."
+      },
+      {
+        "arabic": "دَخَلْتُ الْبَيْتَ، لٰكِنِّي مَا جَلَسْتُ.",
+        "english": "I entered the house, but I did not sit."
+      },
+      {
+        "arabic": "أَمَا كَتَبْتَ الدَّرْسَ؟ بَلَى، كَتَبْتُهُ.",
+        "english": "Didn't you write the lesson? Yes, I wrote it."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"she went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبَ",
+          "ذَهَبْتُ",
+          "ذَهَبُوا",
+          "ذَهَبَتْ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "خَرَجُوا",
+        "options": [
+          "he went out",
+          "they went out",
+          "I went out",
+          "you went out"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I did not go\"?",
+        "arabic": null,
+        "options": [
+          "مَا ذَهَبْتُ",
+          "لَا ذَهَبْتُ",
+          "مَا ذَهَبَ",
+          "لَيْسَ ذَهَبْتُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word fits? \"اَلْبَنَاتُ ___ مِنَ الْمَدْرَسَةِ.\"",
+        "arabic": null,
+        "options": [
+          "رَجَعَ",
+          "رَجَعُوا",
+          "رَجَعْنَ",
+          "رَجَعْتَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Someone asks: أَلَسْتَ طَالِبًا؟ (Aren't you a student?) You are a student. What do you say?",
+        "arabic": null,
+        "options": [
+          "لَا",
+          "بَلَى، أَنَا طَالِبٌ",
+          "مَا",
+          "لَسْتُ طَالِبًا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "دَخَلْتُ",
+        "options": [
+          "he entered",
+          "she entered",
+          "I entered",
+          "they entered"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "title": "فَتَحَ الْوَلَدُ الْبَابَ",
+    "topic": "The doer and the object",
+    "explanation": "In a verbal sentence the verb comes first. The doer (fāʿil) ends in damma: خَرَجَ الْوَلَدُ. The thing that receives the action (mafʿūl bihi) ends in fatha: فَتَحَ الْوَلَدُ الْبَابَ. When the doer comes after the verb, the verb stays singular: ذَهَبَ الطُّلَّابُ (not ذَهَبُوا الطُّلَّابُ). If the doer is feminine, add تْ: ذَهَبَتْ آمِنَةُ.",
+    "words": [
+      {
+        "arabic": "فَتَحَ",
+        "english": "he opened"
+      },
+      {
+        "arabic": "أَكَلَ",
+        "english": "he ate"
+      },
+      {
+        "arabic": "شَرِبَ",
+        "english": "he drank"
+      },
+      {
+        "arabic": "قَرَأَ",
+        "english": "he read"
+      },
+      {
+        "arabic": "غَسَلَ",
+        "english": "he washed"
+      },
+      {
+        "arabic": "سَأَلَ",
+        "english": "he asked"
+      },
+      {
+        "arabic": "رَأَى",
+        "english": "he saw"
+      },
+      {
+        "arabic": "خُبْزٌ",
+        "english": "bread"
+      },
+      {
+        "arabic": "مَاءٌ",
+        "english": "water"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فَتَحَ الْوَلَدُ الْبَابَ.",
+        "english": "The boy opened the door."
+      },
+      {
+        "arabic": "قَرَأَ الطُّلَّابُ الْكِتَابَ.",
+        "english": "The students read the book."
+      },
+      {
+        "arabic": "شَرِبَتْ زَيْنَبُ الْمَاءَ.",
+        "english": "Zaynab drank the water."
+      },
+      {
+        "arabic": "رَأَيْتُ الْمُدَرِّسَ فِي الْمَسْجِدِ.",
+        "english": "I saw the teacher in the mosque."
+      },
+      {
+        "arabic": "أَكَلَ بِلَالٌ خُبْزًا.",
+        "english": "Bilal ate bread."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is the doer (fāʿil)?",
+        "arabic": "فَتَحَ الْوَلَدُ الْبَابَ.",
+        "options": [
+          "فَتَحَ",
+          "الْبَابَ",
+          "الْوَلَدُ",
+          "all of them"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "ذَهَبُوا الطُّلَّابُ",
+          "ذَهَبَ الطُّلَّابُ",
+          "ذَهَبَ الطُّلَّابَ",
+          "ذَهَبَ الطُّلَّابِ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "The object (mafʿūl bihi) ends in…",
+        "arabic": null,
+        "options": [
+          "damma (ـُ)",
+          "kasra (ـِ)",
+          "fatha (ـَ)",
+          "sukūn (ـْ)"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "شَرِبَتْ زَيْنَبُ الْمَاءَ.",
+        "options": [
+          "Zaynab drank the water.",
+          "Zaynab drinks water.",
+          "The water is for Zaynab.",
+          "Zaynab did not drink."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word fits? \"قَرَأَ الْمُدَرِّسُ ___.\"",
+        "arabic": null,
+        "options": [
+          "الْكِتَابُ",
+          "الْكِتَابِ",
+          "كِتَابٌ",
+          "الْكِتَابَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"The girl opened the window\"?",
+        "arabic": null,
+        "options": [
+          "فَتَحَتِ الْبِنْتُ النَّافِذَةَ",
+          "فَتَحَ الْبِنْتُ النَّافِذَةُ",
+          "فَتَحَتِ الْبِنْتَ النَّافِذَةُ",
+          "فَتَحْنَ الْبِنْتُ النَّافِذَةَ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "title": "ذَهَبْتِ",
+    "topic": "You went (to a woman), which, 11–19",
+    "explanation": "To speak to one woman in the past, add تِ: ذَهَبْتِ (you went). أَيُّ means \"which\", and the noun after it ends in kasra: أَيَّ كِتَابٍ قَرَأْتِ؟ For 11 and 12 with a feminine noun, both parts are feminine: إِحْدَى عَشْرَةَ طَالِبَةً. For 13–19, the first part has no ة: ثَلَاثَ عَشْرَةَ طَالِبَةً. The counted noun is singular with fatha.",
+    "words": [
+      {
+        "arabic": "ذَهَبْتِ",
+        "english": "you went (to a woman)"
+      },
+      {
+        "arabic": "أَيُّ",
+        "english": "which"
+      },
+      {
+        "arabic": "أَظُنُّ",
+        "english": "I think"
+      },
+      {
+        "arabic": "إِحْدَى عَشْرَةَ",
+        "english": "eleven (feminine)"
+      },
+      {
+        "arabic": "اِثْنَتَا عَشْرَةَ",
+        "english": "twelve (feminine)"
+      },
+      {
+        "arabic": "ثَلَاثَ عَشْرَةَ",
+        "english": "thirteen (feminine)"
+      },
+      {
+        "arabic": "خَمْسَ عَشْرَةَ",
+        "english": "fifteen (feminine)"
+      },
+      {
+        "arabic": "مَجَلَّةٌ",
+        "english": "a magazine"
+      },
+      {
+        "arabic": "طَالِبَةٌ",
+        "english": "a female student"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ ذَهَبْتِ يَا آمِنَةُ؟",
+        "english": "Where did you go, Amina?"
+      },
+      {
+        "arabic": "أَيَّ كِتَابٍ قَرَأْتِ؟",
+        "english": "Which book did you read?"
+      },
+      {
+        "arabic": "فِي الْفَصْلِ إِحْدَى عَشْرَةَ طَالِبَةً.",
+        "english": "There are eleven female students in the class."
+      },
+      {
+        "arabic": "قَرَأْتُ خَمْسَ عَشْرَةَ مَجَلَّةً.",
+        "english": "I read fifteen magazines."
+      },
+      {
+        "arabic": "أَظُنُّ أَنَّهَا رَجَعَتْ إِلَى الْبَيْتِ.",
+        "english": "I think she went back home."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"you went\" to a woman?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْتَ",
+          "ذَهَبْتُ",
+          "ذَهَبْتِ",
+          "ذَهَبَتْ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيُّ",
+        "options": [
+          "where",
+          "which",
+          "who",
+          "how many"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"thirteen girls\"?",
+        "arabic": null,
+        "options": [
+          "ثَلَاثَةَ عَشَرَ بِنْتًا",
+          "ثَلَاثَ عَشْرَةَ بِنْتٌ",
+          "ثَلَاثَةَ عَشْرَةَ بِنْتًا",
+          "ثَلَاثَ عَشْرَةَ بِنْتًا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَظُنُّ",
+        "options": [
+          "I think",
+          "I hope",
+          "I know",
+          "I want"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"Which book did you read?\" (to a woman)",
+        "arabic": null,
+        "options": [
+          "أَيُّ كِتَابٌ قَرَأْتِ؟",
+          "أَيَّ كِتَابٍ قَرَأْتِ؟",
+          "أَيْنَ كِتَابٌ قَرَأْتِ؟",
+          "مَا كِتَابٍ قَرَأْتِ؟"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"twelve\" with a feminine noun?",
+        "arabic": null,
+        "options": [
+          "إِحْدَى عَشْرَةَ",
+          "أَحَدَ عَشَرَ",
+          "اِثْنَا عَشَرَ",
+          "اِثْنَتَا عَشْرَةَ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "title": "ذَهَبْتُمْ · كَانَ",
+    "topic": "You (all) went, we went, was",
+    "explanation": "To a group of men: ذَهَبْتُمْ (you went). To a group of women: ذَهَبْتُنَّ. For \"we\": ذَهَبْنَا (we went). كَانَ means \"was\": اَلْمُدَرِّسُ فِي الْفَصْلِ → كَانَ الْمُدَرِّسُ فِي الْفَصْلِ (The teacher was in the classroom). For a woman say كَانَتْ.",
+    "words": [
+      {
+        "arabic": "ذَهَبْتُمْ",
+        "english": "you went (to men)"
+      },
+      {
+        "arabic": "ذَهَبْتُنَّ",
+        "english": "you went (to women)"
+      },
+      {
+        "arabic": "ذَهَبْنَا",
+        "english": "we went"
+      },
+      {
+        "arabic": "كَانَ",
+        "english": "he / it was"
+      },
+      {
+        "arabic": "كَانَتْ",
+        "english": "she / it was"
+      },
+      {
+        "arabic": "سَمِعَ",
+        "english": "he heard"
+      },
+      {
+        "arabic": "أَذَانٌ",
+        "english": "the call to prayer"
+      },
+      {
+        "arabic": "مَطْبَخٌ",
+        "english": "a kitchen"
+      },
+      {
+        "arabic": "مَكْتَبَةٌ",
+        "english": "a library"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَاذَا أَكَلْتُمْ يَا إِخْوَةُ؟",
+        "english": "What did you eat, brothers?"
+      },
+      {
+        "arabic": "هَلْ قَرَأْتُنَّ الدَّرْسَ يَا أَخَوَاتُ؟",
+        "english": "Did you read the lesson, sisters?"
+      },
+      {
+        "arabic": "سَمِعْنَا الْأَذَانَ وَذَهَبْنَا إِلَى الْمَسْجِدِ.",
+        "english": "We heard the adhan and went to the mosque."
+      },
+      {
+        "arabic": "كَانَ الْمُدَرِّسُ فِي الْمَكْتَبَةِ.",
+        "english": "The teacher was in the library."
+      },
+      {
+        "arabic": "كَانَتْ أُمِّي فِي الْمَطْبَخِ.",
+        "english": "My mother was in the kitchen."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"we went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْنَا",
+          "ذَهَبُوا",
+          "ذَهَبْتُمْ",
+          "ذَهَبْنَ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَانَ",
+        "options": [
+          "is",
+          "was",
+          "will be",
+          "is not"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"you went\" to a group of women?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْتُمْ",
+          "ذَهَبْتِ",
+          "ذَهَبْنَ",
+          "ذَهَبْتُنَّ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَانَتْ زَيْنَبُ فِي الْمَطْبَخِ.",
+        "options": [
+          "Zaynab is in the kitchen.",
+          "Zaynab was in the kitchen.",
+          "Zaynab was not in the kitchen.",
+          "Zaynab went to the kitchen."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"يَا إِخْوَةُ، مَاذَا ___؟\" (What did you eat?)",
+        "arabic": null,
+        "options": [
+          "أَكَلْنَا",
+          "أَكَلُوا",
+          "أَكَلْتُمْ",
+          "أَكَلْتُنَّ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سَمِعْنَا",
+        "options": [
+          "they heard",
+          "you heard",
+          "I heard",
+          "we heard"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "title": "كَتَبَ · كَتَبْنَا",
+    "topic": "Review: the past tense",
+    "explanation": "This is a review of the past tense. Learn it with the pronouns: هُوَ كَتَبَ، هِيَ كَتَبَتْ، هُمْ كَتَبُوا، هُنَّ كَتَبْنَ. أَنْتَ كَتَبْتَ، أَنْتِ كَتَبْتِ، أَنْتُمْ كَتَبْتُمْ، أَنْتُنَّ كَتَبْتُنَّ. أَنَا كَتَبْتُ، نَحْنُ كَتَبْنَا. Say them out loud a few times; you will remember them quickly.",
+    "words": [
+      {
+        "arabic": "هُوَ كَتَبَ",
+        "english": "he wrote"
+      },
+      {
+        "arabic": "هِيَ كَتَبَتْ",
+        "english": "she wrote"
+      },
+      {
+        "arabic": "هُمْ كَتَبُوا",
+        "english": "they (men) wrote"
+      },
+      {
+        "arabic": "هُنَّ كَتَبْنَ",
+        "english": "they (women) wrote"
+      },
+      {
+        "arabic": "أَنْتَ كَتَبْتَ",
+        "english": "you wrote (to a man)"
+      },
+      {
+        "arabic": "أَنْتِ كَتَبْتِ",
+        "english": "you wrote (to a woman)"
+      },
+      {
+        "arabic": "أَنْتُمْ كَتَبْتُمْ",
+        "english": "you wrote (to men)"
+      },
+      {
+        "arabic": "أَنْتُنَّ كَتَبْتُنَّ",
+        "english": "you wrote (to women)"
+      },
+      {
+        "arabic": "أَنَا كَتَبْتُ",
+        "english": "I wrote"
+      },
+      {
+        "arabic": "نَحْنُ كَتَبْنَا",
+        "english": "we wrote"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَنَا كَتَبْتُ رِسَالَةً.",
+        "english": "I wrote a letter."
+      },
+      {
+        "arabic": "هُنَّ فَهِمْنَ الدَّرْسَ.",
+        "english": "They (women) understood the lesson."
+      },
+      {
+        "arabic": "نَحْنُ جَلَسْنَا فِي الْحَدِيقَةِ.",
+        "english": "We sat in the garden."
+      },
+      {
+        "arabic": "هَلْ غَسَلْتِ يَدَيْكِ يَا مَرْيَمُ؟",
+        "english": "Did you wash your hands, Maryam?"
+      },
+      {
+        "arabic": "هُمْ رَجَعُوا مِنَ الْجَامِعَةِ.",
+        "english": "They came back from the university."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which form goes with نَحْنُ?",
+        "arabic": null,
+        "options": [
+          "كَتَبُوا",
+          "كَتَبْتُمْ",
+          "كَتَبْنَا",
+          "كَتَبْنَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which form goes with أَنْتِ?",
+        "arabic": null,
+        "options": [
+          "كَتَبْتَ",
+          "كَتَبْتِ",
+          "كَتَبَتْ",
+          "كَتَبْتُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "فَهِمْنَ",
+        "options": [
+          "they (women) understood",
+          "we understood",
+          "you (women) understood",
+          "she understood"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which form goes with هُمْ?",
+        "arabic": null,
+        "options": [
+          "كَتَبْتُمْ",
+          "كَتَبْنَ",
+          "كَتَبْنَا",
+          "كَتَبُوا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَلَسْتُمْ",
+        "options": [
+          "we sat",
+          "you (all) sat",
+          "they sat",
+          "I sat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"she wrote\"?",
+        "arabic": null,
+        "options": [
+          "كَتَبْتِ",
+          "كَتَبْتَ",
+          "كَتَبَتْ",
+          "كَتَبَ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "title": "مَا أَجْمَلَ!",
+    "topic": "How beautiful! and plurals in -āt",
+    "explanation": "Plurals that end in ـَاتٌ never take fatha. As an object they end in kasra: رَأَيْتُ الطَّالِبَاتِ. To show wonder, say مَا أَجْمَلَ + a noun with fatha: مَا أَجْمَلَ السَّمَاءَ! (How beautiful the sky is!). A pronoun can join a verb as its object: رَأَيْتُهُ (I saw him), رَأَيْتُكَ (I saw you, man), رَأَيْتُكِ (I saw you, woman).",
+    "words": [
+      {
+        "arabic": "مَا أَجْمَلَ!",
+        "english": "how beautiful!"
+      },
+      {
+        "arabic": "مَا أَكْبَرَ!",
+        "english": "how big!"
+      },
+      {
+        "arabic": "سَيَّارَاتٌ",
+        "english": "cars"
+      },
+      {
+        "arabic": "مُدَرِّسَاتٌ",
+        "english": "female teachers"
+      },
+      {
+        "arabic": "رَأَيْتُكَ",
+        "english": "I saw you (a man)"
+      },
+      {
+        "arabic": "رَأَيْتُكِ",
+        "english": "I saw you (a woman)"
+      },
+      {
+        "arabic": "رَأَيْتُهُ",
+        "english": "I saw him"
+      },
+      {
+        "arabic": "سَمَاءٌ",
+        "english": "sky"
+      },
+      {
+        "arabic": "حَدِيقَةٌ",
+        "english": "a garden"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "رَأَيْتُ الْمُدَرِّسَاتِ فِي الْمَدْرَسَةِ.",
+        "english": "I saw the female teachers in the school."
+      },
+      {
+        "arabic": "مَا أَجْمَلَ هٰذِهِ الْحَدِيقَةَ!",
+        "english": "How beautiful this garden is!"
+      },
+      {
+        "arabic": "مَا أَكْبَرَ الْمَسْجِدَ!",
+        "english": "How big the mosque is!"
+      },
+      {
+        "arabic": "رَأَيْتُكِ فِي السُّوقِ يَا فَاطِمَةُ.",
+        "english": "I saw you in the market, Fatima."
+      },
+      {
+        "arabic": "سَأَلْتُ الطَّالِبَاتِ.",
+        "english": "I asked the female students."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "رَأَيْتُ الْبَنَاتَ",
+          "رَأَيْتُ الْبَنَاتِ",
+          "رَأَيْتُ الْبَنَاتُ",
+          "رَأَيْتُ بَنَاتًا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا أَجْمَلَ السَّمَاءَ!",
+        "options": [
+          "What is the sky?",
+          "The sky is not beautiful.",
+          "How beautiful the sky is!",
+          "Where is the sky?"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"I saw you\" to a woman?",
+        "arabic": null,
+        "options": [
+          "رَأَيْتُكَ",
+          "رَأَيْتُهُ",
+          "رَأَيْتُهَا",
+          "رَأَيْتُكِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"How big the house is!\"?",
+        "arabic": null,
+        "options": [
+          "مَا أَكْبَرَ الْبَيْتَ!",
+          "مَا أَكْبَرُ الْبَيْتُ!",
+          "مَا أَكْبَرَ الْبَيْتُ!",
+          "مَا كَبِيرٌ الْبَيْتَ!"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "رَأَيْتُهُ",
+        "options": [
+          "I saw her",
+          "I saw him",
+          "he saw me",
+          "I saw you"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the plural of سَيَّارَةٌ?",
+        "arabic": null,
+        "options": [
+          "سَيَّارُونَ",
+          "سَيَّارَتَانِ",
+          "سَيَّارَاتٌ",
+          "سَيَّارٌ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "title": "يَذْهَبُ",
+    "topic": "The present tense",
+    "explanation": "The present tense (muḍāriʿ) is for an action now or later. يَذْهَبُ means \"he goes\" or \"he is going\". For \"he\" it starts with يَـ and ends in ـُ: يَكْتُبُ (he writes). The middle vowel can be a, u or i, so learn each verb as a pair: ذَهَبَ يَذْهَبُ، كَتَبَ يَكْتُبُ، جَلَسَ يَجْلِسُ. بَيْنَ means \"between\". For 21–29 we say the ones first, then وَ and the tens: خَمْسَةٌ وَعِشْرُونَ (25).",
+    "words": [
+      {
+        "arabic": "يَذْهَبُ",
+        "english": "he goes"
+      },
+      {
+        "arabic": "يَكْتُبُ",
+        "english": "he writes"
+      },
+      {
+        "arabic": "يَجْلِسُ",
+        "english": "he sits"
+      },
+      {
+        "arabic": "يَفْتَحُ",
+        "english": "he opens"
+      },
+      {
+        "arabic": "يَشْرَبُ",
+        "english": "he drinks"
+      },
+      {
+        "arabic": "يَسْمَعُ",
+        "english": "he hears, listens"
+      },
+      {
+        "arabic": "بَيْنَ",
+        "english": "between"
+      },
+      {
+        "arabic": "اَلْآنَ",
+        "english": "now"
+      },
+      {
+        "arabic": "وَاحِدٌ وَعِشْرُونَ",
+        "english": "twenty-one"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "يَذْهَبُ بِلَالٌ إِلَى الْمَدْرَسَةِ الْآنَ.",
+        "english": "Bilal is going to school now."
+      },
+      {
+        "arabic": "أَيْنَ يَجْلِسُ الْمُدَرِّسُ؟ يَجْلِسُ بَيْنَ الطُّلَّابِ.",
+        "english": "Where does the teacher sit? He sits among the students."
+      },
+      {
+        "arabic": "يَشْرَبُ الْوَلَدُ الْحَلِيبَ.",
+        "english": "The boy drinks milk."
+      },
+      {
+        "arabic": "فِي الْفَصْلِ خَمْسَةٌ وَعِشْرُونَ طَالِبًا.",
+        "english": "There are twenty-five students in the class."
+      },
+      {
+        "arabic": "اَلْمَسْجِدُ بَيْنَ الْبَيْتِ وَالسُّوقِ.",
+        "english": "The mosque is between the house and the market."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "يَكْتُبُ",
+        "options": [
+          "he wrote",
+          "he writes",
+          "write!",
+          "I write"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the present tense of جَلَسَ?",
+        "arabic": null,
+        "options": [
+          "يَجْلُسُ",
+          "يَجْلَسُ",
+          "يَجْلِسُ",
+          "جَالِسٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بَيْنَ",
+        "options": [
+          "between",
+          "under",
+          "behind",
+          "in front of"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"He is drinking now\"?",
+        "arabic": null,
+        "options": [
+          "شَرِبَ الْآنَ",
+          "اِشْرَبِ الْآنَ",
+          "شَرِبْتُ الْآنَ",
+          "يَشْرَبُ الْآنَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"twenty-five students\"?",
+        "arabic": null,
+        "options": [
+          "خَمْسٌ وَعِشْرُونَ طَالِبًا",
+          "خَمْسَةٌ وَعِشْرُونَ طَالِبًا",
+          "خَمْسَةٌ وَعِشْرُونَ طُلَّابًا",
+          "عِشْرُونَ وَخَمْسَةٌ طَالِبًا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "For \"he\", the present tense starts with…",
+        "arabic": null,
+        "options": [
+          "أَ",
+          "نَـ",
+          "تَـ",
+          "يَـ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "title": "أَذْهَبُ · سَأَذْهَبُ",
+    "topic": "I go, she goes, they go; will",
+    "explanation": "More present forms: هُمْ يَذْهَبُونَ (they go), هُنَّ يَذْهَبْنَ (they go, women), هِيَ تَذْهَبُ (she goes), أَنْتَ تَذْهَبُ (you go), أَنْتُمْ تَذْهَبُونَ (you all go), أَنَا أَذْهَبُ (I go). Add سَـ or سَوْفَ for the future: سَأَذْهَبُ (I will go). Use لَا for \"not\": لَا أَعْرِفُ (I do not know). أَحَدٌ means \"one\": أَحَدُ الطُّلَّابِ (one of the students).",
+    "words": [
+      {
+        "arabic": "يَذْهَبُونَ",
+        "english": "they (men) go"
+      },
+      {
+        "arabic": "يَذْهَبْنَ",
+        "english": "they (women) go"
+      },
+      {
+        "arabic": "تَذْهَبُ",
+        "english": "she goes / you go"
+      },
+      {
+        "arabic": "تَذْهَبُونَ",
+        "english": "you (all) go"
+      },
+      {
+        "arabic": "أَذْهَبُ",
+        "english": "I go"
+      },
+      {
+        "arabic": "سَوْفَ",
+        "english": "will"
+      },
+      {
+        "arabic": "غَدًا",
+        "english": "tomorrow"
+      },
+      {
+        "arabic": "أَحَدٌ",
+        "english": "one, someone"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اَلطُّلَّابُ يَكْتُبُونَ الدَّرْسَ.",
+        "english": "The students are writing the lesson."
+      },
+      {
+        "arabic": "مَاذَا تَقْرَأُ يَا حَامِدُ؟ أَقْرَأُ كِتَابًا.",
+        "english": "What are you reading, Hamid? I am reading a book."
+      },
+      {
+        "arabic": "سَأَذْهَبُ إِلَى السُّوقِ غَدًا.",
+        "english": "I will go to the market tomorrow."
+      },
+      {
+        "arabic": "لَا أَفْهَمُ هٰذَا الدَّرْسَ.",
+        "english": "I do not understand this lesson."
+      },
+      {
+        "arabic": "أَحَدُ الطُّلَّابِ فِي الْمَكْتَبَةِ.",
+        "english": "One of the students is in the library."
+      },
+      {
+        "arabic": "اَلْبَنَاتُ يَلْعَبْنَ فِي الْحَدِيقَةِ.",
+        "english": "The girls are playing in the garden."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I go\"?",
+        "arabic": null,
+        "options": [
+          "يَذْهَبُ",
+          "تَذْهَبُ",
+          "أَذْهَبُ",
+          "نَذْهَبُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سَوْفَ أَكْتُبُ",
+        "options": [
+          "I wrote",
+          "I will write",
+          "I do not write",
+          "write!"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I do not know\"?",
+        "arabic": null,
+        "options": [
+          "لَا أَعْرِفُ",
+          "لَيْسَ أَعْرِفُ",
+          "لَمْ عَرَفْتُ",
+          "لَا عَرَفْتُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَكْتُبُونَ",
+        "options": [
+          "he writes",
+          "we write",
+          "they (women) write",
+          "they (men) write"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَحَدُ الطُّلَّابِ",
+        "options": [
+          "all the students",
+          "one of the students",
+          "the first student",
+          "no student"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"she goes\"?",
+        "arabic": null,
+        "options": [
+          "تَذْهَبُ",
+          "يَذْهَبُ",
+          "أَذْهَبُ",
+          "يَذْهَبْنَ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "title": "تَذْهَبِينَ · نَذْهَبُ",
+    "topic": "You go (woman), we go; time words",
+    "explanation": "To one woman: أَنْتِ تَذْهَبِينَ (you go). To a group of women: أَنْتُنَّ تَذْهَبْنَ. For \"we\": نَحْنُ نَذْهَبُ. Time words like صَبَاحًا (in the morning), مَسَاءً (in the evening) and يَوْمَ الْجُمُعَةِ (on Friday) end in fatha, because they tell when the action happens.",
+    "words": [
+      {
+        "arabic": "تَذْهَبِينَ",
+        "english": "you go (to a woman)"
+      },
+      {
+        "arabic": "تَذْهَبْنَ",
+        "english": "you go (to women)"
+      },
+      {
+        "arabic": "نَذْهَبُ",
+        "english": "we go"
+      },
+      {
+        "arabic": "صَبَاحًا",
+        "english": "in the morning"
+      },
+      {
+        "arabic": "مَسَاءً",
+        "english": "in the evening"
+      },
+      {
+        "arabic": "يَوْمَ الْجُمُعَةِ",
+        "english": "on Friday"
+      },
+      {
+        "arabic": "كُلَّ يَوْمٍ",
+        "english": "every day"
+      },
+      {
+        "arabic": "نَفْهَمُ",
+        "english": "we understand"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ تَذْهَبِينَ يَا مَرْيَمُ؟",
+        "english": "Where are you going, Maryam?"
+      },
+      {
+        "arabic": "يَا أَخَوَاتُ، مَاذَا تَطْبُخْنَ الْيَوْمَ؟",
+        "english": "Sisters, what are you cooking today?"
+      },
+      {
+        "arabic": "نَحْنُ نَذْهَبُ إِلَى الْمَسْجِدِ يَوْمَ الْجُمُعَةِ.",
+        "english": "We go to the mosque on Friday."
+      },
+      {
+        "arabic": "أَشْرَبُ الشَّايَ صَبَاحًا.",
+        "english": "I drink tea in the morning."
+      },
+      {
+        "arabic": "نَقْرَأُ الْقُرْآنَ كُلَّ يَوْمٍ.",
+        "english": "We read the Quran every day."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"you go\" to a woman?",
+        "arabic": null,
+        "options": [
+          "تَذْهَبُ",
+          "تَذْهَبِينَ",
+          "تَذْهَبْنَ",
+          "يَذْهَبْنَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "نَذْهَبُ",
+        "options": [
+          "we go",
+          "they go",
+          "I go",
+          "you go"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word fits? \"أَشْرَبُ الْقَهْوَةَ ___.\" (in the evening)",
+        "arabic": null,
+        "options": [
+          "مَسَاءٌ",
+          "مَسَاءٍ",
+          "مَسَاءً",
+          "الْمَسَاءُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you ask a group of women \"Do you understand?\"",
+        "arabic": null,
+        "options": [
+          "هَلْ تَفْهَمُونَ؟",
+          "هَلْ تَفْهَمِينَ؟",
+          "هَلْ يَفْهَمْنَ؟",
+          "هَلْ تَفْهَمْنَ؟"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كُلَّ يَوْمٍ",
+        "options": [
+          "today",
+          "every day",
+          "one day",
+          "on Friday"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"we understand\"?",
+        "arabic": null,
+        "options": [
+          "أَفْهَمُ",
+          "فَهِمْنَا",
+          "نَفْهَمُ",
+          "يَفْهَمُونَ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "title": "يَكْتُبُ · نَكْتُبُ",
+    "topic": "Review: the present tense",
+    "explanation": "This is a review of the present tense. Learn it with the pronouns: هُوَ يَكْتُبُ، هِيَ تَكْتُبُ، هُمْ يَكْتُبُونَ، هُنَّ يَكْتُبْنَ. أَنْتَ تَكْتُبُ، أَنْتِ تَكْتُبِينَ، أَنْتُمْ تَكْتُبُونَ، أَنْتُنَّ تَكْتُبْنَ. أَنَا أَكْتُبُ، نَحْنُ نَكْتُبُ. Notice that تَكْتُبُ can mean \"she writes\" or \"you write\".",
+    "words": [
+      {
+        "arabic": "هُوَ يَكْتُبُ",
+        "english": "he writes"
+      },
+      {
+        "arabic": "هِيَ تَكْتُبُ",
+        "english": "she writes"
+      },
+      {
+        "arabic": "هُمْ يَكْتُبُونَ",
+        "english": "they (men) write"
+      },
+      {
+        "arabic": "هُنَّ يَكْتُبْنَ",
+        "english": "they (women) write"
+      },
+      {
+        "arabic": "أَنْتَ تَكْتُبُ",
+        "english": "you write (to a man)"
+      },
+      {
+        "arabic": "أَنْتِ تَكْتُبِينَ",
+        "english": "you write (to a woman)"
+      },
+      {
+        "arabic": "أَنْتُمْ تَكْتُبُونَ",
+        "english": "you write (to men)"
+      },
+      {
+        "arabic": "أَنْتُنَّ تَكْتُبْنَ",
+        "english": "you write (to women)"
+      },
+      {
+        "arabic": "أَنَا أَكْتُبُ",
+        "english": "I write"
+      },
+      {
+        "arabic": "نَحْنُ نَكْتُبُ",
+        "english": "we write"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هِيَ تَغْسِلُ الثِّيَابَ.",
+        "english": "She is washing the clothes."
+      },
+      {
+        "arabic": "هُمْ يَلْعَبُونَ فِي الْمَلْعَبِ.",
+        "english": "They are playing in the playground."
+      },
+      {
+        "arabic": "أَنْتُمْ تَسْكُنُونَ قَرِيبًا مِنَ الْمَسْجِدِ.",
+        "english": "You live near the mosque."
+      },
+      {
+        "arabic": "أَنَا أَدْرُسُ مَسَاءً.",
+        "english": "I study in the evening."
+      },
+      {
+        "arabic": "هُنَّ يَطْبُخْنَ الطَّعَامَ.",
+        "english": "They (women) are cooking the food."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which form goes with أَنْتِ?",
+        "arabic": null,
+        "options": [
+          "تَكْتُبُ",
+          "تَكْتُبْنَ",
+          "تَكْتُبِينَ",
+          "يَكْتُبْنَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which form goes with نَحْنُ?",
+        "arabic": null,
+        "options": [
+          "أَكْتُبُ",
+          "يَكْتُبُ",
+          "تَكْتُبُ",
+          "نَكْتُبُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَلْعَبُونَ",
+        "options": [
+          "they play",
+          "we play",
+          "you play",
+          "he plays"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which form goes with هُنَّ?",
+        "arabic": null,
+        "options": [
+          "يَكْتُبُونَ",
+          "يَكْتُبْنَ",
+          "تَكْتُبُونَ",
+          "تَكْتُبُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "تَسْكُنُونَ",
+        "options": [
+          "they live",
+          "we live",
+          "you (all) live",
+          "she lives"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "تَكْتُبُ can mean…",
+        "arabic": null,
+        "options": [
+          "only \"he writes\"",
+          "\"she writes\" or \"you write\"",
+          "\"I write\"",
+          "\"they write\""
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "title": "اُكْتُبْ",
+    "topic": "Commands (Do it!)",
+    "explanation": "The command (amr) comes from the present. Take تَكْتُبُ, drop تَـ and the last ـُ, then add اُ: اُكْتُبْ (write!). If the middle vowel is u, start with اُ. If it is a or i, start with اِ: اِفْتَحْ (open!), اِجْلِسْ (sit!). To a woman add ـِي: اُكْتُبِي. To a group of men add ـُوا: اُكْتُبُوا. To a group of women add ـْنَ: اُكْتُبْنَ. لِأَنَّ means \"because\".",
+    "words": [
+      {
+        "arabic": "اُكْتُبْ",
+        "english": "write!"
+      },
+      {
+        "arabic": "اِجْلِسْ",
+        "english": "sit!"
+      },
+      {
+        "arabic": "اِفْتَحْ",
+        "english": "open!"
+      },
+      {
+        "arabic": "اُدْخُلْ",
+        "english": "come in!"
+      },
+      {
+        "arabic": "اِسْمَعْ",
+        "english": "listen!"
+      },
+      {
+        "arabic": "اِقْرَأْ",
+        "english": "read!"
+      },
+      {
+        "arabic": "اُكْتُبِي",
+        "english": "write! (to a woman)"
+      },
+      {
+        "arabic": "اُكْتُبُوا",
+        "english": "write! (to a group)"
+      },
+      {
+        "arabic": "لِأَنَّ",
+        "english": "because"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اِفْتَحِ النَّافِذَةَ يَا بِلَالُ.",
+        "english": "Open the window, Bilal."
+      },
+      {
+        "arabic": "اِجْلِسِي هُنَا يَا زَيْنَبُ.",
+        "english": "Sit here, Zaynab."
+      },
+      {
+        "arabic": "اُدْخُلُوا الْفَصْلَ.",
+        "english": "Come into the classroom (all of you)."
+      },
+      {
+        "arabic": "اِقْرَأْ هٰذَا الْكِتَابَ لِأَنَّهُ مُفِيدٌ.",
+        "english": "Read this book, because it is useful."
+      },
+      {
+        "arabic": "اُكْتُبْنَ الدَّرْسَ يَا أَخَوَاتُ.",
+        "english": "Write the lesson, sisters."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the command of تَكْتُبُ?",
+        "arabic": null,
+        "options": [
+          "اِكْتُبْ",
+          "اُكْتُبْ",
+          "أَكْتُبُ",
+          "كَتَبَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the command of تَجْلِسُ?",
+        "arabic": null,
+        "options": [
+          "اُجْلُسْ",
+          "أَجْلِسُ",
+          "اِجْلِسْ",
+          "جَلَسَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"sit!\" to a woman?",
+        "arabic": null,
+        "options": [
+          "اِجْلِسْ",
+          "اِجْلِسُوا",
+          "اِجْلِسْنَ",
+          "اِجْلِسِي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لِأَنَّ",
+        "options": [
+          "because",
+          "but",
+          "as if",
+          "indeed"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اِسْمَعُوا",
+        "options": [
+          "They listened.",
+          "Listen! (to a group)",
+          "Listen! (to a woman)",
+          "We listen."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word is a command?",
+        "arabic": null,
+        "options": [
+          "يَفْتَحُ",
+          "فَتَحَ",
+          "اِفْتَحْ",
+          "فَتَحْتُ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "title": "لَا تَذْهَبْ",
+    "topic": "Don't…! and almost, only",
+    "explanation": "To say \"Don't…!\", put لَا before the present \"you\" form and end it with sukūn: تَذْهَبُ → لَا تَذْهَبْ (Don't go!). To a woman: لَا تَذْهَبِي. To a group: لَا تَذْهَبُوا. كَادَ means \"almost\": كَادَ الطِّفْلُ يَسْقُطُ (The child almost fell). إِنَّمَا means \"only\".",
+    "words": [
+      {
+        "arabic": "لَا تَذْهَبْ",
+        "english": "don't go! (to a man)"
+      },
+      {
+        "arabic": "لَا تَذْهَبِي",
+        "english": "don't go! (to a woman)"
+      },
+      {
+        "arabic": "لَا تَذْهَبُوا",
+        "english": "don't go! (to a group)"
+      },
+      {
+        "arabic": "كَادَ",
+        "english": "almost (he almost…)"
+      },
+      {
+        "arabic": "إِنَّمَا",
+        "english": "only"
+      },
+      {
+        "arabic": "سَقَطَ",
+        "english": "he fell"
+      },
+      {
+        "arabic": "ضَحِكَ",
+        "english": "he laughed"
+      },
+      {
+        "arabic": "طِفْلٌ",
+        "english": "a child"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لَا تَذْهَبْ إِلَى السُّوقِ الْآنَ.",
+        "english": "Don't go to the market now."
+      },
+      {
+        "arabic": "لَا تَأْكُلِي هٰذَا الطَّعَامَ يَا مَرْيَمُ.",
+        "english": "Don't eat this food, Maryam."
+      },
+      {
+        "arabic": "لَا تَلْعَبُوا فِي الْفَصْلِ.",
+        "english": "Don't play in the classroom."
+      },
+      {
+        "arabic": "كَادَ الطِّفْلُ يَسْقُطُ.",
+        "english": "The child almost fell."
+      },
+      {
+        "arabic": "إِنَّمَا أَشْرَبُ الْمَاءَ.",
+        "english": "I drink only water."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"Don't go!\" to a man?",
+        "arabic": null,
+        "options": [
+          "لَا تَذْهَبُ",
+          "لَا تَذْهَبْ",
+          "مَا ذَهَبْتَ",
+          "لَا ذَهَبَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"Don't sit!\" to a woman?",
+        "arabic": null,
+        "options": [
+          "لَا تَجْلِسْ",
+          "لَا تَجْلِسِينَ",
+          "لَا تَجْلِسِي",
+          "لَا تَجْلِسُوا"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَادَ",
+        "options": [
+          "almost",
+          "only",
+          "because",
+          "still"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا تَكْتُبُوا",
+        "options": [
+          "You do not write.",
+          "They did not write.",
+          "Write! (to a group)",
+          "Don't write! (to a group)"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "إِنَّمَا",
+        "options": [
+          "but",
+          "only",
+          "indeed",
+          "maybe"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَادَ الْوَلَدُ يَضْحَكُ.",
+        "options": [
+          "The boy laughed.",
+          "The boy did not laugh.",
+          "The boy almost laughed.",
+          "The boy will laugh."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "title": "أَرَادَ · يُرِيدُ",
+    "topic": "To want",
+    "explanation": "أَرَادَ means \"he wanted\", and يُرِيدُ means \"he wants\". Its present starts with a damma: أُرِيدُ (I want), تُرِيدُ (you want), تُرِيدِينَ (you want, to a woman), نُرِيدُ (we want), يُرِيدُونَ (they want). In the past the long ā becomes short before an ending like تُ: أَرَدْتُ (I wanted). شَيْءٌ means \"thing\": مَا أَكَلْتُ شَيْئًا (I ate nothing).",
+    "words": [
+      {
+        "arabic": "أَرَادَ",
+        "english": "he wanted"
+      },
+      {
+        "arabic": "يُرِيدُ",
+        "english": "he wants"
+      },
+      {
+        "arabic": "أُرِيدُ",
+        "english": "I want"
+      },
+      {
+        "arabic": "أَرَدْتُ",
+        "english": "I wanted"
+      },
+      {
+        "arabic": "تُرِيدِينَ",
+        "english": "you want (to a woman)"
+      },
+      {
+        "arabic": "شَيْءٌ",
+        "english": "a thing, something"
+      },
+      {
+        "arabic": "آخَرُ",
+        "english": "another (masculine)"
+      },
+      {
+        "arabic": "أُخْرَى",
+        "english": "another (feminine)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَاذَا تُرِيدُ يَا حَامِدُ؟ أُرِيدُ قَلَمًا.",
+        "english": "What do you want, Hamid? I want a pen."
+      },
+      {
+        "arabic": "أَرَدْتُ كِتَابًا آخَرَ.",
+        "english": "I wanted another book."
+      },
+      {
+        "arabic": "هَلْ تُرِيدِينَ شَيْئًا يَا أُمِّي؟",
+        "english": "Do you want anything, Mother?"
+      },
+      {
+        "arabic": "مَا أَكَلْتُ شَيْئًا الْيَوْمَ.",
+        "english": "I didn't eat anything today."
+      },
+      {
+        "arabic": "اَلطُّلَّابُ يُرِيدُونَ الْمَاءَ.",
+        "english": "The students want water."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "يُرِيدُ",
+        "options": [
+          "he wants",
+          "he wanted",
+          "I want",
+          "we want"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"I wanted\"?",
+        "arabic": null,
+        "options": [
+          "أُرِيدُ",
+          "أَرَادَ",
+          "أَرَدْتُ",
+          "أَرَادَتْ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you ask a woman \"Do you want…?\"",
+        "arabic": null,
+        "options": [
+          "هَلْ تُرِيدُ؟",
+          "هَلْ تُرِيدِينَ؟",
+          "هَلْ يُرِيدُ؟",
+          "هَلْ نُرِيدُ؟"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "شَيْءٌ",
+        "options": [
+          "another",
+          "nothing",
+          "a place",
+          "a thing"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the feminine of آخَرُ?",
+        "arabic": null,
+        "options": [
+          "آخِرَةٌ",
+          "أُخْرَى",
+          "آخَرَةٌ",
+          "أَخِيرَةٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"we want\"?",
+        "arabic": null,
+        "options": [
+          "يُرِيدُونَ",
+          "تُرِيدُونَ",
+          "نُرِيدُ",
+          "أُرِيدُ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "title": "أَنْ أَذْهَبَ",
+    "topic": "I want to go (an + verb)",
+    "explanation": "To say \"I want to go\", use أَنْ + a present verb: أُرِيدُ أَنْ أَذْهَبَ. After أَنْ the last vowel becomes fatha: أَذْهَبُ → أَنْ أَذْهَبَ. لِـ (in order to) works the same way: لِأَشْتَرِيَ (to buy). مُنْذُ means \"since\" or \"for (a time)\". يُمْكِنُ means \"it is possible\".",
+    "words": [
+      {
+        "arabic": "أَنْ",
+        "english": "to (before a verb)"
+      },
+      {
+        "arabic": "لِـ",
+        "english": "in order to"
+      },
+      {
+        "arabic": "مُنْذُ",
+        "english": "since, for (a time)"
+      },
+      {
+        "arabic": "يُمْكِنُ",
+        "english": "it is possible"
+      },
+      {
+        "arabic": "أَشْتَرِي",
+        "english": "I buy"
+      },
+      {
+        "arabic": "سَافَرَ",
+        "english": "he travelled"
+      },
+      {
+        "arabic": "أُسْبُوعٌ",
+        "english": "a week"
+      },
+      {
+        "arabic": "مَعًا",
+        "english": "together"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أُرِيدُ أَنْ أَشْرَبَ الشَّايَ.",
+        "english": "I want to drink tea."
+      },
+      {
+        "arabic": "هَلْ تُرِيدُ أَنْ تَجْلِسَ هُنَا؟",
+        "english": "Do you want to sit here?"
+      },
+      {
+        "arabic": "ذَهَبْتُ إِلَى السُّوقِ لِأَشْتَرِيَ خُبْزًا.",
+        "english": "I went to the market to buy bread."
+      },
+      {
+        "arabic": "مَا رَأَيْتُهُ مُنْذُ أُسْبُوعٍ.",
+        "english": "I have not seen him for a week."
+      },
+      {
+        "arabic": "يُمْكِنُ أَنْ نَدْرُسَ مَعًا.",
+        "english": "We can study together."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "أُرِيدُ أَنْ أَذْهَبُ",
+          "أُرِيدُ أَنْ أَذْهَبَ",
+          "أُرِيدُ أَنْ ذَهَبْتُ",
+          "أُرِيدُ أَذْهَبَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "After أَنْ, the present verb ends in…",
+        "arabic": null,
+        "options": [
+          "damma (ـُ)",
+          "kasra (ـِ)",
+          "sukūn (ـْ)",
+          "fatha (ـَ)"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مُنْذُ",
+        "options": [
+          "since",
+          "until",
+          "before",
+          "after"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جِئْتُ لِأَتَعَلَّمَ.",
+        "options": [
+          "I learned and came.",
+          "I want to learn.",
+          "I came to learn.",
+          "I came from school."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word fits? \"هَلْ تُرِيدُ أَنْ ___ مَعَنَا؟\" (eat)",
+        "arabic": null,
+        "options": [
+          "تَأْكُلُ",
+          "تَأْكُلَ",
+          "أَكَلْتَ",
+          "كُلْ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يُمْكِنُ",
+        "options": [
+          "it is necessary",
+          "it is forbidden",
+          "it is easy",
+          "it is possible"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "title": "أَنْ تَذْهَبُوا",
+    "topic": "Verbs that drop the nūn; like (ka)",
+    "explanation": "Some present forms end in ـنَ: تَذْهَبِينَ، تَذْهَبُونَ، يَذْهَبُونَ. After أَنْ or لِـ they lose the نَ: أَنْ تَذْهَبِي، أَنْ تَذْهَبُوا، أَنْ يَذْهَبُوا (the last ا is silent). The women's forms تَذْهَبْنَ and يَذْهَبْنَ do not change. كَـ means \"like\", and the noun after it ends in kasra: كَالْعَسَلِ (like honey).",
+    "words": [
+      {
+        "arabic": "أَنْ تَذْهَبِي",
+        "english": "that you go (to a woman)"
+      },
+      {
+        "arabic": "أَنْ تَذْهَبُوا",
+        "english": "that you go (to a group)"
+      },
+      {
+        "arabic": "أَنْ يَذْهَبُوا",
+        "english": "that they go"
+      },
+      {
+        "arabic": "كَـ",
+        "english": "like"
+      },
+      {
+        "arabic": "مِثْلُ",
+        "english": "like, similar to"
+      },
+      {
+        "arabic": "عَسَلٌ",
+        "english": "honey"
+      },
+      {
+        "arabic": "حُلْوٌ",
+        "english": "sweet"
+      },
+      {
+        "arabic": "قَمَرٌ",
+        "english": "the moon"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَتَى تُرِيدِينَ أَنْ تَرْجِعِي يَا خَدِيجَةُ؟",
+        "english": "When do you want to come back, Khadija?"
+      },
+      {
+        "arabic": "أَيْنَ تُرِيدُونَ أَنْ تَجْلِسُوا؟",
+        "english": "Where do you (all) want to sit?"
+      },
+      {
+        "arabic": "اَلطُّلَّابُ يُرِيدُونَ أَنْ يَلْعَبُوا.",
+        "english": "The students want to play."
+      },
+      {
+        "arabic": "اَلْبَنَاتُ يُرِدْنَ أَنْ يَكْتُبْنَ.",
+        "english": "The girls want to write."
+      },
+      {
+        "arabic": "هٰذَا الشَّايُ حُلْوٌ كَالْعَسَلِ.",
+        "english": "This tea is sweet like honey."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which is correct?",
+        "arabic": null,
+        "options": [
+          "أَنْ تَذْهَبُونَ",
+          "أَنْ تَذْهَبُوا",
+          "أَنْ تَذْهَبُو",
+          "أَنْ ذَهَبْتُمْ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "After أَنْ, تَكْتُبِينَ becomes…",
+        "arabic": null,
+        "options": [
+          "تَكْتُبِي",
+          "تَكْتُبِينَ",
+          "تَكْتُبْ",
+          "تَكْتُبَ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "After أَنْ, يَكْتُبْنَ becomes…",
+        "arabic": null,
+        "options": [
+          "يَكْتُبُوا",
+          "يَكْتُبْ",
+          "يَكْتُبْنَ",
+          "يَكْتُبَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَالْقَمَرِ",
+        "options": [
+          "under the moon",
+          "like the moon",
+          "the moon",
+          "in the moon"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"هٰذَا الْبَيْتُ كَـ___\" (like a palace)",
+        "arabic": null,
+        "options": [
+          "قَصْرٌ",
+          "قَصْرًا",
+          "قَصْرٍ",
+          "الْقَصْرُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يُرِيدُونَ أَنْ يَنَامُوا.",
+        "options": [
+          "They slept.",
+          "They do not sleep.",
+          "We want to sleep.",
+          "They want to sleep."
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "title": "لَنْ",
+    "topic": "Will not (lan)",
+    "explanation": "لَنْ means \"will not\". Put it before a present verb, and the verb ends in fatha, like after أَنْ: أَذْهَبُ → لَنْ أَذْهَبَ (I will not go). Forms with ـنَ lose the nūn: لَنْ يَذْهَبُوا. لَنْ … أَبَدًا means \"will never\".",
+    "words": [
+      {
+        "arabic": "لَنْ",
+        "english": "will not"
+      },
+      {
+        "arabic": "أَبَدًا",
+        "english": "never, ever"
+      },
+      {
+        "arabic": "كَذَبَ يَكْذِبُ",
+        "english": "to lie"
+      },
+      {
+        "arabic": "نَسِيَ يَنْسَى",
+        "english": "to forget"
+      },
+      {
+        "arabic": "تَرَكَ يَتْرُكُ",
+        "english": "to leave"
+      },
+      {
+        "arabic": "غَدًا",
+        "english": "tomorrow"
+      },
+      {
+        "arabic": "رَجَعَ يَرْجِعُ",
+        "english": "to come back"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لَنْ أَذْهَبَ إِلَى السُّوقِ غَدًا.",
+        "english": "I will not go to the market tomorrow."
+      },
+      {
+        "arabic": "لَنْ أَنْسَاكَ أَبَدًا.",
+        "english": "I will never forget you."
+      },
+      {
+        "arabic": "لَنْ أَكْذِبَ أَبَدًا.",
+        "english": "I will never lie."
+      },
+      {
+        "arabic": "لَنْ يَتْرُكُوا الْمَدْرَسَةَ.",
+        "english": "They will not leave the school."
+      },
+      {
+        "arabic": "هَلْ سَتَرْجِعِينَ الْيَوْمَ؟ لَا، لَنْ أَرْجِعَ الْيَوْمَ.",
+        "english": "Will you come back today? No, I will not come back today."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "لَنْ",
+        "options": [
+          "will not",
+          "did not",
+          "does not",
+          "is not"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"I will not go\"?",
+        "arabic": null,
+        "options": [
+          "لَنْ أَذْهَبُ",
+          "لَنْ أَذْهَبَ",
+          "لَنْ ذَهَبْتُ",
+          "لَا ذَهَبْتُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "After لَنْ, يَكْتُبُونَ becomes…",
+        "arabic": null,
+        "options": [
+          "يَكْتُبُونَ",
+          "يَكْتُبْنَ",
+          "يَكْتُبَ",
+          "يَكْتُبُوا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَنْ أَنْسَاكَ أَبَدًا.",
+        "options": [
+          "I forgot you.",
+          "Don't forget me.",
+          "I will never forget you.",
+          "I will remember you tomorrow."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَبَدًا",
+        "options": [
+          "never, ever",
+          "always",
+          "today",
+          "maybe"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"She will not come back\"?",
+        "arabic": null,
+        "options": [
+          "لَنْ تَرْجِعُ",
+          "لَنْ تَرْجِعَ",
+          "لَنْ رَجَعَتْ",
+          "لَا رَجَعَتْ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "title": "كِتَابَيْنِ",
+    "topic": "The dual as object (-ayni)",
+    "explanation": "The dual (two things) ends in ـَانِ when it is the subject: كِتَابَانِ (two books). As an object, or after a word like فِي or عَلَى, it ends in ـَيْنِ: قَرَأْتُ كِتَابَيْنِ، فِي بَيْتَيْنِ. Feminine: سَيَّارَتَانِ → سَيَّارَتَيْنِ. أَحَدُهُمَا … وَالْآخَرُ means \"one of them … and the other\".",
+    "words": [
+      {
+        "arabic": "كِتَابَانِ",
+        "english": "two books (subject)"
+      },
+      {
+        "arabic": "كِتَابَيْنِ",
+        "english": "two books (object, after a preposition)"
+      },
+      {
+        "arabic": "بِنْتَيْنِ",
+        "english": "two girls (object)"
+      },
+      {
+        "arabic": "اِثْنَانِ",
+        "english": "two (masculine)"
+      },
+      {
+        "arabic": "اِثْنَتَانِ",
+        "english": "two (feminine)"
+      },
+      {
+        "arabic": "أَحَدُهُمَا",
+        "english": "one of them (masculine)"
+      },
+      {
+        "arabic": "إِحْدَاهُمَا",
+        "english": "one of them (feminine)"
+      },
+      {
+        "arabic": "اَلْآخَرُ",
+        "english": "the other"
+      },
+      {
+        "arabic": "صَدِيقٌ",
+        "english": "a friend"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "عِنْدِي أَخَوَانِ.",
+        "english": "I have two brothers."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ قَلَمَيْنِ.",
+        "english": "I bought two pens."
+      },
+      {
+        "arabic": "سَلَّمْتُ عَلَى الْمُدَرِّسَيْنِ.",
+        "english": "I greeted the two teachers."
+      },
+      {
+        "arabic": "لِي صَدِيقَانِ، أَحَدُهُمَا طَبِيبٌ وَالْآخَرُ مُهَنْدِسٌ.",
+        "english": "I have two friends; one of them is a doctor and the other is an engineer."
+      },
+      {
+        "arabic": "رَأَيْتُ بِنْتَيْنِ فِي الْحَدِيقَةِ.",
+        "english": "I saw two girls in the garden."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I saw two boys\"?",
+        "arabic": null,
+        "options": [
+          "رَأَيْتُ وَلَدَانِ",
+          "رَأَيْتُ وَلَدَيْنِ",
+          "رَأَيْتُ أَوْلَادًا",
+          "رَأَيْتُ وَلَدًا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"عِنْدِي ___\" (two cars)",
+        "arabic": null,
+        "options": [
+          "سَيَّارَتَانِ",
+          "سَيَّارَتَيْنِ",
+          "سَيَّارَاتٌ",
+          "سَيَّارَةٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word fits? \"فِي ___\" (in two houses)",
+        "arabic": null,
+        "options": [
+          "بَيْتَانِ",
+          "بُيُوتٍ",
+          "بَيْتَيْنِ",
+          "بَيْتٍ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَحَدُهُمَا … وَالْآخَرُ",
+        "options": [
+          "both of them",
+          "one of them … and the other",
+          "neither of them",
+          "the first and the last"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "The dual ending for an object is…",
+        "arabic": null,
+        "options": [
+          "ـَانِ",
+          "ـُونَ",
+          "ـَاتِ",
+          "ـَيْنِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اِشْتَرَيْتُ قَلَمَيْنِ.",
+        "options": [
+          "I bought many pens.",
+          "I bought a pen.",
+          "I bought two pens.",
+          "I bought the pen."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "title": "لَمْ · لَمَّا",
+    "topic": "Did not (lam), not yet (lammā)",
+    "explanation": "لَمْ + a present verb means \"did not\": لَمْ أَذْهَبْ (I did not go). The verb ends in sukūn, and forms with ـنَ lose the nūn: لَمْ يَذْهَبُوا. لَمَّا + a present verb means \"not yet\": لَمَّا يَرْجِعْ (he has not come back yet). Arabic words are of three kinds: اِسْمٌ (noun), فِعْلٌ (verb) and حَرْفٌ (particle). لَا … وَلَا means \"neither … nor\".",
+    "words": [
+      {
+        "arabic": "لَمْ",
+        "english": "did not"
+      },
+      {
+        "arabic": "لَمَّا",
+        "english": "not yet"
+      },
+      {
+        "arabic": "اِسْمٌ",
+        "english": "a noun"
+      },
+      {
+        "arabic": "فِعْلٌ",
+        "english": "a verb"
+      },
+      {
+        "arabic": "حَرْفٌ",
+        "english": "a particle (like فِي، لَمْ)"
+      },
+      {
+        "arabic": "حَفِظَ",
+        "english": "he memorised"
+      },
+      {
+        "arabic": "لَا … وَلَا",
+        "english": "neither … nor"
+      },
+      {
+        "arabic": "أَمْسِ",
+        "english": "yesterday"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لَمْ أَذْهَبْ إِلَى الْمَدْرَسَةِ أَمْسِ.",
+        "english": "I did not go to school yesterday."
+      },
+      {
+        "arabic": "لَمْ يَأْكُلُوا الطَّعَامَ.",
+        "english": "They did not eat the food."
+      },
+      {
+        "arabic": "أَلَمْ تَكْتُبِي الدَّرْسَ يَا مَرْيَمُ؟",
+        "english": "Didn't you write the lesson, Maryam?"
+      },
+      {
+        "arabic": "خَرَجَ أَخِي صَبَاحًا وَلَمَّا يَرْجِعْ.",
+        "english": "My brother went out in the morning and has not come back yet."
+      },
+      {
+        "arabic": "لَا أَشْرَبُ الشَّايَ وَلَا الْقَهْوَةَ.",
+        "english": "I drink neither tea nor coffee."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I did not go\"?",
+        "arabic": null,
+        "options": [
+          "لَمْ أَذْهَبُ",
+          "لَمْ أَذْهَبْ",
+          "لَنْ أَذْهَبْ",
+          "لَمْ ذَهَبْتُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَمَّا يَرْجِعْ",
+        "options": [
+          "He never comes back.",
+          "He did not come back.",
+          "He will not come back.",
+          "He has not come back yet."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "After لَمْ, يَكْتُبُونَ becomes…",
+        "arabic": null,
+        "options": [
+          "يَكْتُبُوا",
+          "يَكْتُبُونَ",
+          "يَكْتُبْ",
+          "يَكْتُبَ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word is a فِعْلٌ (verb)?",
+        "arabic": null,
+        "options": [
+          "بَيْتٌ",
+          "جَلَسَ",
+          "فِي",
+          "هٰذَا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What kind of word is فِي?",
+        "arabic": null,
+        "options": [
+          "a noun",
+          "a verb",
+          "a particle",
+          "a sentence"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا أَشْرَبُ الشَّايَ وَلَا الْقَهْوَةَ.",
+        "options": [
+          "I drink neither tea nor coffee.",
+          "I drink tea and coffee.",
+          "I drink tea, not coffee.",
+          "Don't drink tea or coffee."
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "title": "مَا · لَا · لَمْ · لَنْ",
+    "topic": "Review: ways to say \"not\"",
+    "explanation": "This is a review lesson. You now know many ways to say \"not\". مَا + past: مَا ذَهَبْتُ (I did not go). لَمْ + present: لَمْ أَذْهَبْ (I did not go). لَا + present: لَا أَذْهَبُ (I do not go). لَنْ + present: لَنْ أَذْهَبَ (I will not go). لَيْسَ is for sentences without a verb, and لَا تَـ…ْ is \"Don't!\": لَا تَذْهَبْ.",
+    "words": [
+      {
+        "arabic": "مَا",
+        "english": "not (+ past verb)"
+      },
+      {
+        "arabic": "لَمْ",
+        "english": "did not (+ present verb)"
+      },
+      {
+        "arabic": "لَا",
+        "english": "not (+ present verb)"
+      },
+      {
+        "arabic": "لَنْ",
+        "english": "will not"
+      },
+      {
+        "arabic": "لَيْسَ",
+        "english": "is not"
+      },
+      {
+        "arabic": "لَمَّا",
+        "english": "not yet"
+      },
+      {
+        "arabic": "لَا تَذْهَبْ",
+        "english": "don't go!"
+      },
+      {
+        "arabic": "حَارٌّ",
+        "english": "hot"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَا فَتَحْتُ الْبَابَ.",
+        "english": "I did not open the door."
+      },
+      {
+        "arabic": "لَمْ نَفْهَمِ الدَّرْسَ.",
+        "english": "We did not understand the lesson."
+      },
+      {
+        "arabic": "لَا يَأْكُلُ اللَّحْمَ.",
+        "english": "He does not eat meat."
+      },
+      {
+        "arabic": "لَنْ نَتَأَخَّرَ.",
+        "english": "We will not be late."
+      },
+      {
+        "arabic": "لَيْسَ الْجَوُّ حَارًّا الْيَوْمَ.",
+        "english": "The weather is not hot today."
+      },
+      {
+        "arabic": "لَا تَضْحَكْ يَا وَلَدُ.",
+        "english": "Don't laugh, boy."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I will not go\"?",
+        "arabic": null,
+        "options": [
+          "لَمْ أَذْهَبْ",
+          "لَا أَذْهَبُ",
+          "مَا ذَهَبْتُ",
+          "لَنْ أَذْهَبَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَمْ أَكْتُبْ",
+        "options": [
+          "I do not write.",
+          "I did not write.",
+          "I will not write.",
+          "Don't write!"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits a sentence with no verb? \"___ الْبَابُ مَفْتُوحًا.\"",
+        "arabic": null,
+        "options": [
+          "لَيْسَ",
+          "لَمْ",
+          "لَنْ",
+          "لَا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا تَشْرَبْ",
+        "options": [
+          "He does not drink.",
+          "I did not drink.",
+          "Don't drink!",
+          "You will not drink."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَا أَعْرِفُ",
+        "options": [
+          "I do not know.",
+          "I did not know.",
+          "I will not know.",
+          "Don't know!"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which sentence is correct?",
+        "arabic": null,
+        "options": [
+          "لَمْ يَذْهَبُونَ",
+          "لَنْ يَذْهَبُونَ",
+          "لَمْ يَذْهَبُوا",
+          "مَا يَذْهَبُوا"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "title": "مُسْلِمُونَ · عِشْرُونَ",
+    "topic": "Plurals in -ūna/-īna; tens 20–90",
+    "explanation": "Plurals like مُسْلِمُونَ end in ـُونَ when they are the subject. As an object, or after a preposition, they end in ـِينَ: رَأَيْتُ الْمُسْلِمِينَ، مَعَ الْمُسْلِمِينَ. The tens work the same way: عِشْرُونَ (20), ثَلَاثُونَ (30), أَرْبَعُونَ (40) … تِسْعُونَ (90), and عِشْرِينَ as an object. The counted noun after them is singular with fatha: ثَلَاثُونَ طَالِبًا.",
+    "words": [
+      {
+        "arabic": "مُسْلِمُونَ",
+        "english": "Muslims (subject)"
+      },
+      {
+        "arabic": "مُسْلِمِينَ",
+        "english": "Muslims (object, after a preposition)"
+      },
+      {
+        "arabic": "مُهَنْدِسُونَ",
+        "english": "engineers"
+      },
+      {
+        "arabic": "عِشْرُونَ",
+        "english": "twenty"
+      },
+      {
+        "arabic": "ثَلَاثُونَ",
+        "english": "thirty"
+      },
+      {
+        "arabic": "أَرْبَعُونَ",
+        "english": "forty"
+      },
+      {
+        "arabic": "خَمْسُونَ",
+        "english": "fifty"
+      },
+      {
+        "arabic": "سِتُّونَ",
+        "english": "sixty"
+      },
+      {
+        "arabic": "تِسْعُونَ",
+        "english": "ninety"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اَلْمُدَرِّسُونَ فِي الْفَصْلِ.",
+        "english": "The teachers are in the classroom."
+      },
+      {
+        "arabic": "سَأَلْتُ الْمُهَنْدِسِينَ.",
+        "english": "I asked the engineers."
+      },
+      {
+        "arabic": "سَلَّمْتُ عَلَى الْمُسْلِمِينَ فِي الْمَسْجِدِ.",
+        "english": "I greeted the Muslims in the mosque."
+      },
+      {
+        "arabic": "فِي مَدْرَسَتِنَا أَرْبَعُونَ مُدَرِّسًا.",
+        "english": "There are forty teachers in our school."
+      },
+      {
+        "arabic": "قَرَأْتُ خَمْسِينَ صَفْحَةً.",
+        "english": "I read fifty pages."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I saw the teachers\" (men)?",
+        "arabic": null,
+        "options": [
+          "رَأَيْتُ الْمُدَرِّسُونَ",
+          "رَأَيْتُ الْمُدَرِّسِينَ",
+          "رَأَيْتُ الْمُدَرِّسَاتُ",
+          "رَأَيْتُ مُدَرِّسُونَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَرْبَعُونَ",
+        "options": [
+          "forty",
+          "four",
+          "fourteen",
+          "four hundred"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"ninety\"?",
+        "arabic": null,
+        "options": [
+          "سَبْعُونَ",
+          "تِسْعَةٌ",
+          "تِسْعَ عَشْرَةَ",
+          "تِسْعُونَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which word fits? \"فِي الْفَصْلِ ثَلَاثُونَ ___.\"",
+        "arabic": null,
+        "options": [
+          "طَالِبٌ",
+          "طُلَّابٌ",
+          "طَالِبًا",
+          "طَالِبٍ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word fits? \"جَلَسْتُ مَعَ ___.\" (the engineers)",
+        "arabic": null,
+        "options": [
+          "الْمُهَنْدِسُونَ",
+          "الْمُهَنْدِسِينَ",
+          "الْمُهَنْدِسَانِ",
+          "مُهَنْدِسُونَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I read twenty books\"?",
+        "arabic": null,
+        "options": [
+          "قَرَأْتُ عِشْرِينَ كِتَابًا",
+          "قَرَأْتُ عِشْرُونَ كِتَابًا",
+          "قَرَأْتُ عِشْرِينَ كُتُبًا",
+          "قَرَأْتُ عِشْرِينَ كِتَابٍ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 224,
+    "title": "ثَلَاثَةُ كُتُبٍ",
+    "topic": "Numbers 3–10, 100 and 1000",
+    "explanation": "Numbers 3 to 10 take the opposite gender of the noun. With a masculine noun they have ة: ثَلَاثَةُ كُتُبٍ (three books). With a feminine noun they have no ة: ثَلَاثُ سَيَّارَاتٍ. After 3–10 the noun is plural with kasra. After 11–99 it is singular with fatha: أَحَدَ عَشَرَ طَالِبًا. After مِئَةٌ (100) and أَلْفٌ (1000) it is singular with kasra: مِئَةُ طَالِبٍ.",
+    "words": [
+      {
+        "arabic": "ثَلَاثَةٌ",
+        "english": "three"
+      },
+      {
+        "arabic": "أَرْبَعَةٌ",
+        "english": "four"
+      },
+      {
+        "arabic": "خَمْسَةٌ",
+        "english": "five"
+      },
+      {
+        "arabic": "سِتَّةٌ",
+        "english": "six"
+      },
+      {
+        "arabic": "سَبْعَةٌ",
+        "english": "seven"
+      },
+      {
+        "arabic": "ثَمَانِيَةٌ",
+        "english": "eight"
+      },
+      {
+        "arabic": "تِسْعَةٌ",
+        "english": "nine"
+      },
+      {
+        "arabic": "عَشَرَةٌ",
+        "english": "ten"
+      },
+      {
+        "arabic": "مِئَةٌ",
+        "english": "a hundred"
+      },
+      {
+        "arabic": "أَلْفٌ",
+        "english": "a thousand"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "عِنْدِي ثَلَاثَةُ إِخْوَةٍ وَأَرْبَعُ أَخَوَاتٍ.",
+        "english": "I have three brothers and four sisters."
+      },
+      {
+        "arabic": "فِي الْأُسْبُوعِ سَبْعَةُ أَيَّامٍ.",
+        "english": "There are seven days in a week."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ خَمْسَ بَيْضَاتٍ.",
+        "english": "I bought five eggs."
+      },
+      {
+        "arabic": "فِي الْمَدْرَسَةِ مِئَةُ طَالِبٍ.",
+        "english": "There are a hundred students in the school."
+      },
+      {
+        "arabic": "قَرَأْتُ عَشَرَةَ كُتُبٍ.",
+        "english": "I read ten books."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"three books\"?",
+        "arabic": null,
+        "options": [
+          "ثَلَاثُ كُتُبٍ",
+          "ثَلَاثَةُ كُتُبٍ",
+          "ثَلَاثَةُ كِتَابٍ",
+          "ثَلَاثَةٌ كُتُبٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"four girls\"?",
+        "arabic": null,
+        "options": [
+          "أَرْبَعَةُ بَنَاتٍ",
+          "أَرْبَعُ بِنْتًا",
+          "أَرْبَعُ بَنَاتٍ",
+          "أَرْبَعَةٌ بَنَاتٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "After 3–10, the counted noun is…",
+        "arabic": null,
+        "options": [
+          "plural with kasra",
+          "singular with fatha",
+          "singular with kasra",
+          "plural with damma"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سَبْعَةُ أَيَّامٍ",
+        "options": [
+          "seventeen days",
+          "seventy days",
+          "a week and a day",
+          "seven days"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"a hundred students\"?",
+        "arabic": null,
+        "options": [
+          "مِئَةُ طُلَّابٍ",
+          "مِئَةُ طَالِبًا",
+          "مِئَةُ طَالِبٍ",
+          "مِئَةٌ طَالِبٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"eight\"?",
+        "arabic": null,
+        "options": [
+          "سِتَّةٌ",
+          "ثَمَانِيَةٌ",
+          "ثَلَاثَةٌ",
+          "تِسْعَةٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "title": "كَانَ · مَا زَالَ",
+    "topic": "Was, still; abū / abā / abī",
+    "explanation": "After كَانَ, a one-word description ends in fatha: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (The weather was cold). مَا زَالَ (still) works the same way: مَا زَالَ أَخِي مَرِيضًا (My brother is still sick). Some nouns show their case with a long vowel when a noun follows them: أَبُو حَامِدٍ (subject), أَبَا حَامِدٍ (object), أَبِي حَامِدٍ (after a preposition). أَخُو and ذُو change in the same way.",
+    "words": [
+      {
+        "arabic": "كَانَ",
+        "english": "was"
+      },
+      {
+        "arabic": "مَا زَالَ",
+        "english": "still (is)"
+      },
+      {
+        "arabic": "أَبُو",
+        "english": "father of (subject)"
+      },
+      {
+        "arabic": "أَبَا",
+        "english": "father of (object)"
+      },
+      {
+        "arabic": "أَبِي",
+        "english": "father of (after a preposition)"
+      },
+      {
+        "arabic": "أَخُو",
+        "english": "brother of"
+      },
+      {
+        "arabic": "ذُو",
+        "english": "having, owner of"
+      },
+      {
+        "arabic": "بَارِدٌ",
+        "english": "cold"
+      },
+      {
+        "arabic": "مَشْغُولٌ",
+        "english": "busy"
+      },
+      {
+        "arabic": "نَائِمٌ",
+        "english": "sleeping"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "كَانَ الْجَوُّ بَارِدًا أَمْسِ.",
+        "english": "The weather was cold yesterday."
+      },
+      {
+        "arabic": "كَانَتِ الْمُدَرِّسَةُ مَشْغُولَةً.",
+        "english": "The teacher was busy."
+      },
+      {
+        "arabic": "مَا زَالَ أَخِي نَائِمًا.",
+        "english": "My brother is still sleeping."
+      },
+      {
+        "arabic": "رَأَيْتُ أَبَا حَامِدٍ فِي الْمَسْجِدِ.",
+        "english": "I saw Abu Hamid in the mosque."
+      },
+      {
+        "arabic": "هٰذَا رَجُلٌ ذُو مَالٍ.",
+        "english": "This is a rich man (a man with money)."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"The house was big\"?",
+        "arabic": null,
+        "options": [
+          "كَانَ الْبَيْتُ كَبِيرٌ",
+          "كَانَ الْبَيْتَ كَبِيرًا",
+          "كَانَ الْبَيْتُ كَبِيرًا",
+          "كَانَ الْبَيْتُ كَبِيرٍ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا زَالَ",
+        "options": [
+          "never",
+          "still",
+          "no longer",
+          "was not"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"رَأَيْتُ ___ بِلَالٍ.\"",
+        "arabic": null,
+        "options": [
+          "أَبَا",
+          "أَبُو",
+          "أَبِي",
+          "أَبٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word fits? \"ذَهَبْتُ مَعَ ___ زَيْنَبَ.\" (Zaynab's brother)",
+        "arabic": null,
+        "options": [
+          "أَخُو",
+          "أَخَا",
+          "أَخِي",
+          "أَخٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "ذُو عِلْمٍ",
+        "options": [
+          "without knowledge",
+          "a book of knowledge",
+          "a school",
+          "having knowledge"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which word fits? \"كَانَتِ الْبِنْتُ ___.\" (sick)",
+        "arabic": null,
+        "options": [
+          "مَرِيضَةٌ",
+          "مَرِيضَةً",
+          "مَرِيضَةٍ",
+          "مَرِيضًا"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "title": "وَجَدَ · يَجِدُ",
+    "topic": "Verbs that start with wāw",
+    "explanation": "Some verbs start with و, like وَجَدَ (he found). In the present the و usually drops: يَجِدُ (he finds), يَصِلُ (he arrives). The command is short: قِفْ (stop! / stand!), ضَعْ (put!). يَجِبُ means \"it is necessary\" or \"must\": يَجِبُ أَنْ أَذْهَبَ (I must go).",
+    "words": [
+      {
+        "arabic": "وَجَدَ يَجِدُ",
+        "english": "to find"
+      },
+      {
+        "arabic": "وَصَلَ يَصِلُ",
+        "english": "to arrive"
+      },
+      {
+        "arabic": "وَقَفَ يَقِفُ",
+        "english": "to stand, stop"
+      },
+      {
+        "arabic": "وَضَعَ يَضَعُ",
+        "english": "to put"
+      },
+      {
+        "arabic": "وَعَدَ يَعِدُ",
+        "english": "to promise"
+      },
+      {
+        "arabic": "قِفْ",
+        "english": "stop! / stand!"
+      },
+      {
+        "arabic": "ضَعْ",
+        "english": "put!"
+      },
+      {
+        "arabic": "يَجِبُ",
+        "english": "it is necessary, must"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "وَجَدْتُ مِفْتَاحِي تَحْتَ الْكُرْسِيِّ.",
+        "english": "I found my key under the chair."
+      },
+      {
+        "arabic": "مَتَى تَصِلُ الطَّائِرَةُ؟",
+        "english": "When does the plane arrive?"
+      },
+      {
+        "arabic": "ضَعِ الْكِتَابَ عَلَى الْمَكْتَبِ.",
+        "english": "Put the book on the desk."
+      },
+      {
+        "arabic": "قِفْ هُنَا يَا خَالِدُ.",
+        "english": "Stand here, Khalid."
+      },
+      {
+        "arabic": "يَجِبُ أَنْ نَصِلَ قَبْلَ الصَّلَاةِ.",
+        "english": "We must arrive before the prayer."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the present tense of وَجَدَ?",
+        "arabic": null,
+        "options": [
+          "يَوْجِدُ",
+          "يَجِدُ",
+          "يَوْجُدُ",
+          "يَجْدُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَصِلُ",
+        "options": [
+          "he arrives",
+          "he stands",
+          "he finds",
+          "he puts"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the command of يَضَعُ?",
+        "arabic": null,
+        "options": [
+          "ضَعْ",
+          "اِوْضَعْ",
+          "وَضَعَ",
+          "يَضَعْ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَجِبُ أَنْ أَدْرُسَ.",
+        "options": [
+          "I studied.",
+          "I don't want to study.",
+          "I can study.",
+          "I must study."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "قِفْ",
+        "options": [
+          "sit!",
+          "stop! / stand!",
+          "go!",
+          "come!"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I found\"?",
+        "arabic": null,
+        "options": [
+          "وَجَدَ",
+          "أَجِدُ",
+          "وَجَدْتُ",
+          "وَجَدَتْ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "title": "قَالَ · يَقُولُ",
+    "topic": "Verbs with a long vowel in the middle",
+    "explanation": "Some verbs have a long vowel in the middle, like قَالَ (he said). In the present it can be و, ي or ا: يَقُولُ، يَبِيعُ، يَنَامُ. When an ending like تُ or نَا comes, the long vowel becomes short: قُلْتُ (I said), بِعْتُ (I sold), نِمْتُ (I slept). The command is short too: قُلْ (say!), بِعْ (sell!), نَمْ (sleep!).",
+    "words": [
+      {
+        "arabic": "قَالَ يَقُولُ",
+        "english": "to say"
+      },
+      {
+        "arabic": "بَاعَ يَبِيعُ",
+        "english": "to sell"
+      },
+      {
+        "arabic": "نَامَ يَنَامُ",
+        "english": "to sleep"
+      },
+      {
+        "arabic": "زَارَ يَزُورُ",
+        "english": "to visit"
+      },
+      {
+        "arabic": "قُلْتُ",
+        "english": "I said"
+      },
+      {
+        "arabic": "نِمْتُ",
+        "english": "I slept"
+      },
+      {
+        "arabic": "بِعْتُ",
+        "english": "I sold"
+      },
+      {
+        "arabic": "قُلْ",
+        "english": "say!"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "قَالَ الْمُدَرِّسُ: اِفْتَحُوا الْكُتُبَ.",
+        "english": "The teacher said: Open the books."
+      },
+      {
+        "arabic": "مَاذَا قُلْتَ؟",
+        "english": "What did you say?"
+      },
+      {
+        "arabic": "نِمْتُ مُبَكِّرًا أَمْسِ.",
+        "english": "I slept early yesterday."
+      },
+      {
+        "arabic": "يَبِيعُ التَّاجِرُ الْفَوَاكِهَ فِي السُّوقِ.",
+        "english": "The merchant sells fruit in the market."
+      },
+      {
+        "arabic": "زُرْنَا جَدَّتَنَا يَوْمَ الْجُمُعَةِ.",
+        "english": "We visited our grandmother on Friday."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the present tense of قَالَ?",
+        "arabic": null,
+        "options": [
+          "يَقِيلُ",
+          "يَقُولُ",
+          "يَقَالُ",
+          "يَقْوَلُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I said\"?",
+        "arabic": null,
+        "options": [
+          "قَالَتْ",
+          "قَالْتُ",
+          "قُلْتُ",
+          "قِلْتُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بِعْتُ",
+        "options": [
+          "I sold",
+          "I bought",
+          "I slept",
+          "I said"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the command of يَنَامُ (to a man)?",
+        "arabic": null,
+        "options": [
+          "نَامْ",
+          "نَامِ",
+          "اِنْمَ",
+          "نَمْ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَزُورُ",
+        "options": [
+          "he sleeps",
+          "he visits",
+          "he says",
+          "he sells"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"we slept\"?",
+        "arabic": null,
+        "options": [
+          "نَامْنَا",
+          "نَامُوا",
+          "نِمْنَا",
+          "نُمْنَا"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "title": "مَشَى · يَمْشِي",
+    "topic": "Verbs that end in a vowel",
+    "explanation": "Some verbs end in a long vowel: دَعَا (he called), مَشَى (he walked). In the present: يَدْعُو، يَمْشِي، يَنْسَى. In the past with تُ: دَعَوْتُ، مَشَيْتُ، نَسِيتُ. رَأَى (he saw) becomes يَرَى (he sees) in the present. In a command or after لَمْ, the last long vowel is cut: اِمْشِ (walk!), لَمْ يَمْشِ (he did not walk).",
+    "words": [
+      {
+        "arabic": "دَعَا يَدْعُو",
+        "english": "to call, to pray"
+      },
+      {
+        "arabic": "مَشَى يَمْشِي",
+        "english": "to walk"
+      },
+      {
+        "arabic": "نَسِيَ يَنْسَى",
+        "english": "to forget"
+      },
+      {
+        "arabic": "رَأَى يَرَى",
+        "english": "to see"
+      },
+      {
+        "arabic": "بَكَى يَبْكِي",
+        "english": "to cry"
+      },
+      {
+        "arabic": "اِمْشِ",
+        "english": "walk!"
+      },
+      {
+        "arabic": "دَعَوْتُ",
+        "english": "I called"
+      },
+      {
+        "arabic": "نَسِيتُ",
+        "english": "I forgot"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَمْشِي إِلَى الْمَدْرَسَةِ كُلَّ يَوْمٍ.",
+        "english": "I walk to school every day."
+      },
+      {
+        "arabic": "نَسِيتُ قَلَمِي فِي الْبَيْتِ.",
+        "english": "I forgot my pen at home."
+      },
+      {
+        "arabic": "يَدْعُو الْمُسْلِمُ رَبَّهُ.",
+        "english": "The Muslim prays to his Lord."
+      },
+      {
+        "arabic": "هَلْ تَرَى ذٰلِكَ الْجَبَلَ؟",
+        "english": "Do you see that mountain?"
+      },
+      {
+        "arabic": "لِمَاذَا يَبْكِي الطِّفْلُ؟",
+        "english": "Why is the child crying?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the present tense of مَشَى?",
+        "arabic": null,
+        "options": [
+          "يَمْشُو",
+          "يَمْشِي",
+          "يَمْشَى",
+          "يَمْشَا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "نَسِيتُ",
+        "options": [
+          "I forgot",
+          "I walked",
+          "I cried",
+          "I saw"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the present tense of رَأَى?",
+        "arabic": null,
+        "options": [
+          "يَرْأَى",
+          "يَرْئِي",
+          "يَرُو",
+          "يَرَى"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"Walk!\" to a man?",
+        "arabic": null,
+        "options": [
+          "اِمْشِي",
+          "اِمْشِ",
+          "يَمْشِي",
+          "مَشَى"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I called\"?",
+        "arabic": null,
+        "options": [
+          "دَعَيْتُ",
+          "دَعَاتُ",
+          "دَعَوْتُ",
+          "دُعْتُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَبْكِي",
+        "options": [
+          "he cries",
+          "he laughs",
+          "he walks",
+          "he forgets"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "title": "رَدَّ · رَدَدْتُ",
+    "topic": "Verbs with a doubled letter; never (qaṭṭu)",
+    "explanation": "Some verbs have the same 2nd and 3rd letter, written with shadda: رَدَّ (he answered), يَرُدُّ (he answers). When an ending like تُ or نَا comes, the shadda opens into two letters: رَدَدْتُ (I answered), ظَنَنْتُ (I thought). قَطُّ means \"ever / never\" with the past: مَا رَأَيْتُهُ قَطُّ (I have never seen him). For the future we use أَبَدًا.",
+    "words": [
+      {
+        "arabic": "رَدَّ يَرُدُّ",
+        "english": "to answer, to give back"
+      },
+      {
+        "arabic": "ظَنَّ يَظُنُّ",
+        "english": "to think"
+      },
+      {
+        "arabic": "عَدَّ يَعُدُّ",
+        "english": "to count"
+      },
+      {
+        "arabic": "أَحَبَّ يُحِبُّ",
+        "english": "to love"
+      },
+      {
+        "arabic": "رَدَدْتُ",
+        "english": "I answered"
+      },
+      {
+        "arabic": "ظَنَنْتُ",
+        "english": "I thought"
+      },
+      {
+        "arabic": "قَطُّ",
+        "english": "never (with the past)"
+      },
+      {
+        "arabic": "لَا، شُكْرًا",
+        "english": "no, thank you"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أُحِبُّ أُمِّي كَثِيرًا.",
+        "english": "I love my mother very much."
+      },
+      {
+        "arabic": "رَدَدْتُ عَلَى رِسَالَتِهِ.",
+        "english": "I answered his letter."
+      },
+      {
+        "arabic": "ظَنَنْتُ أَنَّ الدَّرْسَ صَعْبٌ.",
+        "english": "I thought that the lesson was hard."
+      },
+      {
+        "arabic": "مَا سَافَرْتُ إِلَى الْيَابَانِ قَطُّ.",
+        "english": "I have never travelled to Japan."
+      },
+      {
+        "arabic": "يَعُدُّ الطِّفْلُ مِنْ وَاحِدٍ إِلَى عَشَرَةٍ.",
+        "english": "The child counts from one to ten."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I answered\"?",
+        "arabic": null,
+        "options": [
+          "رَدَّتُ",
+          "رَدَدْتُ",
+          "رَدْدَتُ",
+          "رُدْتُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the present tense of ظَنَّ?",
+        "arabic": null,
+        "options": [
+          "يَظْنُنُ",
+          "يَظِينُ",
+          "يَظُنُّ",
+          "يَظَنُّ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا رَأَيْتُهُ قَطُّ.",
+        "options": [
+          "I saw him once.",
+          "I will never see him.",
+          "I see him every day.",
+          "I have never seen him."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أُحِبُّ",
+        "options": [
+          "I love",
+          "I think",
+          "I count",
+          "I answer"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "قَطُّ is used with…",
+        "arabic": null,
+        "options": [
+          "the future",
+          "the past",
+          "commands",
+          "nouns only"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"we thought\"?",
+        "arabic": null,
+        "options": [
+          "ظَنَنَّا",
+          "ظَنَّنَا",
+          "ظَنْنَا",
+          "ظُنَّا"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "title": "ذَهَبَا · يَذْهَبَانِ",
+    "topic": "Verbs for two people",
+    "explanation": "For two people, verbs have special forms. Past: ذَهَبَا (they two went, men), ذَهَبَتَا (they two went, women), ذَهَبْتُمَا (you two went). Present: يَذْهَبَانِ (they two go), تَذْهَبَانِ (you two go). After أَنْ، لَنْ and لَمْ the ـنِ drops: لَمْ يَذْهَبَا. The pronouns are هُمَا (they two) and أَنْتُمَا (you two).",
+    "words": [
+      {
+        "arabic": "هُمَا",
+        "english": "they two"
+      },
+      {
+        "arabic": "أَنْتُمَا",
+        "english": "you two"
+      },
+      {
+        "arabic": "ذَهَبَا",
+        "english": "they two went (men)"
+      },
+      {
+        "arabic": "ذَهَبَتَا",
+        "english": "they two went (women)"
+      },
+      {
+        "arabic": "ذَهَبْتُمَا",
+        "english": "you two went"
+      },
+      {
+        "arabic": "يَذْهَبَانِ",
+        "english": "they two go (men)"
+      },
+      {
+        "arabic": "تَذْهَبَانِ",
+        "english": "you two go / they two go (women)"
+      },
+      {
+        "arabic": "اِذْهَبَا",
+        "english": "go! (to two people)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اَلْوَلَدَانِ لَعِبَا فِي الْحَدِيقَةِ.",
+        "english": "The two boys played in the garden."
+      },
+      {
+        "arabic": "خَرَجَتِ الْبِنْتَانِ مِنَ الْمَدْرَسَةِ.",
+        "english": "The two girls went out of the school."
+      },
+      {
+        "arabic": "هَلْ أَكَلْتُمَا الطَّعَامَ؟",
+        "english": "Did you two eat the food?"
+      },
+      {
+        "arabic": "هُمَا يَدْرُسَانِ فِي الْجَامِعَةِ.",
+        "english": "They two study at the university."
+      },
+      {
+        "arabic": "اِجْلِسَا هُنَا.",
+        "english": "Sit here, you two."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"they two went\" (men)?",
+        "arabic": null,
+        "options": [
+          "ذَهَبُوا",
+          "ذَهَبَا",
+          "ذَهَبَتَا",
+          "ذَهَبْتُمَا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَنْتُمَا",
+        "options": [
+          "you two",
+          "they two",
+          "we",
+          "you all"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"they two write\" (men)?",
+        "arabic": null,
+        "options": [
+          "يَكْتُبُونَ",
+          "تَكْتُبَانِ",
+          "يَكْتُبَانِ",
+          "يَكْتُبَا"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "After لَمْ, يَذْهَبَانِ becomes…",
+        "arabic": null,
+        "options": [
+          "يَذْهَبَانِ",
+          "يَذْهَبْ",
+          "يَذْهَبُوا",
+          "يَذْهَبَا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "ذَهَبَتَا",
+        "options": [
+          "she went",
+          "they two (women) went",
+          "you two went",
+          "they (women) went"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you ask two people \"Did you understand?\"",
+        "arabic": null,
+        "options": [
+          "هَلْ فَهِمْتُمَا؟",
+          "هَلْ فَهِمَا؟",
+          "هَلْ فَهِمْتُمْ؟",
+          "هَلْ فَهِمْتُنَّ؟"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "title": "اَلنَّعْتُ",
+    "topic": "Adjectives that match their noun",
+    "explanation": "An adjective (naʿt) comes after its noun and matches it in four things. 1) The: بَيْتٌ كَبِيرٌ / اَلْبَيْتُ الْكَبِيرُ. 2) The ending: رَأَيْتُ الْمُدَرِّسَ الْجَدِيدَ. 3) Number: وَلَدَانِ صَغِيرَانِ، رِجَالٌ كِبَارٌ. 4) Gender: بِنْتٌ صَغِيرَةٌ. For plurals of things (not people), use a feminine singular adjective: كُتُبٌ جَدِيدَةٌ.",
+    "words": [
+      {
+        "arabic": "كَبِيرٌ",
+        "english": "big"
+      },
+      {
+        "arabic": "كِبَارٌ",
+        "english": "big (plural, people)"
+      },
+      {
+        "arabic": "صَغِيرٌ",
+        "english": "small"
+      },
+      {
+        "arabic": "صِغَارٌ",
+        "english": "small (plural, people)"
+      },
+      {
+        "arabic": "جَدِيدٌ",
+        "english": "new"
+      },
+      {
+        "arabic": "قَدِيمٌ",
+        "english": "old"
+      },
+      {
+        "arabic": "طَوِيلٌ",
+        "english": "tall, long"
+      },
+      {
+        "arabic": "قَصِيرٌ",
+        "english": "short"
+      },
+      {
+        "arabic": "نَظِيفٌ",
+        "english": "clean"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا بَيْتٌ كَبِيرٌ.",
+        "english": "This is a big house."
+      },
+      {
+        "arabic": "رَأَيْتُ الْمُدَرِّسَ الْجَدِيدَ.",
+        "english": "I saw the new teacher."
+      },
+      {
+        "arabic": "جَلَسْتُ مَعَ الطَّالِبَةِ الْجَدِيدَةِ.",
+        "english": "I sat with the new (female) student."
+      },
+      {
+        "arabic": "عِنْدِي أَخَوَانِ صَغِيرَانِ.",
+        "english": "I have two little brothers."
+      },
+      {
+        "arabic": "هٰؤُلَاءِ رِجَالٌ طِوَالٌ.",
+        "english": "These are tall men."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ كُتُبًا جَدِيدَةً.",
+        "english": "I bought new books."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"the big house\"?",
+        "arabic": null,
+        "options": [
+          "اَلْبَيْتُ كَبِيرٌ",
+          "اَلْبَيْتُ الْكَبِيرُ",
+          "بَيْتٌ الْكَبِيرُ",
+          "اَلْبَيْتَ الْكَبِيرُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I saw a tall man\"?",
+        "arabic": null,
+        "options": [
+          "رَأَيْتُ رَجُلًا طَوِيلٌ",
+          "رَأَيْتُ رَجُلٌ طَوِيلٌ",
+          "رَأَيْتُ رَجُلًا الطَّوِيلَ",
+          "رَأَيْتُ رَجُلًا طَوِيلًا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which word fits? \"هٰذِهِ سَيَّارَةٌ ___.\"",
+        "arabic": null,
+        "options": [
+          "جَدِيدٌ",
+          "جَدِيدَةٌ",
+          "الْجَدِيدَةُ",
+          "جَدِيدَةً"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"two small girls\"?",
+        "arabic": null,
+        "options": [
+          "بِنْتَانِ صَغِيرَتَانِ",
+          "بِنْتَانِ صَغِيرَانِ",
+          "بِنْتَانِ صَغِيرَةٌ",
+          "بِنْتَيْنِ صَغِيرَتَانِ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "In how many things does an adjective match its noun?",
+        "arabic": null,
+        "options": [
+          "two",
+          "three",
+          "four",
+          "five"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "فِي الْبَيْتِ الْقَدِيمِ",
+        "options": [
+          "in the old house",
+          "the house is old",
+          "in an old house",
+          "the old house is in"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  }
+]

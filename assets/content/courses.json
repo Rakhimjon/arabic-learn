@@ -1,0 +1,30 @@
+[
+  {
+    "id": "madinah1",
+    "title": "Madinah Book 1",
+    "arabicTitle": "دُرُوسُ اللُّغَةِ الْعَرَبِيَّةِ ١",
+    "subtitle": "Grammar step by step, in the order of the Madinah books",
+    "file": "madinah1"
+  },
+  {
+    "id": "madinah2",
+    "title": "Madinah Book 2",
+    "arabicTitle": "دُرُوسُ اللُّغَةِ الْعَرَبِيَّةِ ٢",
+    "subtitle": "Verbs, plurals and numbers, in the order of the Madinah books",
+    "file": "madinah2"
+  },
+  {
+    "id": "madinah3",
+    "title": "Madinah Book 3",
+    "arabicTitle": "دُرُوسُ اللُّغَةِ الْعَرَبِيَّةِ ٣",
+    "subtitle": "Verb forms and advanced grammar, in the order of the Madinah books",
+    "file": "madinah3"
+  },
+  {
+    "id": "bayna1",
+    "title": "Bayna Yadayk 1",
+    "arabicTitle": "اَلْعَرَبِيَّةُ بَيْنَ يَدَيْكَ ١",
+    "subtitle": "Everyday conversation, in the order of Arabic at Your Hands",
+    "file": "bayna1"
+  }
+]

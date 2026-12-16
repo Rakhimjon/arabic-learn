@@ -1,0 +1,2991 @@
+[
+  {
+    "id": 1,
+    "title": "هٰذَا",
+    "topic": "This is…",
+    "explanation": "هٰذَا means \"this\" (for something near you). مَا هٰذَا؟ means \"What is this?\". To make a yes/no question, put أَ at the start: أَهٰذَا بَيْتٌ؟ means \"Is this a house?\". Answer with نَعَمْ (yes) or لَا (no).",
+    "words": [
+      {
+        "arabic": "بَيْتٌ",
+        "english": "a house"
+      },
+      {
+        "arabic": "مَسْجِدٌ",
+        "english": "a mosque"
+      },
+      {
+        "arabic": "بَابٌ",
+        "english": "a door"
+      },
+      {
+        "arabic": "كِتَابٌ",
+        "english": "a book"
+      },
+      {
+        "arabic": "قَلَمٌ",
+        "english": "a pen"
+      },
+      {
+        "arabic": "مِفْتَاحٌ",
+        "english": "a key"
+      },
+      {
+        "arabic": "مَكْتَبٌ",
+        "english": "a desk"
+      },
+      {
+        "arabic": "سَرِيرٌ",
+        "english": "a bed"
+      },
+      {
+        "arabic": "كُرْسِيٌّ",
+        "english": "a chair"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا بَيْتٌ.",
+        "english": "This is a house."
+      },
+      {
+        "arabic": "مَا هٰذَا؟ هٰذَا مَسْجِدٌ.",
+        "english": "What is this? This is a mosque."
+      },
+      {
+        "arabic": "أَهٰذَا قَلَمٌ؟ نَعَمْ، هٰذَا قَلَمٌ.",
+        "english": "Is this a pen? Yes, this is a pen."
+      },
+      {
+        "arabic": "أَهٰذَا بَابٌ؟ لَا، هٰذَا مِفْتَاحٌ.",
+        "english": "Is this a door? No, this is a key."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "كِتَابٌ",
+        "options": [
+          "a book",
+          "a pen",
+          "a door",
+          "a house"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"a chair\"?",
+        "arabic": null,
+        "options": [
+          "سَرِيرٌ",
+          "كُرْسِيٌّ",
+          "مَكْتَبٌ",
+          "بَابٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا هٰذَا؟",
+        "options": [
+          "Who is this?",
+          "Is this a house?",
+          "What is this?",
+          "This is a mosque."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "نَعَمْ",
+        "options": [
+          "no",
+          "yes",
+          "what",
+          "this"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word means \"a mosque\"?",
+        "arabic": null,
+        "options": [
+          "مَسْجِدٌ",
+          "مِفْتَاحٌ",
+          "بَيْتٌ",
+          "قَلَمٌ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "ذٰلِكَ",
+    "topic": "That is…",
+    "explanation": "ذٰلِكَ means \"that\" (for something far from you). مَنْ means \"who\", and we use it for people: مَنْ هٰذَا؟ means \"Who is this?\". For things we use مَا (what).",
+    "words": [
+      {
+        "arabic": "طَالِبٌ",
+        "english": "a student"
+      },
+      {
+        "arabic": "مُدَرِّسٌ",
+        "english": "a teacher"
+      },
+      {
+        "arabic": "طَبِيبٌ",
+        "english": "a doctor"
+      },
+      {
+        "arabic": "تَاجِرٌ",
+        "english": "a merchant"
+      },
+      {
+        "arabic": "وَلَدٌ",
+        "english": "a boy"
+      },
+      {
+        "arabic": "رَجُلٌ",
+        "english": "a man"
+      },
+      {
+        "arabic": "كَلْبٌ",
+        "english": "a dog"
+      },
+      {
+        "arabic": "قِطٌّ",
+        "english": "a cat"
+      },
+      {
+        "arabic": "حِمَارٌ",
+        "english": "a donkey"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "ذٰلِكَ مَسْجِدٌ، وَهٰذَا بَيْتٌ.",
+        "english": "That is a mosque, and this is a house."
+      },
+      {
+        "arabic": "مَنْ هٰذَا؟ هٰذَا طَالِبٌ.",
+        "english": "Who is this? This is a student."
+      },
+      {
+        "arabic": "مَنْ ذٰلِكَ؟ ذٰلِكَ مُدَرِّسٌ.",
+        "english": "Who is that? That is a teacher."
+      },
+      {
+        "arabic": "أَذٰلِكَ طَبِيبٌ؟ لَا، ذٰلِكَ تَاجِرٌ.",
+        "english": "Is that a doctor? No, that is a merchant."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "ذٰلِكَ",
+        "options": [
+          "this",
+          "that",
+          "who",
+          "what"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which question word do we use for people?",
+        "arabic": null,
+        "options": [
+          "مَا",
+          "مَنْ",
+          "نَعَمْ",
+          "لَا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "طَبِيبٌ",
+        "options": [
+          "a teacher",
+          "a student",
+          "a doctor",
+          "a merchant"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"a cat\"?",
+        "arabic": null,
+        "options": [
+          "كَلْبٌ",
+          "قِطٌّ",
+          "حِمَارٌ",
+          "وَلَدٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَنْ ذٰلِكَ؟",
+        "options": [
+          "Who is that?",
+          "What is that?",
+          "Is that a boy?",
+          "That is a man."
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "اَلْ",
+    "topic": "The…",
+    "explanation": "Put اَلْ at the start of a word to say \"the\": بَيْتٌ (a house) becomes اَلْبَيْتُ (the house). With اَلْ, the ending ـٌ (-un) changes to ـُ (-u). With moon letters, like ب ق ك م, you say the ل: اَلْقَمَرُ (al-qamar). With sun letters, like ت د ر س ش ن, the ل is silent and the next letter is doubled: اَلشَّمْسُ (ash-shams).",
+    "words": [
+      {
+        "arabic": "اَلْبَيْتُ",
+        "english": "the house"
+      },
+      {
+        "arabic": "اَلْكِتَابُ",
+        "english": "the book"
+      },
+      {
+        "arabic": "اَلْقَمَرُ",
+        "english": "the moon (moon letter ق)"
+      },
+      {
+        "arabic": "اَلشَّمْسُ",
+        "english": "the sun (sun letter ش)"
+      },
+      {
+        "arabic": "اَلنَّجْمُ",
+        "english": "the star (sun letter ن)"
+      },
+      {
+        "arabic": "اَلرَّجُلُ",
+        "english": "the man (sun letter ر)"
+      },
+      {
+        "arabic": "جَدِيدٌ",
+        "english": "new"
+      },
+      {
+        "arabic": "كَبِيرٌ",
+        "english": "big"
+      },
+      {
+        "arabic": "مَفْتُوحٌ",
+        "english": "open"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اَلْقَلَمُ جَدِيدٌ.",
+        "english": "The pen is new."
+      },
+      {
+        "arabic": "اَلْبَيْتُ كَبِيرٌ.",
+        "english": "The house is big."
+      },
+      {
+        "arabic": "اَلْبَابُ مَفْتُوحٌ.",
+        "english": "The door is open."
+      },
+      {
+        "arabic": "هٰذَا كِتَابٌ، وَالْكِتَابُ جَدِيدٌ.",
+        "english": "This is a book, and the book is new."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"the book\"?",
+        "arabic": null,
+        "options": [
+          "كِتَابٌ",
+          "اَلْكِتَابُ",
+          "هٰذَا كِتَابٌ",
+          "كِتَابُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Is ش a sun letter or a moon letter?",
+        "arabic": "اَلشَّمْسُ",
+        "options": [
+          "a sun letter",
+          "a moon letter"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Is ق a sun letter or a moon letter?",
+        "arabic": "اَلْقَمَرُ",
+        "options": [
+          "a sun letter",
+          "a moon letter"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اَلْقَلَمُ جَدِيدٌ.",
+        "options": [
+          "a new pen",
+          "The pen is new.",
+          "This is a pen.",
+          "The book is new."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does اَلْ mean?",
+        "arabic": null,
+        "options": [
+          "a / an",
+          "the",
+          "this",
+          "that"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "فِي · عَلَى",
+    "topic": "In, On, Where",
+    "explanation": "فِي means \"in\" and عَلَى means \"on\". After them, the last vowel of the next word becomes kasra (ـِ): اَلْبَيْتُ → فِي الْبَيْتِ (in the house). أَيْنَ means \"where\". هُوَ means \"he\", or \"it\" for a masculine thing.",
+    "words": [
+      {
+        "arabic": "أَيْنَ",
+        "english": "where"
+      },
+      {
+        "arabic": "فِي",
+        "english": "in"
+      },
+      {
+        "arabic": "عَلَى",
+        "english": "on"
+      },
+      {
+        "arabic": "هُوَ",
+        "english": "he / it"
+      },
+      {
+        "arabic": "اَلْفَصْلُ",
+        "english": "the classroom"
+      },
+      {
+        "arabic": "اَلْمَطْبَخُ",
+        "english": "the kitchen"
+      },
+      {
+        "arabic": "اَلْحَمَّامُ",
+        "english": "the bathroom"
+      },
+      {
+        "arabic": "اَلْمُدِيرُ",
+        "english": "the principal"
+      },
+      {
+        "arabic": "اَلْكُرْسِيُّ",
+        "english": "the chair"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ مُحَمَّدٌ؟ هُوَ فِي الْفَصْلِ.",
+        "english": "Where is Muhammad? He is in the classroom."
+      },
+      {
+        "arabic": "اَلْكِتَابُ عَلَى الْمَكْتَبِ.",
+        "english": "The book is on the desk."
+      },
+      {
+        "arabic": "أَيْنَ الْقَلَمُ؟ هُوَ عَلَى الْكُرْسِيِّ.",
+        "english": "Where is the pen? It is on the chair."
+      },
+      {
+        "arabic": "اَلْمُدَرِّسُ فِي الْمَسْجِدِ.",
+        "english": "The teacher is in the mosque."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيْنَ",
+        "options": [
+          "what",
+          "where",
+          "who",
+          "in"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"on\"?",
+        "arabic": null,
+        "options": [
+          "فِي",
+          "عَلَى",
+          "هُوَ",
+          "أَيْنَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Choose the right ending for \"in the house\":",
+        "arabic": null,
+        "options": [
+          "فِي الْبَيْتُ",
+          "فِي الْبَيْتِ",
+          "فِي الْبَيْتَ",
+          "فِي بَيْتٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اَلْكِتَابُ عَلَى الْمَكْتَبِ.",
+        "options": [
+          "The book is on the desk.",
+          "The book is in the desk.",
+          "Where is the book?",
+          "The desk is on the book."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هُوَ",
+        "options": [
+          "she",
+          "I",
+          "he / it",
+          "you"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "كِتَابُ بِلَالٍ",
+    "topic": "Whose? (Iḍāfa)",
+    "explanation": "To say \"Bilal's book\" (the book of Bilal), put two nouns together: كِتَابُ بِلَالٍ. The first word has no اَلْ and no tanween. The second word ends in kasra (ـِ or ـٍ). This is called iḍāfa. تَحْتَ means \"under\". يَا is used to call someone: يَا بِلَالُ! (O Bilal!)",
+    "words": [
+      {
+        "arabic": "كِتَابُ بِلَالٍ",
+        "english": "Bilal's book"
+      },
+      {
+        "arabic": "بَيْتُ الْمُدَرِّسِ",
+        "english": "the teacher's house"
+      },
+      {
+        "arabic": "قَلَمُ الطَّالِبِ",
+        "english": "the student's pen"
+      },
+      {
+        "arabic": "بَابُ الْمَسْجِدِ",
+        "english": "the door of the mosque"
+      },
+      {
+        "arabic": "مِفْتَاحُ الْبَيْتِ",
+        "english": "the key of the house"
+      },
+      {
+        "arabic": "اِسْمٌ",
+        "english": "a name"
+      },
+      {
+        "arabic": "تَحْتَ",
+        "english": "under"
+      },
+      {
+        "arabic": "يَا",
+        "english": "O (calling someone)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا كِتَابُ بِلَالٍ.",
+        "english": "This is Bilal's book."
+      },
+      {
+        "arabic": "اَلْقَلَمُ تَحْتَ الْكِتَابِ.",
+        "english": "The pen is under the book."
+      },
+      {
+        "arabic": "يَا مُحَمَّدُ، أَيْنَ بَيْتُ الْمُدَرِّسِ؟",
+        "english": "O Muhammad, where is the teacher's house?"
+      },
+      {
+        "arabic": "مِفْتَاحُ الْبَيْتِ عَلَى الْمَكْتَبِ.",
+        "english": "The house key is on the desk."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"Bilal's book\"?",
+        "arabic": null,
+        "options": [
+          "اَلْكِتَابُ بِلَالٌ",
+          "كِتَابُ بِلَالٍ",
+          "كِتَابٌ بِلَالٍ",
+          "بِلَالٌ كِتَابٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "تَحْتَ",
+        "options": [
+          "on",
+          "in",
+          "under",
+          "where"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "In iḍāfa, the first word has…",
+        "arabic": "كِتَابُ الطَّالِبِ",
+        "options": [
+          "اَلْ",
+          "tanween",
+          "no اَلْ and no tanween"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is يَا used for?",
+        "arabic": null,
+        "options": [
+          "asking a question",
+          "calling someone",
+          "saying \"and\"",
+          "saying \"the\""
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بَابُ الْمَسْجِدِ",
+        "options": [
+          "The door is in the mosque.",
+          "the door of the mosque",
+          "This is a mosque.",
+          "Where is the mosque?"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "هٰذِهِ",
+    "topic": "This (Feminine)",
+    "explanation": "Arabic words are masculine or feminine. Most feminine words end in ة (tā' marbūṭa): مَدْرَسَةٌ (a school). For feminine words say هٰذِهِ (this) instead of هٰذَا: هٰذِهِ سَيَّارَةٌ (this is a car). A few words are feminine without ة, like أُمٌّ (a mother). لِـ means \"belongs to\": اَلسَّيَّارَةُ لِلْمُدَرِّسِ (the car belongs to the teacher).",
+    "words": [
+      {
+        "arabic": "هٰذِهِ",
+        "english": "this (feminine)"
+      },
+      {
+        "arabic": "مَدْرَسَةٌ",
+        "english": "a school"
+      },
+      {
+        "arabic": "سَيَّارَةٌ",
+        "english": "a car"
+      },
+      {
+        "arabic": "سَاعَةٌ",
+        "english": "a watch"
+      },
+      {
+        "arabic": "نَافِذَةٌ",
+        "english": "a window"
+      },
+      {
+        "arabic": "بِنْتٌ",
+        "english": "a girl"
+      },
+      {
+        "arabic": "أُمٌّ",
+        "english": "a mother"
+      },
+      {
+        "arabic": "طَالِبَةٌ",
+        "english": "a (female) student"
+      },
+      {
+        "arabic": "مُدَرِّسَةٌ",
+        "english": "a (female) teacher"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذِهِ مَدْرَسَةٌ.",
+        "english": "This is a school."
+      },
+      {
+        "arabic": "مَنْ هٰذِهِ؟ هٰذِهِ مُدَرِّسَةٌ.",
+        "english": "Who is this? This is a teacher."
+      },
+      {
+        "arabic": "اَلسَّيَّارَةُ لِلْمُدَرِّسِ.",
+        "english": "The car belongs to the teacher."
+      },
+      {
+        "arabic": "أَهٰذِهِ نَافِذَةٌ؟ نَعَمْ، هٰذِهِ نَافِذَةٌ.",
+        "english": "Is this a window? Yes, this is a window."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word is feminine?",
+        "arabic": null,
+        "options": [
+          "كِتَابٌ",
+          "مَدْرَسَةٌ",
+          "قَلَمٌ",
+          "بَيْتٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"___ سَيَّارَةٌ\" (This is a car.)",
+        "arabic": null,
+        "options": [
+          "هٰذَا",
+          "هٰذِهِ",
+          "ذٰلِكَ",
+          "مَنْ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بِنْتٌ",
+        "options": [
+          "a boy",
+          "a girl",
+          "a mother",
+          "a window"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does لِـ mean?",
+        "arabic": null,
+        "options": [
+          "in",
+          "on",
+          "belongs to",
+          "under"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Is this word masculine or feminine?",
+        "arabic": "أُمٌّ",
+        "options": [
+          "masculine",
+          "feminine"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "تِلْكَ",
+    "topic": "That (Feminine)",
+    "explanation": "تِلْكَ means \"that\" for a feminine word that is far from you: تِلْكَ سَيَّارَةٌ (That is a car). For masculine words we use ذٰلِكَ. So for near things say هٰذَا / هٰذِهِ, and for far things say ذٰلِكَ / تِلْكَ. You can ask: مَا تِلْكَ؟ (What is that?)",
+    "words": [
+      {
+        "arabic": "تِلْكَ",
+        "english": "that (feminine)"
+      },
+      {
+        "arabic": "شَجَرَةٌ",
+        "english": "a tree"
+      },
+      {
+        "arabic": "حَدِيقَةٌ",
+        "english": "a garden"
+      },
+      {
+        "arabic": "غُرْفَةٌ",
+        "english": "a room"
+      },
+      {
+        "arabic": "طَاوِلَةٌ",
+        "english": "a table"
+      },
+      {
+        "arabic": "بَقَرَةٌ",
+        "english": "a cow"
+      },
+      {
+        "arabic": "دَجَاجَةٌ",
+        "english": "a hen"
+      },
+      {
+        "arabic": "مُمَرِّضَةٌ",
+        "english": "a nurse"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "تِلْكَ شَجَرَةٌ، وَهٰذِهِ حَدِيقَةٌ.",
+        "english": "That is a tree, and this is a garden."
+      },
+      {
+        "arabic": "مَا تِلْكَ؟ تِلْكَ بَقَرَةٌ.",
+        "english": "What is that? That is a cow."
+      },
+      {
+        "arabic": "مَنْ تِلْكَ؟ تِلْكَ مُمَرِّضَةٌ.",
+        "english": "Who is that? That is a nurse."
+      },
+      {
+        "arabic": "أَتِلْكَ غُرْفَةٌ؟ نَعَمْ، تِلْكَ غُرْفَةٌ.",
+        "english": "Is that a room? Yes, that is a room."
+      },
+      {
+        "arabic": "ذٰلِكَ بَيْتٌ، وَتِلْكَ سَيَّارَةٌ.",
+        "english": "That is a house, and that is a car."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "تِلْكَ",
+        "options": [
+          "this (feminine)",
+          "that (feminine)",
+          "that (masculine)",
+          "who"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"___ شَجَرَةٌ\" (That is a tree.)",
+        "arabic": null,
+        "options": [
+          "هٰذَا",
+          "ذٰلِكَ",
+          "هٰذِهِ",
+          "تِلْكَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"a garden\"?",
+        "arabic": null,
+        "options": [
+          "غُرْفَةٌ",
+          "طَاوِلَةٌ",
+          "حَدِيقَةٌ",
+          "دَجَاجَةٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which two words are for far things?",
+        "arabic": null,
+        "options": [
+          "ذٰلِكَ / تِلْكَ",
+          "هٰذَا / هٰذِهِ",
+          "مَا / مَنْ",
+          "نَعَمْ / لَا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَنْ تِلْكَ؟",
+        "options": [
+          "What is that?",
+          "Is that a girl?",
+          "That is a nurse.",
+          "Who is that?"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which word fits? \"___ بَيْتٌ\" (That is a house.)",
+        "arabic": null,
+        "options": [
+          "تِلْكَ",
+          "ذٰلِكَ",
+          "هٰذِهِ",
+          "مَنْ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "هٰذَا الْكِتَابُ",
+    "topic": "This Book…",
+    "explanation": "هٰذَا كِتَابٌ is a full sentence: \"This is a book.\" But هٰذَا الْكِتَابُ (with اَلْ) means \"this book\", and the sentence is not finished yet. Add a word to finish it: هٰذَا الْكِتَابُ جَدِيدٌ (This book is new). It works the same with هٰذِهِ, ذٰلِكَ and تِلْكَ: تِلْكَ السَّيَّارَةُ كَبِيرَةٌ (That car is big).",
+    "words": [
+      {
+        "arabic": "صَغِيرٌ",
+        "english": "small"
+      },
+      {
+        "arabic": "قَدِيمٌ",
+        "english": "old"
+      },
+      {
+        "arabic": "جَمِيلٌ",
+        "english": "beautiful"
+      },
+      {
+        "arabic": "نَظِيفٌ",
+        "english": "clean"
+      },
+      {
+        "arabic": "مُغْلَقٌ",
+        "english": "closed"
+      },
+      {
+        "arabic": "ثَقِيلٌ",
+        "english": "heavy"
+      },
+      {
+        "arabic": "خَفِيفٌ",
+        "english": "light (not heavy)"
+      },
+      {
+        "arabic": "مَكْسُورٌ",
+        "english": "broken"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا الْكِتَابُ جَدِيدٌ.",
+        "english": "This book is new."
+      },
+      {
+        "arabic": "ذٰلِكَ الْبَيْتُ قَدِيمٌ.",
+        "english": "That house is old."
+      },
+      {
+        "arabic": "هٰذِهِ السَّيَّارَةُ صَغِيرَةٌ.",
+        "english": "This car is small."
+      },
+      {
+        "arabic": "تِلْكَ الْحَدِيقَةُ جَمِيلَةٌ.",
+        "english": "That garden is beautiful."
+      },
+      {
+        "arabic": "مَنْ هٰذَا الرَّجُلُ؟ هُوَ مُدَرِّسٌ.",
+        "english": "Who is this man? He is a teacher."
+      },
+      {
+        "arabic": "أَهٰذَا الْقَلَمُ مَكْسُورٌ؟ لَا، هُوَ جَدِيدٌ.",
+        "english": "Is this pen broken? No, it is new."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "هٰذَا الْكِتَابُ جَدِيدٌ.",
+        "options": [
+          "This book is new.",
+          "This is a book.",
+          "This is a new book.",
+          "The new book"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which one is a full sentence: \"This is a pen.\"?",
+        "arabic": null,
+        "options": [
+          "هٰذَا الْقَلَمُ",
+          "ذٰلِكَ الْقَلَمُ",
+          "هٰذَا قَلَمٌ.",
+          "اَلْقَلَمُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "صَغِيرٌ",
+        "options": [
+          "big",
+          "small",
+          "old",
+          "clean"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"That car is big.\"?",
+        "arabic": null,
+        "options": [
+          "ذٰلِكَ السَّيَّارَةُ كَبِيرَةٌ.",
+          "تِلْكَ سَيَّارَةٌ كَبِيرَةٌ.",
+          "هٰذِهِ السَّيَّارَةُ كَبِيرَةٌ.",
+          "تِلْكَ السَّيَّارَةُ كَبِيرَةٌ."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَنْ هٰذَا الرَّجُلُ؟",
+        "options": [
+          "Who is this?",
+          "Where is the man?",
+          "Who is this man?",
+          "This is a man."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"old\"?",
+        "arabic": null,
+        "options": [
+          "قَدِيمٌ",
+          "جَمِيلٌ",
+          "ثَقِيلٌ",
+          "مُغْلَقٌ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "بَيْتٌ كَبِيرٌ",
+    "topic": "Describing Words (Adjectives)",
+    "explanation": "A describing word (adjective) comes after its noun and copies it. If the noun has tanween, the adjective has tanween: بَيْتٌ كَبِيرٌ (a big house). If the noun has اَلْ, the adjective has اَلْ too: اَلْبَيْتُ الْكَبِيرُ (the big house). If the noun is feminine, the adjective gets ة: سَيَّارَةٌ جَدِيدَةٌ (a new car). It copies the last vowel too: فِي الْبَيْتِ الْكَبِيرِ (in the big house).",
+    "words": [
+      {
+        "arabic": "طَوِيلٌ",
+        "english": "tall / long"
+      },
+      {
+        "arabic": "قَصِيرٌ",
+        "english": "short"
+      },
+      {
+        "arabic": "حَارٌّ",
+        "english": "hot"
+      },
+      {
+        "arabic": "بَارِدٌ",
+        "english": "cold"
+      },
+      {
+        "arabic": "غَنِيٌّ",
+        "english": "rich"
+      },
+      {
+        "arabic": "فَقِيرٌ",
+        "english": "poor"
+      },
+      {
+        "arabic": "سَهْلٌ",
+        "english": "easy"
+      },
+      {
+        "arabic": "صَعْبٌ",
+        "english": "difficult"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا بَيْتٌ كَبِيرٌ.",
+        "english": "This is a big house."
+      },
+      {
+        "arabic": "اَلْمُدَرِّسُ الْجَدِيدُ فِي الْفَصْلِ.",
+        "english": "The new teacher is in the classroom."
+      },
+      {
+        "arabic": "هٰذِهِ سَيَّارَةٌ جَمِيلَةٌ.",
+        "english": "This is a beautiful car."
+      },
+      {
+        "arabic": "اَلْكِتَابُ عَلَى الْكُرْسِيِّ الصَّغِيرِ.",
+        "english": "The book is on the small chair."
+      },
+      {
+        "arabic": "اَلرَّجُلُ الطَّوِيلُ طَبِيبٌ.",
+        "english": "The tall man is a doctor."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"a big house\"?",
+        "arabic": null,
+        "options": [
+          "اَلْبَيْتُ كَبِيرٌ",
+          "بَيْتٌ الْكَبِيرُ",
+          "اَلْبَيْتُ الْكَبِيرُ",
+          "بَيْتٌ كَبِيرٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which word fits? \"سَيَّارَةٌ ___\" (a new car)",
+        "arabic": null,
+        "options": [
+          "جَدِيدٌ",
+          "جَدِيدَةٌ",
+          "اَلْجَدِيدَةُ",
+          "جَدِيدُونَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اَلْبَيْتُ الْكَبِيرُ",
+        "options": [
+          "the big house",
+          "The house is big.",
+          "a big house",
+          "This house is big."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Choose the right ending: \"فِي الْمَسْجِدِ ___\" (in the big mosque)",
+        "arabic": null,
+        "options": [
+          "الْكَبِيرُ",
+          "كَبِيرٍ",
+          "الْكَبِيرِ",
+          "الْكَبِيرَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بَارِدٌ",
+        "options": [
+          "hot",
+          "cold",
+          "easy",
+          "short"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اَلرَّجُلُ الطَّوِيلُ طَبِيبٌ.",
+        "options": [
+          "The man is tall.",
+          "The doctor is a tall man.",
+          "This is a tall man.",
+          "The tall man is a doctor."
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "كِتَابِي · كِتَابُكَ",
+    "topic": "My, Your, His, Her",
+    "explanation": "Add a small ending to a noun to say whose it is: كِتَابِي (my book), كِتَابُكَ (your book, to a man), كِتَابُكِ (your book, to a woman), كِتَابُهُ (his book), كِتَابُهَا (her book). These words never have اَلْ or tanween. If a word ends in ة, the ة becomes ت: سَيَّارَتُهَا (her car). \"I\" is أَنَا, \"you\" is أَنْتَ (to a man) and أَنْتِ (to a woman), and \"she\" is هِيَ.",
+    "words": [
+      {
+        "arabic": "أَنَا",
+        "english": "I"
+      },
+      {
+        "arabic": "أَنْتَ",
+        "english": "you (to a man)"
+      },
+      {
+        "arabic": "أَنْتِ",
+        "english": "you (to a woman)"
+      },
+      {
+        "arabic": "هِيَ",
+        "english": "she / it"
+      },
+      {
+        "arabic": "كِتَابِي",
+        "english": "my book"
+      },
+      {
+        "arabic": "كِتَابُكَ",
+        "english": "your book (to a man)"
+      },
+      {
+        "arabic": "كِتَابُكِ",
+        "english": "your book (to a woman)"
+      },
+      {
+        "arabic": "كِتَابُهُ",
+        "english": "his book"
+      },
+      {
+        "arabic": "كِتَابُهَا",
+        "english": "her book"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَا اسْمُكَ؟ اِسْمِي بِلَالٌ.",
+        "english": "What is your name? My name is Bilal."
+      },
+      {
+        "arabic": "مَنْ أَنْتَ؟ أَنَا طَالِبٌ جَدِيدٌ.",
+        "english": "Who are you? I am a new student."
+      },
+      {
+        "arabic": "أَيْنَ قَلَمُكِ يَا فَاطِمَةُ؟ قَلَمِي فِي الْحَقِيبَةِ.",
+        "english": "Where is your pen, Fatima? My pen is in the bag."
+      },
+      {
+        "arabic": "هٰذَا مُدَرِّسٌ، وَبَيْتُهُ كَبِيرٌ.",
+        "english": "This is a teacher, and his house is big."
+      },
+      {
+        "arabic": "هٰذِهِ أُمِّي، وَهِيَ طَبِيبَةٌ.",
+        "english": "This is my mother, and she is a doctor."
+      },
+      {
+        "arabic": "سَيَّارَتُهَا جَدِيدَةٌ.",
+        "english": "Her car is new."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"my book\"?",
+        "arabic": null,
+        "options": [
+          "كِتَابُكَ",
+          "كِتَابُهُ",
+          "كِتَابِي",
+          "اَلْكِتَابُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كِتَابُهَا",
+        "options": [
+          "her book",
+          "his book",
+          "your book",
+          "my book"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "You talk to a woman. How do you say \"your pen\"?",
+        "arabic": null,
+        "options": [
+          "قَلَمُكَ",
+          "قَلَمُهُ",
+          "قَلَمِي",
+          "قَلَمُكِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا اسْمُكَ؟",
+        "options": [
+          "My name is Bilal.",
+          "What is your name?",
+          "Who are you?",
+          "Where is your house?"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَنَا",
+        "options": [
+          "I",
+          "you (to a man)",
+          "you (to a woman)",
+          "she"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"Her car is new.\"?",
+        "arabic": null,
+        "options": [
+          "سَيَّارَتُهُ جَدِيدَةٌ.",
+          "سَيَّارَةُهَا جَدِيدَةٌ.",
+          "سَيَّارَتُهَا جَدِيدَةٌ.",
+          "اَلسَّيَّارَةُ جَدِيدَةٌ."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "عِنْدِي · مَعِي",
+    "topic": "I Have, With Me",
+    "explanation": "The endings ـِي, ـكَ, ـكِ, ـهُ, ـهَا can also join small words like عِنْدَ, مَعَ and لِـ: مَعِي (with me), لَكَ (for you). عِنْدِي means \"I have\": عِنْدِي سَيَّارَةٌ (I have a car). After فِي and عَلَى, ـهُ becomes ـهِ: فِيهِ (in it), عَلَيْهِ (on it). This lesson is also a good time to look back at lessons 1–10.",
+    "words": [
+      {
+        "arabic": "عِنْدِي",
+        "english": "I have"
+      },
+      {
+        "arabic": "عِنْدَكَ",
+        "english": "you have (to a man)"
+      },
+      {
+        "arabic": "مَعِي",
+        "english": "with me"
+      },
+      {
+        "arabic": "مَعَهُ",
+        "english": "with him"
+      },
+      {
+        "arabic": "لِي",
+        "english": "for me / mine"
+      },
+      {
+        "arabic": "لَهَا",
+        "english": "for her / hers"
+      },
+      {
+        "arabic": "فِيهِ",
+        "english": "in it"
+      },
+      {
+        "arabic": "عَلَيْهِ",
+        "english": "on it"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "عِنْدِي كِتَابٌ جَدِيدٌ.",
+        "english": "I have a new book."
+      },
+      {
+        "arabic": "أَعِنْدَكَ قَلَمٌ؟ نَعَمْ، عِنْدِي قَلَمٌ.",
+        "english": "Do you have a pen? Yes, I have a pen."
+      },
+      {
+        "arabic": "مَنْ مَعَكَ؟ مَعِي صَدِيقِي.",
+        "english": "Who is with you? My friend is with me."
+      },
+      {
+        "arabic": "هٰذَا الْبَيْتُ لِي.",
+        "english": "This house is mine."
+      },
+      {
+        "arabic": "هٰذِهِ غُرْفَةٌ، وَفِيهَا سَرِيرٌ.",
+        "english": "This is a room, and there is a bed in it."
+      },
+      {
+        "arabic": "اَلْمَكْتَبُ قَدِيمٌ، وَعَلَيْهِ كِتَابٌ.",
+        "english": "The desk is old, and there is a book on it."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "عِنْدِي",
+        "options": [
+          "you have",
+          "I have",
+          "with me",
+          "for him"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"with me\"?",
+        "arabic": null,
+        "options": [
+          "مَعَكَ",
+          "لِي",
+          "عِنْدَهُ",
+          "مَعِي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هٰذَا الْبَيْتُ لِي.",
+        "options": [
+          "This is my house key.",
+          "I am in the house.",
+          "This house is mine.",
+          "Is this house mine?"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"on it\" (masculine)?",
+        "arabic": null,
+        "options": [
+          "عَلَيْهِ",
+          "عَلَيْهَا",
+          "عَلَيْكَ",
+          "فِيهِ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَعِنْدَكَ سَيَّارَةٌ؟",
+        "options": [
+          "I have a car.",
+          "Where is your car?",
+          "Is this your car?",
+          "Do you have a car?"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which word means \"for her\"?",
+        "arabic": null,
+        "options": [
+          "لَهُ",
+          "لَهَا",
+          "لَكِ",
+          "لِي"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "ذَهَبَ · ذَهَبَتْ",
+    "topic": "He Went, She Went",
+    "explanation": "A past verb like ذَهَبَ means \"he went\". For \"she went\", add ـتْ: ذَهَبَتْ. For example: ذَهَبَ مُحَمَّدٌ إِلَى الْمَسْجِدِ, and ذَهَبَتْ مَرْيَمُ إِلَى الْمَدْرَسَةِ. إِلَى means \"to\" and مِنْ means \"from\". Before اَلْ, مِنْ becomes مِنَ: مِنَ الْبَيْتِ (from the house).",
+    "words": [
+      {
+        "arabic": "ذَهَبَ",
+        "english": "he went"
+      },
+      {
+        "arabic": "ذَهَبَتْ",
+        "english": "she went"
+      },
+      {
+        "arabic": "خَرَجَ",
+        "english": "he went out"
+      },
+      {
+        "arabic": "رَجَعَ",
+        "english": "he came back"
+      },
+      {
+        "arabic": "جَلَسَ",
+        "english": "he sat"
+      },
+      {
+        "arabic": "إِلَى",
+        "english": "to"
+      },
+      {
+        "arabic": "مِنْ",
+        "english": "from"
+      },
+      {
+        "arabic": "اَلسُّوقُ",
+        "english": "the market"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "ذَهَبَ الْمُدَرِّسُ إِلَى الْمَدْرَسَةِ.",
+        "english": "The teacher went to the school."
+      },
+      {
+        "arabic": "ذَهَبَتْ مَرْيَمُ إِلَى الْبَيْتِ.",
+        "english": "Maryam went to the house."
+      },
+      {
+        "arabic": "خَرَجَ الطَّالِبُ مِنَ الْفَصْلِ.",
+        "english": "The student went out of the classroom."
+      },
+      {
+        "arabic": "رَجَعَتْ أُمِّي مِنَ السُّوقِ.",
+        "english": "My mother came back from the market."
+      },
+      {
+        "arabic": "أَيْنَ فَاطِمَةُ؟ هِيَ فِي الْمَطْبَخِ.",
+        "english": "Where is Fatima? She is in the kitchen."
+      },
+      {
+        "arabic": "مِنْ أَيْنَ أَنْتِ يَا زَيْنَبُ؟ أَنَا مِنَ الْهِنْدِ.",
+        "english": "Where are you from, Zaynab? I am from India."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"she went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبَتْ",
+          "ذَهَبَ",
+          "ذَهَبْتُ",
+          "ذَهَبُوا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "إِلَى",
+        "options": [
+          "from",
+          "on",
+          "to",
+          "in"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which word fits? \"___ فَاطِمَةُ إِلَى الْمَدْرَسَةِ.\"",
+        "arabic": null,
+        "options": [
+          "ذَهَبَ",
+          "ذَهَبَتْ",
+          "ذَهَبْنَا",
+          "ذَهَبُوا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "خَرَجَ الطَّالِبُ مِنَ الْفَصْلِ.",
+        "options": [
+          "The student went to the classroom.",
+          "The student is in the classroom.",
+          "The student came back to the house.",
+          "The student went out of the classroom."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "رَجَعَ",
+        "options": [
+          "he sat",
+          "he went out",
+          "he came back",
+          "she went"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Choose the right form: \"from the house\"",
+        "arabic": null,
+        "options": [
+          "مِنَ الْبَيْتِ",
+          "مِنَ الْبَيْتُ",
+          "مِنْ بَيْتٌ",
+          "مِنِ الْبَيْتَ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "هٰؤُلَاءِ · هُمْ",
+    "topic": "These, They (Plural)",
+    "explanation": "For many people we use plural words. Some plurals add ـُونَ: مُدَرِّسٌ → مُدَرِّسُونَ (teachers). Many others change inside the word: طَالِبٌ → طُلَّابٌ, رَجُلٌ → رِجَالٌ. هٰؤُلَاءِ means \"these\", أُولٰئِكَ means \"those\", and هُمْ means \"they\". For \"they went\" say ذَهَبُوا.",
+    "words": [
+      {
+        "arabic": "هٰؤُلَاءِ",
+        "english": "these (people)"
+      },
+      {
+        "arabic": "أُولٰئِكَ",
+        "english": "those (people)"
+      },
+      {
+        "arabic": "هُمْ",
+        "english": "they"
+      },
+      {
+        "arabic": "مُدَرِّسُونَ",
+        "english": "teachers"
+      },
+      {
+        "arabic": "مُسْلِمُونَ",
+        "english": "Muslims"
+      },
+      {
+        "arabic": "طُلَّابٌ",
+        "english": "students"
+      },
+      {
+        "arabic": "رِجَالٌ",
+        "english": "men"
+      },
+      {
+        "arabic": "أَوْلَادٌ",
+        "english": "boys / children"
+      },
+      {
+        "arabic": "ذَهَبُوا",
+        "english": "they went"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰؤُلَاءِ طُلَّابٌ.",
+        "english": "These are students."
+      },
+      {
+        "arabic": "أُولٰئِكَ مُدَرِّسُونَ.",
+        "english": "Those are teachers."
+      },
+      {
+        "arabic": "أَيْنَ الرِّجَالُ؟ هُمْ فِي الْمَسْجِدِ.",
+        "english": "Where are the men? They are in the mosque."
+      },
+      {
+        "arabic": "اَلْأَوْلَادُ ذَهَبُوا إِلَى الْمَدْرَسَةِ.",
+        "english": "The boys went to the school."
+      },
+      {
+        "arabic": "مَنْ هٰؤُلَاءِ؟ هٰؤُلَاءِ مُهَنْدِسُونَ.",
+        "english": "Who are these? These are engineers."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "هٰؤُلَاءِ",
+        "options": [
+          "those (people)",
+          "they",
+          "who",
+          "these (people)"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the plural of مُدَرِّسٌ?",
+        "arabic": null,
+        "options": [
+          "مُدَرِّسَةٌ",
+          "مُدَرِّسُونَ",
+          "مُدَرِّسَانِ",
+          "اَلْمُدَرِّسُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the plural of طَالِبٌ?",
+        "arabic": null,
+        "options": [
+          "طُلَّابٌ",
+          "طَالِبَةٌ",
+          "طَالِبَانِ",
+          "اَلطَّالِبُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"they went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبَ",
+          "ذَهَبَتْ",
+          "ذَهَبُوا",
+          "ذَهَبْنَا"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيْنَ الرِّجَالُ؟ هُمْ فِي الْمَسْجِدِ.",
+        "options": [
+          "Where is the man? He is in the mosque.",
+          "Where are the men? They are in the mosque.",
+          "Who are these men?",
+          "The men went to the mosque."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"those\" (people)?",
+        "arabic": null,
+        "options": [
+          "هٰؤُلَاءِ",
+          "هُمْ",
+          "ذٰلِكَ",
+          "أُولٰئِكَ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "قَرَأَ الطَّالِبُ الْكِتَابَ",
+    "topic": "Who Did What?",
+    "explanation": "In a verb sentence, the verb often comes first, then the doer, then the thing the action happens to. The doer ends in ـُ, and the thing ends in ـَ (fatḥa): قَرَأَ الطَّالِبُ الْكِتَابَ (The student read the book). Without اَلْ, it ends in ـً: كَتَبَ مُحَمَّدٌ رِسَالَةً (Muhammad wrote a letter). Most words also add an alif: حَلِيبًا, كِتَابًا.",
+    "words": [
+      {
+        "arabic": "قَرَأَ",
+        "english": "he read"
+      },
+      {
+        "arabic": "كَتَبَ",
+        "english": "he wrote"
+      },
+      {
+        "arabic": "فَتَحَ",
+        "english": "he opened"
+      },
+      {
+        "arabic": "أَغْلَقَ",
+        "english": "he closed"
+      },
+      {
+        "arabic": "أَكَلَ",
+        "english": "he ate"
+      },
+      {
+        "arabic": "شَرِبَ",
+        "english": "he drank"
+      },
+      {
+        "arabic": "رِسَالَةٌ",
+        "english": "a letter"
+      },
+      {
+        "arabic": "تُفَّاحَةٌ",
+        "english": "an apple"
+      },
+      {
+        "arabic": "حَلِيبٌ",
+        "english": "milk"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "قَرَأَ الطَّالِبُ الْكِتَابَ.",
+        "english": "The student read the book."
+      },
+      {
+        "arabic": "فَتَحَ الْمُدَرِّسُ الْبَابَ.",
+        "english": "The teacher opened the door."
+      },
+      {
+        "arabic": "أَكَلَ الْوَلَدُ تُفَّاحَةً.",
+        "english": "The boy ate an apple."
+      },
+      {
+        "arabic": "شَرِبَتْ مَرْيَمُ حَلِيبًا.",
+        "english": "Maryam drank milk."
+      },
+      {
+        "arabic": "كَتَبَ مُحَمَّدٌ رِسَالَةً.",
+        "english": "Muhammad wrote a letter."
+      },
+      {
+        "arabic": "أَغْلَقَ الرَّجُلُ النَّافِذَةَ.",
+        "english": "The man closed the window."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Choose the right ending: \"قَرَأَ الطَّالِبُ ___\" (the book)",
+        "arabic": null,
+        "options": [
+          "الْكِتَابُ",
+          "الْكِتَابِ",
+          "الْكِتَابَ",
+          "كِتَابٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Who opened the door?",
+        "arabic": "فَتَحَ الْمُدَرِّسُ الْبَابَ.",
+        "options": [
+          "the teacher",
+          "the door",
+          "the student",
+          "a man"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَتَبَ",
+        "options": [
+          "he read",
+          "he ate",
+          "he opened",
+          "he wrote"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَكَلَ الْوَلَدُ تُفَّاحَةً.",
+        "options": [
+          "The boy is an apple.",
+          "The boy ate an apple.",
+          "The boy drank milk.",
+          "The apple is for the boy."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"كَتَبَ مُحَمَّدٌ ___\" (a letter)",
+        "arabic": null,
+        "options": [
+          "رِسَالَةً",
+          "رِسَالَةٌ",
+          "رِسَالَةٍ",
+          "اَلرِّسَالَةُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "شَرِبَ",
+        "options": [
+          "he closed",
+          "he wrote",
+          "he drank",
+          "he sat"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "ذَهَبْتُ · ذَهَبْتَ",
+    "topic": "I Went, You Went, We Went",
+    "explanation": "A past verb changes its ending for each person: ذَهَبْتُ (I went), ذَهَبْتَ (you went, to a man), ذَهَبْتِ (you went, to a woman), ذَهَبْنَا (we went), ذَهَبْتُمْ (you all went). نَحْنُ means \"we\" and أَنْتُمْ means \"you all\". The ending already shows who did it, so we often don't say أَنَا or نَحْنُ. مَاذَا means \"what\" before a verb: مَاذَا قَرَأْتَ؟",
+    "words": [
+      {
+        "arabic": "نَحْنُ",
+        "english": "we"
+      },
+      {
+        "arabic": "أَنْتُمْ",
+        "english": "you (to many people)"
+      },
+      {
+        "arabic": "ذَهَبْتُ",
+        "english": "I went"
+      },
+      {
+        "arabic": "ذَهَبْتَ",
+        "english": "you went (to a man)"
+      },
+      {
+        "arabic": "ذَهَبْتِ",
+        "english": "you went (to a woman)"
+      },
+      {
+        "arabic": "ذَهَبْنَا",
+        "english": "we went"
+      },
+      {
+        "arabic": "ذَهَبْتُمْ",
+        "english": "you all went"
+      },
+      {
+        "arabic": "أَمْسِ",
+        "english": "yesterday"
+      },
+      {
+        "arabic": "مَاذَا",
+        "english": "what (before a verb)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ ذَهَبْتَ يَا عَلِيُّ؟ ذَهَبْتُ إِلَى الْمَسْجِدِ.",
+        "english": "Where did you go, Ali? I went to the mosque."
+      },
+      {
+        "arabic": "أَيْنَ ذَهَبْتِ يَا مَرْيَمُ؟ ذَهَبْتُ إِلَى السُّوقِ.",
+        "english": "Where did you go, Maryam? I went to the market."
+      },
+      {
+        "arabic": "ذَهَبْنَا إِلَى الْمَدْرَسَةِ أَمْسِ.",
+        "english": "We went to the school yesterday."
+      },
+      {
+        "arabic": "أَخَرَجْتُمْ مِنَ الْفَصْلِ؟ نَعَمْ، خَرَجْنَا.",
+        "english": "Did you all go out of the classroom? Yes, we went out."
+      },
+      {
+        "arabic": "مَاذَا قَرَأْتَ؟ قَرَأْتُ كِتَابًا جَدِيدًا.",
+        "english": "What did you read? I read a new book."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْتَ",
+          "ذَهَبْتُ",
+          "ذَهَبَتْ",
+          "ذَهَبْنَا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "You talk to a woman. How do you say \"you went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْتَ",
+          "ذَهَبَتْ",
+          "ذَهَبْتُمْ",
+          "ذَهَبْتِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "نَحْنُ",
+        "options": [
+          "you all",
+          "they",
+          "we",
+          "I"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "ذَهَبْنَا",
+        "options": [
+          "we went",
+          "they went",
+          "I went",
+          "you all went"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَاذَا قَرَأْتَ؟",
+        "options": [
+          "What is this?",
+          "Where did you go?",
+          "I read a book.",
+          "What did you read?"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَمْسِ",
+        "options": [
+          "today",
+          "yesterday",
+          "tomorrow",
+          "now"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "هٰذِهِ كُتُبٌ",
+    "topic": "Plural of Things",
+    "explanation": "The plural of things and animals is treated like one feminine word. So we say هٰذِهِ كُتُبٌ (These are books), not هٰؤُلَاءِ. We also use هِيَ for them, and the describing word gets ة: اَلْبُيُوتُ كَبِيرَةٌ (The houses are big). Remember: هٰؤُلَاءِ is only for people.",
+    "words": [
+      {
+        "arabic": "كُتُبٌ",
+        "english": "books"
+      },
+      {
+        "arabic": "أَقْلَامٌ",
+        "english": "pens"
+      },
+      {
+        "arabic": "بُيُوتٌ",
+        "english": "houses"
+      },
+      {
+        "arabic": "سَيَّارَاتٌ",
+        "english": "cars"
+      },
+      {
+        "arabic": "أَبْوَابٌ",
+        "english": "doors"
+      },
+      {
+        "arabic": "كِلَابٌ",
+        "english": "dogs"
+      },
+      {
+        "arabic": "دُرُوسٌ",
+        "english": "lessons"
+      },
+      {
+        "arabic": "أَشْجَارٌ",
+        "english": "trees"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذِهِ كُتُبٌ، وَتِلْكَ أَقْلَامٌ.",
+        "english": "These are books, and those are pens."
+      },
+      {
+        "arabic": "اَلْبُيُوتُ كَبِيرَةٌ.",
+        "english": "The houses are big."
+      },
+      {
+        "arabic": "أَيْنَ الْكُتُبُ؟ هِيَ عَلَى الْمَكْتَبِ.",
+        "english": "Where are the books? They are on the desk."
+      },
+      {
+        "arabic": "هٰذِهِ سَيَّارَاتٌ جَدِيدَةٌ.",
+        "english": "These are new cars."
+      },
+      {
+        "arabic": "اَلدُّرُوسُ سَهْلَةٌ.",
+        "english": "The lessons are easy."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word fits? \"___ كُتُبٌ\" (These are books.)",
+        "arabic": null,
+        "options": [
+          "هٰذِهِ",
+          "هٰؤُلَاءِ",
+          "هٰذَا",
+          "أُولٰئِكَ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"The houses are big.\"?",
+        "arabic": null,
+        "options": [
+          "اَلْبُيُوتُ كَبِيرٌ.",
+          "اَلْبُيُوتُ كَبِيرُونَ.",
+          "اَلْبُيُوتُ كَبِيرَةٌ.",
+          "بُيُوتٌ الْكَبِيرَةُ."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the plural of قَلَمٌ?",
+        "arabic": null,
+        "options": [
+          "قَلَمَانِ",
+          "أَقْلَامٌ",
+          "قَلَمُونَ",
+          "اَلْقَلَمُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيْنَ الْكُتُبُ؟ هِيَ عَلَى الْمَكْتَبِ.",
+        "options": [
+          "Where is the book? It is on the desk.",
+          "The books are in the desk.",
+          "Where is the desk?",
+          "Where are the books? They are on the desk."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "We use هٰؤُلَاءِ for…",
+        "arabic": null,
+        "options": [
+          "things",
+          "animals",
+          "people",
+          "one thing"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَشْجَارٌ",
+        "options": [
+          "trees",
+          "doors",
+          "lessons",
+          "houses"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "هُنَّ · طَالِبَاتٌ",
+    "topic": "Women in Plural",
+    "explanation": "For many women or girls, change ـَةٌ to ـَاتٌ: طَالِبَةٌ → طَالِبَاتٌ (female students), مُدَرِّسَةٌ → مُدَرِّسَاتٌ. هُنَّ means \"they\" for women, and أَنْتُنَّ means \"you\" when you talk to many women. For \"they (women) went\" say ذَهَبْنَ. Women are people, so we use هٰؤُلَاءِ: هٰؤُلَاءِ مُدَرِّسَاتٌ.",
+    "words": [
+      {
+        "arabic": "هُنَّ",
+        "english": "they (women)"
+      },
+      {
+        "arabic": "أَنْتُنَّ",
+        "english": "you (to many women)"
+      },
+      {
+        "arabic": "طَالِبَاتٌ",
+        "english": "female students"
+      },
+      {
+        "arabic": "مُدَرِّسَاتٌ",
+        "english": "female teachers"
+      },
+      {
+        "arabic": "مُسْلِمَاتٌ",
+        "english": "Muslim women"
+      },
+      {
+        "arabic": "مُمَرِّضَاتٌ",
+        "english": "nurses (women)"
+      },
+      {
+        "arabic": "بَنَاتٌ",
+        "english": "girls"
+      },
+      {
+        "arabic": "أَخَوَاتٌ",
+        "english": "sisters"
+      },
+      {
+        "arabic": "ذَهَبْنَ",
+        "english": "they (women) went"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰؤُلَاءِ طَالِبَاتٌ.",
+        "english": "These are female students."
+      },
+      {
+        "arabic": "أَيْنَ الْبَنَاتُ؟ هُنَّ فِي الْحَدِيقَةِ.",
+        "english": "Where are the girls? They are in the garden."
+      },
+      {
+        "arabic": "اَلْمُدَرِّسَاتُ ذَهَبْنَ إِلَى الْمَدْرَسَةِ.",
+        "english": "The (female) teachers went to the school."
+      },
+      {
+        "arabic": "مَنْ أَنْتُنَّ؟ نَحْنُ مُمَرِّضَاتٌ.",
+        "english": "Who are you (women)? We are nurses."
+      },
+      {
+        "arabic": "أَخَوَاتِي فِي الْبَيْتِ.",
+        "english": "My sisters are in the house."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the plural of طَالِبَةٌ?",
+        "arabic": null,
+        "options": [
+          "طُلَّابٌ",
+          "طَالِبُونَ",
+          "طَالِبَتَانِ",
+          "طَالِبَاتٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هُنَّ",
+        "options": [
+          "they (men)",
+          "they (women)",
+          "we",
+          "you (to many women)"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"they (women) went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبْنَ",
+          "ذَهَبُوا",
+          "ذَهَبَتْ",
+          "ذَهَبْنَا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which word fits? \"___ مُدَرِّسَاتٌ\" (These are teachers.)",
+        "arabic": null,
+        "options": [
+          "هٰذِهِ",
+          "هٰذَا",
+          "هٰؤُلَاءِ",
+          "تِلْكَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "You talk to many women. How do you say \"you\"?",
+        "arabic": null,
+        "options": [
+          "أَنْتُمْ",
+          "أَنْتُنَّ",
+          "أَنْتِ",
+          "أَنْتَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بَنَاتٌ",
+        "options": [
+          "sisters",
+          "mothers",
+          "boys",
+          "girls"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "كِتَابَانِ",
+    "topic": "Two (Dual)",
+    "explanation": "For two of something, add ـَانِ: كِتَابٌ → كِتَابَانِ (two books). If the word ends in ة, it becomes ت: سَيَّارَةٌ → سَيَّارَتَانِ (two cars). \"These two\" is هٰذَانِ for masculine and هَاتَانِ for feminine, and هُمَا means \"they two\". After small words like فِي and in iḍāfa, ـَانِ changes to ـَيْنِ: بَيْتُ الطَّالِبَيْنِ (the house of the two students).",
+    "words": [
+      {
+        "arabic": "كِتَابَانِ",
+        "english": "two books"
+      },
+      {
+        "arabic": "قَلَمَانِ",
+        "english": "two pens"
+      },
+      {
+        "arabic": "وَلَدَانِ",
+        "english": "two boys"
+      },
+      {
+        "arabic": "سَيَّارَتَانِ",
+        "english": "two cars"
+      },
+      {
+        "arabic": "بِنْتَانِ",
+        "english": "two girls"
+      },
+      {
+        "arabic": "هٰذَانِ",
+        "english": "these two (masculine)"
+      },
+      {
+        "arabic": "هَاتَانِ",
+        "english": "these two (feminine)"
+      },
+      {
+        "arabic": "هُمَا",
+        "english": "they two"
+      },
+      {
+        "arabic": "اِثْنَانِ",
+        "english": "two"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَانِ كِتَابَانِ جَدِيدَانِ.",
+        "english": "These are two new books."
+      },
+      {
+        "arabic": "هَاتَانِ سَيَّارَتَانِ.",
+        "english": "These are two cars."
+      },
+      {
+        "arabic": "عِنْدِي قَلَمَانِ.",
+        "english": "I have two pens."
+      },
+      {
+        "arabic": "أَيْنَ الْوَلَدَانِ؟ هُمَا فِي الْمَسْجِدِ.",
+        "english": "Where are the two boys? They are in the mosque."
+      },
+      {
+        "arabic": "هٰذَا بَيْتُ الطَّالِبَيْنِ.",
+        "english": "This is the house of the two students."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"two books\"?",
+        "arabic": null,
+        "options": [
+          "كُتُبٌ",
+          "كِتَابٌ",
+          "كِتَابَانِ",
+          "اَلْكِتَابُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"these two\" (feminine)?",
+        "arabic": null,
+        "options": [
+          "هَاتَانِ",
+          "هٰذَانِ",
+          "هٰؤُلَاءِ",
+          "هٰذِهِ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the dual (two) of سَيَّارَةٌ?",
+        "arabic": null,
+        "options": [
+          "سَيَّارَاتٌ",
+          "سَيَّارَةَانِ",
+          "سَيَّارَةٌ",
+          "سَيَّارَتَانِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هُمَا",
+        "options": [
+          "we",
+          "they two",
+          "they (women)",
+          "you"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Choose the right form: \"هٰذَا بَيْتُ ___\" (of the two students)",
+        "arabic": null,
+        "options": [
+          "الطَّالِبَيْنِ",
+          "الطَّالِبَانِ",
+          "الطُّلَّابُ",
+          "طَالِبَانِ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "عِنْدِي قَلَمَانِ.",
+        "options": [
+          "I have a pen.",
+          "I have many pens.",
+          "I have two pens.",
+          "These are two pens."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "ثَلَاثَةُ كُتُبٍ",
+    "topic": "Numbers 1–10 (Masculine)",
+    "explanation": "One and two come after the noun and match it: بَيْتٌ وَاحِدٌ (one house). From 3 to 10, the number comes first, and the noun after it is plural with kasra: ثَلَاثَةُ كُتُبٍ (three books). With a masculine noun like كِتَابٌ, the number has ة: خَمْسَةُ أَقْلَامٍ. كَمْ means \"how many\", and the noun after it has ـً: كَمْ قَلَمًا عِنْدَكَ؟",
+    "words": [
+      {
+        "arabic": "وَاحِدٌ",
+        "english": "one"
+      },
+      {
+        "arabic": "اِثْنَانِ",
+        "english": "two"
+      },
+      {
+        "arabic": "ثَلَاثَةٌ",
+        "english": "three"
+      },
+      {
+        "arabic": "أَرْبَعَةٌ",
+        "english": "four"
+      },
+      {
+        "arabic": "خَمْسَةٌ",
+        "english": "five"
+      },
+      {
+        "arabic": "سِتَّةٌ",
+        "english": "six"
+      },
+      {
+        "arabic": "سَبْعَةٌ",
+        "english": "seven"
+      },
+      {
+        "arabic": "ثَمَانِيَةٌ",
+        "english": "eight"
+      },
+      {
+        "arabic": "تِسْعَةٌ",
+        "english": "nine"
+      },
+      {
+        "arabic": "عَشَرَةٌ",
+        "english": "ten"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "عِنْدِي ثَلَاثَةُ كُتُبٍ.",
+        "english": "I have three books."
+      },
+      {
+        "arabic": "فِي الْفَصْلِ عَشَرَةُ طُلَّابٍ.",
+        "english": "There are ten students in the classroom."
+      },
+      {
+        "arabic": "كَمْ قَلَمًا عِنْدَكَ؟ عِنْدِي خَمْسَةُ أَقْلَامٍ.",
+        "english": "How many pens do you have? I have five pens."
+      },
+      {
+        "arabic": "فِي الْبَيْتِ أَرْبَعَةُ أَبْوَابٍ.",
+        "english": "There are four doors in the house."
+      },
+      {
+        "arabic": "هٰذَا بَيْتٌ وَاحِدٌ.",
+        "english": "This is one house."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What number is this?",
+        "arabic": "خَمْسَةٌ",
+        "options": [
+          "three",
+          "five",
+          "seven",
+          "ten"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"three books\"?",
+        "arabic": null,
+        "options": [
+          "ثَلَاثُ كُتُبٍ",
+          "ثَلَاثَةُ كِتَابٍ",
+          "ثَلَاثَةٌ كُتُبٌ",
+          "ثَلَاثَةُ كُتُبٍ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "كَمْ",
+        "options": [
+          "where",
+          "who",
+          "how many",
+          "what"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"eight\"?",
+        "arabic": null,
+        "options": [
+          "ثَمَانِيَةٌ",
+          "سِتَّةٌ",
+          "تِسْعَةٌ",
+          "أَرْبَعَةٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "فِي الْفَصْلِ عَشَرَةُ طُلَّابٍ.",
+        "options": [
+          "There are two students in the classroom.",
+          "Ten students went to the classroom.",
+          "The classroom has ten doors.",
+          "There are ten students in the classroom."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"one house\"?",
+        "arabic": null,
+        "options": [
+          "وَاحِدُ بَيْتٍ",
+          "بَيْتٌ وَاحِدٌ",
+          "بَيْتٌ وَاحِدَةٌ",
+          "بَيْتَانِ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "ثَلَاثُ سَيَّارَاتٍ",
+    "topic": "Numbers 1–10 (Feminine)",
+    "explanation": "With a feminine noun, one and two are وَاحِدَةٌ and اِثْنَتَانِ: سَاعَةٌ وَاحِدَةٌ (one watch). From 3 to 10, the number has no ة: ثَلَاثُ سَيَّارَاتٍ (three cars), خَمْسُ بَنَاتٍ (five girls). It is the opposite of masculine nouns, so take it slowly. Ten is عَشْرُ here, with sukūn on the ش.",
+    "words": [
+      {
+        "arabic": "سَاعَةٌ وَاحِدَةٌ",
+        "english": "one watch"
+      },
+      {
+        "arabic": "بِنْتَانِ اثْنَتَانِ",
+        "english": "two girls"
+      },
+      {
+        "arabic": "ثَلَاثُ سَيَّارَاتٍ",
+        "english": "three cars"
+      },
+      {
+        "arabic": "أَرْبَعُ غُرَفٍ",
+        "english": "four rooms"
+      },
+      {
+        "arabic": "خَمْسُ مُدَرِّسَاتٍ",
+        "english": "five (female) teachers"
+      },
+      {
+        "arabic": "سِتُّ طَالِبَاتٍ",
+        "english": "six (female) students"
+      },
+      {
+        "arabic": "سَبْعُ شَجَرَاتٍ",
+        "english": "seven trees"
+      },
+      {
+        "arabic": "ثَمَانِي سَاعَاتٍ",
+        "english": "eight hours"
+      },
+      {
+        "arabic": "تِسْعُ بَقَرَاتٍ",
+        "english": "nine cows"
+      },
+      {
+        "arabic": "عَشْرُ بَنَاتٍ",
+        "english": "ten girls"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "عِنْدِي ثَلَاثُ أَخَوَاتٍ.",
+        "english": "I have three sisters."
+      },
+      {
+        "arabic": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ.",
+        "english": "There are four rooms in the house."
+      },
+      {
+        "arabic": "كَمْ طَالِبَةً فِي الْفَصْلِ؟ فِي الْفَصْلِ عَشْرُ طَالِبَاتٍ.",
+        "english": "How many female students are in the classroom? There are ten female students in the classroom."
+      },
+      {
+        "arabic": "قَرَأْتُ خَمْسَ قِصَصٍ.",
+        "english": "I read five stories."
+      },
+      {
+        "arabic": "عِنْدَهُ سَيَّارَةٌ وَاحِدَةٌ.",
+        "english": "He has one car."
+      },
+      {
+        "arabic": "فِي الْحَدِيقَةِ سَبْعُ شَجَرَاتٍ.",
+        "english": "There are seven trees in the garden."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"three cars\"?",
+        "arabic": null,
+        "options": [
+          "ثَلَاثُ سَيَّارَاتٍ",
+          "ثَلَاثَةُ سَيَّارَاتٍ",
+          "ثَلَاثُ سَيَّارَةٍ",
+          "ثَلَاثٌ سَيَّارَاتٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"five (female) teachers\"?",
+        "arabic": null,
+        "options": [
+          "خَمْسَةُ مُدَرِّسَاتٍ",
+          "خَمْسُ مُدَرِّسَةٍ",
+          "خَمْسُ مُدَرِّسَاتٍ",
+          "مُدَرِّسَاتٌ خَمْسَةٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "With a feminine noun, the numbers 3 to 10…",
+        "arabic": null,
+        "options": [
+          "have ة",
+          "have no ة",
+          "come after the noun",
+          "always have tanween"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"one watch\"?",
+        "arabic": null,
+        "options": [
+          "سَاعَةٌ وَاحِدٌ",
+          "وَاحِدَةُ سَاعَةٍ",
+          "سَاعَتَانِ",
+          "سَاعَةٌ وَاحِدَةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ.",
+        "options": [
+          "There are four houses.",
+          "The house has one room.",
+          "There are four rooms in the house.",
+          "I have four rooms."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "عِنْدِي ثَلَاثُ أَخَوَاتٍ.",
+        "options": [
+          "I have three sisters.",
+          "I have three brothers.",
+          "My sister has three books.",
+          "These are three girls."
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "مُرَاجَعَةٌ",
+    "topic": "Review: Asking Questions",
+    "explanation": "Well done, you are almost at the end of Book 1! This lesson puts together the question words you know. مَا = what (for things), مَنْ = who, أَيْنَ = where, مِنْ أَيْنَ = where from, كَمْ = how many, مَاذَا = what (before a verb). أَ at the start makes a yes/no question. لِمَنْ means \"whose\": لِمَنْ هٰذَا الْقَلَمُ؟ (Whose pen is this?)",
+    "words": [
+      {
+        "arabic": "مَا",
+        "english": "what (for things)"
+      },
+      {
+        "arabic": "مَنْ",
+        "english": "who"
+      },
+      {
+        "arabic": "أَيْنَ",
+        "english": "where"
+      },
+      {
+        "arabic": "مِنْ أَيْنَ",
+        "english": "where from"
+      },
+      {
+        "arabic": "كَمْ",
+        "english": "how many"
+      },
+      {
+        "arabic": "مَاذَا",
+        "english": "what (before a verb)"
+      },
+      {
+        "arabic": "لِمَنْ",
+        "english": "whose / for whom"
+      },
+      {
+        "arabic": "أَ",
+        "english": "(starts a yes/no question)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لِمَنْ هٰذِهِ السَّيَّارَةُ؟ هِيَ لِلْمُدِيرِ.",
+        "english": "Whose car is this? It is the principal's."
+      },
+      {
+        "arabic": "مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنَ الْيَابَانِ.",
+        "english": "Where are you from? I am from Japan."
+      },
+      {
+        "arabic": "مَاذَا أَكَلْتَ؟ أَكَلْتُ خُبْزًا.",
+        "english": "What did you eat? I ate bread."
+      },
+      {
+        "arabic": "كَمْ كِتَابًا قَرَأْتَ؟ قَرَأْتُ ثَلَاثَةَ كُتُبٍ.",
+        "english": "How many books did you read? I read three books."
+      },
+      {
+        "arabic": "أَأَنْتِ مُدَرِّسَةٌ؟ نَعَمْ، أَنَا مُدَرِّسَةٌ.",
+        "english": "Are you a teacher? Yes, I am a teacher."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which word asks \"how many\"?",
+        "arabic": null,
+        "options": [
+          "أَيْنَ",
+          "مَنْ",
+          "لِمَنْ",
+          "كَمْ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لِمَنْ هٰذَا الْكِتَابُ؟",
+        "options": [
+          "What is this book?",
+          "Whose book is this?",
+          "Where is this book?",
+          "This book is mine."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word fits? \"___ أَكَلْتَ؟\" (What did you eat?)",
+        "arabic": null,
+        "options": [
+          "مَاذَا",
+          "مَنْ",
+          "أَيْنَ",
+          "كَمْ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مِنْ أَيْنَ أَنْتَ؟",
+        "options": [
+          "Where are you?",
+          "Who are you?",
+          "Where are you from?",
+          "Where did you go?"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Choose the best answer:",
+        "arabic": "كَمْ كِتَابًا قَرَأْتَ؟",
+        "options": [
+          "ذَهَبْتُ إِلَى الْمَسْجِدِ.",
+          "قَرَأْتُ ثَلَاثَةَ كُتُبٍ.",
+          "هُوَ فِي الْبَيْتِ.",
+          "هٰذَا كِتَابِي."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which one is a yes/no question?",
+        "arabic": null,
+        "options": [
+          "مَنْ أَنْتِ؟",
+          "أَيْنَ أَنْتِ؟",
+          "مِنْ أَيْنَ أَنْتِ؟",
+          "أَأَنْتِ مُدَرِّسَةٌ؟"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "أَحْمَدُ · فَاطِمَةُ",
+    "topic": "Names Without Tanween",
+    "explanation": "Some nouns never take tanween. They are called مَمْنُوعٌ مِنَ الصَّرْفِ (diptotes). Many names are like this: girls' names like فَاطِمَةُ and مَرْيَمُ, names like أَحْمَدُ and عُمَرُ, and many places like مَكَّةُ and مِصْرُ. After فِي, مِنْ, إِلَى or in iḍāfa they end in ـَ, not ـِ: ذَهَبْتُ إِلَى مَكَّةَ. Colours like أَحْمَرُ (red) are the same. But مُحَمَّدٌ and بِلَالٌ are normal and take tanween.",
+    "words": [
+      {
+        "arabic": "أَحْمَدُ",
+        "english": "Ahmad (name)"
+      },
+      {
+        "arabic": "عُمَرُ",
+        "english": "Umar (name)"
+      },
+      {
+        "arabic": "فَاطِمَةُ",
+        "english": "Fatima (name)"
+      },
+      {
+        "arabic": "مَرْيَمُ",
+        "english": "Maryam (name)"
+      },
+      {
+        "arabic": "مَكَّةُ",
+        "english": "Makkah"
+      },
+      {
+        "arabic": "مِصْرُ",
+        "english": "Egypt"
+      },
+      {
+        "arabic": "أَحْمَرُ",
+        "english": "red"
+      },
+      {
+        "arabic": "أَبْيَضُ",
+        "english": "white"
+      },
+      {
+        "arabic": "أَسْوَدُ",
+        "english": "black"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا أَحْمَدُ، وَهٰذَا مُحَمَّدٌ.",
+        "english": "This is Ahmad, and this is Muhammad."
+      },
+      {
+        "arabic": "ذَهَبَ عُمَرُ إِلَى مَكَّةَ.",
+        "english": "Umar went to Makkah."
+      },
+      {
+        "arabic": "هٰذَا كِتَابُ فَاطِمَةَ.",
+        "english": "This is Fatima's book."
+      },
+      {
+        "arabic": "رَجَعَتْ زَيْنَبُ مِنْ مِصْرَ.",
+        "english": "Zaynab came back from Egypt."
+      },
+      {
+        "arabic": "عِنْدِي قَلَمٌ أَحْمَرُ.",
+        "english": "I have a red pen."
+      },
+      {
+        "arabic": "هٰذَا بَيْتٌ أَبْيَضُ.",
+        "english": "This is a white house."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which name takes tanween?",
+        "arabic": null,
+        "options": [
+          "أَحْمَدُ",
+          "فَاطِمَةُ",
+          "مُحَمَّدٌ",
+          "زَيْنَبُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"Umar went to Makkah.\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبَ عُمَرُ إِلَى مَكَّةَ.",
+          "ذَهَبَ عُمَرٌ إِلَى مَكَّةٍ.",
+          "ذَهَبَ عُمَرُ إِلَى مَكَّةِ.",
+          "ذَهَبَ عُمَرٍ إِلَى مَكَّةَ."
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"Fatima's book\"?",
+        "arabic": null,
+        "options": [
+          "كِتَابُ فَاطِمَةٍ",
+          "كِتَابُ فَاطِمَةِ",
+          "كِتَابٌ فَاطِمَةُ",
+          "كِتَابُ فَاطِمَةَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَحْمَرُ",
+        "options": [
+          "white",
+          "red",
+          "black",
+          "big"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "After فِي, مِنْ or إِلَى, a word like مَكَّةُ ends in…",
+        "arabic": null,
+        "options": [
+          "ـَ (fatḥa)",
+          "ـِ (kasra)",
+          "ـٍ (tanween)",
+          "ـٌ (tanween)"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَبْيَضُ",
+        "options": [
+          "red",
+          "black",
+          "white",
+          "beautiful"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "مَسَاجِدُ",
+    "topic": "Plurals Without Tanween",
+    "explanation": "Some plurals also never take tanween. They look like مَسَاجِدُ (mosques) or مَفَاتِيحُ (keys): a long ā after the second letter, and two letters after it. Like the names in lesson 22, they end in ـَ after فِي, مِنْ, إِلَى: إِلَى مَدَارِسَ جَدِيدَةٍ. But with اَلْ or in iḍāfa they are normal again: فِي الْمَسَاجِدِ. Congratulations, this is the last lesson of Book 1!",
+    "words": [
+      {
+        "arabic": "مَسَاجِدُ",
+        "english": "mosques"
+      },
+      {
+        "arabic": "مَدَارِسُ",
+        "english": "schools"
+      },
+      {
+        "arabic": "مَكَاتِبُ",
+        "english": "offices / desks"
+      },
+      {
+        "arabic": "مَفَاتِيحُ",
+        "english": "keys"
+      },
+      {
+        "arabic": "شَوَارِعُ",
+        "english": "streets"
+      },
+      {
+        "arabic": "فَنَادِقُ",
+        "english": "hotels"
+      },
+      {
+        "arabic": "نَوَافِذُ",
+        "english": "windows"
+      },
+      {
+        "arabic": "كَثِيرٌ",
+        "english": "many / a lot"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فِي الْمَدِينَةِ مَسَاجِدُ كَثِيرَةٌ.",
+        "english": "There are many mosques in the city."
+      },
+      {
+        "arabic": "هٰذِهِ مَفَاتِيحُ.",
+        "english": "These are keys."
+      },
+      {
+        "arabic": "ذَهَبْتُ إِلَى مَدَارِسَ جَدِيدَةٍ.",
+        "english": "I went to new schools."
+      },
+      {
+        "arabic": "اَلْمَفَاتِيحُ عَلَى الْمَكْتَبِ.",
+        "english": "The keys are on the desk."
+      },
+      {
+        "arabic": "صَلَّيْتُ فِي مَسَاجِدِ الْمَدِينَةِ.",
+        "english": "I prayed in the mosques of the city."
+      },
+      {
+        "arabic": "فِي الشَّوَارِعِ سَيَّارَاتٌ كَثِيرَةٌ.",
+        "english": "There are many cars in the streets."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَسَاجِدُ",
+        "options": [
+          "schools",
+          "mosques",
+          "keys",
+          "streets"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"to new schools\"?",
+        "arabic": null,
+        "options": [
+          "إِلَى مَدَارِسٍ جَدِيدَةٍ",
+          "إِلَى مَدَارِسُ جَدِيدَةٌ",
+          "إِلَى مَدَارِسِ جَدِيدَةٌ",
+          "إِلَى مَدَارِسَ جَدِيدَةٍ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "With اَلْ, these plurals are normal. How do you say \"in the mosques\"?",
+        "arabic": null,
+        "options": [
+          "فِي الْمَسَاجِدَ",
+          "فِي الْمَسَاجِدُ",
+          "فِي الْمَسَاجِدِ",
+          "فِي مَسَاجِدٍ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Which plural never takes tanween?",
+        "arabic": null,
+        "options": [
+          "مَفَاتِيحُ",
+          "كُتُبٌ",
+          "بُيُوتٌ",
+          "أَقْلَامٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "فِي الْمَدِينَةِ مَسَاجِدُ كَثِيرَةٌ.",
+        "options": [
+          "The city has one mosque.",
+          "The mosques are in the city.",
+          "I prayed in the mosque.",
+          "There are many mosques in the city."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "شَوَارِعُ",
+        "options": [
+          "hotels",
+          "streets",
+          "windows",
+          "offices"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

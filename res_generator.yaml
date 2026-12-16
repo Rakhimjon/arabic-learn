@@ -1,0 +1,14 @@
+words:
+  assets_directory: assets/tr/
+  class_directory: lib/common/words/
+  class_file: words.dart
+  class_name: Words
+  supported_locales: [ 'uz-UZ' ,'en-US' ]
+  translated_locales: [ 'uz-UZ' ,'en-US' ]
+  target_locale: 'uz-UZ'
+
+images:
+  assets_directory: assets/images/
+  class_directory: lib/common/widgets/
+  class_file: app_images.dart
+  class_name: AppImages

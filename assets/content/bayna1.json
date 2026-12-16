@@ -1,0 +1,2095 @@
+[
+  {
+    "id": 1001,
+    "title": "اَلسَّلَامُ عَلَيْكُمْ",
+    "topic": "Greetings and introductions",
+    "explanation": "When you meet someone, say اَلسَّلَامُ عَلَيْكُمْ. The answer is وَعَلَيْكُمُ السَّلَامُ. To ask a name, say مَا اسْمُكَ؟ and answer اِسْمِي … (my name is …). The small ـِي at the end of a word means \"my\".",
+    "words": [
+      {
+        "arabic": "اَلسَّلَامُ عَلَيْكُمْ",
+        "english": "peace be upon you (hello)"
+      },
+      {
+        "arabic": "وَعَلَيْكُمُ السَّلَامُ",
+        "english": "and upon you be peace (reply)"
+      },
+      {
+        "arabic": "صَبَاحُ الْخَيْرِ",
+        "english": "good morning"
+      },
+      {
+        "arabic": "صَبَاحُ النُّورِ",
+        "english": "good morning (reply)"
+      },
+      {
+        "arabic": "أَهْلًا وَسَهْلًا",
+        "english": "welcome"
+      },
+      {
+        "arabic": "اِسْمٌ",
+        "english": "a name"
+      },
+      {
+        "arabic": "كَيْفَ الْحَالُ؟",
+        "english": "how are you?"
+      },
+      {
+        "arabic": "بِخَيْرٍ",
+        "english": "fine, well"
+      },
+      {
+        "arabic": "شُكْرًا",
+        "english": "thank you"
+      },
+      {
+        "arabic": "مَعَ السَّلَامَةِ",
+        "english": "goodbye"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: اَلسَّلَامُ عَلَيْكُمْ. ب: وَعَلَيْكُمُ السَّلَامُ.",
+        "english": "A: Peace be upon you. B: And upon you be peace."
+      },
+      {
+        "arabic": "أ: مَا اسْمُكَ؟ ب: اِسْمِي يُوسُفُ.",
+        "english": "A: What is your name? B: My name is Yusuf."
+      },
+      {
+        "arabic": "أ: كَيْفَ الْحَالُ؟ ب: بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ.",
+        "english": "A: How are you? B: Fine, praise be to Allah."
+      },
+      {
+        "arabic": "أ: مِنْ أَيْنَ أَنْتَ؟ ب: أَنَا مِنْ أُوزْبَكِسْتَانَ.",
+        "english": "A: Where are you from? B: I am from Uzbekistan."
+      },
+      {
+        "arabic": "أ: أَنَا طَالِبٌ جَدِيدٌ. ب: أَهْلًا وَسَهْلًا!",
+        "english": "A: I am a new student. B: Welcome!"
+      },
+      {
+        "arabic": "أ: مَعَ السَّلَامَةِ. ب: إِلَى اللِّقَاءِ.",
+        "english": "A: Goodbye. B: See you later."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا اسْمُكَ؟",
+        "options": [
+          "How are you?",
+          "What is your name?",
+          "Where are you from?",
+          "Who is this?"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"good morning\"?",
+        "arabic": null,
+        "options": [
+          "صَبَاحُ الْخَيْرِ",
+          "مَعَ السَّلَامَةِ",
+          "أَهْلًا وَسَهْلًا",
+          "شُكْرًا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "بِخَيْرٍ",
+        "options": [
+          "thank you",
+          "goodbye",
+          "welcome",
+          "fine, well"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the reply to صَبَاحُ الْخَيْرِ?",
+        "arabic": null,
+        "options": [
+          "مَعَ السَّلَامَةِ",
+          "اِسْمِي يُوسُفُ",
+          "صَبَاحُ النُّورِ",
+          "كَيْفَ الْحَالُ؟"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "اِسْمِي",
+        "options": [
+          "your name",
+          "my name",
+          "a name",
+          "his name"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَعَ السَّلَامَةِ",
+        "options": [
+          "goodbye",
+          "good morning",
+          "welcome",
+          "thank you"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "title": "هٰذَا أَبِي",
+    "topic": "Family",
+    "explanation": "Here you talk about your family. مَنْ هٰذَا؟ means \"Who is this?\" (for a man), and مَنْ هٰذِهِ؟ is for a woman. Add ـِي to say \"my\": أَبِي (my father), أُمِّي (my mother). Add ـكَ to say \"your\": أُسْرَتُكَ (your family).",
+    "words": [
+      {
+        "arabic": "أُسْرَةٌ",
+        "english": "a family"
+      },
+      {
+        "arabic": "أَبٌ",
+        "english": "a father"
+      },
+      {
+        "arabic": "أُمٌّ",
+        "english": "a mother"
+      },
+      {
+        "arabic": "أَخٌ",
+        "english": "a brother"
+      },
+      {
+        "arabic": "أُخْتٌ",
+        "english": "a sister"
+      },
+      {
+        "arabic": "اِبْنٌ",
+        "english": "a son"
+      },
+      {
+        "arabic": "بِنْتٌ",
+        "english": "a daughter, a girl"
+      },
+      {
+        "arabic": "جَدٌّ",
+        "english": "a grandfather"
+      },
+      {
+        "arabic": "جَدَّةٌ",
+        "english": "a grandmother"
+      },
+      {
+        "arabic": "زَوْجَةٌ",
+        "english": "a wife"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَنْ هٰذَا؟ ب: هٰذَا أَبِي.",
+        "english": "A: Who is this? B: This is my father."
+      },
+      {
+        "arabic": "أ: وَمَنْ هٰذِهِ؟ ب: هٰذِهِ أُمِّي.",
+        "english": "A: And who is this? B: This is my mother."
+      },
+      {
+        "arabic": "أ: كَمْ أَخًا عِنْدَكَ؟ ب: عِنْدِي أَخَوَانِ وَأُخْتٌ وَاحِدَةٌ.",
+        "english": "A: How many brothers do you have? B: I have two brothers and one sister."
+      },
+      {
+        "arabic": "أ: هَلْ أَنْتَ مُتَزَوِّجٌ؟ ب: نَعَمْ، وَعِنْدِي ابْنٌ وَبِنْتٌ.",
+        "english": "A: Are you married? B: Yes, and I have a son and a daughter."
+      },
+      {
+        "arabic": "أ: أَيْنَ يَسْكُنُ جَدُّكَ؟ ب: يَسْكُنُ جَدِّي فِي الْقَرْيَةِ.",
+        "english": "A: Where does your grandfather live? B: My grandfather lives in the village."
+      },
+      {
+        "arabic": "أُسْرَتِي كَبِيرَةٌ، وَالْحَمْدُ لِلّٰهِ.",
+        "english": "My family is big, praise be to Allah."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "أُخْتٌ",
+        "options": [
+          "a brother",
+          "a mother",
+          "a sister",
+          "a daughter"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"my father\"?",
+        "arabic": null,
+        "options": [
+          "أُمِّي",
+          "أَبِي",
+          "جَدِّي",
+          "أَخِي"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَنْ هٰذِهِ؟",
+        "options": [
+          "Who is this? (a woman)",
+          "What is this?",
+          "Who is this? (a man)",
+          "Where is she?"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَدَّةٌ",
+        "options": [
+          "a grandfather",
+          "a wife",
+          "a family",
+          "a grandmother"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "عِنْدِي ابْنٌ.",
+        "options": [
+          "I have a brother.",
+          "This is my son.",
+          "I have a son.",
+          "I have a daughter."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "title": "أَيْنَ تَسْكُنُ؟",
+    "topic": "Housing",
+    "explanation": "أَيْنَ تَسْكُنُ؟ means \"Where do you live?\". Answer with أَسْكُنُ فِي … (I live in …). After فِي (in), the word ends with a kasra: فِي الْبَيْتِ, فِي شَقَّةٍ. Use كَمْ to ask \"how many\".",
+    "words": [
+      {
+        "arabic": "بَيْتٌ",
+        "english": "a house"
+      },
+      {
+        "arabic": "شَقَّةٌ",
+        "english": "an apartment"
+      },
+      {
+        "arabic": "غُرْفَةٌ",
+        "english": "a room"
+      },
+      {
+        "arabic": "مَطْبَخٌ",
+        "english": "a kitchen"
+      },
+      {
+        "arabic": "حَمَّامٌ",
+        "english": "a bathroom"
+      },
+      {
+        "arabic": "نَافِذَةٌ",
+        "english": "a window"
+      },
+      {
+        "arabic": "طَابِقٌ",
+        "english": "a floor (level)"
+      },
+      {
+        "arabic": "شَارِعٌ",
+        "english": "a street"
+      },
+      {
+        "arabic": "حَدِيقَةٌ",
+        "english": "a garden"
+      },
+      {
+        "arabic": "قَرِيبٌ",
+        "english": "near, close"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: أَيْنَ تَسْكُنُ؟ ب: أَسْكُنُ فِي شَقَّةٍ قَرِيبَةٍ مِنَ الْجَامِعَةِ.",
+        "english": "A: Where do you live? B: I live in an apartment near the university."
+      },
+      {
+        "arabic": "أ: فِي أَيِّ طَابِقٍ؟ ب: فِي الطَّابِقِ الثَّالِثِ.",
+        "english": "A: On which floor? B: On the third floor."
+      },
+      {
+        "arabic": "أ: كَمْ غُرْفَةً فِي شَقَّتِكَ؟ ب: فِيهَا ثَلَاثُ غُرَفٍ.",
+        "english": "A: How many rooms are in your apartment? B: It has three rooms."
+      },
+      {
+        "arabic": "اَلْمَطْبَخُ صَغِيرٌ، وَالْحَمَّامُ نَظِيفٌ.",
+        "english": "The kitchen is small, and the bathroom is clean."
+      },
+      {
+        "arabic": "أ: هَلْ عِنْدَكُمْ حَدِيقَةٌ؟ ب: نَعَمْ، أَمَامَ الْبَيْتِ.",
+        "english": "A: Do you have a garden? B: Yes, in front of the house."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "أَيْنَ تَسْكُنُ؟",
+        "options": [
+          "Where are you from?",
+          "Where is the house?",
+          "How many rooms?",
+          "Where do you live?"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"a kitchen\"?",
+        "arabic": null,
+        "options": [
+          "حَمَّامٌ",
+          "غُرْفَةٌ",
+          "مَطْبَخٌ",
+          "طَابِقٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "شَقَّةٌ",
+        "options": [
+          "a street",
+          "an apartment",
+          "a garden",
+          "a window"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which is correct? \"in the house\"",
+        "arabic": null,
+        "options": [
+          "فِي الْبَيْتِ",
+          "فِي الْبَيْتُ",
+          "فِي الْبَيْتَ",
+          "فِي بَيْتٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "قَرِيبٌ",
+        "options": [
+          "far",
+          "big",
+          "clean",
+          "near, close"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "title": "مَتَى تَسْتَيْقِظُ؟",
+    "topic": "Daily life",
+    "explanation": "مَتَى means \"when?\". Verbs in the present start with أَ for \"I\" and تَ for \"you\": أَذْهَبُ (I go), تَذْهَبُ (you go). To say a time, say السَّاعَةَ + the number: السَّاعَةَ السَّابِعَةَ (at seven o'clock).",
+    "words": [
+      {
+        "arabic": "يَسْتَيْقِظُ",
+        "english": "he wakes up"
+      },
+      {
+        "arabic": "يَنَامُ",
+        "english": "he sleeps"
+      },
+      {
+        "arabic": "يَذْهَبُ",
+        "english": "he goes"
+      },
+      {
+        "arabic": "يَرْجِعُ",
+        "english": "he comes back"
+      },
+      {
+        "arabic": "فُطُورٌ",
+        "english": "breakfast"
+      },
+      {
+        "arabic": "صَبَاحٌ",
+        "english": "morning"
+      },
+      {
+        "arabic": "مَسَاءٌ",
+        "english": "evening"
+      },
+      {
+        "arabic": "سَاعَةٌ",
+        "english": "an hour, a clock"
+      },
+      {
+        "arabic": "كُلَّ يَوْمٍ",
+        "english": "every day"
+      },
+      {
+        "arabic": "مُبَكِّرًا",
+        "english": "early"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَتَى تَسْتَيْقِظُ؟ ب: أَسْتَيْقِظُ السَّاعَةَ الْخَامِسَةَ صَبَاحًا.",
+        "english": "A: When do you wake up? B: I wake up at five in the morning."
+      },
+      {
+        "arabic": "أ: مَاذَا تَفْعَلُ بَعْدَ ذٰلِكَ؟ ب: أُصَلِّي الْفَجْرَ، ثُمَّ أَتَنَاوَلُ الْفُطُورَ.",
+        "english": "A: What do you do after that? B: I pray Fajr, then I eat breakfast."
+      },
+      {
+        "arabic": "أ: مَتَى تَذْهَبُ إِلَى الْعَمَلِ؟ ب: أَذْهَبُ السَّاعَةَ السَّابِعَةَ.",
+        "english": "A: When do you go to work? B: I go at seven o'clock."
+      },
+      {
+        "arabic": "أ: مَتَى تَرْجِعُ إِلَى الْبَيْتِ؟ ب: أَرْجِعُ فِي الْمَسَاءِ.",
+        "english": "A: When do you come back home? B: I come back in the evening."
+      },
+      {
+        "arabic": "أَنَامُ مُبَكِّرًا كُلَّ يَوْمٍ.",
+        "english": "I go to sleep early every day."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَتَى؟",
+        "options": [
+          "when?",
+          "where?",
+          "what?",
+          "how many?"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"I go\"?",
+        "arabic": null,
+        "options": [
+          "تَذْهَبُ",
+          "يَذْهَبُ",
+          "أَرْجِعُ",
+          "أَذْهَبُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَسَاءٌ",
+        "options": [
+          "morning",
+          "breakfast",
+          "evening",
+          "an hour"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "أَنَامُ مُبَكِّرًا.",
+        "options": [
+          "I wake up early.",
+          "I sleep early.",
+          "I go early.",
+          "I come back early."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"every day\"?",
+        "arabic": null,
+        "options": [
+          "كُلَّ يَوْمٍ",
+          "صَبَاحًا",
+          "مُبَكِّرًا",
+          "بَعْدَ ذٰلِكَ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "title": "مَاذَا تَشْرَبُ؟",
+    "topic": "Food and drink",
+    "explanation": "مَاذَا تَأْكُلُ؟ means \"What do you eat?\" and مَاذَا تَشْرَبُ؟ means \"What do you drink?\". Use أُرِيدُ (I want) and مِنْ فَضْلِكَ (please) to ask politely. After أُرِيدُ, a word without الْ ends in -an: أُرِيدُ مَاءً. Say بِسْمِ اللّٰهِ before you eat.",
+    "words": [
+      {
+        "arabic": "طَعَامٌ",
+        "english": "food"
+      },
+      {
+        "arabic": "مَاءٌ",
+        "english": "water"
+      },
+      {
+        "arabic": "شَايٌ",
+        "english": "tea"
+      },
+      {
+        "arabic": "قَهْوَةٌ",
+        "english": "coffee"
+      },
+      {
+        "arabic": "حَلِيبٌ",
+        "english": "milk"
+      },
+      {
+        "arabic": "خُبْزٌ",
+        "english": "bread"
+      },
+      {
+        "arabic": "لَحْمٌ",
+        "english": "meat"
+      },
+      {
+        "arabic": "دَجَاجٌ",
+        "english": "chicken"
+      },
+      {
+        "arabic": "أَرُزٌّ",
+        "english": "rice"
+      },
+      {
+        "arabic": "لَذِيذٌ",
+        "english": "delicious"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَاذَا تَشْرَبُ؟ ب: أَشْرَبُ شَايًا، مِنْ فَضْلِكَ.",
+        "english": "A: What will you drink? B: I'll drink tea, please."
+      },
+      {
+        "arabic": "أ: هَلْ تُرِيدُ قَهْوَةً؟ ب: لَا، شُكْرًا. أُرِيدُ مَاءً.",
+        "english": "A: Do you want coffee? B: No, thank you. I want water."
+      },
+      {
+        "arabic": "أ: مَاذَا تُحِبُّ أَنْ تَأْكُلَ؟ ب: أُحِبُّ الْأَرُزَّ وَالدَّجَاجَ.",
+        "english": "A: What do you like to eat? B: I like rice and chicken."
+      },
+      {
+        "arabic": "أ: هَلْ تُرِيدُ خُبْزًا؟ ب: نَعَمْ، مِنْ فَضْلِكَ.",
+        "english": "A: Do you want bread? B: Yes, please."
+      },
+      {
+        "arabic": "اَلطَّعَامُ لَذِيذٌ، شُكْرًا!",
+        "english": "The food is delicious, thank you!"
+      },
+      {
+        "arabic": "بِسْمِ اللّٰهِ… اَلْحَمْدُ لِلّٰهِ.",
+        "english": "In the name of Allah (before eating)… Praise be to Allah (after eating)."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَاذَا تَشْرَبُ؟",
+        "options": [
+          "What do you eat?",
+          "What do you drink?",
+          "Do you want tea?",
+          "Where is the water?"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"bread\"?",
+        "arabic": null,
+        "options": [
+          "خُبْزٌ",
+          "لَحْمٌ",
+          "أَرُزٌّ",
+          "حَلِيبٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "قَهْوَةٌ",
+        "options": [
+          "tea",
+          "milk",
+          "water",
+          "coffee"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"I want water.\"?",
+        "arabic": null,
+        "options": [
+          "أَشْرَبُ شَايًا.",
+          "أُحِبُّ الْأَرُزَّ.",
+          "أُرِيدُ مَاءً.",
+          "اَلطَّعَامُ لَذِيذٌ."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "لَذِيذٌ",
+        "options": [
+          "hungry",
+          "delicious",
+          "hot",
+          "sweet"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What do you say before eating?",
+        "arabic": null,
+        "options": [
+          "بِسْمِ اللّٰهِ",
+          "مَعَ السَّلَامَةِ",
+          "صَبَاحُ الْخَيْرِ",
+          "شُكْرًا"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "title": "هَيَّا إِلَى الْمَسْجِدِ",
+    "topic": "Prayer",
+    "explanation": "هَيَّا إِلَى الْمَسْجِدِ means \"Let's go to the mosque!\". Learn the names of the five prayers. قَبْلَ means \"before\" and بَعْدَ means \"after\"; the next word ends with a kasra: بَعْدَ الصَّلَاةِ. After a prayer, people say تَقَبَّلَ اللّٰهُ (may Allah accept it).",
+    "words": [
+      {
+        "arabic": "صَلَاةٌ",
+        "english": "a prayer"
+      },
+      {
+        "arabic": "أَذَانٌ",
+        "english": "the call to prayer"
+      },
+      {
+        "arabic": "وُضُوءٌ",
+        "english": "ablution (wudu)"
+      },
+      {
+        "arabic": "إِمَامٌ",
+        "english": "an imam"
+      },
+      {
+        "arabic": "اَلْفَجْرُ",
+        "english": "the dawn prayer (Fajr)"
+      },
+      {
+        "arabic": "اَلظُّهْرُ",
+        "english": "the noon prayer (Dhuhr)"
+      },
+      {
+        "arabic": "اَلْعَصْرُ",
+        "english": "the afternoon prayer (Asr)"
+      },
+      {
+        "arabic": "اَلْمَغْرِبُ",
+        "english": "the sunset prayer (Maghrib)"
+      },
+      {
+        "arabic": "اَلْعِشَاءُ",
+        "english": "the night prayer (Isha)"
+      },
+      {
+        "arabic": "يَوْمُ الْجُمُعَةِ",
+        "english": "Friday"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: هَلْ سَمِعْتَ الْأَذَانَ؟ ب: نَعَمْ، هٰذَا أَذَانُ الظُّهْرِ.",
+        "english": "A: Did you hear the adhan? B: Yes, this is the adhan for Dhuhr."
+      },
+      {
+        "arabic": "أ: هَيَّا إِلَى الْمَسْجِدِ. ب: لَحْظَةً، أَتَوَضَّأُ أَوَّلًا.",
+        "english": "A: Let's go to the mosque. B: One moment, I'll make wudu first."
+      },
+      {
+        "arabic": "أ: مَتَى صَلَاةُ الْعَصْرِ؟ ب: بَعْدَ سَاعَةٍ تَقْرِيبًا.",
+        "english": "A: When is the Asr prayer? B: In about an hour."
+      },
+      {
+        "arabic": "أ: أَيْنَ تُصَلِّي الْجُمُعَةَ؟ ب: أُصَلِّي فِي الْمَسْجِدِ الْكَبِيرِ.",
+        "english": "A: Where do you pray Jumu'ah? B: I pray in the big mosque."
+      },
+      {
+        "arabic": "أَقْرَأُ الْقُرْآنَ بَعْدَ صَلَاةِ الْفَجْرِ.",
+        "english": "I read the Quran after the Fajr prayer."
+      },
+      {
+        "arabic": "أ: تَقَبَّلَ اللّٰهُ. ب: مِنَّا وَمِنْكُمْ.",
+        "english": "A: May Allah accept (it). B: From us and from you."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "وُضُوءٌ",
+        "options": [
+          "the call to prayer",
+          "an imam",
+          "ablution (wudu)",
+          "a prayer"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"after the prayer\"?",
+        "arabic": null,
+        "options": [
+          "قَبْلَ الصَّلَاةِ",
+          "بَعْدَ الصَّلَاةِ",
+          "فِي الصَّلَاةِ",
+          "إِلَى الصَّلَاةِ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which prayer is at sunset?",
+        "arabic": null,
+        "options": [
+          "اَلْمَغْرِبُ",
+          "اَلْفَجْرُ",
+          "اَلْعَصْرُ",
+          "اَلْعِشَاءُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هَيَّا إِلَى الْمَسْجِدِ.",
+        "options": [
+          "Where is the mosque?",
+          "This is a big mosque.",
+          "I pray in the mosque.",
+          "Let's go to the mosque."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "تَقَبَّلَ اللّٰهُ.",
+        "options": [
+          "Praise be to Allah.",
+          "In the name of Allah.",
+          "May Allah accept (it).",
+          "Peace be upon you."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1007,
+    "title": "مَاذَا تَدْرُسُ؟",
+    "topic": "Study",
+    "explanation": "مَاذَا تَدْرُسُ؟ means \"What do you study?\". For \"we\", the present verb starts with نَـ: نَدْرُسُ (we study), نَكْتُبُ (we write). Add ـنَا to a word to say \"our\": مُدَرِّسُنَا (our teacher).",
+    "words": [
+      {
+        "arabic": "مَدْرَسَةٌ",
+        "english": "a school"
+      },
+      {
+        "arabic": "جَامِعَةٌ",
+        "english": "a university"
+      },
+      {
+        "arabic": "فَصْلٌ",
+        "english": "a class, a classroom"
+      },
+      {
+        "arabic": "مُدَرِّسٌ",
+        "english": "a teacher"
+      },
+      {
+        "arabic": "طَالِبٌ",
+        "english": "a student"
+      },
+      {
+        "arabic": "دَرْسٌ",
+        "english": "a lesson"
+      },
+      {
+        "arabic": "دَفْتَرٌ",
+        "english": "a notebook"
+      },
+      {
+        "arabic": "وَاجِبٌ",
+        "english": "homework"
+      },
+      {
+        "arabic": "اِمْتِحَانٌ",
+        "english": "an exam"
+      },
+      {
+        "arabic": "لُغَةٌ",
+        "english": "a language"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَاذَا تَدْرُسُ؟ ب: أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+        "english": "A: What do you study? B: I study the Arabic language."
+      },
+      {
+        "arabic": "أ: أَيْنَ تَدْرُسُ؟ ب: أَدْرُسُ فِي الْجَامِعَةِ.",
+        "english": "A: Where do you study? B: I study at the university."
+      },
+      {
+        "arabic": "أ: مَنْ مُدَرِّسُكُمْ؟ ب: مُدَرِّسُنَا الْأُسْتَاذُ أَحْمَدُ.",
+        "english": "A: Who is your teacher? B: Our teacher is Ustadh Ahmad."
+      },
+      {
+        "arabic": "أ: هَلْ فَهِمْتَ الدَّرْسَ؟ ب: نَعَمْ، فَهِمْتُهُ جَيِّدًا.",
+        "english": "A: Did you understand the lesson? B: Yes, I understood it well."
+      },
+      {
+        "arabic": "أ: مَتَى الِامْتِحَانُ؟ ب: يَوْمَ الْخَمِيسِ.",
+        "english": "A: When is the exam? B: On Thursday."
+      },
+      {
+        "arabic": "نَحْنُ نَكْتُبُ الْوَاجِبَ فِي الدَّفْتَرِ.",
+        "english": "We write the homework in the notebook."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "اِمْتِحَانٌ",
+        "options": [
+          "a lesson",
+          "homework",
+          "a notebook",
+          "an exam"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"we study\"?",
+        "arabic": null,
+        "options": [
+          "أَدْرُسُ",
+          "تَدْرُسُ",
+          "نَدْرُسُ",
+          "يَدْرُسُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مُدَرِّسُنَا",
+        "options": [
+          "my teacher",
+          "our teacher",
+          "your teacher",
+          "a teacher"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"a university\"?",
+        "arabic": null,
+        "options": [
+          "جَامِعَةٌ",
+          "مَدْرَسَةٌ",
+          "فَصْلٌ",
+          "لُغَةٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هَلْ فَهِمْتَ الدَّرْسَ؟",
+        "options": [
+          "What do you study?",
+          "Where is the lesson?",
+          "When is the exam?",
+          "Did you understand the lesson?"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1008,
+    "title": "مَا عَمَلُكَ؟",
+    "topic": "Work and jobs",
+    "explanation": "مَا عَمَلُكَ؟ means \"What is your job?\". Answer: أَنَا مُهَنْدِسٌ (I am an engineer). For a woman, add ـَةٌ to most job words: طَبِيبٌ → طَبِيبَةٌ, مُوَظَّفٌ → مُوَظَّفَةٌ.",
+    "words": [
+      {
+        "arabic": "عَمَلٌ",
+        "english": "work, a job"
+      },
+      {
+        "arabic": "مُهَنْدِسٌ",
+        "english": "an engineer"
+      },
+      {
+        "arabic": "طَبِيبٌ",
+        "english": "a doctor"
+      },
+      {
+        "arabic": "مُمَرِّضَةٌ",
+        "english": "a nurse (woman)"
+      },
+      {
+        "arabic": "تَاجِرٌ",
+        "english": "a merchant, a trader"
+      },
+      {
+        "arabic": "مُوَظَّفٌ",
+        "english": "an employee"
+      },
+      {
+        "arabic": "سَائِقٌ",
+        "english": "a driver"
+      },
+      {
+        "arabic": "شَرِكَةٌ",
+        "english": "a company"
+      },
+      {
+        "arabic": "مَكْتَبٌ",
+        "english": "an office"
+      },
+      {
+        "arabic": "مُسْتَشْفًى",
+        "english": "a hospital"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَا عَمَلُكَ؟ ب: أَنَا مُهَنْدِسٌ.",
+        "english": "A: What is your job? B: I am an engineer."
+      },
+      {
+        "arabic": "أ: أَيْنَ تَعْمَلُ؟ ب: أَعْمَلُ فِي شَرِكَةٍ كَبِيرَةٍ.",
+        "english": "A: Where do you work? B: I work in a big company."
+      },
+      {
+        "arabic": "أ: وَمَا عَمَلُ أُخْتِكَ؟ ب: هِيَ طَبِيبَةٌ فِي الْمُسْتَشْفَى.",
+        "english": "A: And what is your sister's job? B: She is a doctor in the hospital."
+      },
+      {
+        "arabic": "أ: هَلْ أَبُوكَ مُوَظَّفٌ؟ ب: لَا، هُوَ تَاجِرٌ.",
+        "english": "A: Is your father an employee? B: No, he is a merchant."
+      },
+      {
+        "arabic": "أ: هَلْ تُحِبُّ عَمَلَكَ؟ ب: نَعَمْ، أُحِبُّهُ كَثِيرًا.",
+        "english": "A: Do you like your job? B: Yes, I like it a lot."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا عَمَلُكَ؟",
+        "options": [
+          "What is your job?",
+          "Where do you work?",
+          "Who are you?",
+          "Do you like your job?"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"a doctor (woman)\"?",
+        "arabic": null,
+        "options": [
+          "طَبِيبٌ",
+          "مُمَرِّضٌ",
+          "مُوَظَّفٌ",
+          "طَبِيبَةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سَائِقٌ",
+        "options": [
+          "a merchant",
+          "an engineer",
+          "a driver",
+          "an employee"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مُسْتَشْفًى",
+        "options": [
+          "an office",
+          "a hospital",
+          "a company",
+          "a school"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I work in a company.\"?",
+        "arabic": null,
+        "options": [
+          "أَعْمَلُ فِي شَرِكَةٍ.",
+          "أَدْرُسُ فِي شَرِكَةٍ.",
+          "أَسْكُنُ فِي شَرِكَةٍ.",
+          "أَذْهَبُ إِلَى شَرِكَةٍ."
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1009,
+    "title": "بِكَمْ هٰذَا؟",
+    "topic": "Shopping",
+    "explanation": "بِكَمْ هٰذَا؟ means \"How much is this?\". Use هٰذَا for a masculine thing and هٰذِهِ for a feminine thing. After numbers like 30, 40, 50, the word is singular with -an: خَمْسُونَ رِيَالًا. Use غَالٍ (expensive) and رَخِيصٌ (cheap) to talk about prices.",
+    "words": [
+      {
+        "arabic": "سُوقٌ",
+        "english": "a market"
+      },
+      {
+        "arabic": "دُكَّانٌ",
+        "english": "a shop"
+      },
+      {
+        "arabic": "ثَمَنٌ",
+        "english": "a price"
+      },
+      {
+        "arabic": "رِيَالٌ",
+        "english": "a riyal"
+      },
+      {
+        "arabic": "غَالٍ",
+        "english": "expensive"
+      },
+      {
+        "arabic": "رَخِيصٌ",
+        "english": "cheap"
+      },
+      {
+        "arabic": "قَمِيصٌ",
+        "english": "a shirt"
+      },
+      {
+        "arabic": "حِذَاءٌ",
+        "english": "shoes, a pair of shoes"
+      },
+      {
+        "arabic": "يَشْتَرِي",
+        "english": "he buys"
+      },
+      {
+        "arabic": "يَبِيعُ",
+        "english": "he sells"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: بِكَمْ هٰذَا الْقَمِيصُ؟ ب: بِخَمْسِينَ رِيَالًا.",
+        "english": "A: How much is this shirt? B: Fifty riyals."
+      },
+      {
+        "arabic": "أ: هٰذَا غَالٍ! هَلْ عِنْدَكَ قَمِيصٌ أَرْخَصُ؟ ب: نَعَمْ، هٰذَا بِثَلَاثِينَ رِيَالًا.",
+        "english": "A: This is expensive! Do you have a cheaper shirt? B: Yes, this one is thirty riyals."
+      },
+      {
+        "arabic": "أ: أُرِيدُ أَنْ أَشْتَرِيَ حِذَاءً. ب: تَفَضَّلْ، هٰذَا حِذَاءٌ جَمِيلٌ.",
+        "english": "A: I want to buy shoes. B: Here you are, these are nice shoes."
+      },
+      {
+        "arabic": "أ: أَيْنَ السُّوقُ؟ ب: اَلسُّوقُ قَرِيبَةٌ مِنْ هُنَا.",
+        "english": "A: Where is the market? B: The market is near here."
+      },
+      {
+        "arabic": "أ: سَآخُذُهُ. ب: شُكْرًا لَكَ.",
+        "english": "A: I will take it. B: Thank you."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "بِكَمْ هٰذَا؟",
+        "options": [
+          "What is this?",
+          "How much is this?",
+          "Where is this?",
+          "Is this cheap?"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"cheap\"?",
+        "arabic": null,
+        "options": [
+          "رَخِيصٌ",
+          "غَالٍ",
+          "جَمِيلٌ",
+          "قَرِيبٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "يَشْتَرِي",
+        "options": [
+          "he sells",
+          "he goes",
+          "he takes",
+          "he buys"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سُوقٌ",
+        "options": [
+          "a shop",
+          "a price",
+          "a market",
+          "a shirt"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"fifty riyals\"?",
+        "arabic": null,
+        "options": [
+          "خَمْسُونَ رِيَالٌ",
+          "خَمْسُونَ رِيَالًا",
+          "خَمْسُونَ رِيَالَاتٍ",
+          "خَمْسَةُ رِيَالٍ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "title": "كَيْفَ الْجَوُّ الْيَوْمَ؟",
+    "topic": "Weather and seasons",
+    "explanation": "كَيْفَ الْجَوُّ؟ means \"How is the weather?\". Answer: اَلْجَوُّ حَارٌّ (hot) or اَلْجَوُّ بَارِدٌ (cold). For the past, use كَانَ, and the describing word ends in -an: كَانَ الْجَوُّ بَارِدًا (the weather was cold). Note: فَصْلٌ can mean a season or a classroom.",
+    "words": [
+      {
+        "arabic": "جَوٌّ",
+        "english": "weather"
+      },
+      {
+        "arabic": "حَارٌّ",
+        "english": "hot"
+      },
+      {
+        "arabic": "بَارِدٌ",
+        "english": "cold"
+      },
+      {
+        "arabic": "مُعْتَدِلٌ",
+        "english": "mild"
+      },
+      {
+        "arabic": "مَطَرٌ",
+        "english": "rain"
+      },
+      {
+        "arabic": "شَمْسٌ",
+        "english": "sun"
+      },
+      {
+        "arabic": "صَيْفٌ",
+        "english": "summer"
+      },
+      {
+        "arabic": "شِتَاءٌ",
+        "english": "winter"
+      },
+      {
+        "arabic": "رَبِيعٌ",
+        "english": "spring"
+      },
+      {
+        "arabic": "خَرِيفٌ",
+        "english": "autumn"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: كَيْفَ الْجَوُّ الْيَوْمَ؟ ب: اَلْجَوُّ حَارٌّ جِدًّا.",
+        "english": "A: How is the weather today? B: The weather is very hot."
+      },
+      {
+        "arabic": "أ: هَلْ يَنْزِلُ الْمَطَرُ عِنْدَكُمْ كَثِيرًا؟ ب: نَعَمْ، فِي الشِّتَاءِ.",
+        "english": "A: Does it rain a lot where you are? B: Yes, in winter."
+      },
+      {
+        "arabic": "كَانَ الْجَوُّ بَارِدًا أَمْسِ.",
+        "english": "The weather was cold yesterday."
+      },
+      {
+        "arabic": "أ: أَيَّ فَصْلٍ تُحِبُّ؟ ب: أُحِبُّ الرَّبِيعَ، لِأَنَّ الْجَوَّ فِيهِ مُعْتَدِلٌ.",
+        "english": "A: Which season do you like? B: I like spring, because the weather is mild in it."
+      },
+      {
+        "arabic": "اَلشَّمْسُ مُشْرِقَةٌ، وَالسَّمَاءُ صَافِيَةٌ.",
+        "english": "The sun is shining, and the sky is clear."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "كَيْفَ الْجَوُّ؟",
+        "options": [
+          "How are you?",
+          "Where is the sun?",
+          "How is the weather?",
+          "Is it hot?"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"cold\"?",
+        "arabic": null,
+        "options": [
+          "حَارٌّ",
+          "بَارِدٌ",
+          "مُعْتَدِلٌ",
+          "جَمِيلٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "شِتَاءٌ",
+        "options": [
+          "winter",
+          "summer",
+          "spring",
+          "autumn"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَطَرٌ",
+        "options": [
+          "sun",
+          "wind",
+          "snow",
+          "rain"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Which is correct? \"The weather was hot.\"",
+        "arabic": null,
+        "options": [
+          "كَانَ الْجَوُّ حَارٌّ.",
+          "كَانَ الْجَوَّ حَارٌّ.",
+          "كَانَ الْجَوُّ حَارًّا.",
+          "كَانَ الْجَوِّ حَارًّا."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1011,
+    "title": "مِنْ أَيِّ بَلَدٍ أَنْتَ؟",
+    "topic": "People and places",
+    "explanation": "مِنْ أَيِّ بَلَدٍ أَنْتَ؟ means \"Which country are you from?\". To make a nationality, add ـِيٌّ to the country name: مِصْرُ → مِصْرِيٌّ (Egyptian). For a woman, add ـِيَّةٌ: مِصْرِيَّةٌ.",
+    "words": [
+      {
+        "arabic": "بَلَدٌ",
+        "english": "a country"
+      },
+      {
+        "arabic": "مَدِينَةٌ",
+        "english": "a city"
+      },
+      {
+        "arabic": "قَرْيَةٌ",
+        "english": "a village"
+      },
+      {
+        "arabic": "عَاصِمَةٌ",
+        "english": "a capital city"
+      },
+      {
+        "arabic": "جِنْسِيَّةٌ",
+        "english": "a nationality"
+      },
+      {
+        "arabic": "جَبَلٌ",
+        "english": "a mountain"
+      },
+      {
+        "arabic": "نَهْرٌ",
+        "english": "a river"
+      },
+      {
+        "arabic": "بَحْرٌ",
+        "english": "a sea"
+      },
+      {
+        "arabic": "مَشْهُورٌ",
+        "english": "famous"
+      },
+      {
+        "arabic": "جَمِيلٌ",
+        "english": "beautiful"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مِنْ أَيِّ بَلَدٍ أَنْتَ؟ ب: أَنَا مِنْ مِصْرَ، أَنَا مِصْرِيٌّ.",
+        "english": "A: Which country are you from? B: I am from Egypt, I am Egyptian."
+      },
+      {
+        "arabic": "أ: مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟ ب: عَاصِمَتُهَا طَشْقَنْدُ.",
+        "english": "A: What is the capital of Uzbekistan? B: Its capital is Tashkent."
+      },
+      {
+        "arabic": "أ: هَلْ مَدِينَتُكَ كَبِيرَةٌ؟ ب: لَا، هِيَ صَغِيرَةٌ وَجَمِيلَةٌ.",
+        "english": "A: Is your city big? B: No, it is small and beautiful."
+      },
+      {
+        "arabic": "أ: مَا جِنْسِيَّتُكِ؟ ب: أَنَا سُعُودِيَّةٌ.",
+        "english": "A: What is your nationality? (to a woman) B: I am Saudi."
+      },
+      {
+        "arabic": "فِي بَلَدِي جِبَالٌ عَالِيَةٌ وَأَنْهَارٌ كَثِيرَةٌ.",
+        "english": "In my country there are high mountains and many rivers."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "بَلَدٌ",
+        "options": [
+          "a city",
+          "a village",
+          "a river",
+          "a country"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"Egyptian (a man)\"?",
+        "arabic": null,
+        "options": [
+          "مِصْرِيَّةٌ",
+          "مِصْرُ",
+          "مِصْرِيٌّ",
+          "مِنْ مِصْرَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "عَاصِمَةٌ",
+        "options": [
+          "a nationality",
+          "a capital city",
+          "a mountain",
+          "a sea"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مِنْ أَيِّ بَلَدٍ أَنْتَ؟",
+        "options": [
+          "Which country are you from?",
+          "Where do you live?",
+          "Is your city big?",
+          "What is your name?"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"a famous city\"?",
+        "arabic": null,
+        "options": [
+          "مَدِينَةٌ مَشْهُورٌ",
+          "مَدِينَةٌ كَبِيرَةٌ",
+          "قَرْيَةٌ مَشْهُورَةٌ",
+          "مَدِينَةٌ مَشْهُورَةٌ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1012,
+    "title": "مَا هِوَايَتُكَ؟",
+    "topic": "Hobbies",
+    "explanation": "مَا هِوَايَتُكَ؟ means \"What is your hobby?\". Use أُحِبُّ (I like) + an activity word with الْ: أُحِبُّ الْقِرَاءَةَ (I like reading). The activity word ends with a fatha after أُحِبُّ. You can also say أُحِبُّهَا (I like it) for a feminine word.",
+    "words": [
+      {
+        "arabic": "هِوَايَةٌ",
+        "english": "a hobby"
+      },
+      {
+        "arabic": "قِرَاءَةٌ",
+        "english": "reading"
+      },
+      {
+        "arabic": "سِبَاحَةٌ",
+        "english": "swimming"
+      },
+      {
+        "arabic": "رَسْمٌ",
+        "english": "drawing"
+      },
+      {
+        "arabic": "طَبْخٌ",
+        "english": "cooking"
+      },
+      {
+        "arabic": "مَشْيٌ",
+        "english": "walking"
+      },
+      {
+        "arabic": "رِيَاضَةٌ",
+        "english": "sport"
+      },
+      {
+        "arabic": "كُرَةُ الْقَدَمِ",
+        "english": "football"
+      },
+      {
+        "arabic": "يَلْعَبُ",
+        "english": "he plays"
+      },
+      {
+        "arabic": "وَقْتُ الْفَرَاغِ",
+        "english": "free time"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَا هِوَايَتُكَ؟ ب: هِوَايَتِي الْقِرَاءَةُ.",
+        "english": "A: What is your hobby? B: My hobby is reading."
+      },
+      {
+        "arabic": "أ: مَاذَا تَفْعَلُ فِي وَقْتِ الْفَرَاغِ؟ ب: أَلْعَبُ كُرَةَ الْقَدَمِ مَعَ أَصْدِقَائِي.",
+        "english": "A: What do you do in your free time? B: I play football with my friends."
+      },
+      {
+        "arabic": "أ: هَلْ تُحِبُّ السِّبَاحَةَ؟ ب: نَعَمْ، أُحِبُّهَا كَثِيرًا.",
+        "english": "A: Do you like swimming? B: Yes, I like it a lot."
+      },
+      {
+        "arabic": "أ: أَيَّ رِيَاضَةٍ تُحِبُّ؟ ب: أُحِبُّ الْمَشْيَ فِي الْحَدِيقَةِ.",
+        "english": "A: Which sport do you like? B: I like walking in the park."
+      },
+      {
+        "arabic": "أُخْتِي تُحِبُّ الرَّسْمَ وَالطَّبْخَ.",
+        "english": "My sister likes drawing and cooking."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "هِوَايَةٌ",
+        "options": [
+          "a hobby",
+          "a sport",
+          "free time",
+          "a friend"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"I like reading.\"?",
+        "arabic": null,
+        "options": [
+          "أُحِبُّ الْقِرَاءَةُ.",
+          "هِوَايَتِي الرَّسْمُ.",
+          "أَلْعَبُ الْقِرَاءَةَ.",
+          "أُحِبُّ الْقِرَاءَةَ."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "سِبَاحَةٌ",
+        "options": [
+          "walking",
+          "cooking",
+          "swimming",
+          "drawing"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "وَقْتُ الْفَرَاغِ",
+        "options": [
+          "every day",
+          "free time",
+          "a hobby",
+          "an hour"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"he plays\"?",
+        "arabic": null,
+        "options": [
+          "يَلْعَبُ",
+          "يُحِبُّ",
+          "يَذْهَبُ",
+          "يَقْرَأُ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "title": "رِحْلَةً سَعِيدَةً",
+    "topic": "Travel",
+    "explanation": "To talk about the future, add سَـ before a present verb: سَأُسَافِرُ (I will travel). إِلَى أَيْنَ؟ means \"to where?\". When a friend travels, say رِحْلَةً سَعِيدَةً (have a nice trip).",
+    "words": [
+      {
+        "arabic": "سَفَرٌ",
+        "english": "travel"
+      },
+      {
+        "arabic": "رِحْلَةٌ",
+        "english": "a trip, a flight"
+      },
+      {
+        "arabic": "مَطَارٌ",
+        "english": "an airport"
+      },
+      {
+        "arabic": "طَائِرَةٌ",
+        "english": "an airplane"
+      },
+      {
+        "arabic": "تَذْكِرَةٌ",
+        "english": "a ticket"
+      },
+      {
+        "arabic": "جَوَازُ السَّفَرِ",
+        "english": "a passport"
+      },
+      {
+        "arabic": "حَقِيبَةٌ",
+        "english": "a bag, a suitcase"
+      },
+      {
+        "arabic": "فُنْدُقٌ",
+        "english": "a hotel"
+      },
+      {
+        "arabic": "يُسَافِرُ",
+        "english": "he travels"
+      },
+      {
+        "arabic": "يَصِلُ",
+        "english": "he arrives"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: إِلَى أَيْنَ تُسَافِرُ؟ ب: سَأُسَافِرُ إِلَى الْمَدِينَةِ الْمُنَوَّرَةِ.",
+        "english": "A: Where are you traveling to? B: I will travel to Madinah."
+      },
+      {
+        "arabic": "أ: مَتَى تُقْلِعُ الطَّائِرَةُ؟ ب: فِي السَّاعَةِ الْعَاشِرَةِ.",
+        "english": "A: When does the plane take off? B: At ten o'clock."
+      },
+      {
+        "arabic": "أ: جَوَازُ السَّفَرِ وَالتَّذْكِرَةُ، مِنْ فَضْلِكَ. ب: تَفَضَّلْ.",
+        "english": "A: Passport and ticket, please. B: Here you are."
+      },
+      {
+        "arabic": "أ: كَمْ حَقِيبَةً مَعَكَ؟ ب: حَقِيبَةٌ وَاحِدَةٌ فَقَطْ.",
+        "english": "A: How many bags do you have? B: Only one bag."
+      },
+      {
+        "arabic": "سَأَصِلُ إِلَى الْفُنْدُقِ فِي الْمَسَاءِ.",
+        "english": "I will arrive at the hotel in the evening."
+      },
+      {
+        "arabic": "أ: رِحْلَةً سَعِيدَةً! ب: شُكْرًا، فِي أَمَانِ اللّٰهِ.",
+        "english": "A: Have a nice trip! B: Thank you, in Allah's care."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَطَارٌ",
+        "options": [
+          "an airplane",
+          "an airport",
+          "a hotel",
+          "a ticket"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"I will travel\"?",
+        "arabic": null,
+        "options": [
+          "سَأُسَافِرُ",
+          "أُسَافِرُ",
+          "سَافَرْتُ",
+          "تُسَافِرُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَوَازُ السَّفَرِ",
+        "options": [
+          "a ticket",
+          "a suitcase",
+          "a trip",
+          "a passport"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "رِحْلَةً سَعِيدَةً!",
+        "options": [
+          "Welcome!",
+          "Goodbye!",
+          "Have a nice trip!",
+          "Good morning!"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"a ticket\"?",
+        "arabic": null,
+        "options": [
+          "حَقِيبَةٌ",
+          "تَذْكِرَةٌ",
+          "طَائِرَةٌ",
+          "رِحْلَةٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 1014,
+    "title": "حَجٌّ مَبْرُورٌ",
+    "topic": "Hajj and Umrah",
+    "explanation": "For the past tense, a verb ends in ـْتُ for \"I\": ذَهَبْتُ (I went), شَرِبْتُ (I drank). For \"we\", it ends in ـْنَا: طُفْنَا (we did tawaf). When a pilgrim comes back, say حَجٌّ مَبْرُورٌ (may your Hajj be accepted).",
+    "words": [
+      {
+        "arabic": "حَجٌّ",
+        "english": "Hajj (the pilgrimage)"
+      },
+      {
+        "arabic": "عُمْرَةٌ",
+        "english": "Umrah (the lesser pilgrimage)"
+      },
+      {
+        "arabic": "حَاجٌّ",
+        "english": "a pilgrim"
+      },
+      {
+        "arabic": "مَكَّةُ الْمُكَرَّمَةُ",
+        "english": "Makkah"
+      },
+      {
+        "arabic": "اَلْكَعْبَةُ",
+        "english": "the Kaaba"
+      },
+      {
+        "arabic": "إِحْرَامٌ",
+        "english": "ihram"
+      },
+      {
+        "arabic": "طَوَافٌ",
+        "english": "tawaf (going around the Kaaba)"
+      },
+      {
+        "arabic": "سَعْيٌ",
+        "english": "sa'y (walking between Safa and Marwah)"
+      },
+      {
+        "arabic": "عَرَفَةُ",
+        "english": "Arafah"
+      },
+      {
+        "arabic": "مَاءُ زَمْزَمَ",
+        "english": "Zamzam water"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: هَلْ ذَهَبْتَ إِلَى الْحَجِّ؟ ب: نَعَمْ، حَجَجْتُ قَبْلَ سَنَتَيْنِ.",
+        "english": "A: Have you gone to Hajj? B: Yes, I did Hajj two years ago."
+      },
+      {
+        "arabic": "أ: مَتَى سَتَعْتَمِرُ؟ ب: سَأَعْتَمِرُ فِي رَمَضَانَ، إِنْ شَاءَ اللّٰهُ.",
+        "english": "A: When will you do Umrah? B: I will do Umrah in Ramadan, if Allah wills."
+      },
+      {
+        "arabic": "طُفْنَا حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ.",
+        "english": "We went around the Kaaba seven times."
+      },
+      {
+        "arabic": "شَرِبْتُ مَاءَ زَمْزَمَ، وَالْحَمْدُ لِلّٰهِ.",
+        "english": "I drank Zamzam water, praise be to Allah."
+      },
+      {
+        "arabic": "أ: حَجٌّ مَبْرُورٌ! ب: جَزَاكَ اللّٰهُ خَيْرًا.",
+        "english": "A: May your Hajj be accepted! B: May Allah reward you with good."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "طَوَافٌ",
+        "options": [
+          "walking between Safa and Marwah",
+          "a pilgrim",
+          "going around the Kaaba",
+          "Zamzam water"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"I went\"?",
+        "arabic": null,
+        "options": [
+          "ذَهَبَ",
+          "ذَهَبْتُ",
+          "أَذْهَبُ",
+          "ذَهَبْنَا"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "حَاجٌّ",
+        "options": [
+          "a pilgrim",
+          "Hajj",
+          "Umrah",
+          "ihram"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "حَجٌّ مَبْرُورٌ!",
+        "options": [
+          "Have a nice trip!",
+          "Eid Mubarak!",
+          "Welcome!",
+          "May your Hajj be accepted!"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "جَزَاكَ اللّٰهُ خَيْرًا.",
+        "options": [
+          "If Allah wills.",
+          "Praise be to Allah.",
+          "May Allah reward you with good.",
+          "May Allah accept it."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1015,
+    "title": "سَلَامَتُكَ",
+    "topic": "Health",
+    "explanation": "مَا بِكَ؟ means \"What is wrong with you?\". To say what hurts, use عِنْدِي (I have): عِنْدِي صُدَاعٌ (I have a headache). When someone is sick, say سَلَامَتُكَ (get well soon). The answer is اَللّٰهُ يُسَلِّمُكَ.",
+    "words": [
+      {
+        "arabic": "صِحَّةٌ",
+        "english": "health"
+      },
+      {
+        "arabic": "مَرِيضٌ",
+        "english": "sick, a patient"
+      },
+      {
+        "arabic": "أَلَمٌ",
+        "english": "pain"
+      },
+      {
+        "arabic": "صُدَاعٌ",
+        "english": "a headache"
+      },
+      {
+        "arabic": "حُمًّى",
+        "english": "a fever"
+      },
+      {
+        "arabic": "رَأْسٌ",
+        "english": "a head"
+      },
+      {
+        "arabic": "بَطْنٌ",
+        "english": "a stomach, a belly"
+      },
+      {
+        "arabic": "دَوَاءٌ",
+        "english": "medicine"
+      },
+      {
+        "arabic": "عِيَادَةٌ",
+        "english": "a clinic"
+      },
+      {
+        "arabic": "صَيْدَلِيَّةٌ",
+        "english": "a pharmacy"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: مَا بِكَ؟ ب: عِنْدِي صُدَاعٌ شَدِيدٌ.",
+        "english": "A: What is wrong? B: I have a bad headache."
+      },
+      {
+        "arabic": "أ: سَلَامَتُكَ! ب: اَللّٰهُ يُسَلِّمُكَ.",
+        "english": "A: Get well soon! B: May Allah keep you safe."
+      },
+      {
+        "arabic": "أ: هَلْ عِنْدَكَ حُمًّى؟ ب: نَعَمْ، عِنْدِي حُمًّى خَفِيفَةٌ.",
+        "english": "A: Do you have a fever? B: Yes, I have a light fever."
+      },
+      {
+        "arabic": "أ: أَشْعُرُ بِأَلَمٍ فِي بَطْنِي. ب: اِذْهَبْ إِلَى الطَّبِيبِ.",
+        "english": "A: I feel pain in my stomach. B: Go to the doctor."
+      },
+      {
+        "arabic": "خُذْ هٰذَا الدَّوَاءَ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+        "english": "Take this medicine three times a day."
+      },
+      {
+        "arabic": "أ: أَيْنَ الصَّيْدَلِيَّةُ؟ ب: بِجَانِبِ الْعِيَادَةِ.",
+        "english": "A: Where is the pharmacy? B: Next to the clinic."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "مَا بِكَ؟",
+        "options": [
+          "How are you?",
+          "Where are you?",
+          "Who are you?",
+          "What is wrong with you?"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"I have a headache.\"?",
+        "arabic": null,
+        "options": [
+          "عِنْدِي حُمًّى.",
+          "أَنَا مَرِيضٌ.",
+          "عِنْدِي صُدَاعٌ.",
+          "رَأْسِي كَبِيرٌ."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "دَوَاءٌ",
+        "options": [
+          "a clinic",
+          "medicine",
+          "a pharmacy",
+          "pain"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What do you say to a sick person?",
+        "arabic": null,
+        "options": [
+          "سَلَامَتُكَ",
+          "حَجٌّ مَبْرُورٌ",
+          "رِحْلَةً سَعِيدَةً",
+          "صَبَاحُ النُّورِ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "صَيْدَلِيَّةٌ",
+        "options": [
+          "a hospital",
+          "a clinic",
+          "a doctor",
+          "a pharmacy"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَرِيضٌ",
+        "options": [
+          "healthy",
+          "tired",
+          "sick",
+          "hungry"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1016,
+    "title": "عِيدٌ مُبَارَكٌ",
+    "topic": "Holidays and Eid",
+    "explanation": "On Eid, say عِيدٌ مُبَارَكٌ (blessed Eid) or كُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ (may you be well every year). إِجَازَةٌ is a holiday or a vacation. To ask about plans, say مَاذَا سَتَفْعَلُ؟ (What will you do?). Remember: سَـ + present verb = future.",
+    "words": [
+      {
+        "arabic": "عِيدٌ",
+        "english": "a festival, Eid"
+      },
+      {
+        "arabic": "عِيدُ الْفِطْرِ",
+        "english": "Eid al-Fitr"
+      },
+      {
+        "arabic": "عِيدُ الْأَضْحَى",
+        "english": "Eid al-Adha"
+      },
+      {
+        "arabic": "إِجَازَةٌ",
+        "english": "a holiday, a vacation"
+      },
+      {
+        "arabic": "هَدِيَّةٌ",
+        "english": "a gift"
+      },
+      {
+        "arabic": "زِيَارَةٌ",
+        "english": "a visit"
+      },
+      {
+        "arabic": "أَقَارِبُ",
+        "english": "relatives"
+      },
+      {
+        "arabic": "أُسْبُوعٌ",
+        "english": "a week"
+      },
+      {
+        "arabic": "شَهْرٌ",
+        "english": "a month"
+      },
+      {
+        "arabic": "مَلَابِسُ",
+        "english": "clothes"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أ: عِيدٌ مُبَارَكٌ! ب: عِيدٌ مُبَارَكٌ، وَكُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ.",
+        "english": "A: Blessed Eid! B: Blessed Eid, and may you be well every year."
+      },
+      {
+        "arabic": "أ: مَاذَا سَتَفْعَلُ فِي الْإِجَازَةِ؟ ب: سَأَزُورُ أَهْلِي فِي الْقَرْيَةِ.",
+        "english": "A: What will you do in the holiday? B: I will visit my family in the village."
+      },
+      {
+        "arabic": "أ: كَمْ مُدَّةُ إِجَازَتِكَ؟ ب: أُسْبُوعَانِ.",
+        "english": "A: How long is your vacation? B: Two weeks."
+      },
+      {
+        "arabic": "فِي الْعِيدِ نَلْبَسُ مَلَابِسَ جَدِيدَةً وَنَزُورُ الْأَقَارِبَ.",
+        "english": "On Eid we wear new clothes and visit our relatives."
+      },
+      {
+        "arabic": "أَعْطَانِي أَبِي هَدِيَّةً جَمِيلَةً.",
+        "english": "My father gave me a beautiful gift."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "arabic": "إِجَازَةٌ",
+        "options": [
+          "a holiday, a vacation",
+          "a gift",
+          "a visit",
+          "a week"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"Blessed Eid!\"?",
+        "arabic": null,
+        "options": [
+          "حَجٌّ مَبْرُورٌ!",
+          "سَلَامَتُكَ!",
+          "أَهْلًا وَسَهْلًا!",
+          "عِيدٌ مُبَارَكٌ!"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "هَدِيَّةٌ",
+        "options": [
+          "clothes",
+          "relatives",
+          "a gift",
+          "a month"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "arabic": "مَاذَا سَتَفْعَلُ؟",
+        "options": [
+          "What did you do?",
+          "What will you do?",
+          "What do you want?",
+          "What is this?"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"a month\"?",
+        "arabic": null,
+        "options": [
+          "شَهْرٌ",
+          "أُسْبُوعٌ",
+          "يَوْمٌ",
+          "عَامٌ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  }
+]
