@@ -1,0 +1,322 @@
+//
+//  tutor_page.dart
+//  arabic_learn
+//
+//  Created by Rakhim Abdullayev on 16.12.2026.
+//
+//  Tutor tab: one-time model download, then an iMessage-style chat.
+//
+
+import 'package:arabic_learn/application/tutor/tutor_cubit.dart';
+import 'package:arabic_learn/common/theme/core/functions.dart';
+import 'package:arabic_learn/common/words/words.dart';
+import 'package:arabic_learn/di.dart';
+import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart';
+import 'package:easy_localization/easy_localization.dart';
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart' show SelectableText;
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:google_fonts/google_fonts.dart';
+
+class TutorPage extends StatelessWidget {
+  const TutorPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final language = context.locale.languageCode == 'uz' ? 'Uzbek' : 'English';
+    return BlocProvider(
+      create: (_) => di<TutorCubit>()..init(language),
+      child: BlocBuilder<TutorCubit, TutorState>(
+        builder: (context, state) => CupertinoPageScaffold(
+          backgroundColor: context.appColors.scaffoldBackground,
+          navigationBar: CupertinoNavigationBar(
+            middle: Text(Words.tutor.str),
+            trailing:
+                state.stage == TutorStage.ready && state.messages.isNotEmpty
+                ? CupertinoButton(
+                    padding: .zero,
+                    onPressed: context.read<TutorCubit>().newChat,
+                    child: const Icon(CupertinoIcons.square_pencil),
+                  )
+                : null,
+          ),
+          child: SafeArea(
+            child: switch (state.stage) {
+              TutorStage.ready => _Chat(state: state),
+              _ => _Setup(state: state),
+            },
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Download, loading and error states.
+class _Setup extends StatelessWidget {
+  final TutorState state;
+
+  const _Setup({required this.state});
+
+  @override
+  Widget build(BuildContext context) {
+    final cubit = context.read<TutorCubit>();
+    final c = context.appColors;
+    return Center(
+      child: Padding(
+        padding: const .all(32),
+        child: Column(
+          mainAxisSize: .min,
+          children: [
+            Container(
+              width: 88,
+              height: 88,
+              decoration: BoxDecoration(
+                color: c.primary.withValues(alpha: 0.12),
+                shape: .circle,
+              ),
+              child: Icon(CupertinoIcons.sparkles, size: 44, color: c.primary),
+            ),
+            const SizedBox(height: 20),
+            Text(Words.tutor.str, style: context.textStyles.pageTitle),
+            const SizedBox(height: 8),
+            Text(
+              Words.tutorIntro.str,
+              textAlign: .center,
+              style: context.textStyles.secondary,
+            ),
+            const SizedBox(height: 28),
+            ...switch (state.stage) {
+              TutorStage.checking || TutorStage.loading => [
+                const CupertinoActivityIndicator(radius: 14),
+                const SizedBox(height: 12),
+                Text(
+                  Words.tutorLoading.str,
+                  style: context.textStyles.secondary,
+                ),
+              ],
+              TutorStage.downloading => [
+                ClipRRect(
+                  borderRadius: .circular(4),
+                  child: LinearProgressBar(value: state.progress / 100),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  Words.tutorDownloading.tr(args: ['${state.progress}']),
+                  style: context.textStyles.secondary,
+                ),
+              ],
+              TutorStage.failed => [
+                Text(
+                  Words.tutorFailed.str,
+                  textAlign: .center,
+                  style: context.textStyles.secondary.copyWith(color: c.error),
+                ),
+                const SizedBox(height: 16),
+                CupertinoButton.filled(
+                  onPressed: cubit.download,
+                  child: Text(Words.tryAgain.str),
+                ),
+              ],
+              _ => [
+                SizedBox(
+                  width: double.infinity,
+                  child: CupertinoButton.filled(
+                    onPressed: cubit.download,
+                    child: Text(Words.tutorDownload.str),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  Words.tutorDownloadDesc.tr(args: ['${TutorService.sizeGb}']),
+                  textAlign: .center,
+                  style: context.textStyles.secondary.copyWith(fontSize: 13),
+                ),
+              ],
+            },
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Thin iOS-style progress bar.
+class LinearProgressBar extends StatelessWidget {
+  final double value;
+
+  const LinearProgressBar({super.key, required this.value});
+
+  @override
+  Widget build(BuildContext context) => Container(
+    height: 6,
+    color: context.appColors.surfaceSelected,
+    alignment: AlignmentDirectional.centerStart,
+    child: FractionallySizedBox(
+      widthFactor: value.clamp(0, 1),
+      child: Container(color: context.appColors.primary),
+    ),
+  );
+}
+
+class _Chat extends StatefulWidget {
+  final TutorState state;
+
+  const _Chat({required this.state});
+
+  @override
+  State<_Chat> createState() => _ChatState();
+}
+
+class _ChatState extends State<_Chat> {
+  final _input = TextEditingController();
+
+  @override
+  void dispose() {
+    _input.dispose();
+    super.dispose();
+  }
+
+  void _send() {
+    context.read<TutorCubit>().ask(_input.text);
+    _input.clear();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final state = widget.state;
+    final c = context.appColors;
+    // Newest at the bottom: the list is reversed.
+    final messages = state.messages.reversed.toList();
+    return Column(
+      children: [
+        Expanded(
+          child: messages.isEmpty
+              ? Center(
+                  child: Padding(
+                    padding: const .all(32),
+                    child: Text(
+                      '${Words.tutorIntro.str}\n\n${Words.tutorExamples.str}',
+                      textAlign: .center,
+                      style: context.textStyles.secondary.copyWith(
+                        height: 1.8,
+                        fontFamilyFallback: [_arabicFont],
+                      ),
+                    ),
+                  ),
+                )
+              : ListView.builder(
+                  reverse: true,
+                  padding: const .symmetric(horizontal: 12, vertical: 12),
+                  itemCount: messages.length + (_waiting(state) ? 1 : 0),
+                  itemBuilder: (context, i) {
+                    if (_waiting(state)) {
+                      if (i == 0) return const _Typing();
+                      i--;
+                    }
+                    return _Bubble(message: messages[i]);
+                  },
+                ),
+        ),
+        Container(
+          padding: const .fromLTRB(12, 8, 8, 8),
+          color: c.surface.withValues(alpha: 0.92),
+          child: Row(
+            crossAxisAlignment: .end,
+            children: [
+              Expanded(
+                child: CupertinoTextField(
+                  controller: _input,
+                  placeholder: Words.tutorHint.str,
+                  minLines: 1,
+                  maxLines: 5,
+                  textInputAction: .send,
+                  onSubmitted: (_) => _send(),
+                  padding: const .symmetric(horizontal: 14, vertical: 9),
+                  style: context.textStyles.body.copyWith(
+                    fontFamilyFallback: [_arabicFont],
+                  ),
+                  decoration: BoxDecoration(
+                    color: c.scaffoldBackground,
+                    borderRadius: .circular(20),
+                    border: Border.all(color: c.border, width: 0.5),
+                  ),
+                ),
+              ),
+              CupertinoButton(
+                padding: const .only(left: 8, bottom: 2),
+                minimumSize: const Size(36, 36),
+                onPressed: state.isAnswering ? null : _send,
+                child: Icon(
+                  CupertinoIcons.arrow_up_circle_fill,
+                  size: 34,
+                  color: state.isAnswering ? c.border : c.primary,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
+  /// Answer requested but no text streamed yet.
+  bool _waiting(TutorState s) =>
+      s.isAnswering && (s.messages.lastOrNull?.isUser ?? false);
+}
+
+final _arabicFont = GoogleFonts.notoNaskhArabic().fontFamily!;
+
+class _Bubble extends StatelessWidget {
+  final TutorMessage message;
+
+  const _Bubble({required this.message});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.appColors;
+    final user = message.isUser;
+    return Align(
+      alignment: user
+          ? AlignmentDirectional.centerEnd
+          : AlignmentDirectional.centerStart,
+      child: Container(
+        margin: const .symmetric(vertical: 4),
+        constraints: BoxConstraints(
+          maxWidth: MediaQuery.sizeOf(context).width * 0.8,
+        ),
+        padding: const .symmetric(horizontal: 14, vertical: 9),
+        decoration: BoxDecoration(
+          color: user ? c.primary : c.surface,
+          borderRadius: .circular(18),
+        ),
+        child: SelectableText(
+          message.text.trim(),
+          style: context.textStyles.body.copyWith(
+            color: user ? c.onPrimary : c.textPrimary,
+            height: 1.7,
+            fontFamilyFallback: [_arabicFont],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Typing extends StatelessWidget {
+  const _Typing();
+
+  @override
+  Widget build(BuildContext context) => Align(
+    alignment: AlignmentDirectional.centerStart,
+    child: Container(
+      margin: const .symmetric(vertical: 4),
+      padding: const .symmetric(horizontal: 18, vertical: 12),
+      decoration: BoxDecoration(
+        color: context.appColors.surface,
+        borderRadius: .circular(18),
+      ),
+      child: const CupertinoActivityIndicator(),
+    ),
+  );
+}

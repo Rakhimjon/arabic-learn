@@ -8,6 +8,7 @@ import '../pages/main/main_page.dart';
 import '../pages/quiz/quiz_page.dart';
 import '../pages/review/review_page.dart';
 import '../pages/settings/settings_page.dart';
+import '../pages/tutor/tutor_page.dart';
 import 'routes_path.dart';
 
 /// Root navigator key: helpers outside the widget tree (toast, dialogs)
@@ -60,6 +61,14 @@ final router = GoRouter(
             GoRoute(
               path: RoutesPath.review,
               builder: (_, _) => const ReviewPage(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: RoutesPath.tutor,
+              builder: (_, _) => const TutorPage(),
             ),
           ],
         ),

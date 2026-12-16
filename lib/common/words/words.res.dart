@@ -40,6 +40,7 @@ abstract class Words {
   static const String light = 'light';
   static const String listen = 'listen';
   static const String locked = 'locked';
+  static const String newChat = 'new_chat';
   static const String newWords = 'new_words';
   static const String next = 'next';
   static const String no = 'no';
@@ -73,6 +74,16 @@ abstract class Words {
   static const String tapToSee = 'tap_to_see';
   static const String testVoice = 'test_voice';
   static const String theme = 'theme';
+  static const String tryAgain = 'try_again';
+  static const String tutor = 'tutor';
+  static const String tutorDownload = 'tutor_download';
+  static const String tutorDownloadDesc = 'tutor_download_desc';
+  static const String tutorDownloading = 'tutor_downloading';
+  static const String tutorExamples = 'tutor_examples';
+  static const String tutorFailed = 'tutor_failed';
+  static const String tutorHint = 'tutor_hint';
+  static const String tutorIntro = 'tutor_intro';
+  static const String tutorLoading = 'tutor_loading';
   static const String uz = 'uz';
   static const String version = 'version';
   static const String video = 'video';

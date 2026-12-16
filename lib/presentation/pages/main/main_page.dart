@@ -54,6 +54,11 @@ class MainPage extends StatelessWidget {
           label: Words.review.str,
         ),
         BottomNavigationBarItem(
+          icon: const Icon(CupertinoIcons.chat_bubble_2),
+          activeIcon: const Icon(CupertinoIcons.chat_bubble_2_fill),
+          label: Words.tutor.str,
+        ),
+        BottomNavigationBarItem(
           icon: const Icon(CupertinoIcons.gear),
           activeIcon: const Icon(CupertinoIcons.gear_solid),
           label: Words.settings.str,

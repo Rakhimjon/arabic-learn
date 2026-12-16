@@ -18,6 +18,7 @@ import 'package:arabic_learn/application/lessons/lessons_cubit.dart' as _i321;
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart' as _i68;
 import 'package:arabic_learn/application/review/review_cubit.dart' as _i521;
 import 'package:arabic_learn/application/theme/theme_cubit.dart' as _i113;
+import 'package:arabic_learn/application/tutor/tutor_cubit.dart' as _i945;
 import 'package:arabic_learn/domain/facades/content_facade.dart' as _i369;
 import 'package:arabic_learn/infrastructure/repositories/content_repository.dart'
     as _i685;
@@ -27,6 +28,8 @@ import 'package:arabic_learn/infrastructure/services/cache/cache_service.dart'
     as _i181;
 import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart'
     as _i826;
+import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart'
+    as _i117;
 import 'package:get_it/get_it.dart' as _i174;
 import 'package:injectable/injectable.dart' as _i526;
 
@@ -42,7 +45,11 @@ extension GetItInjectableX on _i174.GetIt {
       final i = _i181.CacheService();
       return i.init().then((_) => i);
     }, preResolve: true);
+    gh.lazySingleton<_i117.TutorService>(() => _i117.TutorService());
     gh.singleton<_i369.ContentFacade>(() => _i685.ContentRepository());
+    gh.factory<_i945.TutorCubit>(
+      () => _i945.TutorCubit(gh<_i117.TutorService>()),
+    );
     gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
     gh.factory<_i543.CoursesCubit>(
       () => _i543.CoursesCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
