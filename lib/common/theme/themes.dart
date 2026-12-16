@@ -1,3 +1,4 @@
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 import 'core/functions.dart';
@@ -11,6 +12,19 @@ abstract final class AppTheme {
       floatingActionButtonTheme: _floatingActionButtonTheme(colors),
       inputDecorationTheme: _inputDecorationTheme(colors),
       textTheme: _textTheme(colors),
+      // iOS slide-in pages on every platform, with the back swipe.
+      pageTransitionsTheme: PageTransitionsTheme(
+        builders: {
+          for (final p in TargetPlatform.values)
+            p: const CupertinoPageTransitionsBuilder(),
+        },
+      ),
+      cupertinoOverrideTheme: CupertinoThemeData(
+        brightness: brightness,
+        primaryColor: colors.primary,
+        scaffoldBackgroundColor: colors.scaffoldBackground,
+        barBackgroundColor: colors.surface.withValues(alpha: 0.9),
+      ),
     );
   }
 

@@ -4,7 +4,8 @@
 //
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
-//  A lesson's quiz: one question at a time, then the result.
+//  A lesson's quiz, shown as a full screen sheet: one question at a time,
+//  then the result.
 //
 
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart';
@@ -13,13 +14,16 @@ import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/domain/models/progress/progress.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart' show LinearProgressIndicator;
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../widgets/arabic_text.dart';
+import '../../widgets/ios_page.dart';
 import '../../widgets/listen_button.dart';
-import '../../widgets/status_view.dart';
+
+final _arabic = RegExp(r'[؀-ۿ]');
 
 class QuizPage extends StatelessWidget {
   final int lessonId;
@@ -30,25 +34,30 @@ class QuizPage extends StatelessWidget {
   Widget build(BuildContext context) => BlocProvider(
     create: (_) => di<QuizCubit>()..load(lessonId),
     child: BlocBuilder<QuizCubit, QuizState>(
-      builder: (context, state) => Scaffold(
-        appBar: AppBar(
-          title: Text(Words.quiz.str),
-          bottom: state.questions.isEmpty
-              ? null
-              : PreferredSize(
-                  preferredSize: const Size.fromHeight(4),
-                  child: LinearProgressIndicator(
-                    value: state.index / state.questions.length,
-                  ),
-                ),
+      builder: (context, state) => IosPage(
+        largeTitle: false,
+        title: state.lesson == null
+            ? Words.quiz.str
+            : '${Words.quiz.str} · ${Words.lessonNumber.tr(args: ['${state.lesson!.number}'])}',
+        leading: CupertinoButton(
+          padding: .zero,
+          onPressed: context.pop,
+          child: Text(Words.close.str),
         ),
-        body: StatusView(
-          status: state.loadStatus,
-          onRetry: () => context.read<QuizCubit>().load(lessonId),
-          builder: (_) => state.isFinished
-              ? _Result(state: state)
-              : _Question(state: state),
-        ),
+        status: state.loadStatus,
+        onRetry: () => context.read<QuizCubit>().load(lessonId),
+        slivers: [
+          SliverPadding(
+            padding: const .all(20),
+            sliver: SliverToBoxAdapter(
+              child: state.isFinished
+                  ? _Result(state: state)
+                  : state.question == null
+                  ? const SizedBox()
+                  : _Question(state: state),
+            ),
+          ),
+        ],
       ),
     ),
   );
@@ -64,8 +73,9 @@ class _Question extends StatelessWidget {
     final q = state.question!;
     final cubit = context.read<QuizCubit>();
     final last = state.index == state.questions.length - 1;
-    return ListView(
-      padding: const .all(16),
+    final picked = state.picked;
+    return Column(
+      crossAxisAlignment: .stretch,
       children: [
         Text(
           Words.questionOf.tr(
@@ -73,15 +83,31 @@ class _Question extends StatelessWidget {
           ),
           style: context.textStyles.secondary,
         ),
-        const SizedBox(height: 8),
-        Text(q.question, style: context.textStyles.pageTitle),
+        const SizedBox(height: 6),
+        ClipRRect(
+          borderRadius: .circular(2),
+          child: LinearProgressIndicator(
+            value:
+                (state.index + (picked == null ? 0 : 1)) /
+                state.questions.length,
+            minHeight: 4,
+            color: context.appColors.primary,
+            backgroundColor: context.appColors.surfaceSelected,
+          ),
+        ),
+        const SizedBox(height: 20),
+        Text(
+          q.question,
+          style: context.textStyles.pageTitle.copyWith(fontSize: 22),
+        ),
         if (q.arabic != null)
           Padding(
             padding: const .symmetric(vertical: 16),
             child: Row(
+              mainAxisAlignment: .center,
               children: [
-                ListenButton(arabic: q.arabic!),
-                Expanded(child: ArabicText(q.arabic!, size: 36)),
+                ListenButton(arabic: q.arabic!, size: 28),
+                Flexible(child: ArabicText(q.arabic!, size: 40)),
               ],
             ),
           ),
@@ -89,55 +115,113 @@ class _Question extends StatelessWidget {
         for (var i = 0; i < q.options.length; i++)
           _Option(
             text: q.options[i],
-            color: _color(context, i, q.answerIndex),
+            state: picked == null
+                ? _OptionState.idle
+                : i == q.answerIndex
+                ? _OptionState.right
+                : i == picked
+                ? _OptionState.wrong
+                : _OptionState.idle,
             onTap: () => cubit.answer(i),
           ),
-        const SizedBox(height: 16),
-        FilledButton(
-          onPressed: state.picked == null ? null : cubit.next,
-          child: Text(last ? Words.finish.str : Words.next.str),
-        ),
+        if (picked != null) ...[
+          const SizedBox(height: 12),
+          _Feedback(
+            correct: picked == q.answerIndex,
+            answer: q.options[q.answerIndex],
+          ),
+          const SizedBox(height: 20),
+          CupertinoButton.filled(
+            onPressed: cubit.next,
+            child: Text(last ? Words.seeScore.str : Words.next.str),
+          ),
+        ],
       ],
     );
   }
-
-  /// After an answer: the right option turns green, a wrong pick red.
-  Color? _color(BuildContext context, int i, int answer) {
-    if (state.picked == null) return null;
-    if (i == answer) return context.appColors.success;
-    if (i == state.picked) return context.appColors.error;
-    return null;
-  }
 }
 
+enum _OptionState { idle, right, wrong }
+
+/// iOS bordered button: tinted fill, green check or red cross after answering.
 class _Option extends StatelessWidget {
   final String text;
-  final Color? color;
+  final _OptionState state;
   final VoidCallback onTap;
 
-  const _Option({required this.text, required this.color, required this.onTap});
+  const _Option({required this.text, required this.state, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
-    // Options can be Arabic or a meaning; Arabic gets the Naskh font.
-    final isArabic = RegExp(r'[؀-ۿ]').hasMatch(text);
+    final colors = context.appColors;
+    final tint = switch (state) {
+      _OptionState.right => colors.success,
+      _OptionState.wrong => colors.error,
+      _OptionState.idle => colors.primary,
+    };
+    final isArabic = _arabic.hasMatch(text);
     return Padding(
-      padding: const .symmetric(vertical: 6),
-      child: OutlinedButton(
-        style: OutlinedButton.styleFrom(
-          padding: const .symmetric(horizontal: 16, vertical: 14),
-          alignment: isArabic ? .centerRight : .centerLeft,
-          backgroundColor: color?.withValues(alpha: 0.15),
-          side: BorderSide(
-            color: color ?? context.appColors.border,
-            width: color == null ? 1 : 2,
+      padding: const .symmetric(vertical: 5),
+      child: CupertinoButton(
+        padding: const .symmetric(horizontal: 16, vertical: 12),
+        color: tint.withValues(alpha: 0.14),
+        borderRadius: .circular(12),
+        onPressed: onTap,
+        child: Row(
+          children: [
+            Expanded(
+              child: isArabic
+                  ? ArabicText(text, size: 24)
+                  : Text(
+                      text,
+                      style: context.textStyles.body.copyWith(color: tint),
+                    ),
+            ),
+            if (state != _OptionState.idle) ...[
+              const SizedBox(width: 8),
+              Icon(
+                state == _OptionState.right
+                    ? CupertinoIcons.checkmark_circle_fill
+                    : CupertinoIcons.xmark_circle_fill,
+                color: tint,
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Feedback extends StatelessWidget {
+  final bool correct;
+  final String answer;
+
+  const _Feedback({required this.correct, required this.answer});
+
+  @override
+  Widget build(BuildContext context) {
+    final color = correct
+        ? context.appColors.success
+        : CupertinoColors.systemOrange.resolveFrom(context);
+    return Row(
+      children: [
+        Icon(
+          correct
+              ? CupertinoIcons.checkmark_circle_fill
+              : CupertinoIcons.lightbulb_fill,
+          color: color,
+        ),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(
+            correct
+                ? Words.correct.str
+                : Words.rightAnswerIs.tr(args: [answer]),
+            style: context.textStyles.headline.copyWith(color: color),
           ),
         ),
-        onPressed: onTap,
-        child: isArabic
-            ? ArabicText(text, size: 24)
-            : Text(text, style: context.textStyles.body),
-      ),
+      ],
     );
   }
 }
@@ -151,57 +235,53 @@ class _Result extends StatelessWidget {
   Widget build(BuildContext context) {
     final stars = Progress.stars(state.percent);
     final passed = Progress.passed(state.percent);
-    return Center(
-      child: Padding(
-        padding: const .all(24),
-        child: Column(
-          mainAxisSize: .min,
+    return Column(
+      children: [
+        const SizedBox(height: 32),
+        Row(
+          mainAxisAlignment: .center,
           children: [
-            Row(
-              mainAxisSize: .min,
-              children: [
-                for (var i = 0; i < 3; i++)
-                  Icon(
-                    i < stars ? Icons.star_rounded : Icons.star_outline_rounded,
-                    size: 56,
-                    color: i < stars
-                        ? Colors.amber
-                        : context.appColors.disabled,
-                  ),
-              ],
-            ),
-            const SizedBox(height: 16),
-            Text(
-              '${state.percent}%',
-              style: context.textStyles.pageTitle.copyWith(fontSize: 40),
-            ),
-            Text(
-              Words.correctOf.tr(
-                args: ['${state.correct}', '${state.questions.length}'],
+            for (var i = 0; i < 3; i++)
+              Icon(
+                i < stars ? CupertinoIcons.star_fill : CupertinoIcons.star,
+                size: 52,
+                color: i < stars
+                    ? CupertinoColors.systemYellow
+                    : context.appColors.disabled,
               ),
-              style: context.textStyles.secondary,
-            ),
-            const SizedBox(height: 16),
-            Text(
-              passed
-                  ? Words.passed.str
-                  : Words.notPassed.tr(args: ['${Progress.passPercent}']),
-              textAlign: .center,
-              style: context.textStyles.body,
-            ),
-            const SizedBox(height: 24),
-            OutlinedButton(
-              onPressed: context.read<QuizCubit>().restart,
-              child: Text(Words.retry.str),
-            ),
-            const SizedBox(height: 8),
-            FilledButton(
-              onPressed: context.pop,
-              child: Text(Words.backToLesson.str),
-            ),
           ],
         ),
-      ),
+        const SizedBox(height: 16),
+        Text(
+          Words.correctOf.tr(
+            args: ['${state.correct}', '${state.questions.length}'],
+          ),
+          style: context.textStyles.pageTitle.copyWith(fontSize: 34),
+        ),
+        Text('${state.percent}%', style: context.textStyles.secondary),
+        const SizedBox(height: 16),
+        Text(
+          passed
+              ? Words.passed.str
+              : Words.notPassed.tr(args: ['${Progress.passPercent}']),
+          textAlign: .center,
+          style: context.textStyles.body.copyWith(
+            color: context.appColors.textSecondary,
+          ),
+        ),
+        const SizedBox(height: 40),
+        SizedBox(
+          width: double.infinity,
+          child: CupertinoButton.filled(
+            onPressed: context.pop,
+            child: Text(Words.done.str),
+          ),
+        ),
+        CupertinoButton(
+          onPressed: context.read<QuizCubit>().restart,
+          child: Text(Words.retry.str),
+        ),
+      ],
     );
   }
 }

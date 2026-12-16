@@ -1,13 +1,13 @@
 import 'package:arabic_learn/application/lessons/lessons_cubit.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
-import 'package:flutter/material.dart';
+import 'package:easy_localization/easy_localization.dart';
+import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../routes/routes_path.dart';
-
-import '../../widgets/status_view.dart';
+import '../../widgets/ios_page.dart';
 import 'widgets/lesson_tile.dart';
 
 class LessonsPage extends StatelessWidget {
@@ -18,31 +18,33 @@ class LessonsPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) => BlocProvider(
     create: (_) => di<LessonsCubit>()..load(courseId),
-    child: Scaffold(
-      appBar: AppBar(title: Text(Words.lessons.str)),
-      body: BlocBuilder<LessonsCubit, LessonsState>(
-        builder: (context, state) => StatusView(
-          status: state.loadStatus,
-          onRetry: () => context.read<LessonsCubit>().load(courseId),
-          builder: (_) => ListView.separated(
-            itemCount: state.lessons.length,
-            separatorBuilder: (_, _) => const Divider(height: 1),
-            itemBuilder: (_, i) {
-              final lesson = state.lessons[i];
-              return LessonTile(
-                lesson: lesson,
-                isOpen: state.isOpen(i),
-                score: state.scores[lesson.id],
-                onTap: () async {
-                  await context.push(RoutesPath.lessonOf(lesson.id));
-                  if (context.mounted) {
-                    context.read<LessonsCubit>().refreshScores();
-                  }
-                },
-              );
-            },
+    child: BlocBuilder<LessonsCubit, LessonsState>(
+      builder: (context, state) => IosPage(
+        title: state.course?.title ?? Words.lessons.str,
+        status: state.loadStatus,
+        onRetry: () => context.read<LessonsCubit>().load(courseId),
+        slivers: [
+          SliverToBoxAdapter(
+            child: CupertinoListSection.insetGrouped(
+              header: SectionHeader(Words.lessons.str),
+              footer: Text(
+                Words.lessonsDone.tr(
+                  args: ['${state.passedCount}', '${state.lessons.length}'],
+                ),
+              ),
+              children: [
+                for (var i = 0; i < state.lessons.length; i++)
+                  LessonTile(
+                    lesson: state.lessons[i],
+                    isOpen: state.isOpen(i),
+                    score: state.scores[state.lessons[i].id],
+                    onTap: () =>
+                        context.push(RoutesPath.lessonOf(state.lessons[i].id)),
+                  ),
+              ],
+            ),
           ),
-        ),
+        ],
       ),
     ),
   );

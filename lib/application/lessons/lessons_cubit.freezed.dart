@@ -14,7 +14,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$LessonsState {
 
- VarStatus get loadStatus; List<LessonModel> get lessons;/// Best quiz percent by lesson id.
+ VarStatus get loadStatus; CourseModel? get course; List<LessonModel> get lessons;/// Best quiz percent by lesson id.
  Map<int, int> get scores;
 /// Create a copy of LessonsState
 /// with the given fields replaced by the non-null parameter values.
@@ -26,16 +26,16 @@ $LessonsStateCopyWith<LessonsState> get copyWith => _$LessonsStateCopyWithImpl<L
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonsState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&const DeepCollectionEquality().equals(other.lessons, lessons)&&const DeepCollectionEquality().equals(other.scores, scores));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonsState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.course, course) || other.course == course)&&const DeepCollectionEquality().equals(other.lessons, lessons)&&const DeepCollectionEquality().equals(other.scores, scores));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,const DeepCollectionEquality().hash(lessons),const DeepCollectionEquality().hash(scores));
+int get hashCode => Object.hash(runtimeType,loadStatus,course,const DeepCollectionEquality().hash(lessons),const DeepCollectionEquality().hash(scores));
 
 @override
 String toString() {
-  return 'LessonsState(loadStatus: $loadStatus, lessons: $lessons, scores: $scores)';
+  return 'LessonsState(loadStatus: $loadStatus, course: $course, lessons: $lessons, scores: $scores)';
 }
 
 
@@ -46,11 +46,11 @@ abstract mixin class $LessonsStateCopyWith<$Res>  {
   factory $LessonsStateCopyWith(LessonsState value, $Res Function(LessonsState) _then) = _$LessonsStateCopyWithImpl;
 @useResult
 $Res call({
- VarStatus loadStatus, List<LessonModel> lessons, Map<int, int> scores
+ VarStatus loadStatus, CourseModel? course, List<LessonModel> lessons, Map<int, int> scores
 });
 
 
-
+$CourseModelCopyWith<$Res>? get course;
 
 }
 /// @nodoc
@@ -63,15 +63,28 @@ class _$LessonsStateCopyWithImpl<$Res>
 
 /// Create a copy of LessonsState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lessons = null,Object? scores = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? course = freezed,Object? lessons = null,Object? scores = null,}) {
   return _then(_self.copyWith(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
-as VarStatus,lessons: null == lessons ? _self.lessons : lessons // ignore: cast_nullable_to_non_nullable
+as VarStatus,course: freezed == course ? _self.course : course // ignore: cast_nullable_to_non_nullable
+as CourseModel?,lessons: null == lessons ? _self.lessons : lessons // ignore: cast_nullable_to_non_nullable
 as List<LessonModel>,scores: null == scores ? _self.scores : scores // ignore: cast_nullable_to_non_nullable
 as Map<int, int>,
   ));
 }
+/// Create a copy of LessonsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CourseModelCopyWith<$Res>? get course {
+    if (_self.course == null) {
+    return null;
+  }
 
+  return $CourseModelCopyWith<$Res>(_self.course!, (value) {
+    return _then(_self.copyWith(course: value));
+  });
+}
 }
 
 
@@ -153,10 +166,10 @@ return initial(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  List<LessonModel> lessons,  Map<int, int> scores)?  initial,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  CourseModel? course,  List<LessonModel> lessons,  Map<int, int> scores)?  initial,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lessons,_that.scores);case _:
+return initial(_that.loadStatus,_that.course,_that.lessons,_that.scores);case _:
   return orElse();
 
 }
@@ -174,10 +187,10 @@ return initial(_that.loadStatus,_that.lessons,_that.scores);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  List<LessonModel> lessons,  Map<int, int> scores)  initial,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  CourseModel? course,  List<LessonModel> lessons,  Map<int, int> scores)  initial,}) {final _that = this;
 switch (_that) {
 case _Initial():
-return initial(_that.loadStatus,_that.lessons,_that.scores);case _:
+return initial(_that.loadStatus,_that.course,_that.lessons,_that.scores);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -194,10 +207,10 @@ return initial(_that.loadStatus,_that.lessons,_that.scores);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  List<LessonModel> lessons,  Map<int, int> scores)?  initial,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  CourseModel? course,  List<LessonModel> lessons,  Map<int, int> scores)?  initial,}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lessons,_that.scores);case _:
+return initial(_that.loadStatus,_that.course,_that.lessons,_that.scores);case _:
   return null;
 
 }
@@ -209,10 +222,11 @@ return initial(_that.loadStatus,_that.lessons,_that.scores);case _:
 
 
 class _Initial extends LessonsState {
-  const _Initial({this.loadStatus = const VarStatus(), final  List<LessonModel> lessons = const [], final  Map<int, int> scores = const {}}): _lessons = lessons,_scores = scores,super._();
+  const _Initial({this.loadStatus = const VarStatus(), this.course, final  List<LessonModel> lessons = const [], final  Map<int, int> scores = const {}}): _lessons = lessons,_scores = scores,super._();
   
 
 @override@JsonKey() final  VarStatus loadStatus;
+@override final  CourseModel? course;
  final  List<LessonModel> _lessons;
 @override@JsonKey() List<LessonModel> get lessons {
   if (_lessons is EqualUnmodifiableListView) return _lessons;
@@ -240,16 +254,16 @@ _$InitialCopyWith<_Initial> get copyWith => __$InitialCopyWithImpl<_Initial>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&const DeepCollectionEquality().equals(other._lessons, _lessons)&&const DeepCollectionEquality().equals(other._scores, _scores));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.course, course) || other.course == course)&&const DeepCollectionEquality().equals(other._lessons, _lessons)&&const DeepCollectionEquality().equals(other._scores, _scores));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,const DeepCollectionEquality().hash(_lessons),const DeepCollectionEquality().hash(_scores));
+int get hashCode => Object.hash(runtimeType,loadStatus,course,const DeepCollectionEquality().hash(_lessons),const DeepCollectionEquality().hash(_scores));
 
 @override
 String toString() {
-  return 'LessonsState.initial(loadStatus: $loadStatus, lessons: $lessons, scores: $scores)';
+  return 'LessonsState.initial(loadStatus: $loadStatus, course: $course, lessons: $lessons, scores: $scores)';
 }
 
 
@@ -260,11 +274,11 @@ abstract mixin class _$InitialCopyWith<$Res> implements $LessonsStateCopyWith<$R
   factory _$InitialCopyWith(_Initial value, $Res Function(_Initial) _then) = __$InitialCopyWithImpl;
 @override @useResult
 $Res call({
- VarStatus loadStatus, List<LessonModel> lessons, Map<int, int> scores
+ VarStatus loadStatus, CourseModel? course, List<LessonModel> lessons, Map<int, int> scores
 });
 
 
-
+@override $CourseModelCopyWith<$Res>? get course;
 
 }
 /// @nodoc
@@ -277,16 +291,29 @@ class __$InitialCopyWithImpl<$Res>
 
 /// Create a copy of LessonsState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lessons = null,Object? scores = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? course = freezed,Object? lessons = null,Object? scores = null,}) {
   return _then(_Initial(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
-as VarStatus,lessons: null == lessons ? _self._lessons : lessons // ignore: cast_nullable_to_non_nullable
+as VarStatus,course: freezed == course ? _self.course : course // ignore: cast_nullable_to_non_nullable
+as CourseModel?,lessons: null == lessons ? _self._lessons : lessons // ignore: cast_nullable_to_non_nullable
 as List<LessonModel>,scores: null == scores ? _self._scores : scores // ignore: cast_nullable_to_non_nullable
 as Map<int, int>,
   ));
 }
 
+/// Create a copy of LessonsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CourseModelCopyWith<$Res>? get course {
+    if (_self.course == null) {
+    return null;
+  }
 
+  return $CourseModelCopyWith<$Res>(_self.course!, (value) {
+    return _then(_self.copyWith(course: value));
+  });
+}
 }
 
 // dart format on

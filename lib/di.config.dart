@@ -44,10 +44,10 @@ extension GetItInjectableX on _i174.GetIt {
     }, preResolve: true);
     gh.singleton<_i826.SpeechService>(() => _i826.SpeechService());
     gh.singleton<_i369.ContentFacade>(() => _i685.ContentRepository());
-    gh.factory<_i543.CoursesCubit>(
-      () => _i543.CoursesCubit(gh<_i369.ContentFacade>()),
-    );
     gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
+    gh.factory<_i543.CoursesCubit>(
+      () => _i543.CoursesCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
+    );
     gh.factory<_i101.LessonCubit>(
       () => _i101.LessonCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
     );

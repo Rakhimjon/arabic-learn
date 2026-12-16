@@ -1,6 +1,6 @@
 import 'package:arabic_learn/application/var_status.dart';
 import 'package:arabic_learn/common/words/words.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/cupertino.dart';
 
 /// Loading spinner, error with retry, or [child] once loaded.
 class StatusView extends StatelessWidget {
@@ -25,11 +25,11 @@ class StatusView extends StatelessWidget {
           children: [
             Text(Words.happenError.str),
             const SizedBox(height: 12),
-            OutlinedButton(onPressed: onRetry, child: Text(Words.retry.str)),
+            CupertinoButton(onPressed: onRetry, child: Text(Words.retry.str)),
           ],
         ),
       );
     }
-    return const Center(child: CircularProgressIndicator());
+    return const Center(child: CupertinoActivityIndicator());
   }
 }

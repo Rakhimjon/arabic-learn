@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:bloc/bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:injectable/injectable.dart';
@@ -17,7 +19,21 @@ class LessonCubit extends Cubit<LessonState> {
   final ContentFacade _content;
   final AppCache _cache;
 
-  LessonCubit(this._content, this._cache) : super(const .initial());
+  late final StreamSubscription<void> _sub;
+
+  /// Shows the new best score after the quiz closes.
+  LessonCubit(this._content, this._cache) : super(const .initial()) {
+    _sub = _cache.progressChanges.listen((_) {
+      final id = state.lesson?.id;
+      if (id != null) emit(state.copyWith(bestScore: _cache.lessonScore(id)));
+    });
+  }
+
+  @override
+  Future<void> close() {
+    _sub.cancel();
+    return super.close();
+  }
 
   Future<void> load(int lessonId) async {
     emit(state.copyWith(loadStatus: .loading()));
@@ -27,7 +43,12 @@ class LessonCubit extends Cubit<LessonState> {
     result.fold(
       (e) => emit(state.copyWith(loadStatus: .fail(e))),
       (value) => emit(
-        state.copyWith(loadStatus: .success(), lesson: value, video: video),
+        state.copyWith(
+          loadStatus: .success(),
+          lesson: value,
+          video: video,
+          bestScore: _cache.lessonScore(value.id),
+        ),
       ),
     );
     // Opening a lesson puts its new words into the review deck.

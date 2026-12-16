@@ -14,9 +14,9 @@ import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/domain/models/progress/word_card.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
+import '../../widgets/ios_page.dart';
 import '../../widgets/listen_button.dart';
 import '../../widgets/word_picture.dart';
 
@@ -26,15 +26,21 @@ class ReviewPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) => BlocProvider(
     create: (_) => di<ReviewCubit>()..load(),
-    child: Scaffold(
-      appBar: AppBar(title: Text(Words.review.str)),
-      body: BlocBuilder<ReviewCubit, ReviewState>(
-        builder: (context, state) {
-          final card = state.current;
-          if (card != null) return _CardScreen(state: state, card: card);
-          return _Empty(noWords: state.deckSize == 0);
-        },
-      ),
+    child: BlocBuilder<ReviewCubit, ReviewState>(
+      builder: (context, state) {
+        final card = state.current;
+        return IosPage(
+          title: Words.review.str,
+          slivers: [
+            SliverFillRemaining(
+              hasScrollBody: false,
+              child: card != null
+                  ? _CardScreen(state: state, card: card)
+                  : _Empty(noWords: state.deckSize == 0),
+            ),
+          ],
+        );
+      },
     ),
   );
 }
@@ -49,7 +55,7 @@ class _CardScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final cubit = context.read<ReviewCubit>();
     return Padding(
-      padding: const .all(16),
+      padding: const .fromLTRB(16, 8, 16, 16),
       child: Column(
         children: [
           Text(
@@ -65,10 +71,7 @@ class _CardScreen extends StatelessWidget {
               padding: const .all(24),
               decoration: BoxDecoration(
                 color: context.appColors.surface,
-                borderRadius: .circular(20),
-                boxShadow: [
-                  BoxShadow(color: context.appColors.shadow, blurRadius: 16),
-                ],
+                borderRadius: .circular(18),
               ),
               child: AnimatedSwitcher(
                 duration: const Duration(milliseconds: 250),
@@ -100,18 +103,15 @@ class _CardScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 8),
-          ListenButton(arabic: card.arabic),
+          ListenButton(arabic: card.arabic, size: 28),
           const Spacer(),
           Row(
             children: [
               Expanded(
-                child: FilledButton.icon(
-                  style: FilledButton.styleFrom(
-                    backgroundColor: Colors.orange,
-                    minimumSize: const Size.fromHeight(52),
-                  ),
-                  icon: const Icon(CupertinoIcons.arrow_counterclockwise),
-                  label: Text(Words.again.str),
+                child: _AnswerButton(
+                  color: CupertinoColors.systemOrange.resolveFrom(context),
+                  icon: CupertinoIcons.arrow_counterclockwise,
+                  label: Words.again.str,
                   onPressed: state.isFlipped
                       ? () => cubit.answer(knewIt: false)
                       : null,
@@ -119,13 +119,10 @@ class _CardScreen extends StatelessWidget {
               ),
               const SizedBox(width: 12),
               Expanded(
-                child: FilledButton.icon(
-                  style: FilledButton.styleFrom(
-                    backgroundColor: context.appColors.success,
-                    minimumSize: const Size.fromHeight(52),
-                  ),
-                  icon: const Icon(CupertinoIcons.checkmark_alt),
-                  label: Text(Words.knewIt.str),
+                child: _AnswerButton(
+                  color: context.appColors.success,
+                  icon: CupertinoIcons.checkmark_alt,
+                  label: Words.knewIt.str,
                   onPressed: state.isFlipped
                       ? () => cubit.answer(knewIt: true)
                       : null,
@@ -137,6 +134,44 @@ class _CardScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+/// iOS large prominent button with a symbol.
+class _AnswerButton extends StatelessWidget {
+  final Color color;
+  final IconData icon;
+  final String label;
+  final VoidCallback? onPressed;
+
+  const _AnswerButton({
+    required this.color,
+    required this.icon,
+    required this.label,
+    required this.onPressed,
+  });
+
+  @override
+  Widget build(BuildContext context) => CupertinoButton(
+    color: color,
+    disabledColor: color.withValues(alpha: 0.35),
+    borderRadius: .circular(14),
+    padding: const .symmetric(vertical: 14),
+    onPressed: onPressed,
+    child: Row(
+      mainAxisAlignment: .center,
+      children: [
+        Icon(icon, color: CupertinoColors.white, size: 20),
+        const SizedBox(width: 6),
+        Text(
+          label,
+          style: const TextStyle(
+            color: CupertinoColors.white,
+            fontWeight: .w600,
+          ),
+        ),
+      ],
+    ),
+  );
 }
 
 class _Empty extends StatelessWidget {

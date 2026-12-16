@@ -1,11 +1,12 @@
 import 'package:arabic_learn/common/theme/core/functions.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/cupertino.dart';
 
 import '../../../widgets/arabic_text.dart';
 import '../../../widgets/listen_button.dart';
 import '../../../widgets/word_picture.dart';
 
-/// Arabic word or sentence, its meaning, and a Listen button.
+/// Listen button, then the Arabic with its meaning under it, right aligned
+/// as in the iOS app; a picture when the word has one.
 class PhraseTile extends StatelessWidget {
   final String arabic;
   final String meaning;
@@ -20,14 +21,27 @@ class PhraseTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const .symmetric(vertical: 4),
+    padding: const .fromLTRB(8, 6, 16, 6),
     child: Row(
       children: [
         ListenButton(arabic: arabic),
-        Expanded(child: Text(meaning, style: context.textStyles.secondary)),
-        const SizedBox(width: 12),
-        Expanded(flex: 2, child: ArabicText(arabic)),
-        if (image != null) ...[const SizedBox(width: 8), WordPicture(image!)],
+        Expanded(
+          child: Column(
+            crossAxisAlignment: .end,
+            children: [
+              ArabicText(arabic, size: 26),
+              Text(
+                meaning,
+                textAlign: .right,
+                style: context.textStyles.secondary,
+              ),
+            ],
+          ),
+        ),
+        if (image != null) ...[
+          const SizedBox(width: 12),
+          WordPicture(image!, size: 52),
+        ],
       ],
     ),
   );

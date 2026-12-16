@@ -17,6 +17,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Start from ddd_clean_template: go_router, uz/en, web-safe deps, Arabic TTS spike
 - New feature: Add courses, lessons and lesson pages with Listen [lib/application/courses/courses_cubit.dart]
 - Merge: Merge GitHub initial commit
+- New feature: add working [lib/application/lesson/lesson_cubit.dart]
 
 ## Key files
 - `.env.dev.json`

@@ -9,6 +9,7 @@ part of 'words.dart';
 abstract class Words {
   const Words._();
 
+  static const String about = 'about';
   static const String again = 'again';
   static const String allDone = 'all_done';
   static const String allDoneDesc = 'all_done_desc';
@@ -16,9 +17,14 @@ abstract class Words {
   static const String appVersion = 'app_version';
   static const String appearance = 'appearance';
   static const String backToLesson = 'back_to_lesson';
+  static const String bestScore = 'best_score';
+  static const String cancel = 'cancel';
+  static const String close = 'close';
+  static const String correct = 'correct';
   static const String correctOf = 'correct_of';
   static const String courses = 'courses';
   static const String dark = 'dark';
+  static const String done = 'done';
   static const String dueTodayBox = 'due_today_box';
   static const String en = 'en';
   static const String examples = 'examples';
@@ -27,8 +33,10 @@ abstract class Words {
   static const String happenError = 'happen_error';
   static const String knewIt = 'knew_it';
   static const String language = 'language';
+  static const String learnArabic = 'learn_arabic';
   static const String lessonNumber = 'lesson_number';
   static const String lessons = 'lessons';
+  static const String lessonsDone = 'lessons_done';
   static const String light = 'light';
   static const String listen = 'listen';
   static const String locked = 'locked';
@@ -40,16 +48,28 @@ abstract class Words {
   static const String noWordsYet = 'no_words_yet';
   static const String notPassed = 'not_passed';
   static const String passed = 'passed';
+  static const String practice = 'practice';
+  static const String progress = 'progress';
+  static const String progressFooter = 'progress_footer';
   static const String questionOf = 'question_of';
   static const String quiz = 'quiz';
+  static const String reset = 'reset';
+  static const String resetConfirm = 'reset_confirm';
+  static const String resetDesc = 'reset_desc';
+  static const String resetProgress = 'reset_progress';
   static const String retry = 'retry';
   static const String review = 'review';
+  static const String rightAnswerIs = 'right_answer_is';
+  static const String seeScore = 'see_score';
   static const String settings = 'settings';
   static const String soon = 'soon';
   static const String startQuiz = 'start_quiz';
   static const String system = 'system';
   static const String tapToSee = 'tap_to_see';
+  static const String theme = 'theme';
   static const String uz = 'uz';
+  static const String version = 'version';
   static const String video = 'video';
+  static const String watchVideo = 'watch_video';
   static const String yes = 'yes';
 }

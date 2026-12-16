@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/cupertino.dart';
 import 'package:go_router/go_router.dart';
 
 import '../pages/courses/courses_page.dart';
@@ -45,7 +45,11 @@ final router = GoRouter(
                 GoRoute(
                   path: 'quiz',
                   parentNavigatorKey: rootNavigatorKey,
-                  builder: (_, state) => QuizPage(lessonId: _lessonId(state)),
+                  // Slides up like an iOS sheet.
+                  pageBuilder: (_, state) => CupertinoPage(
+                    fullscreenDialog: true,
+                    child: QuizPage(lessonId: _lessonId(state)),
+                  ),
                 ),
               ],
             ),

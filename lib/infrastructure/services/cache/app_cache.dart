@@ -48,6 +48,17 @@ class AppCache {
   /// Emits whenever the deck changes (tab badge).
   Stream<void> get deckChanges => _box.watch(key: 'deck');
 
+  /// Emits when a quiz score or the deck changes, so open pages refresh.
+  Stream<void> get progressChanges => _box.watch().where(
+    (e) => e.key == 'deck' || '${e.key}'.startsWith('score_'),
+  );
+
+  /// Deletes quiz scores and flashcards; theme and language stay.
+  Future<void> resetProgress() => _box.deleteAll([
+    'deck',
+    ..._box.keys.where((k) => '$k'.startsWith('score_')),
+  ]);
+
   Future<void> _putDeck(Map<String, WordCard> cards) => _box.put('deck', {
     for (final e in cards.entries) e.key: e.value.toJson(),
   });

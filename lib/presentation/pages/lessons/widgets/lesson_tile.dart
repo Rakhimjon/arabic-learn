@@ -4,10 +4,11 @@ import 'package:arabic_learn/domain/models/content/lesson_model.dart';
 import 'package:arabic_learn/domain/models/progress/progress.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
 
 import '../../../widgets/arabic_text.dart';
 
+/// One lesson: number, topic, stars, Arabic title; a lock until the previous
+/// lesson is passed.
 class LessonTile extends StatelessWidget {
   final LessonModel lesson;
   final bool isOpen;
@@ -26,42 +27,68 @@ class LessonTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final colors = context.appColors;
+    final passed = Progress.passed(score);
     final stars = Progress.stars(score);
     return Opacity(
-      opacity: isOpen ? 1 : 0.5,
-      child: ListTile(
-        leading: CircleAvatar(
-          backgroundColor: Progress.passed(score)
-              ? context.appColors.success
-              : null,
-          foregroundColor: Progress.passed(score)
-              ? context.appColors.onSuccess
-              : null,
+      opacity: isOpen ? 1 : 0.45,
+      child: CupertinoListTile(
+        padding: const .symmetric(horizontal: 20, vertical: 10),
+        leadingSize: 32,
+        leading: Container(
+          alignment: .center,
+          decoration: BoxDecoration(
+            shape: .circle,
+            color: passed ? colors.success : colors.surfaceSelected,
+          ),
           child: isOpen
-              ? Text('${lesson.number}')
-              : const Icon(CupertinoIcons.lock_fill, size: 18),
+              ? Text(
+                  '${lesson.number}',
+                  style: TextStyle(
+                    fontSize: 15,
+                    fontWeight: .w600,
+                    color: passed ? colors.onSuccess : colors.textPrimary,
+                  ),
+                )
+              : Icon(CupertinoIcons.lock_fill, size: 15, color: colors.hint),
         ),
-        title: Text(lesson.topic),
+        title: Text(lesson.topic, style: context.textStyles.headline),
         subtitle: Row(
           children: [
             Text(Words.lessonNumber.tr(args: ['${lesson.number}'])),
-            const SizedBox(width: 8),
-            if (score != null)
+            if (score != null) ...[
+              const SizedBox(width: 6),
               for (var i = 0; i < 3; i++)
                 Icon(
-                  i < stars ? Icons.star_rounded : Icons.star_outline_rounded,
-                  size: 16,
-                  color: i < stars ? Colors.amber : context.appColors.disabled,
+                  i < stars ? CupertinoIcons.star_fill : CupertinoIcons.star,
+                  size: 13,
+                  color: i < stars
+                      ? CupertinoColors.systemYellow
+                      : colors.disabled,
                 ),
+            ],
           ],
         ),
-        trailing: ArabicText(lesson.title, size: 20),
-        onTap: isOpen
-            ? onTap
-            : () => ScaffoldMessenger.of(context)
-                ..hideCurrentSnackBar()
-                ..showSnackBar(SnackBar(content: Text(Words.locked.str))),
+        additionalInfo: ArabicText(lesson.title, size: 22),
+        trailing: const CupertinoListTileChevron(),
+        onTap: isOpen ? onTap : () => _showLocked(context),
       ),
     );
   }
+
+  void _showLocked(BuildContext context) => showCupertinoDialog<void>(
+    context: context,
+    barrierDismissible: true,
+    builder: (context) => CupertinoAlertDialog(
+      title: const Icon(CupertinoIcons.lock_fill),
+      content: Text(Words.locked.str),
+      actions: [
+        CupertinoDialogAction(
+          isDefaultAction: true,
+          onPressed: () => Navigator.pop(context),
+          child: const Text('OK'),
+        ),
+      ],
+    ),
+  );
 }
