@@ -63,21 +63,27 @@ class IosPage extends StatelessWidget {
               leading: leading,
               trailing: trailing,
             ),
-      child: CustomScrollView(
-        slivers: [
-          if (largeTitle)
-            CupertinoSliverNavigationBar(
-              largeTitle: Text(title),
-              leading: leading,
-              trailing: trailing,
-            )
-          else
-            // The inline bar is translucent and overlaps the content.
-            SliverToBoxAdapter(
-              child: SizedBox(height: MediaQuery.paddingOf(context).top),
-            ),
-          ...body,
-        ],
+      // Builder: the scaffold adds the translucent bar's height to the top
+      // padding only below itself.
+      child: Builder(
+        builder: (context) => CustomScrollView(
+          slivers: [
+            if (largeTitle)
+              CupertinoSliverNavigationBar(
+                // In landscape Flutter keeps the first title as the middle one;
+                // a new key rebuilds the bar when the title arrives after loading.
+                key: ValueKey(title),
+                largeTitle: Text(title),
+                leading: leading,
+                trailing: trailing,
+              )
+            else
+              SliverToBoxAdapter(
+                child: SizedBox(height: MediaQuery.paddingOf(context).top),
+              ),
+            ...body,
+          ],
+        ),
       ),
     );
   }
