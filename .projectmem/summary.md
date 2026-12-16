@@ -14,6 +14,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Progress lives in Hive appBox: score_<lessonId> (best quiz %) and 'deck' (map arabic -> WordCard, Leitner boxes 1-5, intervals 1/2/4/7/14 days, ported from the iOS app). Next lesson opens at 80%. Word pictures are SVGs in assets/images/words, named by the optional "image" field in lesson JSON. [lib/infrastructure/services/cache/app_cache.dart]
 - Refactor: Refactor app to adopt iOS design principles [lib/application/courses/courses_cubit.dart]
 - UI is Cupertino on every platform: IosPage (large or inline nav bar), CupertinoListSection.insetGrouped with SectionHeader/SectionFooter, iOS system colors in colors.dart/dark_colors.dart, Cupertino page transitions for all platforms, quiz as fullscreen CupertinoPage sheet. [lib/presentation/widgets/ios_page.dart]
+- Arabic TTS picks the saved voice, else the best quality one (iOS premium/enhanced, Android very high/high, web Google/Natural); iOS audio category is playback so the silent switch does not mute it; default speed 0.85, long press on listen plays at 0.7x. [lib/infrastructure/services/speech/speech_service.dart]
 
 ## Notes
 - Start from ddd_clean_template: go_router, uz/en, web-safe deps, Arabic TTS spike
@@ -22,6 +23,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - New feature: add working [lib/application/lesson/lesson_cubit.dart]
 - gotcha: Flutter CupertinoSliverNavigationBar shows the large title only in portrait; in landscape (wide web window) it shows a small middle title and keeps the first one, so IosPage keys the bar by title. [lib/presentation/widgets/ios_page.dart]
 - New feature: Add SectionFooter widget and update UI components for consistency [lib/presentation/pages/lessons/lessons_page.dart]
+- TTS lab lives in ~/tts-lab (uv venv, Python 3.12). Findings: facebook/mms-tts-ara has no harakat in its vocab (ignores tanween); Piper ar_JO-kareem reads harakat via espeak but uses pausal forms (بَيْتٌ -> bayt); ArTST (MBZUAI) is trained without diacritics, CC-BY-NC. XTTS-v2 needs CPML acceptance. [~/tts-lab]
 
 ## Key files
 - `.env.dev.json`

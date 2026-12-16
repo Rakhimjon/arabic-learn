@@ -18,6 +18,16 @@ class AppCache {
 
   Future<void> setTheme(String theme) => _box.put('theme', theme);
 
+  /// Chosen Arabic voice (iOS identifier or name); null = best available.
+  String? get voice => _box.get('voice');
+
+  Future<void> setVoice(String key) => _box.put('voice', key);
+
+  /// Relative speech speed, 1.0 = normal; null = app default.
+  double? get speechSpeed => _box.get('speech_speed');
+
+  Future<void> setSpeechSpeed(double value) => _box.put('speech_speed', value);
+
   /// Best quiz result of a lesson, 0–100; null when never taken.
   int? lessonScore(int lessonId) => _box.get('score_$lessonId');
 

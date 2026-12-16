@@ -44,6 +44,7 @@ abstract class Words {
   static const String next = 'next';
   static const String no = 'no';
   static const String noArabicVoice = 'no_arabic_voice';
+  static const String noVoice = 'no_voice';
   static const String noWordsDesc = 'no_words_desc';
   static const String noWordsYet = 'no_words_yet';
   static const String notPassed = 'not_passed';
@@ -51,6 +52,9 @@ abstract class Words {
   static const String practice = 'practice';
   static const String progress = 'progress';
   static const String progressFooter = 'progress_footer';
+  static const String qualityBasic = 'quality_basic';
+  static const String qualityBest = 'quality_best';
+  static const String qualityGood = 'quality_good';
   static const String questionOf = 'question_of';
   static const String quiz = 'quiz';
   static const String reset = 'reset';
@@ -63,13 +67,19 @@ abstract class Words {
   static const String seeScore = 'see_score';
   static const String settings = 'settings';
   static const String soon = 'soon';
+  static const String speed = 'speed';
   static const String startQuiz = 'start_quiz';
   static const String system = 'system';
   static const String tapToSee = 'tap_to_see';
+  static const String testVoice = 'test_voice';
   static const String theme = 'theme';
   static const String uz = 'uz';
   static const String version = 'version';
   static const String video = 'video';
+  static const String voice = 'voice';
+  static const String voiceFooterAndroid = 'voice_footer_android';
+  static const String voiceFooterIos = 'voice_footer_ios';
+  static const String voiceFooterWeb = 'voice_footer_web';
   static const String watchVideo = 'watch_video';
   static const String yes = 'yes';
 }

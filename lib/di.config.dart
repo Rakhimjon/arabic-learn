@@ -42,7 +42,6 @@ extension GetItInjectableX on _i174.GetIt {
       final i = _i181.CacheService();
       return i.init().then((_) => i);
     }, preResolve: true);
-    gh.singleton<_i826.SpeechService>(() => _i826.SpeechService());
     gh.singleton<_i369.ContentFacade>(() => _i685.ContentRepository());
     gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
     gh.factory<_i543.CoursesCubit>(
@@ -56,6 +55,9 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.factory<_i68.QuizCubit>(
       () => _i68.QuizCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
+    );
+    gh.singleton<_i826.SpeechService>(
+      () => _i826.SpeechService(gh<_i490.AppCache>()),
     );
     gh.factory<_i521.ReviewCubit>(
       () => _i521.ReviewCubit(gh<_i490.AppCache>()),

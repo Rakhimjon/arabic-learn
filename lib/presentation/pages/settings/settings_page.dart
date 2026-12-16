@@ -18,6 +18,7 @@ import 'package:flutter/material.dart' show ThemeMode;
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../widgets/ios_page.dart';
+import 'widgets/voice_section.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -61,6 +62,7 @@ class SettingsPage extends StatelessWidget {
                 ),
               ],
             ),
+            const VoiceSection(),
             CupertinoListSection.insetGrouped(
               header: SectionHeader(Words.progress.str),
               footer: SectionFooter(Words.progressFooter.str),

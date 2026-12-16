@@ -2,55 +2,147 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:injectable/injectable.dart';
 
+import '../cache/app_cache.dart';
+
+/// One Arabic voice the device offers.
+class ArabicVoice {
+  final String name;
+  final String locale;
+
+  /// iOS identifier; empty on Android and the web.
+  final String id;
+  final String quality;
+
+  /// Higher is better: premium/very high > enhanced/high > standard.
+  final int score;
+
+  const ArabicVoice({
+    required this.name,
+    required this.locale,
+    required this.id,
+    required this.quality,
+    required this.score,
+  });
+
+  /// Saved in settings: iOS identifier, else name.
+  String get key => id.isNotEmpty ? id : name;
+
+  factory ArabicVoice.fromMap(Map v) {
+    final name = '${v['name']}';
+    final quality = '${v['quality'] ?? ''}'.toLowerCase();
+    var score = switch (quality) {
+      'premium' || 'very high' => 3,
+      'enhanced' || 'high' => 2,
+      _ => 1,
+    };
+    // Browsers give no quality; their cloud voices sound far better.
+    if (kIsWeb &&
+        RegExp('google|natural|online', caseSensitive: false).hasMatch(name)) {
+      score = 3;
+    }
+    // Android voices that need the internet may fail offline.
+    if ('${v['network_required']}' == '1') score -= 1;
+    return ArabicVoice(
+      name: name,
+      locale: '${v['locale']}',
+      id: '${v['identifier'] ?? ''}',
+      quality: quality,
+      score: score,
+    );
+  }
+}
+
 /// Arabic text-to-speech on top of the platform engine:
 /// AVSpeechSynthesizer on iOS, Android TTS, Web Speech API in the browser.
+/// Uses the voice chosen in Settings, else the best quality Arabic voice.
 ///
 /// One instance for the whole app: flutter_tts sends callbacks to the most
 /// recently created engine, so a second instance would steal them.
 @singleton
 class SpeechService {
+  /// Learners hear words a little slower than normal speech by default.
+  static const defaultSpeed = 0.85;
+  static const minSpeed = 0.5;
+  static const maxSpeed = 1.2;
+
+  final AppCache _cache;
   final _tts = FlutterTts();
   bool? _hasArabicVoice;
+  List<ArabicVoice>? _voices;
+
+  SpeechService(this._cache);
 
   /// Normal speed differs per platform: 0.5 on mobile, 1.0 on the web.
   double get _normalRate => kIsWeb ? 1.0 : 0.5;
 
-  /// Finds an Arabic voice once. Browsers load voices asynchronously and
+  double get speed => _cache.speechSpeed ?? defaultSpeed;
+
+  Future<void> setSpeed(double value) => _cache.setSpeechSpeed(value);
+
+  /// Arabic voices, best first. Browsers load voices asynchronously and
   /// return an empty list at first, so the web build asks a few times.
+  Future<List<ArabicVoice>> arabicVoices() async {
+    if (_voices != null) return _voices!;
+    for (var attempt = 0; attempt < (kIsWeb ? 6 : 1); attempt++) {
+      final all = (await _tts.getVoices as List?) ?? const [];
+      final arabic = [
+        for (final v in all.cast<Map>())
+          if ('${v['locale']}'.toLowerCase().startsWith('ar'))
+            ArabicVoice.fromMap(v),
+      ]..sort((a, b) => b.score.compareTo(a.score));
+      if (arabic.isNotEmpty) return _voices = arabic;
+      if (kIsWeb) await Future.delayed(const Duration(milliseconds: 350));
+    }
+    return _voices = const [];
+  }
+
+  /// The voice in use: the saved one if the device still has it, else the best.
+  Future<ArabicVoice?> currentVoice() async {
+    final voices = await arabicVoices();
+    if (voices.isEmpty) return null;
+    final saved = _cache.voice;
+    return voices.where((v) => v.key == saved).firstOrNull ?? voices.first;
+  }
+
+  Future<void> selectVoice(ArabicVoice voice) async {
+    await _cache.setVoice(voice.key);
+    await _apply(voice);
+  }
+
+  /// Sets up the engine once. Returns false when no Arabic voice exists.
   Future<bool> prepare() async {
     if (_hasArabicVoice != null) return _hasArabicVoice!;
     await _tts.awaitSpeakCompletion(true);
-
-    for (var attempt = 0; attempt < (kIsWeb ? 6 : 1); attempt++) {
-      final voices = (await _tts.getVoices as List?) ?? const [];
-      final arabic = voices
-          .cast<Map>()
-          .where((v) => '${v['locale']}'.toLowerCase().startsWith('ar'))
-          .toList();
-      if (arabic.isNotEmpty) {
-        final voice = arabic.firstWhere(
-          (v) => '${v['locale']}'.toLowerCase().replaceAll('_', '-') == 'ar-sa',
-          orElse: () => arabic.first,
-        );
-        await _tts.setVoice({
-          'name': '${voice['name']}',
-          'locale': '${voice['locale']}',
-        });
-        return _hasArabicVoice = true;
-      }
-      if (kIsWeb) await Future.delayed(const Duration(milliseconds: 350));
+    if (defaultTargetPlatform == TargetPlatform.iOS && !kIsWeb) {
+      // Play even with the silent switch on: the learner tapped to hear it.
+      await _tts.setSharedInstance(true);
+      await _tts.setIosAudioCategory(
+        IosTextToSpeechAudioCategory.playback,
+        const [IosTextToSpeechAudioCategoryOptions.duckOthers],
+        IosTextToSpeechAudioMode.spokenAudio,
+      );
     }
-
+    final voice = await currentVoice();
+    if (voice != null) {
+      await _apply(voice);
+      return _hasArabicVoice = true;
+    }
     // No voice listed: let the engine pick one by language, if it has any.
     await _tts.setLanguage('ar-SA');
     return _hasArabicVoice = await _tts.isLanguageAvailable('ar-SA') == true;
   }
 
-  /// Speaks [text]. [speed] is relative: 1.0 = normal, 0.7 = slower.
-  Future<void> speak(String text, {double speed = 1.0}) async {
+  Future<void> _apply(ArabicVoice voice) => _tts.setVoice({
+    'name': voice.name,
+    'locale': voice.locale,
+    if (voice.id.isNotEmpty) 'identifier': voice.id,
+  });
+
+  /// Speaks [text] at the speed from Settings; [slower] for a second listen.
+  Future<void> speak(String text, {bool slower = false}) async {
     await prepare();
     await _tts.stop();
-    await _tts.setSpeechRate(_normalRate * speed);
+    await _tts.setSpeechRate(_normalRate * speed * (slower ? 0.7 : 1));
     await _tts.speak(text);
   }
 

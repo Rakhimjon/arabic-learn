@@ -13,18 +13,22 @@ class ListenButton extends StatelessWidget {
   Widget build(BuildContext context) => Semantics(
     label: Words.listen.str,
     button: true,
-    child: CupertinoButton(
-      padding: const .all(8),
-      minimumSize: const Size.square(44),
-      onPressed: () => _listen(context),
-      child: Icon(CupertinoIcons.speaker_2_fill, size: size),
+    // Tap: normal speed. Press and hold: slower, to catch every sound.
+    child: GestureDetector(
+      onLongPress: () => _listen(context, slower: true),
+      child: CupertinoButton(
+        padding: const .all(8),
+        minimumSize: const Size.square(44),
+        onPressed: () => _listen(context),
+        child: Icon(CupertinoIcons.speaker_2_fill, size: size),
+      ),
     ),
   );
 
-  Future<void> _listen(BuildContext context) async {
+  Future<void> _listen(BuildContext context, {bool slower = false}) async {
     final speech = di<SpeechService>();
     if (await speech.prepare()) {
-      await speech.speak(arabic);
+      await speech.speak(arabic, slower: slower);
       return;
     }
     if (!context.mounted) return;

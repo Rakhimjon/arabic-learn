@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1FA67A"/>
+      <stop offset="1" stop-color="#0B5D63"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9F3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- soft eight-point star behind, a common Islamic motif -->
+  <g opacity="0.10" fill="#FFFFFF" transform="translate(512 470)">
+    <rect x="-270" y="-270" width="540" height="540" rx="40"/>
+    <rect x="-270" y="-270" width="540" height="540" rx="40" transform="rotate(45)"/>
+  </g>
+  <!-- open book -->
+  <path d="M512 640 Q400 585 250 600 V820 Q400 805 512 860 Z" fill="url(#page)"/>
+  <path d="M512 640 Q624 585 774 600 V820 Q624 805 512 860 Z" fill="url(#page)"/>
+  <path d="M512 640 V860" stroke="#0B5D63" stroke-width="10" opacity="0.35"/>
+  <!-- the letter ʿayn, first letter of al-ʿArabiyya -->
+  <text x="512" y="470" text-anchor="middle" font-family="Geeza Pro, Noto Naskh Arabic, serif"
+        font-weight="bold" font-size="360" fill="#FFD66B">ع</text>
+</svg>
