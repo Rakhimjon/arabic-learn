@@ -15,6 +15,8 @@ import 'package:arabic_learn/application/device_info/device_info_cubit.dart'
     as _i870;
 import 'package:arabic_learn/application/lesson/lesson_cubit.dart' as _i101;
 import 'package:arabic_learn/application/lessons/lessons_cubit.dart' as _i321;
+import 'package:arabic_learn/application/quiz/quiz_cubit.dart' as _i68;
+import 'package:arabic_learn/application/review/review_cubit.dart' as _i521;
 import 'package:arabic_learn/application/theme/theme_cubit.dart' as _i113;
 import 'package:arabic_learn/domain/facades/content_facade.dart' as _i369;
 import 'package:arabic_learn/infrastructure/repositories/content_repository.dart'
@@ -45,13 +47,19 @@ extension GetItInjectableX on _i174.GetIt {
     gh.factory<_i543.CoursesCubit>(
       () => _i543.CoursesCubit(gh<_i369.ContentFacade>()),
     );
+    gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
     gh.factory<_i101.LessonCubit>(
-      () => _i101.LessonCubit(gh<_i369.ContentFacade>()),
+      () => _i101.LessonCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
     );
     gh.factory<_i321.LessonsCubit>(
-      () => _i321.LessonsCubit(gh<_i369.ContentFacade>()),
+      () => _i321.LessonsCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
     );
-    gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
+    gh.factory<_i68.QuizCubit>(
+      () => _i68.QuizCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
+    );
+    gh.factory<_i521.ReviewCubit>(
+      () => _i521.ReviewCubit(gh<_i490.AppCache>()),
+    );
     gh.factory<_i113.ThemeCubit>(() => _i113.ThemeCubit(gh<_i490.AppCache>()));
     return this;
   }

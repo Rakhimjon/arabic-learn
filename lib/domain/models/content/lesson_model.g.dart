@@ -42,10 +42,15 @@ Map<String, dynamic> _$LessonModelToJson(_LessonModel instance) =>
 _WordModel _$WordModelFromJson(Map<String, dynamic> json) => _WordModel(
   arabic: json['arabic'] as String,
   english: json['english'] as String,
+  image: json['image'] as String?,
 );
 
 Map<String, dynamic> _$WordModelToJson(_WordModel instance) =>
-    <String, dynamic>{'arabic': instance.arabic, 'english': instance.english};
+    <String, dynamic>{
+      'arabic': instance.arabic,
+      'english': instance.english,
+      'image': instance.image,
+    };
 
 _ExampleModel _$ExampleModelFromJson(Map<String, dynamic> json) =>
     _ExampleModel(

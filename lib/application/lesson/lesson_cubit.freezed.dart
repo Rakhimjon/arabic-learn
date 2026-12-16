@@ -14,7 +14,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$LessonState {
 
- VarStatus get loadStatus; LessonModel? get lesson;
+ VarStatus get loadStatus; LessonModel? get lesson; VideoModel? get video;
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -25,16 +25,16 @@ $LessonStateCopyWith<LessonState> get copyWith => _$LessonStateCopyWithImpl<Less
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.video, video) || other.video == video));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,lesson);
+int get hashCode => Object.hash(runtimeType,loadStatus,lesson,video);
 
 @override
 String toString() {
-  return 'LessonState(loadStatus: $loadStatus, lesson: $lesson)';
+  return 'LessonState(loadStatus: $loadStatus, lesson: $lesson, video: $video)';
 }
 
 
@@ -45,11 +45,11 @@ abstract mixin class $LessonStateCopyWith<$Res>  {
   factory $LessonStateCopyWith(LessonState value, $Res Function(LessonState) _then) = _$LessonStateCopyWithImpl;
 @useResult
 $Res call({
- VarStatus loadStatus, LessonModel? lesson
+ VarStatus loadStatus, LessonModel? lesson, VideoModel? video
 });
 
 
-$LessonModelCopyWith<$Res>? get lesson;
+$LessonModelCopyWith<$Res>? get lesson;$VideoModelCopyWith<$Res>? get video;
 
 }
 /// @nodoc
@@ -62,11 +62,12 @@ class _$LessonStateCopyWithImpl<$Res>
 
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lesson = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? video = freezed,}) {
   return _then(_self.copyWith(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
-as LessonModel?,
+as LessonModel?,video: freezed == video ? _self.video : video // ignore: cast_nullable_to_non_nullable
+as VideoModel?,
   ));
 }
 /// Create a copy of LessonState
@@ -80,6 +81,18 @@ $LessonModelCopyWith<$Res>? get lesson {
 
   return $LessonModelCopyWith<$Res>(_self.lesson!, (value) {
     return _then(_self.copyWith(lesson: value));
+  });
+}/// Create a copy of LessonState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$VideoModelCopyWith<$Res>? get video {
+    if (_self.video == null) {
+    return null;
+  }
+
+  return $VideoModelCopyWith<$Res>(_self.video!, (value) {
+    return _then(_self.copyWith(video: value));
   });
 }
 }
@@ -163,10 +176,10 @@ return initial(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  LessonModel? lesson)?  initial,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video)?  initial,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lesson);case _:
+return initial(_that.loadStatus,_that.lesson,_that.video);case _:
   return orElse();
 
 }
@@ -184,10 +197,10 @@ return initial(_that.loadStatus,_that.lesson);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  LessonModel? lesson)  initial,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video)  initial,}) {final _that = this;
 switch (_that) {
 case _Initial():
-return initial(_that.loadStatus,_that.lesson);case _:
+return initial(_that.loadStatus,_that.lesson,_that.video);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -204,10 +217,10 @@ return initial(_that.loadStatus,_that.lesson);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  LessonModel? lesson)?  initial,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video)?  initial,}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lesson);case _:
+return initial(_that.loadStatus,_that.lesson,_that.video);case _:
   return null;
 
 }
@@ -219,11 +232,12 @@ return initial(_that.loadStatus,_that.lesson);case _:
 
 
 class _Initial implements LessonState {
-  const _Initial({this.loadStatus = const VarStatus(), this.lesson});
+  const _Initial({this.loadStatus = const VarStatus(), this.lesson, this.video});
   
 
 @override@JsonKey() final  VarStatus loadStatus;
 @override final  LessonModel? lesson;
+@override final  VideoModel? video;
 
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
@@ -235,16 +249,16 @@ _$InitialCopyWith<_Initial> get copyWith => __$InitialCopyWithImpl<_Initial>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.video, video) || other.video == video));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,lesson);
+int get hashCode => Object.hash(runtimeType,loadStatus,lesson,video);
 
 @override
 String toString() {
-  return 'LessonState.initial(loadStatus: $loadStatus, lesson: $lesson)';
+  return 'LessonState.initial(loadStatus: $loadStatus, lesson: $lesson, video: $video)';
 }
 
 
@@ -255,11 +269,11 @@ abstract mixin class _$InitialCopyWith<$Res> implements $LessonStateCopyWith<$Re
   factory _$InitialCopyWith(_Initial value, $Res Function(_Initial) _then) = __$InitialCopyWithImpl;
 @override @useResult
 $Res call({
- VarStatus loadStatus, LessonModel? lesson
+ VarStatus loadStatus, LessonModel? lesson, VideoModel? video
 });
 
 
-@override $LessonModelCopyWith<$Res>? get lesson;
+@override $LessonModelCopyWith<$Res>? get lesson;@override $VideoModelCopyWith<$Res>? get video;
 
 }
 /// @nodoc
@@ -272,11 +286,12 @@ class __$InitialCopyWithImpl<$Res>
 
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lesson = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? video = freezed,}) {
   return _then(_Initial(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
-as LessonModel?,
+as LessonModel?,video: freezed == video ? _self.video : video // ignore: cast_nullable_to_non_nullable
+as VideoModel?,
   ));
 }
 
@@ -291,6 +306,18 @@ $LessonModelCopyWith<$Res>? get lesson {
 
   return $LessonModelCopyWith<$Res>(_self.lesson!, (value) {
     return _then(_self.copyWith(lesson: value));
+  });
+}/// Create a copy of LessonState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$VideoModelCopyWith<$Res>? get video {
+    if (_self.video == null) {
+    return null;
+  }
+
+  return $VideoModelCopyWith<$Res>(_self.video!, (value) {
+    return _then(_self.copyWith(video: value));
   });
 }
 }

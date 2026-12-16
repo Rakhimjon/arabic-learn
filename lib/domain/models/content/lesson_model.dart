@@ -31,8 +31,13 @@ abstract class LessonModel with _$LessonModel {
 
 @freezed
 abstract class WordModel with _$WordModel {
-  const factory WordModel({required String arabic, required String english}) =
-      _WordModel;
+  const factory WordModel({
+    required String arabic,
+    required String english,
+
+    /// Picture in assets/images/words, without ".svg"; null when none.
+    String? image,
+  }) = _WordModel;
 
   factory WordModel.fromJson(Map<String, dynamic> json) =>
       _$WordModelFromJson(json);

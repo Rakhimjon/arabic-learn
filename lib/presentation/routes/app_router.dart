@@ -4,32 +4,70 @@ import 'package:go_router/go_router.dart';
 import '../pages/courses/courses_page.dart';
 import '../pages/lesson/lesson_page.dart';
 import '../pages/lessons/lessons_page.dart';
+import '../pages/main/main_page.dart';
+import '../pages/quiz/quiz_page.dart';
+import '../pages/review/review_page.dart';
+import '../pages/settings/settings_page.dart';
 import 'routes_path.dart';
 
 /// Root navigator key: helpers outside the widget tree (toast, dialogs)
 /// take their context from here.
 final rootNavigatorKey = GlobalKey<NavigatorState>();
 
+int _lessonId(GoRouterState state) =>
+    int.tryParse(state.pathParameters['lessonId']!) ?? -1;
+
 final router = GoRouter(
   navigatorKey: rootNavigatorKey,
   initialLocation: RoutesPath.courses,
   routes: [
-    GoRoute(
-      path: RoutesPath.courses,
-      builder: (_, _) => const CoursesPage(),
-      routes: [
-        GoRoute(
-          path: RoutesPath.lessons.substring(1),
-          builder: (_, state) =>
-              LessonsPage(courseId: state.pathParameters['courseId']!),
+    StatefulShellRoute.indexedStack(
+      builder: (_, _, shell) => MainPage(shell: shell),
+      branches: [
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: RoutesPath.courses,
+              builder: (_, _) => const CoursesPage(),
+              routes: [
+                GoRoute(
+                  path: RoutesPath.lessons.substring(1),
+                  builder: (_, state) =>
+                      LessonsPage(courseId: state.pathParameters['courseId']!),
+                ),
+              ],
+            ),
+            GoRoute(
+              path: RoutesPath.lesson,
+              builder: (_, state) => LessonPage(lessonId: _lessonId(state)),
+              routes: [
+                // Full screen, above the tab bar.
+                GoRoute(
+                  path: 'quiz',
+                  parentNavigatorKey: rootNavigatorKey,
+                  builder: (_, state) => QuizPage(lessonId: _lessonId(state)),
+                ),
+              ],
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: RoutesPath.review,
+              builder: (_, _) => const ReviewPage(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: RoutesPath.settings,
+              builder: (_, _) => const SettingsPage(),
+            ),
+          ],
         ),
       ],
-    ),
-    GoRoute(
-      path: RoutesPath.lesson,
-      builder: (_, state) => LessonPage(
-        lessonId: int.tryParse(state.pathParameters['lessonId']!) ?? -1,
-      ),
     ),
   ],
 );

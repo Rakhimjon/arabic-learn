@@ -7,39 +7,48 @@
     "words": [
       {
         "arabic": "بَيْتٌ",
-        "english": "a house"
+        "english": "a house",
+        "image": "house"
       },
       {
         "arabic": "مَسْجِدٌ",
-        "english": "a mosque"
+        "english": "a mosque",
+        "image": "mosque"
       },
       {
         "arabic": "بَابٌ",
-        "english": "a door"
+        "english": "a door",
+        "image": "door"
       },
       {
         "arabic": "كِتَابٌ",
-        "english": "a book"
+        "english": "a book",
+        "image": "book"
       },
       {
         "arabic": "قَلَمٌ",
-        "english": "a pen"
+        "english": "a pen",
+        "image": "pen"
       },
       {
         "arabic": "مِفْتَاحٌ",
-        "english": "a key"
+        "english": "a key",
+        "image": "key"
       },
       {
         "arabic": "مَكْتَبٌ",
-        "english": "a desk"
+        "english": "a desk",
+        "image": "desk"
       },
       {
         "arabic": "سَرِيرٌ",
-        "english": "a bed"
+        "english": "a bed",
+        "image": "bed"
       },
       {
         "arabic": "كُرْسِيٌّ",
-        "english": "a chair"
+        "english": "a chair",
+        "image": "chair"
       }
     ],
     "examples": [

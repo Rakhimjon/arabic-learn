@@ -3,6 +3,9 @@ import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../routes/routes_path.dart';
 
 import '../../widgets/status_view.dart';
 import 'widgets/lesson_tile.dart';
@@ -24,7 +27,20 @@ class LessonsPage extends StatelessWidget {
           builder: (_) => ListView.separated(
             itemCount: state.lessons.length,
             separatorBuilder: (_, _) => const Divider(height: 1),
-            itemBuilder: (_, i) => LessonTile(lesson: state.lessons[i]),
+            itemBuilder: (_, i) {
+              final lesson = state.lessons[i];
+              return LessonTile(
+                lesson: lesson,
+                isOpen: state.isOpen(i),
+                score: state.scores[lesson.id],
+                onTap: () async {
+                  await context.push(RoutesPath.lessonOf(lesson.id));
+                  if (context.mounted) {
+                    context.read<LessonsCubit>().refreshScores();
+                  }
+                },
+              );
+            },
           ),
         ),
       ),

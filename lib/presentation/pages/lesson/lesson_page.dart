@@ -28,7 +28,7 @@ class LessonPage extends StatelessWidget {
         body: StatusView(
           status: state.loadStatus,
           onRetry: () => context.read<LessonCubit>().load(lessonId),
-          builder: (_) => LessonView(lesson: state.lesson!),
+          builder: (_) => LessonView(lesson: state.lesson!, video: state.video),
         ),
       ),
     ),

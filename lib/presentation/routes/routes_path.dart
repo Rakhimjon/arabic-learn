@@ -2,8 +2,13 @@ abstract final class RoutesPath {
   static const courses = '/';
   static const lessons = '/courses/:courseId';
   static const lesson = '/lessons/:lessonId';
+  static const quiz = '/lessons/:lessonId/quiz';
+  static const review = '/review';
+  static const settings = '/settings';
 
   static String lessonsOf(String courseId) => '/courses/$courseId';
 
   static String lessonOf(int lessonId) => '/lessons/$lessonId';
+
+  static String quizOf(int lessonId) => '/lessons/$lessonId/quiz';
 }

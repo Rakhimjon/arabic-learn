@@ -8,6 +8,7 @@ import 'package:injectable/injectable.dart';
 import '../../domain/facades/content_facade.dart';
 import '../../domain/models/content/course_model.dart';
 import '../../domain/models/content/lesson_model.dart';
+import '../../domain/models/content/video_model.dart';
 
 /// Lessons bundled with the app (copied from the iOS app's Resources).
 /// Each file is read once and kept in memory: ~400 KB in total.
@@ -17,6 +18,7 @@ class ContentRepository implements ContentFacade {
 
   final AssetBundle _bundle;
   List<CourseModel>? _courses;
+  List<VideoModel>? _videos;
   final _lessons = <String, List<LessonModel>>{};
 
   ContentRepository() : _bundle = rootBundle;
@@ -53,6 +55,16 @@ class ContentRepository implements ContentFacade {
         if (found.isNotEmpty) return right(found.first);
       }
       return left('Lesson $lessonId not found');
+    } catch (e) {
+      return left(e);
+    }
+  }
+
+  @override
+  Future<Either<dynamic, VideoModel?>> video(int lessonId) async {
+    try {
+      _videos ??= (await _readList('videos')).map(VideoModel.fromJson).toList();
+      return right(_videos!.where((v) => v.lessonId == lessonId).firstOrNull);
     } catch (e) {
       return left(e);
     }
