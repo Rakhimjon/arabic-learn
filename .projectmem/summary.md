@@ -1,6 +1,6 @@
 # projectmem - arabic_learn
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-17_
 
 ## Project purpose
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
@@ -15,6 +15,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Refactor: Refactor app to adopt iOS design principles [lib/application/courses/courses_cubit.dart]
 - UI is Cupertino on every platform: IosPage (large or inline nav bar), CupertinoListSection.insetGrouped with SectionHeader/SectionFooter, iOS system colors in colors.dart/dark_colors.dart, Cupertino page transitions for all platforms, quiz as fullscreen CupertinoPage sheet. [lib/presentation/widgets/ios_page.dart]
 - Arabic TTS picks the saved voice, else the best quality one (iOS premium/enhanced, Android very high/high, web Google/Natural); iOS audio category is playback so the silent switch does not mute it; default speed 0.85, long press on listen plays at 0.7x. [lib/infrastructure/services/speech/speech_service.dart]
+- Responsive web layout: at width >= 1024 (context.isDesktop) MainPage shows a 240px left sidebar (Material ListTile: hover, click cursor, keyboard focus) instead of CupertinoTabBar. IosPage centres content in a 720px column (IosPage.maxContentWidth) through SliverPadding, so bars and backgrounds fill the full window; the global 720px box in main.dart is gone. Landscape or wide windows get the inline nav bar instead of the large title. [lib/presentation/pages/main/main_page.dart]
 
 ## Notes
 - New feature: Add courses, lessons and lesson pages with Listen [lib/application/courses/courses_cubit.dart]

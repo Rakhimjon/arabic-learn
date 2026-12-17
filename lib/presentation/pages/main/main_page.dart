@@ -4,9 +4,11 @@
 //
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
-//  Shell with the iOS-style bottom tab bar; each tab keeps its own stack.
+//  Shell with the iOS-style bottom tab bar, or a sidebar on wide windows;
+//  each tab keeps its own stack.
 //
 
+import 'package:arabic_learn/common/extensions/mediaquery_extensions.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
@@ -21,49 +23,131 @@ class MainPage extends StatelessWidget {
   const MainPage({super.key, required this.shell});
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    body: shell,
-    // Rebuilt on every deck change so the review badge stays current.
-    bottomNavigationBar: StreamBuilder<void>(
-      stream: di<AppCache>().deckChanges,
-      builder: (context, _) => _tabBar(context),
-    ),
+  // Rebuilt on every deck change so the review badge stays current.
+  Widget build(BuildContext context) => StreamBuilder<void>(
+    stream: di<AppCache>().deckChanges,
+    builder: (context, _) {
+      final tabs = _tabs();
+      // Wide web and desktop windows: sidebar, as web users expect.
+      if (context.isDesktop) {
+        return Scaffold(
+          body: Row(
+            children: [
+              _Sidebar(shell: shell, tabs: tabs, onTap: _go),
+              VerticalDivider(width: 0.5, color: context.appColors.divider),
+              Expanded(child: shell),
+            ],
+          ),
+        );
+      }
+      return Scaffold(
+        body: shell,
+        bottomNavigationBar: CupertinoTabBar(
+          currentIndex: shell.currentIndex,
+          activeColor: context.appColors.primary,
+          backgroundColor: context.appColors.surface.withValues(alpha: 0.92),
+          onTap: _go,
+          items: [
+            for (final t in tabs)
+              BottomNavigationBarItem(
+                icon: t.icon,
+                activeIcon: t.activeIcon,
+                label: t.label,
+              ),
+          ],
+        ),
+      );
+    },
   );
 
-  Widget _tabBar(BuildContext context) {
+  // A second tap on the current tab goes back to its first page, as on iOS.
+  void _go(int i) =>
+      shell.goBranch(i, initialLocation: i == shell.currentIndex);
+
+  List<_Tab> _tabs() {
     final now = DateTime.now();
     final due = di<AppCache>().deck.where((c) => c.isDue(now)).length;
-    return CupertinoTabBar(
-      currentIndex: shell.currentIndex,
-      activeColor: context.appColors.primary,
-      backgroundColor: context.appColors.surface.withValues(alpha: 0.92),
-      // A second tap on the current tab goes back to its first page, as on iOS.
-      onTap: (i) => shell.goBranch(i, initialLocation: i == shell.currentIndex),
-      items: [
-        BottomNavigationBarItem(
-          icon: const Icon(CupertinoIcons.book),
-          activeIcon: const Icon(CupertinoIcons.book_fill),
-          label: Words.lessons.str,
+    return [
+      _Tab(
+        const Icon(CupertinoIcons.book),
+        const Icon(CupertinoIcons.book_fill),
+        Words.lessons.str,
+      ),
+      _Tab(
+        Badge(
+          isLabelVisible: due > 0,
+          label: Text('$due'),
+          child: const Icon(CupertinoIcons.rectangle_on_rectangle_angled),
         ),
-        BottomNavigationBarItem(
-          icon: Badge(
-            isLabelVisible: due > 0,
-            label: Text('$due'),
-            child: const Icon(CupertinoIcons.rectangle_on_rectangle_angled),
-          ),
-          label: Words.review.str,
+        null,
+        Words.review.str,
+      ),
+      _Tab(
+        const Icon(CupertinoIcons.chat_bubble_2),
+        const Icon(CupertinoIcons.chat_bubble_2_fill),
+        Words.tutor.str,
+      ),
+      _Tab(
+        const Icon(CupertinoIcons.gear),
+        const Icon(CupertinoIcons.gear_solid),
+        Words.settings.str,
+      ),
+    ];
+  }
+}
+
+class _Tab {
+  final Widget icon;
+  final Widget? activeIcon;
+  final String label;
+
+  const _Tab(this.icon, this.activeIcon, this.label);
+}
+
+/// Left navigation for wide windows; ListTile gives hover, click cursor
+/// and keyboard focus for free.
+class _Sidebar extends StatelessWidget {
+  final StatefulNavigationShell shell;
+  final List<_Tab> tabs;
+  final ValueChanged<int> onTap;
+
+  const _Sidebar({
+    required this.shell,
+    required this.tabs,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.appColors;
+    return Container(
+      width: 240,
+      color: c.surface,
+      child: SafeArea(
+        right: false,
+        child: ListView(
+          padding: const .all(12),
+          children: [
+            for (final (i, t) in tabs.indexed)
+              Padding(
+                padding: const .only(bottom: 4),
+                child: ListTile(
+                  selected: i == shell.currentIndex,
+                  selectedColor: c.primary,
+                  selectedTileColor: c.primary.withValues(alpha: 0.12),
+                  iconColor: c.textSecondary,
+                  textColor: c.textPrimary,
+                  shape: RoundedRectangleBorder(borderRadius: .circular(10)),
+                  leading: i == shell.currentIndex
+                      ? (t.activeIcon ?? t.icon)
+                      : t.icon,
+                  title: Text(t.label),
+                  onTap: () => onTap(i),
+                ),
+              ),
+          ],
         ),
-        BottomNavigationBarItem(
-          icon: const Icon(CupertinoIcons.chat_bubble_2),
-          activeIcon: const Icon(CupertinoIcons.chat_bubble_2_fill),
-          label: Words.tutor.str,
-        ),
-        BottomNavigationBarItem(
-          icon: const Icon(CupertinoIcons.gear),
-          activeIcon: const Icon(CupertinoIcons.gear_solid),
-          label: Words.settings.str,
-        ),
-      ],
+      ),
     );
   }
 }

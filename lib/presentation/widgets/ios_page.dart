@@ -9,11 +9,16 @@
 
 import 'package:arabic_learn/application/var_status.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
+import 'dart:math';
+
 import 'package:flutter/cupertino.dart';
 
 import 'status_view.dart';
 
 class IosPage extends StatelessWidget {
+  /// Content column width on wide web and desktop windows.
+  static const maxContentWidth = 720.0;
+
   final String title;
 
   /// Large title that shrinks on scroll (top level pages); inline otherwise.
@@ -40,6 +45,10 @@ class IosPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ready = status == null || status!.isSuccess;
+    // Flutter shows the large title only in portrait; wide (landscape) windows
+    // get the inline bar so the title is never lost.
+    final large =
+        largeTitle && MediaQuery.orientationOf(context) == Orientation.portrait;
     final body = [
       if (ready)
         ...slivers
@@ -56,19 +65,19 @@ class IosPage extends StatelessWidget {
     ];
     return CupertinoPageScaffold(
       backgroundColor: context.appColors.scaffoldBackground,
-      navigationBar: largeTitle
+      navigationBar: large
           ? null
           : CupertinoNavigationBar(
               middle: Text(title),
               leading: leading,
               trailing: trailing,
             ),
-      // Builder: the scaffold adds the translucent bar's height to the top
-      // padding only below itself.
-      child: Builder(
-        builder: (context) => CustomScrollView(
+      // LayoutBuilder: the scaffold adds the translucent bar's height to the
+      // top padding only below itself; its width centres a readable column.
+      child: LayoutBuilder(
+        builder: (context, box) => CustomScrollView(
           slivers: [
-            if (largeTitle)
+            if (large)
               CupertinoSliverNavigationBar(
                 // In landscape Flutter keeps the first title as the middle one;
                 // a new key rebuilds the bar when the title arrives after loading.
@@ -81,7 +90,13 @@ class IosPage extends StatelessWidget {
               SliverToBoxAdapter(
                 child: SizedBox(height: MediaQuery.paddingOf(context).top),
               ),
-            ...body,
+            for (final sliver in body)
+              SliverPadding(
+                padding: .symmetric(
+                  horizontal: max(0, (box.maxWidth - maxContentWidth) / 2),
+                ),
+                sliver: sliver,
+              ),
           ],
         ),
       ),

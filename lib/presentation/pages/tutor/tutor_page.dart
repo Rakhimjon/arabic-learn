@@ -7,11 +7,14 @@
 //  Tutor tab: one-time model download, then an iMessage-style chat.
 //
 
+import 'dart:math';
+
 import 'package:arabic_learn/application/tutor/tutor_cubit.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart';
+import 'package:arabic_learn/presentation/widgets/ios_page.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' show SelectableText;
@@ -41,10 +44,18 @@ class TutorPage extends StatelessWidget {
                 : null,
           ),
           child: SafeArea(
-            child: switch (state.stage) {
-              TutorStage.ready => _Chat(state: state),
-              _ => _Setup(state: state),
-            },
+            // Same readable column as IosPage on wide windows.
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(
+                  maxWidth: IosPage.maxContentWidth,
+                ),
+                child: switch (state.stage) {
+                  TutorStage.ready => _Chat(state: state),
+                  _ => _Setup(state: state),
+                },
+              ),
+            ),
           ),
         ),
       ),
@@ -283,7 +294,9 @@ class _Bubble extends StatelessWidget {
       child: Container(
         margin: const .symmetric(vertical: 4),
         constraints: BoxConstraints(
-          maxWidth: MediaQuery.sizeOf(context).width * 0.8,
+          maxWidth:
+              min(MediaQuery.sizeOf(context).width, IosPage.maxContentWidth) *
+              0.8,
         ),
         padding: const .symmetric(horizontal: 14, vertical: 9),
         decoration: BoxDecoration(
