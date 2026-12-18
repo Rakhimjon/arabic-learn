@@ -20,13 +20,25 @@ import '../../../widgets/arabic_text.dart';
 import '../../../widgets/listen_button.dart';
 
 /// Right when at least this share of the words was heard.
-const _passMatch = 0.8;
+const passMatch = 0.8;
 
+/// Mic button: listens in Arabic, then reports how much of [target] was
+/// heard (0 to 1). Used by practice and by the Speak tab.
 class Speaker extends StatefulWidget {
-  final Exercise exercise;
+  final String target;
   final bool done;
+  final void Function(double match) onHeard;
 
-  const Speaker({super.key, required this.exercise, required this.done});
+  /// Shown as "Can't speak now" when given.
+  final VoidCallback? onSkip;
+
+  const Speaker({
+    super.key,
+    required this.target,
+    required this.onHeard,
+    this.done = false,
+    this.onSkip,
+  });
 
   @override
   State<Speaker> createState() => _SpeakerState();
@@ -35,6 +47,7 @@ class Speaker extends StatefulWidget {
 class _SpeakerState extends State<Speaker> {
   final _stt = SpeechToText();
   var _heard = '';
+  var _scored = false;
   bool? _available;
   String? _locale;
 
@@ -72,18 +85,20 @@ class _SpeakerState extends State<Speaker> {
 
   /// Scores once, when the recognizer stops with something heard.
   void _finish() {
-    if (!mounted || widget.done || _heard.isEmpty) {
+    if (!mounted || widget.done || _scored || _heard.isEmpty) {
       if (mounted) setState(() {});
       return;
     }
-    context.read<QuizCubit>().mark(
-      speechMatch(widget.exercise.arabic!, _heard) >= _passMatch,
-    );
+    _scored = true;
+    widget.onHeard(speechMatch(widget.target, _heard));
   }
 
   Future<void> _listen() async {
     if (_stt.isListening) return _stt.stop();
-    setState(() => _heard = '');
+    setState(() {
+      _heard = '';
+      _scored = false;
+    });
     await _stt.listen(
       listenOptions: SpeechListenOptions(
         localeId: _locale ?? 'ar-SA',
@@ -156,9 +171,9 @@ class _SpeakerState extends State<Speaker> {
           ),
           ArabicText(_heard, size: 26),
         ],
-        if (!widget.done)
+        if (!widget.done && widget.onSkip != null)
           CupertinoButton(
-            onPressed: context.read<QuizCubit>().skip,
+            onPressed: widget.onSkip,
             child: Text(Words.cantSpeak.str),
           ),
       ],

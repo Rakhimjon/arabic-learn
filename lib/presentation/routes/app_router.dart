@@ -8,6 +8,7 @@ import '../pages/main/main_page.dart';
 import '../pages/quiz/quiz_page.dart';
 import '../pages/review/review_page.dart';
 import '../pages/settings/settings_page.dart';
+import '../pages/speak/speak_page.dart';
 import '../pages/tutor/tutor_page.dart';
 import 'routes_path.dart';
 
@@ -61,6 +62,14 @@ final router = GoRouter(
             GoRoute(
               path: RoutesPath.review,
               builder: (_, _) => const ReviewPage(),
+            ),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: RoutesPath.speak,
+              builder: (_, _) => const SpeakPage(),
             ),
           ],
         ),

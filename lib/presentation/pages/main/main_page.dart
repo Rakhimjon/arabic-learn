@@ -83,6 +83,11 @@ class MainPage extends StatelessWidget {
         Words.review.str,
       ),
       _Tab(
+        const Icon(CupertinoIcons.mic),
+        const Icon(CupertinoIcons.mic_fill),
+        Words.speak.str,
+      ),
+      _Tab(
         const Icon(CupertinoIcons.chat_bubble_2),
         const Icon(CupertinoIcons.chat_bubble_2_fill),
         Words.tutor.str,

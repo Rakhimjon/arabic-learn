@@ -140,7 +140,13 @@ class _Question extends StatelessWidget {
         if (q.kind == .build)
           _Builder(state: state)
         else if (q.kind == .speak)
-          Speaker(key: ValueKey(state.index), exercise: q, done: picked != null)
+          Speaker(
+            key: ValueKey(state.index),
+            target: q.arabic!,
+            done: picked != null,
+            onHeard: (match) => cubit.mark(match >= passMatch),
+            onSkip: cubit.skip,
+          )
         else if (q.kind == .write)
           Writer(key: ValueKey(state.index), exercise: q, done: picked != null)
         else

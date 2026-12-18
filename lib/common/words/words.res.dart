@@ -20,8 +20,11 @@ abstract class Words {
   static const String bestScore = 'best_score';
   static const String buildSentence = 'build_sentence';
   static const String cancel = 'cancel';
+  static const String cantSpeak = 'cant_speak';
   static const String check = 'check';
+  static const String clear = 'clear';
   static const String close = 'close';
+  static const String compare = 'compare';
   static const String continueLearning = 'continue_learning';
   static const String correct = 'correct';
   static const String correctOf = 'correct_of';
@@ -37,6 +40,7 @@ abstract class Words {
   static const String finishLesson = 'finish_lesson';
   static const String happenError = 'happen_error';
   static const String howSay = 'how_say';
+  static const String inNotebook = 'in_notebook';
   static const String knewIt = 'knew_it';
   static const String language = 'language';
   static const String learnArabic = 'learn_arabic';
@@ -46,7 +50,9 @@ abstract class Words {
   static const String light = 'light';
   static const String listen = 'listen';
   static const String listenPick = 'listen_pick';
+  static const String listening = 'listening';
   static const String locked = 'locked';
+  static const String micUnavailable = 'mic_unavailable';
   static const String missedToReview = 'missed_to_review';
   static const String newChat = 'new_chat';
   static const String newWords = 'new_words';
@@ -57,6 +63,8 @@ abstract class Words {
   static const String noWordsDesc = 'no_words_desc';
   static const String noWordsYet = 'no_words_yet';
   static const String notPassed = 'not_passed';
+  static const String notebookHint = 'notebook_hint';
+  static const String onScreen = 'on_screen';
   static const String passed = 'passed';
   static const String practice = 'practice';
   static const String progress = 'progress';
@@ -73,6 +81,7 @@ abstract class Words {
   static const String retry = 'retry';
   static const String review = 'review';
   static const String rightAnswerIs = 'right_answer_is';
+  static const String sayAloud = 'say_aloud';
   static const String seeScore = 'see_score';
   static const String settings = 'settings';
   static const String signInGoogle = 'sign_in_google';
@@ -85,8 +94,10 @@ abstract class Words {
   static const String syncFooter = 'sync_footer';
   static const String system = 'system';
   static const String tapToSee = 'tap_to_see';
+  static const String tapToSpeak = 'tap_to_speak';
   static const String testVoice = 'test_voice';
   static const String theme = 'theme';
+  static const String traceHint = 'trace_hint';
   static const String tryAgain = 'try_again';
   static const String tutor = 'tutor';
   static const String tutorDownload = 'tutor_download';
@@ -106,20 +117,14 @@ abstract class Words {
   static const String voiceFooterWeb = 'voice_footer_web';
   static const String watchVideo = 'watch_video';
   static const String whatMeans = 'what_means';
-  static const String yes = 'yes';
-  static const String sayAloud = 'say_aloud';
-  static const String tapToSpeak = 'tap_to_speak';
-  static const String listening = 'listening';
-  static const String youSaid = 'you_said';
-  static const String cantSpeak = 'cant_speak';
-  static const String micUnavailable = 'mic_unavailable';
   static const String writeWord = 'write_word';
-  static const String onScreen = 'on_screen';
-  static const String inNotebook = 'in_notebook';
-  static const String traceHint = 'trace_hint';
-  static const String notebookHint = 'notebook_hint';
-  static const String compare = 'compare';
-  static const String clear = 'clear';
   static const String wroteRight = 'wrote_right';
   static const String wroteWrong = 'wrote_wrong';
+  static const String yes = 'yes';
+  static const String youSaid = 'you_said';
+  static const String speak = 'speak';
+  static const String speakFromLesson = 'speak_from_lesson';
+  static const String speakOtherLesson = 'speak_other_lesson';
+  static const String matchPercent = 'match_percent';
+  static const String previous = 'previous';
 }
