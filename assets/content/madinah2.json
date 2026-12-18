@@ -3,65 +3,96 @@
     "id": 201,
     "title": "إِنَّ",
     "topic": "Indeed (inna), I hope, or",
-    "explanation": "إِنَّ means \"indeed, truly\". Put it before a sentence that starts with a noun. The first noun after إِنَّ ends in fatha: اَلْبَيْتُ كَبِيرٌ → إِنَّ الْبَيْتَ كَبِيرٌ. With a pronoun, join them: إِنَّهُ، إِنَّكَ، إِنِّي. لَعَلَّ (I hope / maybe) works the same way: لَعَلَّ الْجَوَّ جَمِيلٌ. أَمْ means \"or\" in a question, and ذُو means \"having\": ذُو عِلْمٍ (having knowledge).",
+    "topicUz": "Albatta (inna), umid qilamanki, yoki",
+    "explanation": "إِنَّ means \"indeed, truly\". Put it before a sentence that starts with a noun. The first noun after إِنَّ ends in fatha: اَلْبَيْتُ كَبِيرٌ → إِنَّ الْبَيْتَ كَبِيرٌ. With a pronoun, join them: إِنَّهُ، إِنَّكَ، إِنِّي. لَعَلَّ (I hope / maybe) works the same way: لَعَلَّ الْجَوَّ جَمِيلٌ. أَمْ means \"or\" in a question, and ذُو means \"having\": ذُو عِلْمٍ (having knowledge). مِئَةٌ (100) and أَلْفٌ (1000) are followed by a singular noun in kasra: مِئَةُ رِيَالٍ، أَلْفُ رِيَالٍ.",
+    "explanationUz": "إِنَّ — \"albatta, haqiqatan\". U ot bilan boshlanadigan gap oldidan keladi. إِنَّ dan keyingi birinchi ot fatha bilan tugaydi: اَلْبَيْتُ كَبِيرٌ → إِنَّ الْبَيْتَ كَبِيرٌ. Olmosh bilan qo'shilib yoziladi: إِنَّهُ، إِنَّكَ، إِنِّي. لَعَلَّ (umid qilamanki / balki) ham shunday ishlaydi: لَعَلَّ الْجَوَّ جَمِيلٌ. أَمْ savolda \"yoki\" degani, ذُو esa \"egasi, ...li\": ذُو عِلْمٍ (ilmli). مِئَةٌ (100) va أَلْفٌ (1000) dan keyin ot birlikda, kasra bilan keladi: مِئَةُ رِيَالٍ، أَلْفُ رِيَالٍ.",
     "words": [
       {
         "arabic": "إِنَّ",
-        "english": "indeed, truly"
+        "english": "indeed, truly",
+        "uzbek": "albatta, haqiqatan"
       },
       {
         "arabic": "لَعَلَّ",
-        "english": "I hope / maybe"
+        "english": "I hope / maybe",
+        "uzbek": "umid qilamanki / balki"
       },
       {
         "arabic": "أَمْ",
-        "english": "or (in a question)"
+        "english": "or (in a question)",
+        "uzbek": "yoki (savolda)"
       },
       {
         "arabic": "ذُو عِلْمٍ",
-        "english": "having knowledge, learned"
+        "english": "having knowledge, learned",
+        "uzbek": "ilmli, bilimdon"
       },
       {
         "arabic": "جَوٌّ",
-        "english": "weather"
+        "english": "weather",
+        "uzbek": "havo (ob-havo)"
       },
       {
         "arabic": "جَمِيلٌ",
-        "english": "beautiful, nice"
+        "english": "beautiful, nice",
+        "uzbek": "chiroyli, yoqimli"
       },
       {
         "arabic": "مُهَنْدِسٌ",
-        "english": "an engineer"
+        "english": "an engineer",
+        "uzbek": "muhandis"
       },
       {
         "arabic": "مَرِيضٌ",
-        "english": "sick"
+        "english": "sick",
+        "uzbek": "kasal"
       },
       {
         "arabic": "مُجْتَهِدٌ",
-        "english": "hard-working"
+        "english": "hard-working",
+        "uzbek": "tirishqoq"
+      },
+      {
+        "arabic": "مِئَةٌ",
+        "english": "a hundred",
+        "uzbek": "yuz"
+      },
+      {
+        "arabic": "أَلْفٌ",
+        "english": "a thousand",
+        "uzbek": "ming"
       }
     ],
     "examples": [
       {
         "arabic": "إِنَّ الْمَسْجِدَ كَبِيرٌ.",
-        "english": "Indeed, the mosque is big."
+        "english": "Indeed, the mosque is big.",
+        "uzbek": "Albatta, masjid katta."
       },
       {
         "arabic": "إِنَّكَ طَالِبٌ مُجْتَهِدٌ.",
-        "english": "Truly, you are a hard-working student."
+        "english": "Truly, you are a hard-working student.",
+        "uzbek": "Haqiqatan, sen tirishqoq talabasan."
       },
       {
         "arabic": "لَعَلَّ الْجَوَّ جَمِيلٌ الْيَوْمَ.",
-        "english": "I hope the weather is nice today."
+        "english": "I hope the weather is nice today.",
+        "uzbek": "Umid qilamanki, bugun havo yaxshi."
       },
       {
         "arabic": "أَأَنْتَ طَبِيبٌ أَمْ مُهَنْدِسٌ؟",
-        "english": "Are you a doctor or an engineer?"
+        "english": "Are you a doctor or an engineer?",
+        "uzbek": "Sen shifokormisan yoki muhandismi?"
       },
       {
         "arabic": "أَخِي ذُو عِلْمٍ.",
-        "english": "My brother is a learned man."
+        "english": "My brother is a learned man.",
+        "uzbek": "Akam ilmli odam."
+      },
+      {
+        "arabic": "ثَمَنُ الْكِتَابِ مِئَةُ رِيَالٍ.",
+        "english": "The book costs a hundred riyals.",
+        "uzbek": "Kitobning narxi yuz riyol."
       }
     ],
     "quiz": [
@@ -74,7 +105,8 @@
           "إِنَّ الْبَيْتِ كَبِيرٌ",
           "إِنَّ الْبَيْتَ كَبِيرًا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi gap to'g'ri?"
       },
       {
         "question": "What does this mean?",
@@ -85,7 +117,14 @@
           "I hope / maybe",
           "not"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "albatta",
+          "yoki",
+          "umid qilamanki / balki",
+          "emas"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -96,7 +135,14 @@
           "This is not a pen.",
           "Where is the pen?"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bu ruchkami yoki kalitmi?",
+          "Bu ruchka va kalit.",
+          "Bu ruchka emas.",
+          "Ruchka qayerda?"
+        ]
       },
       {
         "question": "إِنَّ + أَنَا becomes…",
@@ -107,7 +153,8 @@
           "إِنَّهَا",
           "إِنِّي"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "إِنَّ + أَنَا qanday bo'ladi?"
       },
       {
         "question": "What does this mean?",
@@ -118,7 +165,14 @@
           "a sick man",
           "a new book"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ilmli",
+          "boy odam",
+          "kasal odam",
+          "yangi kitob"
+        ]
       },
       {
         "question": "Which word means \"or\" in a question?",
@@ -129,7 +183,8 @@
           "أَمْ",
           "ذُو"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z savolda \"yoki\" degani?"
       }
     ]
   },
@@ -137,65 +192,81 @@
     "id": 202,
     "title": "لَيْسَ",
     "topic": "Is not (laysa)",
+    "topicUz": "Emas (laysa)",
     "explanation": "لَيْسَ means \"is not\". Use it in a sentence without a verb. The word after the subject often takes بِـ and ends in kasra: لَيْسَ الْبَيْتُ بِجَدِيدٍ. Without بِـ it ends in fatha: لَيْسَ الْبَيْتُ جَدِيدًا. For feminine say لَيْسَتْ. With \"I\" and \"you\" it changes: لَسْتُ (I am not), لَسْتَ (you are not).",
+    "explanationUz": "لَيْسَ — \"emas\". U fe'lsiz gapda ishlatiladi. Egadan keyingi so'z ko'pincha بِـ oladi va kasra bilan tugaydi: لَيْسَ الْبَيْتُ بِجَدِيدٍ. بِـ siz fatha bilan tugaydi: لَيْسَ الْبَيْتُ جَدِيدًا. Muannas uchun لَيْسَتْ deyiladi. \"Men\" va \"sen\" bilan o'zgaradi: لَسْتُ (men emasman), لَسْتَ (sen emassan).",
     "words": [
       {
         "arabic": "لَيْسَ",
-        "english": "is not (masculine)"
+        "english": "is not (masculine)",
+        "uzbek": "emas (muzakkar)"
       },
       {
         "arabic": "لَيْسَتْ",
-        "english": "is not (feminine)"
+        "english": "is not (feminine)",
+        "uzbek": "emas (muannas)"
       },
       {
         "arabic": "لَسْتُ",
-        "english": "I am not"
+        "english": "I am not",
+        "uzbek": "men emasman"
       },
       {
         "arabic": "لَسْتَ",
-        "english": "you are not (to a man)"
+        "english": "you are not (to a man)",
+        "uzbek": "sen emassan (erkakka)"
       },
       {
         "arabic": "لَسْتِ",
-        "english": "you are not (to a woman)"
+        "english": "you are not (to a woman)",
+        "uzbek": "sen emassan (ayolga)"
       },
       {
         "arabic": "جَدِيدٌ",
-        "english": "new"
+        "english": "new",
+        "uzbek": "yangi"
       },
       {
         "arabic": "قَدِيمٌ",
-        "english": "old"
+        "english": "old",
+        "uzbek": "eski"
       },
       {
         "arabic": "بَعِيدٌ",
-        "english": "far"
+        "english": "far",
+        "uzbek": "uzoq"
       },
       {
         "arabic": "قَرِيبٌ",
-        "english": "near"
+        "english": "near",
+        "uzbek": "yaqin"
       }
     ],
     "examples": [
       {
         "arabic": "لَيْسَ الْبَيْتُ بِجَدِيدٍ.",
-        "english": "The house is not new."
+        "english": "The house is not new.",
+        "uzbek": "Uy yangi emas."
       },
       {
         "arabic": "لَيْسَتِ السَّيَّارَةُ قَدِيمَةً.",
-        "english": "The car is not old."
+        "english": "The car is not old.",
+        "uzbek": "Mashina eski emas."
       },
       {
         "arabic": "لَسْتُ مُدَرِّسًا، أَنَا طَالِبٌ.",
-        "english": "I am not a teacher; I am a student."
+        "english": "I am not a teacher; I am a student.",
+        "uzbek": "Men o'qituvchi emasman, men talabaman."
       },
       {
         "arabic": "اَلْمَسْجِدُ لَيْسَ بَعِيدًا.",
-        "english": "The mosque is not far."
+        "english": "The mosque is not far.",
+        "uzbek": "Masjid uzoq emas."
       },
       {
         "arabic": "لَيْسَتْ زَيْنَبُ فِي الْبَيْتِ.",
-        "english": "Zaynab is not at home."
+        "english": "Zaynab is not at home.",
+        "uzbek": "Zaynab uyda emas."
       }
     ],
     "quiz": [
@@ -208,7 +279,14 @@
           "where",
           "but"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "emas",
+          "edi",
+          "qayerda",
+          "lekin"
+        ]
       },
       {
         "question": "Which sentence is correct?",
@@ -219,7 +297,8 @@
           "لَيْسَ الْبَابُ بِكَبِيرٍ",
           "لَيْسَ الْبَابُ كَبِيرٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi gap to'g'ri?"
       },
       {
         "question": "How do you say \"I am not\"?",
@@ -230,7 +309,8 @@
           "لَيْسَتْ",
           "لَسْتِ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Men emasman\" arabchada qanday?"
       },
       {
         "question": "Which word fits? \"___ الْبِنْتُ مَرِيضَةً.\"",
@@ -241,7 +321,8 @@
           "لَيْسَتِ",
           "لَسْتُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"___ الْبِنْتُ مَرِيضَةً.\""
       },
       {
         "question": "What does this mean?",
@@ -252,7 +333,14 @@
           "I am a teacher.",
           "You are not a teacher."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Men o'qituvchi emasman.",
+          "U o'qituvchi emas.",
+          "Men o'qituvchiman.",
+          "Sen o'qituvchi emassan."
+        ]
       },
       {
         "question": "Which word is the opposite of قَدِيمٌ?",
@@ -263,7 +351,8 @@
           "كَبِيرٌ",
           "جَدِيدٌ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "قَدِيمٌ ning qarama-qarshisi qaysi?"
       }
     ]
   },
@@ -271,61 +360,111 @@
     "id": 203,
     "title": "أَكْبَرُ مِنْ",
     "topic": "Bigger than (comparing)",
-    "explanation": "To compare, use the pattern أَفْعَلُ + مِنْ: كَبِيرٌ → أَكْبَرُ مِنْ (bigger than). This word has no tanween, and it stays the same for men, women and plurals. With a noun after it in kasra, it means \"the most\": أَكْبَرُ مَسْجِدٍ (the biggest mosque). لٰكِنَّ (but) and كَأَنَّ (as if) work like إِنَّ: the noun after them ends in fatha.",
+    "topicUz": "...dan kattaroq (qiyoslash), sonlar 11–19, tartib sonlar",
+    "explanation": "To compare, use the pattern أَفْعَلُ + مِنْ: كَبِيرٌ → أَكْبَرُ مِنْ (bigger than). This word has no tanween, and it stays the same for men, women and plurals. With a noun after it in kasra, it means \"the most\": أَكْبَرُ مَسْجِدٍ (the biggest mosque). لٰكِنَّ (but) and كَأَنَّ (as if) work like إِنَّ: the noun after them ends in fatha. For 11–19 with a masculine noun: أَحَدَ عَشَرَ كَوْكَبًا، ثَلَاثَةَ عَشَرَ طَالِبًا (in 13–19 the first part has the opposite gender). Order words: اَلْأَوَّلُ، اَلثَّانِي، اَلثَّالِثُ … اَلْعَاشِرُ. أَلَيْسَ كَذٰلِكَ؟ means \"isn't it so?\", and أَيُّهُمَا؟ means \"which of the two?\".",
+    "explanationUz": "Qiyoslash uchun أَفْعَلُ + مِنْ qolipi ishlatiladi: كَبِيرٌ → أَكْبَرُ مِنْ (...dan kattaroq). Bu so'z tanvin olmaydi va erkak, ayol, ko'plik uchun bir xil qoladi. Undan keyin kasrali ot kelsa, \"eng\" ma'nosini beradi: أَكْبَرُ مَسْجِدٍ (eng katta masjid). لٰكِنَّ (lekin) va كَأَنَّ (go'yo) إِنَّ kabi ishlaydi: ulardan keyingi ot fatha bilan tugaydi. Muzakkar ot bilan 11–19: أَحَدَ عَشَرَ كَوْكَبًا، ثَلَاثَةَ عَشَرَ طَالِبًا (13–19 da birinchi qism teskari jinsda). Tartib sonlar: اَلْأَوَّلُ، اَلثَّانِي، اَلثَّالِثُ … اَلْعَاشِرُ. أَلَيْسَ كَذٰلِكَ؟ — \"shunday emasmi?\", أَيُّهُمَا؟ — \"ikkisidan qaysi biri?\".",
     "words": [
       {
         "arabic": "أَكْبَرُ",
-        "english": "bigger, biggest"
+        "english": "bigger, biggest",
+        "uzbek": "kattaroq, eng katta"
       },
       {
         "arabic": "أَصْغَرُ",
-        "english": "smaller, younger"
+        "english": "smaller, younger",
+        "uzbek": "kichikroq, yoshroq"
       },
       {
         "arabic": "أَجْمَلُ",
-        "english": "more beautiful"
+        "english": "more beautiful",
+        "uzbek": "chiroyliroq"
       },
       {
         "arabic": "أَطْوَلُ",
-        "english": "taller, longer"
+        "english": "taller, longer",
+        "uzbek": "uzunroq, bo'yliroq"
       },
       {
         "arabic": "أَحْسَنُ",
-        "english": "better, best"
+        "english": "better, best",
+        "uzbek": "yaxshiroq, eng yaxshi"
       },
       {
         "arabic": "أَقْرَبُ",
-        "english": "nearer"
+        "english": "nearer",
+        "uzbek": "yaqinroq"
       },
       {
         "arabic": "لٰكِنَّ",
-        "english": "but"
+        "english": "but",
+        "uzbek": "lekin"
       },
       {
         "arabic": "كَأَنَّ",
-        "english": "as if"
+        "english": "as if",
+        "uzbek": "go'yo"
+      },
+      {
+        "arabic": "أَحَدَ عَشَرَ",
+        "english": "eleven (masculine)",
+        "uzbek": "o'n bir (muzakkar)"
+      },
+      {
+        "arabic": "اَلثَّالِثُ",
+        "english": "the third",
+        "uzbek": "uchinchi"
+      },
+      {
+        "arabic": "أَلَيْسَ كَذٰلِكَ؟",
+        "english": "isn't it so?",
+        "uzbek": "shunday emasmi?"
+      },
+      {
+        "arabic": "أَيُّهُمَا",
+        "english": "which of the two",
+        "uzbek": "ikkisidan qaysi biri"
       }
     ],
     "examples": [
       {
         "arabic": "حَامِدٌ أَطْوَلُ مِنْ بِلَالٍ.",
-        "english": "Hamid is taller than Bilal."
+        "english": "Hamid is taller than Bilal.",
+        "uzbek": "Homid Biloldan baland bo'yli."
       },
       {
         "arabic": "فَاطِمَةُ أَصْغَرُ مِنْ أَخِيهَا.",
-        "english": "Fatima is younger than her brother."
+        "english": "Fatima is younger than her brother.",
+        "uzbek": "Fotima akasidan kichik."
       },
       {
         "arabic": "هٰذَا أَكْبَرُ مَسْجِدٍ فِي الْمَدِينَةِ.",
-        "english": "This is the biggest mosque in the city."
+        "english": "This is the biggest mosque in the city.",
+        "uzbek": "Bu shahardagi eng katta masjid."
       },
       {
         "arabic": "أَنْتَ أَحْسَنُ مِنِّي.",
-        "english": "You are better than me."
+        "english": "You are better than me.",
+        "uzbek": "Sen mendan yaxshiroqsan."
       },
       {
         "arabic": "اَلْبَيْتُ قَدِيمٌ، لٰكِنَّهُ جَمِيلٌ.",
-        "english": "The house is old, but it is beautiful."
+        "english": "The house is old, but it is beautiful.",
+        "uzbek": "Uy eski, lekin u chiroyli."
+      },
+      {
+        "arabic": "أَنَا فِي الْفَصْلِ الثَّالِثِ.",
+        "english": "I am in the third class.",
+        "uzbek": "Men uchinchi sinfdaman."
+      },
+      {
+        "arabic": "أَيُّهُمَا أَكْبَرُ: حَامِدٌ أَمْ بِلَالٌ؟",
+        "english": "Which of the two is older, Hamid or Bilal?",
+        "uzbek": "Ikkisidan qaysi biri katta: Homidmi yoki Bilolmi?"
+      },
+      {
+        "arabic": "فِي الْفَصْلِ ثَلَاثَةَ عَشَرَ طَالِبًا.",
+        "english": "There are thirteen students in the class.",
+        "uzbek": "Sinfda o'n uchta talaba bor."
       }
     ],
     "quiz": [
@@ -338,7 +477,8 @@
           "كَبِيرَةٌ",
           "أَكْبَرُ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Kattaroq\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -349,7 +489,14 @@
           "Her sister is taller than Zaynab.",
           "Zaynab is tall."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Zaynab opasidan baland bo'yli.",
+          "Zaynab opasidan past bo'yli.",
+          "Opasi Zaynabdan baland bo'yli.",
+          "Zaynab baland bo'yli."
+        ]
       },
       {
         "question": "How do you say \"Fatima is bigger than Bilal\"?",
@@ -360,7 +507,8 @@
           "فَاطِمَةُ أَكْبَرَةٌ مِنْ بِلَالٍ",
           "فَاطِمَةُ أَكْبَرُ بِلَالٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Fotima Biloldan katta\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -371,7 +519,14 @@
           "but",
           "than"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "go'yo",
+          "albatta",
+          "lekin",
+          "...dan"
+        ]
       },
       {
         "question": "How do you say \"smaller than me\"?",
@@ -382,7 +537,8 @@
           "صَغِيرٌ أَنَا",
           "أَصْغَرُ مِنِّي"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Mendan kichikroq\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -393,7 +549,14 @@
           "better than a student",
           "good students"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "yaxshi talaba",
+          "eng yaxshi talaba",
+          "talabadan yaxshiroq",
+          "yaxshi talabalar"
+        ]
       }
     ]
   },
@@ -401,65 +564,96 @@
     "id": 204,
     "title": "ذَهَبُوا",
     "topic": "Past tense with pronouns",
-    "explanation": "ذَهَبَ means \"he went\". The ending shows who did it: ذَهَبَتْ (she went), ذَهَبُوا (they went, men), ذَهَبْنَ (they went, women), ذَهَبْتَ (you went), ذَهَبْتُ (I went). To say \"did not\", put مَا before the verb: مَا ذَهَبْتُ (I did not go). بَلَى means \"yes\" when the question has \"not\" in it.",
+    "topicUz": "Olmoshlar bilan o'tgan zamon; chunki",
+    "explanation": "ذَهَبَ means \"he went\". The ending shows who did it: ذَهَبَتْ (she went), ذَهَبُوا (they went, men), ذَهَبْنَ (they went, women), ذَهَبْتَ (you went), ذَهَبْتُ (I went). To say \"did not\", put مَا before the verb: مَا ذَهَبْتُ (I did not go). بَلَى means \"yes\" when the question has \"not\" in it. لِأَنَّ means \"because\"; the noun after it ends in fatha: لِأَنَّ الْجَوَّ حَارٌّ. نَعَمْ is \"yes\" to an ordinary question.",
+    "explanationUz": "ذَهَبَ — \"u (erkak) bordi\". Qo'shimcha kim qilganini ko'rsatadi: ذَهَبَتْ (u ayol bordi), ذَهَبُوا (ular bordi, erkaklar), ذَهَبْنَ (ular bordi, ayollar), ذَهَبْتَ (sen bording), ذَهَبْتُ (men bordim). \"Qilmadi\" deyish uchun fe'l oldidan مَا qo'yiladi: مَا ذَهَبْتُ (men bormadim). بَلَى — inkorli savolga \"ha\" javobi. نَعَمْ — oddiy savolga \"ha\". لِأَنَّ — \"chunki\", undan keyingi ot fatha bilan tugaydi: لِأَنَّ الْجَوَّ حَارٌّ.",
     "words": [
       {
         "arabic": "ذَهَبَ",
-        "english": "he went"
+        "english": "he went",
+        "uzbek": "u bordi"
       },
       {
         "arabic": "خَرَجَ",
-        "english": "he went out"
+        "english": "he went out",
+        "uzbek": "u chiqdi"
       },
       {
         "arabic": "رَجَعَ",
-        "english": "he came back"
+        "english": "he came back",
+        "uzbek": "u qaytdi"
       },
       {
         "arabic": "دَخَلَ",
-        "english": "he entered"
+        "english": "he entered",
+        "uzbek": "u kirdi"
       },
       {
         "arabic": "جَلَسَ",
-        "english": "he sat"
+        "english": "he sat",
+        "uzbek": "u o'tirdi"
       },
       {
         "arabic": "كَتَبَ",
-        "english": "he wrote"
+        "english": "he wrote",
+        "uzbek": "u yozdi"
       },
       {
         "arabic": "مَا",
-        "english": "not (with the past)"
+        "english": "not (with the past)",
+        "uzbek": "emas (o'tgan zamon bilan)"
       },
       {
         "arabic": "بَلَى",
-        "english": "yes (to a \"not\" question)"
+        "english": "yes (to a \"not\" question)",
+        "uzbek": "ha (inkorli savolga)"
       },
       {
         "arabic": "سُوقٌ",
-        "english": "a market"
+        "english": "a market",
+        "uzbek": "bozor"
+      },
+      {
+        "arabic": "لِأَنَّ",
+        "english": "because",
+        "uzbek": "chunki"
+      },
+      {
+        "arabic": "نَعَمْ",
+        "english": "yes",
+        "uzbek": "ha"
       }
     ],
     "examples": [
       {
         "arabic": "ذَهَبَتْ آمِنَةُ إِلَى الْمَدْرَسَةِ.",
-        "english": "Amina went to school."
+        "english": "Amina went to school.",
+        "uzbek": "Omina maktabga bordi."
       },
       {
         "arabic": "أَيْنَ الطُّلَّابُ؟ خَرَجُوا مِنَ الْفَصْلِ.",
-        "english": "Where are the students? They went out of the classroom."
+        "english": "Where are the students? They went out of the classroom.",
+        "uzbek": "Talabalar qayerda? Ular sinfdan chiqishdi."
       },
       {
         "arabic": "اَلْبَنَاتُ رَجَعْنَ مِنَ السُّوقِ.",
-        "english": "The girls came back from the market."
+        "english": "The girls came back from the market.",
+        "uzbek": "Qizlar bozordan qaytishdi."
       },
       {
         "arabic": "دَخَلْتُ الْبَيْتَ، لٰكِنِّي مَا جَلَسْتُ.",
-        "english": "I entered the house, but I did not sit."
+        "english": "I entered the house, but I did not sit.",
+        "uzbek": "Uyga kirdim, lekin o'tirmadim."
       },
       {
         "arabic": "أَمَا كَتَبْتَ الدَّرْسَ؟ بَلَى، كَتَبْتُهُ.",
-        "english": "Didn't you write the lesson? Yes, I wrote it."
+        "english": "Didn't you write the lesson? Yes, I wrote it.",
+        "uzbek": "Darsni yozmadingmi? Yo'q, yozdim (ha, yozdim)."
+      },
+      {
+        "arabic": "رَجَعْتُ لِأَنَّ السُّوقَ مُغْلَقٌ.",
+        "english": "I came back because the market is closed.",
+        "uzbek": "Qaytdim, chunki bozor yopiq."
       }
     ],
     "quiz": [
@@ -472,7 +666,8 @@
           "ذَهَبُوا",
           "ذَهَبَتْ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"U (ayol) bordi\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -483,7 +678,14 @@
           "I went out",
           "you went out"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u chiqdi",
+          "ular chiqishdi",
+          "men chiqdim",
+          "sen chiqding"
+        ]
       },
       {
         "question": "How do you say \"I did not go\"?",
@@ -494,7 +696,8 @@
           "مَا ذَهَبَ",
           "لَيْسَ ذَهَبْتُ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Men bormadim\" arabchada qanday?"
       },
       {
         "question": "Which word fits? \"اَلْبَنَاتُ ___ مِنَ الْمَدْرَسَةِ.\"",
@@ -505,7 +708,8 @@
           "رَجَعْنَ",
           "رَجَعْتَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"اَلْبَنَاتُ ___ مِنَ الْمَدْرَسَةِ.\""
       },
       {
         "question": "Someone asks: أَلَسْتَ طَالِبًا؟ (Aren't you a student?) You are a student. What do you say?",
@@ -516,7 +720,8 @@
           "مَا",
           "لَسْتُ طَالِبًا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Kimdir so'raydi: أَلَسْتَ طَالِبًا؟ (Talaba emasmisan?) Siz talabasiz. Nima deysiz?"
       },
       {
         "question": "What does this mean?",
@@ -527,7 +732,14 @@
           "I entered",
           "they entered"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u kirdi",
+          "u (ayol) kirdi",
+          "men kirdim",
+          "ular kirishdi"
+        ]
       }
     ]
   },
@@ -535,65 +747,81 @@
     "id": 205,
     "title": "فَتَحَ الْوَلَدُ الْبَابَ",
     "topic": "The doer and the object",
+    "topicUz": "Bajaruvchi va to'ldiruvchi",
     "explanation": "In a verbal sentence the verb comes first. The doer (fāʿil) ends in damma: خَرَجَ الْوَلَدُ. The thing that receives the action (mafʿūl bihi) ends in fatha: فَتَحَ الْوَلَدُ الْبَابَ. When the doer comes after the verb, the verb stays singular: ذَهَبَ الطُّلَّابُ (not ذَهَبُوا الطُّلَّابُ). If the doer is feminine, add تْ: ذَهَبَتْ آمِنَةُ.",
+    "explanationUz": "Fe'lli gapda fe'l birinchi keladi. Bajaruvchi (fā'il) damma bilan tugaydi: خَرَجَ الْوَلَدُ. Ish ta'siri tushadigan narsa (maf'ūl bih, to'ldiruvchi) fatha bilan tugaydi: فَتَحَ الْوَلَدُ الْبَابَ. Bajaruvchi fe'ldan keyin kelsa, fe'l birlikda qoladi: ذَهَبَ الطُّلَّابُ (ذَهَبُوا الطُّلَّابُ emas). Bajaruvchi muannas bo'lsa, تْ qo'shiladi: ذَهَبَتْ آمِنَةُ.",
     "words": [
       {
         "arabic": "فَتَحَ",
-        "english": "he opened"
+        "english": "he opened",
+        "uzbek": "u ochdi"
       },
       {
         "arabic": "أَكَلَ",
-        "english": "he ate"
+        "english": "he ate",
+        "uzbek": "u yedi"
       },
       {
         "arabic": "شَرِبَ",
-        "english": "he drank"
+        "english": "he drank",
+        "uzbek": "u ichdi"
       },
       {
         "arabic": "قَرَأَ",
-        "english": "he read"
+        "english": "he read",
+        "uzbek": "u o'qidi"
       },
       {
         "arabic": "غَسَلَ",
-        "english": "he washed"
+        "english": "he washed",
+        "uzbek": "u yuvdi"
       },
       {
         "arabic": "سَأَلَ",
-        "english": "he asked"
+        "english": "he asked",
+        "uzbek": "u so'radi"
       },
       {
         "arabic": "رَأَى",
-        "english": "he saw"
+        "english": "he saw",
+        "uzbek": "u ko'rdi"
       },
       {
         "arabic": "خُبْزٌ",
-        "english": "bread"
+        "english": "bread",
+        "uzbek": "non"
       },
       {
         "arabic": "مَاءٌ",
-        "english": "water"
+        "english": "water",
+        "uzbek": "suv"
       }
     ],
     "examples": [
       {
         "arabic": "فَتَحَ الْوَلَدُ الْبَابَ.",
-        "english": "The boy opened the door."
+        "english": "The boy opened the door.",
+        "uzbek": "Bola eshikni ochdi."
       },
       {
         "arabic": "قَرَأَ الطُّلَّابُ الْكِتَابَ.",
-        "english": "The students read the book."
+        "english": "The students read the book.",
+        "uzbek": "Talabalar kitobni o'qishdi."
       },
       {
         "arabic": "شَرِبَتْ زَيْنَبُ الْمَاءَ.",
-        "english": "Zaynab drank the water."
+        "english": "Zaynab drank the water.",
+        "uzbek": "Zaynab suvni ichdi."
       },
       {
         "arabic": "رَأَيْتُ الْمُدَرِّسَ فِي الْمَسْجِدِ.",
-        "english": "I saw the teacher in the mosque."
+        "english": "I saw the teacher in the mosque.",
+        "uzbek": "O'qituvchini masjidda ko'rdim."
       },
       {
         "arabic": "أَكَلَ بِلَالٌ خُبْزًا.",
-        "english": "Bilal ate bread."
+        "english": "Bilal ate bread.",
+        "uzbek": "Bilol non yedi."
       }
     ],
     "quiz": [
@@ -606,7 +834,14 @@
           "الْوَلَدُ",
           "all of them"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z bajaruvchi (fā'il)?",
+        "optionsUz": [
+          "فَتَحَ",
+          "الْبَابَ",
+          "الْوَلَدُ",
+          "hammasi"
+        ]
       },
       {
         "question": "Which sentence is correct?",
@@ -617,7 +852,8 @@
           "ذَهَبَ الطُّلَّابَ",
           "ذَهَبَ الطُّلَّابِ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi gap to'g'ri?"
       },
       {
         "question": "The object (mafʿūl bihi) ends in…",
@@ -628,7 +864,14 @@
           "fatha (ـَ)",
           "sukūn (ـْ)"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "To'ldiruvchi (maf'ūl bih) nima bilan tugaydi?",
+        "optionsUz": [
+          "damma (ـُ)",
+          "kasra (ـِ)",
+          "fatha (ـَ)",
+          "sukun (ـْ)"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -639,7 +882,14 @@
           "The water is for Zaynab.",
           "Zaynab did not drink."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Zaynab suvni ichdi.",
+          "Zaynab suv ichadi.",
+          "Suv Zaynab uchun.",
+          "Zaynab ichmadi."
+        ]
       },
       {
         "question": "Which word fits? \"قَرَأَ الْمُدَرِّسُ ___.\"",
@@ -650,7 +900,8 @@
           "كِتَابٌ",
           "الْكِتَابَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Qaysi so'z mos keladi? \"قَرَأَ الْمُدَرِّسُ ___.\""
       },
       {
         "question": "How do you say \"The girl opened the window\"?",
@@ -661,7 +912,8 @@
           "فَتَحَتِ الْبِنْتَ النَّافِذَةُ",
           "فَتَحْنَ الْبِنْتُ النَّافِذَةَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Qiz derazani ochdi\" arabchada qanday?"
       }
     ]
   },
@@ -669,65 +921,111 @@
     "id": 206,
     "title": "ذَهَبْتِ",
     "topic": "You went (to a woman), which, 11–19",
-    "explanation": "To speak to one woman in the past, add تِ: ذَهَبْتِ (you went). أَيُّ means \"which\", and the noun after it ends in kasra: أَيَّ كِتَابٍ قَرَأْتِ؟ For 11 and 12 with a feminine noun, both parts are feminine: إِحْدَى عَشْرَةَ طَالِبَةً. For 13–19, the first part has no ة: ثَلَاثَ عَشْرَةَ طَالِبَةً. The counted noun is singular with fatha.",
+    "topicUz": "Ayolga \"bording\", qaysi, 11–19",
+    "explanation": "To speak to one woman in the past, add تِ: ذَهَبْتِ (you went). أَيُّ means \"which\", and the noun after it ends in kasra: أَيَّ كِتَابٍ قَرَأْتِ؟ For 11 and 12 with a feminine noun, both parts are feminine: إِحْدَى عَشْرَةَ طَالِبَةً. For 13–19, the first part has no ة: ثَلَاثَ عَشْرَةَ طَالِبَةً. The counted noun is singular with fatha. Object pronouns join the verb: رَأَيْتُكِ (I saw you), سَأَلَنِي (he asked me). جَوْعَانُ (hungry) has the feminine جَوْعَى and the plural جِيَاعٌ. لِمَهْ؟ is \"why?\" when you stop on it, and هَاتِ means \"give (me)!\".",
+    "explanationUz": "O'tgan zamonda bitta ayolga gapirganda تِ qo'shiladi: ذَهَبْتِ (bording). أَيُّ — \"qaysi\", undan keyingi ot kasra bilan tugaydi: أَيَّ كِتَابٍ قَرَأْتِ؟ Muannas ot bilan 11 va 12 da ikkala qism ham muannas: إِحْدَى عَشْرَةَ طَالِبَةً. 13–19 da birinchi qismda ة yo'q: ثَلَاثَ عَشْرَةَ طَالِبَةً. Sanalgan ot birlikda, fatha bilan. To'ldiruvchi olmoshlar fe'lga qo'shiladi: رَأَيْتُكِ (seni ko'rdim), سَأَلَنِي (u mendan so'radi). جَوْعَانُ (och) ning muannasi جَوْعَى, ko'pligi جِيَاعٌ. لِمَهْ؟ — to'xtab aytilganda \"nega?\", هَاتِ — \"ber!\".",
     "words": [
       {
         "arabic": "ذَهَبْتِ",
-        "english": "you went (to a woman)"
+        "english": "you went (to a woman)",
+        "uzbek": "bording (ayolga)"
       },
       {
         "arabic": "أَيُّ",
-        "english": "which"
+        "english": "which",
+        "uzbek": "qaysi"
       },
       {
         "arabic": "أَظُنُّ",
-        "english": "I think"
+        "english": "I think",
+        "uzbek": "o'ylayman, menimcha"
       },
       {
         "arabic": "إِحْدَى عَشْرَةَ",
-        "english": "eleven (feminine)"
+        "english": "eleven (feminine)",
+        "uzbek": "o'n bir (muannas)"
       },
       {
         "arabic": "اِثْنَتَا عَشْرَةَ",
-        "english": "twelve (feminine)"
+        "english": "twelve (feminine)",
+        "uzbek": "o'n ikki (muannas)"
       },
       {
         "arabic": "ثَلَاثَ عَشْرَةَ",
-        "english": "thirteen (feminine)"
+        "english": "thirteen (feminine)",
+        "uzbek": "o'n uch (muannas)"
       },
       {
         "arabic": "خَمْسَ عَشْرَةَ",
-        "english": "fifteen (feminine)"
+        "english": "fifteen (feminine)",
+        "uzbek": "o'n besh (muannas)"
       },
       {
         "arabic": "مَجَلَّةٌ",
-        "english": "a magazine"
+        "english": "a magazine",
+        "uzbek": "jurnal"
       },
       {
         "arabic": "طَالِبَةٌ",
-        "english": "a female student"
+        "english": "a female student",
+        "uzbek": "talaba qiz"
+      },
+      {
+        "arabic": "جَوْعَانُ",
+        "english": "hungry (man)",
+        "uzbek": "och (erkak)"
+      },
+      {
+        "arabic": "جَوْعَى",
+        "english": "hungry (woman)",
+        "uzbek": "och (ayol)"
+      },
+      {
+        "arabic": "هَاتِ",
+        "english": "give (me)!",
+        "uzbek": "ber!"
+      },
+      {
+        "arabic": "سَأَلَنِي",
+        "english": "he asked me",
+        "uzbek": "u mendan so'radi"
       }
     ],
     "examples": [
       {
         "arabic": "أَيْنَ ذَهَبْتِ يَا آمِنَةُ؟",
-        "english": "Where did you go, Amina?"
+        "english": "Where did you go, Amina?",
+        "uzbek": "Qayerga bording, Omina?"
       },
       {
         "arabic": "أَيَّ كِتَابٍ قَرَأْتِ؟",
-        "english": "Which book did you read?"
+        "english": "Which book did you read?",
+        "uzbek": "Qaysi kitobni o'qiding?"
       },
       {
         "arabic": "فِي الْفَصْلِ إِحْدَى عَشْرَةَ طَالِبَةً.",
-        "english": "There are eleven female students in the class."
+        "english": "There are eleven female students in the class.",
+        "uzbek": "Sinfda o'n bitta talaba qiz bor."
       },
       {
         "arabic": "قَرَأْتُ خَمْسَ عَشْرَةَ مَجَلَّةً.",
-        "english": "I read fifteen magazines."
+        "english": "I read fifteen magazines.",
+        "uzbek": "O'n beshta jurnal o'qidim."
       },
       {
         "arabic": "أَظُنُّ أَنَّهَا رَجَعَتْ إِلَى الْبَيْتِ.",
-        "english": "I think she went back home."
+        "english": "I think she went back home.",
+        "uzbek": "Menimcha, u uyga qaytdi."
+      },
+      {
+        "arabic": "هَاتِ الْكِتَابَ يَا أَخِي.",
+        "english": "Give me the book, brother.",
+        "uzbek": "Kitobni ber, birodar."
+      },
+      {
+        "arabic": "أَنَا جَوْعَانُ، وَأُخْتِي جَوْعَى.",
+        "english": "I am hungry, and my sister is hungry.",
+        "uzbek": "Men ochman, singlim ham och."
       }
     ],
     "quiz": [
@@ -740,7 +1038,8 @@
           "ذَهَبْتِ",
           "ذَهَبَتْ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Ayolga \"bording\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -751,7 +1050,14 @@
           "who",
           "how many"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "qayerda",
+          "qaysi",
+          "kim",
+          "nechta"
+        ]
       },
       {
         "question": "How do you say \"thirteen girls\"?",
@@ -762,7 +1068,8 @@
           "ثَلَاثَةَ عَشْرَةَ بِنْتًا",
           "ثَلَاثَ عَشْرَةَ بِنْتًا"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"O'n uchta qiz\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -773,7 +1080,14 @@
           "I know",
           "I want"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "o'ylayman",
+          "umid qilaman",
+          "bilaman",
+          "xohlayman"
+        ]
       },
       {
         "question": "How do you say \"Which book did you read?\" (to a woman)",
@@ -784,7 +1098,8 @@
           "أَيْنَ كِتَابٌ قَرَأْتِ؟",
           "مَا كِتَابٍ قَرَأْتِ؟"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Qaysi kitobni o'qiding?\" (ayolga) arabchada qanday?"
       },
       {
         "question": "How do you say \"twelve\" with a feminine noun?",
@@ -795,7 +1110,8 @@
           "اِثْنَا عَشَرَ",
           "اِثْنَتَا عَشْرَةَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Muannas ot bilan \"o'n ikki\" qanday?"
       }
     ]
   },
@@ -803,65 +1119,111 @@
     "id": 207,
     "title": "ذَهَبْتُمْ · كَانَ",
     "topic": "You (all) went, we went, was",
-    "explanation": "To a group of men: ذَهَبْتُمْ (you went). To a group of women: ذَهَبْتُنَّ. For \"we\": ذَهَبْنَا (we went). كَانَ means \"was\": اَلْمُدَرِّسُ فِي الْفَصْلِ → كَانَ الْمُدَرِّسُ فِي الْفَصْلِ (The teacher was in the classroom). For a woman say كَانَتْ.",
+    "topicUz": "Sizlar bordingiz, biz bordik, edi; kasrlar",
+    "explanation": "To a group of men: ذَهَبْتُمْ (you went). To a group of women: ذَهَبْتُنَّ. For \"we\": ذَهَبْنَا (we went). كَانَ means \"was\": اَلْمُدَرِّسُ فِي الْفَصْلِ → كَانَ الْمُدَرِّسُ فِي الْفَصْلِ (The teacher was in the classroom). For a woman say كَانَتْ. Before اَلْ a final sukūn gets a vowel: ذَهَبْتُمُ الْيَوْمَ، قَالَتِ الْبِنْتُ. With an object pronoun ـتُمْ becomes ـتُمُو: رَأَيْتُمُوهُ (you saw him). Fractions: نِصْفٌ (half), ثُلُثٌ (a third), رُبُعٌ (a quarter).",
+    "explanationUz": "Erkaklar guruhiga: ذَهَبْتُمْ (bordingiz). Ayollar guruhiga: ذَهَبْتُنَّ. \"Biz\" uchun: ذَهَبْنَا (bordik). كَانَ — \"edi\": اَلْمُدَرِّسُ فِي الْفَصْلِ → كَانَ الْمُدَرِّسُ فِي الْفَصْلِ (o'qituvchi sinfda edi). Ayol uchun كَانَتْ. اَلْ dan oldin oxirgi sukun unli oladi: ذَهَبْتُمُ الْيَوْمَ، قَالَتِ الْبِنْتُ. To'ldiruvchi olmosh bilan ـتُمْ → ـتُمُو: رَأَيْتُمُوهُ (uni ko'rdingiz). Kasrlar: نِصْفٌ (yarim), ثُلُثٌ (uchdan bir), رُبُعٌ (chorak).",
     "words": [
       {
         "arabic": "ذَهَبْتُمْ",
-        "english": "you went (to men)"
+        "english": "you went (to men)",
+        "uzbek": "bordingiz (erkaklarga)"
       },
       {
         "arabic": "ذَهَبْتُنَّ",
-        "english": "you went (to women)"
+        "english": "you went (to women)",
+        "uzbek": "bordingiz (ayollarga)"
       },
       {
         "arabic": "ذَهَبْنَا",
-        "english": "we went"
+        "english": "we went",
+        "uzbek": "bordik"
       },
       {
         "arabic": "كَانَ",
-        "english": "he / it was"
+        "english": "he / it was",
+        "uzbek": "edi (u erkak)"
       },
       {
         "arabic": "كَانَتْ",
-        "english": "she / it was"
+        "english": "she / it was",
+        "uzbek": "edi (u ayol)"
       },
       {
         "arabic": "سَمِعَ",
-        "english": "he heard"
+        "english": "he heard",
+        "uzbek": "u eshitdi"
       },
       {
         "arabic": "أَذَانٌ",
-        "english": "the call to prayer"
+        "english": "the call to prayer",
+        "uzbek": "azon"
       },
       {
         "arabic": "مَطْبَخٌ",
-        "english": "a kitchen"
+        "english": "a kitchen",
+        "uzbek": "oshxona"
       },
       {
         "arabic": "مَكْتَبَةٌ",
-        "english": "a library"
+        "english": "a library",
+        "uzbek": "kutubxona"
+      },
+      {
+        "arabic": "نِصْفٌ",
+        "english": "half",
+        "uzbek": "yarim"
+      },
+      {
+        "arabic": "ثُلُثٌ",
+        "english": "a third",
+        "uzbek": "uchdan bir"
+      },
+      {
+        "arabic": "رُبُعٌ",
+        "english": "a quarter",
+        "uzbek": "chorak"
+      },
+      {
+        "arabic": "رَأَيْتُمُوهُ",
+        "english": "you (all) saw him",
+        "uzbek": "siz uni ko'rdingiz"
       }
     ],
     "examples": [
       {
         "arabic": "مَاذَا أَكَلْتُمْ يَا إِخْوَةُ؟",
-        "english": "What did you eat, brothers?"
+        "english": "What did you eat, brothers?",
+        "uzbek": "Nima yedingiz, birodarlar?"
       },
       {
         "arabic": "هَلْ قَرَأْتُنَّ الدَّرْسَ يَا أَخَوَاتُ؟",
-        "english": "Did you read the lesson, sisters?"
+        "english": "Did you read the lesson, sisters?",
+        "uzbek": "Darsni o'qidingizmi, opa-singillar?"
       },
       {
         "arabic": "سَمِعْنَا الْأَذَانَ وَذَهَبْنَا إِلَى الْمَسْجِدِ.",
-        "english": "We heard the adhan and went to the mosque."
+        "english": "We heard the adhan and went to the mosque.",
+        "uzbek": "Azonni eshitdik va masjidga bordik."
       },
       {
         "arabic": "كَانَ الْمُدَرِّسُ فِي الْمَكْتَبَةِ.",
-        "english": "The teacher was in the library."
+        "english": "The teacher was in the library.",
+        "uzbek": "O'qituvchi kutubxonada edi."
       },
       {
         "arabic": "كَانَتْ أُمِّي فِي الْمَطْبَخِ.",
-        "english": "My mother was in the kitchen."
+        "english": "My mother was in the kitchen.",
+        "uzbek": "Onam oshxonada edi."
+      },
+      {
+        "arabic": "أَكَلْتُ نِصْفَ الْخُبْزِ.",
+        "english": "I ate half of the bread.",
+        "uzbek": "Nonning yarmini yedim."
+      },
+      {
+        "arabic": "هَلْ رَأَيْتُمُوهُ؟",
+        "english": "Did you (all) see him?",
+        "uzbek": "Uni ko'rdingizmi?"
       }
     ],
     "quiz": [
@@ -874,7 +1236,8 @@
           "ذَهَبْتُمْ",
           "ذَهَبْنَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Biz bordik\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -885,7 +1248,14 @@
           "will be",
           "is not"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "...dir",
+          "edi",
+          "bo'ladi",
+          "emas"
+        ]
       },
       {
         "question": "How do you say \"you went\" to a group of women?",
@@ -896,7 +1266,8 @@
           "ذَهَبْنَ",
           "ذَهَبْتُنَّ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Ayollar guruhiga \"bordingiz\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -907,7 +1278,14 @@
           "Zaynab was not in the kitchen.",
           "Zaynab went to the kitchen."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Zaynab oshxonada.",
+          "Zaynab oshxonada edi.",
+          "Zaynab oshxonada emas edi.",
+          "Zaynab oshxonaga bordi."
+        ]
       },
       {
         "question": "Which word fits? \"يَا إِخْوَةُ، مَاذَا ___؟\" (What did you eat?)",
@@ -918,7 +1296,8 @@
           "أَكَلْتُمْ",
           "أَكَلْتُنَّ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"يَا إِخْوَةُ، مَاذَا ___؟\" (Nima yedingiz?)"
       },
       {
         "question": "What does this mean?",
@@ -929,7 +1308,14 @@
           "I heard",
           "we heard"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ular eshitdi",
+          "sen eshitding",
+          "men eshitdim",
+          "biz eshitdik"
+        ]
       }
     ]
   },
@@ -937,69 +1323,96 @@
     "id": 208,
     "title": "كَتَبَ · كَتَبْنَا",
     "topic": "Review: the past tense",
-    "explanation": "This is a review of the past tense. Learn it with the pronouns: هُوَ كَتَبَ، هِيَ كَتَبَتْ، هُمْ كَتَبُوا، هُنَّ كَتَبْنَ. أَنْتَ كَتَبْتَ، أَنْتِ كَتَبْتِ، أَنْتُمْ كَتَبْتُمْ، أَنْتُنَّ كَتَبْتُنَّ. أَنَا كَتَبْتُ، نَحْنُ كَتَبْنَا. Say them out loud a few times; you will remember them quickly.",
+    "topicUz": "Takrorlash: o'tgan zamon",
+    "explanation": "This is a review of the past tense. Learn it with the pronouns: هُوَ كَتَبَ، هِيَ كَتَبَتْ، هُمْ كَتَبُوا، هُنَّ كَتَبْنَ. أَنْتَ كَتَبْتَ، أَنْتِ كَتَبْتِ، أَنْتُمْ كَتَبْتُمْ، أَنْتُنَّ كَتَبْتُنَّ. أَنَا كَتَبْتُ، نَحْنُ كَتَبْنَا. Say them out loud a few times; you will remember them quickly. In ذَهَبَ the doer \"he\" is hidden (ضَمِيرٌ مُسْتَتِرٌ); in ذَهَبْتُ the ـتُ is a visible pronoun (ضَمِيرٌ بَارِزٌ).",
+    "explanationUz": "Bu o'tgan zamonni takrorlash darsi. Uni olmoshlar bilan yodlang: هُوَ كَتَبَ، هِيَ كَتَبَتْ، هُمْ كَتَبُوا، هُنَّ كَتَبْنَ. أَنْتَ كَتَبْتَ، أَنْتِ كَتَبْتِ، أَنْتُمْ كَتَبْتُمْ، أَنْتُنَّ كَتَبْتُنَّ. أَنَا كَتَبْتُ، نَحْنُ كَتَبْنَا. Bir necha marta ovoz chiqarib ayting, tez eslab qolasiz. ذَهَبَ da bajaruvchi \"u\" yashirin (ضَمِيرٌ مُسْتَتِرٌ), ذَهَبْتُ da esa ـتُ ochiq olmosh (ضَمِيرٌ بَارِزٌ).",
     "words": [
       {
         "arabic": "هُوَ كَتَبَ",
-        "english": "he wrote"
+        "english": "he wrote",
+        "uzbek": "u yozdi"
       },
       {
         "arabic": "هِيَ كَتَبَتْ",
-        "english": "she wrote"
+        "english": "she wrote",
+        "uzbek": "u (ayol) yozdi"
       },
       {
         "arabic": "هُمْ كَتَبُوا",
-        "english": "they (men) wrote"
+        "english": "they (men) wrote",
+        "uzbek": "ular (erkaklar) yozdi"
       },
       {
         "arabic": "هُنَّ كَتَبْنَ",
-        "english": "they (women) wrote"
+        "english": "they (women) wrote",
+        "uzbek": "ular (ayollar) yozdi"
       },
       {
         "arabic": "أَنْتَ كَتَبْتَ",
-        "english": "you wrote (to a man)"
+        "english": "you wrote (to a man)",
+        "uzbek": "sen yozding (erkakka)"
       },
       {
         "arabic": "أَنْتِ كَتَبْتِ",
-        "english": "you wrote (to a woman)"
+        "english": "you wrote (to a woman)",
+        "uzbek": "sen yozding (ayolga)"
       },
       {
         "arabic": "أَنْتُمْ كَتَبْتُمْ",
-        "english": "you wrote (to men)"
+        "english": "you wrote (to men)",
+        "uzbek": "sizlar yozdingiz (erkaklarga)"
       },
       {
         "arabic": "أَنْتُنَّ كَتَبْتُنَّ",
-        "english": "you wrote (to women)"
+        "english": "you wrote (to women)",
+        "uzbek": "sizlar yozdingiz (ayollarga)"
       },
       {
         "arabic": "أَنَا كَتَبْتُ",
-        "english": "I wrote"
+        "english": "I wrote",
+        "uzbek": "men yozdim"
       },
       {
         "arabic": "نَحْنُ كَتَبْنَا",
-        "english": "we wrote"
+        "english": "we wrote",
+        "uzbek": "biz yozdik"
+      },
+      {
+        "arabic": "ضَمِيرٌ مُسْتَتِرٌ",
+        "english": "a hidden pronoun",
+        "uzbek": "yashirin olmosh"
+      },
+      {
+        "arabic": "ضَمِيرٌ بَارِزٌ",
+        "english": "a visible pronoun",
+        "uzbek": "ochiq olmosh"
       }
     ],
     "examples": [
       {
         "arabic": "أَنَا كَتَبْتُ رِسَالَةً.",
-        "english": "I wrote a letter."
+        "english": "I wrote a letter.",
+        "uzbek": "Men xat yozdim."
       },
       {
         "arabic": "هُنَّ فَهِمْنَ الدَّرْسَ.",
-        "english": "They (women) understood the lesson."
+        "english": "They (women) understood the lesson.",
+        "uzbek": "Ular (ayollar) darsni tushunishdi."
       },
       {
         "arabic": "نَحْنُ جَلَسْنَا فِي الْحَدِيقَةِ.",
-        "english": "We sat in the garden."
+        "english": "We sat in the garden.",
+        "uzbek": "Biz bog'da o'tirdik."
       },
       {
         "arabic": "هَلْ غَسَلْتِ يَدَيْكِ يَا مَرْيَمُ؟",
-        "english": "Did you wash your hands, Maryam?"
+        "english": "Did you wash your hands, Maryam?",
+        "uzbek": "Qo'llaringni yuvdingmi, Maryam?"
       },
       {
         "arabic": "هُمْ رَجَعُوا مِنَ الْجَامِعَةِ.",
-        "english": "They came back from the university."
+        "english": "They came back from the university.",
+        "uzbek": "Ular universitetdan qaytishdi."
       }
     ],
     "quiz": [
@@ -1012,7 +1425,8 @@
           "كَتَبْنَا",
           "كَتَبْنَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "نَحْنُ bilan qaysi shakl keladi?"
       },
       {
         "question": "Which form goes with أَنْتِ?",
@@ -1023,7 +1437,8 @@
           "كَتَبَتْ",
           "كَتَبْتُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "أَنْتِ bilan qaysi shakl keladi?"
       },
       {
         "question": "What does this mean?",
@@ -1034,7 +1449,14 @@
           "you (women) understood",
           "she understood"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ular (ayollar) tushunishdi",
+          "biz tushundik",
+          "sizlar (ayollar) tushundingiz",
+          "u (ayol) tushundi"
+        ]
       },
       {
         "question": "Which form goes with هُمْ?",
@@ -1045,7 +1467,8 @@
           "كَتَبْنَا",
           "كَتَبُوا"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "هُمْ bilan qaysi shakl keladi?"
       },
       {
         "question": "What does this mean?",
@@ -1056,7 +1479,14 @@
           "they sat",
           "I sat"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "biz o'tirdik",
+          "sizlar o'tirdingiz",
+          "ular o'tirishdi",
+          "men o'tirdim"
+        ]
       },
       {
         "question": "How do you say \"she wrote\"?",
@@ -1067,7 +1497,8 @@
           "كَتَبَتْ",
           "كَتَبَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"U (ayol) yozdi\" arabchada qanday?"
       }
     ]
   },
@@ -1075,65 +1506,121 @@
     "id": 209,
     "title": "مَا أَجْمَلَ!",
     "topic": "How beautiful! and plurals in -āt",
-    "explanation": "Plurals that end in ـَاتٌ never take fatha. As an object they end in kasra: رَأَيْتُ الطَّالِبَاتِ. To show wonder, say مَا أَجْمَلَ + a noun with fatha: مَا أَجْمَلَ السَّمَاءَ! (How beautiful the sky is!). A pronoun can join a verb as its object: رَأَيْتُهُ (I saw him), رَأَيْتُكَ (I saw you, man), رَأَيْتُكِ (I saw you, woman).",
+    "topicUz": "Naqadar go'zal! va -āt ko'pligi; nido, alladhī",
+    "explanation": "Plurals that end in ـَاتٌ never take fatha. As an object they end in kasra: رَأَيْتُ الطَّالِبَاتِ. To show wonder, say مَا أَجْمَلَ + a noun with fatha: مَا أَجْمَلَ السَّمَاءَ! (How beautiful the sky is!). A pronoun can join a verb as its object: رَأَيْتُهُ (I saw him), رَأَيْتُكَ (I saw you, man), رَأَيْتُكِ (I saw you, woman). يَا before a noun followed by another noun takes fatha: يَا عَبْدَ اللّٰهِ. A question hamza before اَلْ becomes آ: آلْكِتَابُ جَدِيدٌ؟ After a preposition مَا loses its alif: لِمَ (why), بِمَ (with what), عَمَّ (about what). Relative words: اَلَّذِي (who/which, masculine), اَلَّتِي (feminine), اَلَّذِينَ (men, plural).",
+    "explanationUz": "ـَاتٌ bilan tugaydigan ko'plik hech qachon fatha olmaydi. To'ldiruvchi bo'lganda kasra bilan tugaydi: رَأَيْتُ الطَّالِبَاتِ. Hayratni bildirish uchun مَا أَجْمَلَ + fathali ot: مَا أَجْمَلَ السَّمَاءَ! (Osmon naqadar go'zal!). Olmosh fe'lga to'ldiruvchi bo'lib qo'shiladi: رَأَيْتُهُ (uni ko'rdim), رَأَيْتُكَ (seni ko'rdim, erkak), رَأَيْتُكِ (seni ko'rdim, ayol). يَا dan keyin izofali ot fatha oladi: يَا عَبْدَ اللّٰهِ. اَلْ oldidagi so'roq hamzasi آ bo'ladi: آلْكِتَابُ جَدِيدٌ؟ Old ko'makchidan keyin مَا alifini yo'qotadi: لِمَ (nega), بِمَ (nima bilan), عَمَّ (nima haqida). Nisbiy so'zlar: اَلَّذِي (...gan, muzakkar), اَلَّتِي (muannas), اَلَّذِينَ (erkaklar, ko'plik).",
     "words": [
       {
         "arabic": "مَا أَجْمَلَ!",
-        "english": "how beautiful!"
+        "english": "how beautiful!",
+        "uzbek": "naqadar go'zal!"
       },
       {
         "arabic": "مَا أَكْبَرَ!",
-        "english": "how big!"
+        "english": "how big!",
+        "uzbek": "naqadar katta!"
       },
       {
         "arabic": "سَيَّارَاتٌ",
-        "english": "cars"
+        "english": "cars",
+        "uzbek": "mashinalar"
       },
       {
         "arabic": "مُدَرِّسَاتٌ",
-        "english": "female teachers"
+        "english": "female teachers",
+        "uzbek": "o'qituvchi ayollar"
       },
       {
         "arabic": "رَأَيْتُكَ",
-        "english": "I saw you (a man)"
+        "english": "I saw you (a man)",
+        "uzbek": "seni ko'rdim (erkak)"
       },
       {
         "arabic": "رَأَيْتُكِ",
-        "english": "I saw you (a woman)"
+        "english": "I saw you (a woman)",
+        "uzbek": "seni ko'rdim (ayol)"
       },
       {
         "arabic": "رَأَيْتُهُ",
-        "english": "I saw him"
+        "english": "I saw him",
+        "uzbek": "uni ko'rdim"
       },
       {
         "arabic": "سَمَاءٌ",
-        "english": "sky"
+        "english": "sky",
+        "uzbek": "osmon"
       },
       {
         "arabic": "حَدِيقَةٌ",
-        "english": "a garden"
+        "english": "a garden",
+        "uzbek": "bog'"
+      },
+      {
+        "arabic": "يَا عَبْدَ اللّٰهِ",
+        "english": "O Abdullah",
+        "uzbek": "Ey Abdulloh"
+      },
+      {
+        "arabic": "لِمَ",
+        "english": "why",
+        "uzbek": "nega"
+      },
+      {
+        "arabic": "عَمَّ",
+        "english": "about what",
+        "uzbek": "nima haqida"
+      },
+      {
+        "arabic": "اَلَّذِي",
+        "english": "who, which (masculine)",
+        "uzbek": "...gan (muzakkar)"
+      },
+      {
+        "arabic": "اَلَّتِي",
+        "english": "who, which (feminine)",
+        "uzbek": "...gan (muannas)"
+      },
+      {
+        "arabic": "اَلَّذِينَ",
+        "english": "who (men, plural)",
+        "uzbek": "...gan (erkaklar, ko'plik)"
       }
     ],
     "examples": [
       {
         "arabic": "رَأَيْتُ الْمُدَرِّسَاتِ فِي الْمَدْرَسَةِ.",
-        "english": "I saw the female teachers in the school."
+        "english": "I saw the female teachers in the school.",
+        "uzbek": "O'qituvchi ayollarni maktabda ko'rdim."
       },
       {
         "arabic": "مَا أَجْمَلَ هٰذِهِ الْحَدِيقَةَ!",
-        "english": "How beautiful this garden is!"
+        "english": "How beautiful this garden is!",
+        "uzbek": "Bu bog' naqadar go'zal!"
       },
       {
         "arabic": "مَا أَكْبَرَ الْمَسْجِدَ!",
-        "english": "How big the mosque is!"
+        "english": "How big the mosque is!",
+        "uzbek": "Masjid naqadar katta!"
       },
       {
         "arabic": "رَأَيْتُكِ فِي السُّوقِ يَا فَاطِمَةُ.",
-        "english": "I saw you in the market, Fatima."
+        "english": "I saw you in the market, Fatima.",
+        "uzbek": "Seni bozorda ko'rdim, Fotima."
       },
       {
         "arabic": "سَأَلْتُ الطَّالِبَاتِ.",
-        "english": "I asked the female students."
+        "english": "I asked the female students.",
+        "uzbek": "Talaba qizlardan so'radim."
+      },
+      {
+        "arabic": "جَاءَ الطَّالِبُ الَّذِي سَافَرَ أَمْسِ.",
+        "english": "The student who travelled yesterday came.",
+        "uzbek": "Kecha safarga ketgan talaba keldi."
+      },
+      {
+        "arabic": "عَمَّ تَسْأَلُ يَا عَبْدَ اللّٰهِ؟",
+        "english": "What are you asking about, Abdullah?",
+        "uzbek": "Nima haqida so'rayapsan, Abdulloh?"
       }
     ],
     "quiz": [
@@ -1146,7 +1633,8 @@
           "رَأَيْتُ الْبَنَاتُ",
           "رَأَيْتُ بَنَاتًا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi gap to'g'ri?"
       },
       {
         "question": "What does this mean?",
@@ -1157,7 +1645,14 @@
           "How beautiful the sky is!",
           "Where is the sky?"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Osmon nima?",
+          "Osmon chiroyli emas.",
+          "Osmon naqadar go'zal!",
+          "Osmon qayerda?"
+        ]
       },
       {
         "question": "How do you say \"I saw you\" to a woman?",
@@ -1168,7 +1663,8 @@
           "رَأَيْتُهَا",
           "رَأَيْتُكِ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Ayolga \"seni ko'rdim\" arabchada qanday?"
       },
       {
         "question": "How do you say \"How big the house is!\"?",
@@ -1179,7 +1675,8 @@
           "مَا أَكْبَرَ الْبَيْتُ!",
           "مَا كَبِيرٌ الْبَيْتَ!"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Uy naqadar katta!\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -1190,7 +1687,14 @@
           "he saw me",
           "I saw you"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "uni (ayolni) ko'rdim",
+          "uni (erkakni) ko'rdim",
+          "u meni ko'rdi",
+          "seni ko'rdim"
+        ]
       },
       {
         "question": "What is the plural of سَيَّارَةٌ?",
@@ -1201,7 +1705,8 @@
           "سَيَّارَاتٌ",
           "سَيَّارٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "سَيَّارَةٌ ning ko'pligi qaysi?"
       }
     ]
   },
@@ -1209,65 +1714,81 @@
     "id": 210,
     "title": "يَذْهَبُ",
     "topic": "The present tense",
+    "topicUz": "Hozirgi-kelasi zamon",
     "explanation": "The present tense (muḍāriʿ) is for an action now or later. يَذْهَبُ means \"he goes\" or \"he is going\". For \"he\" it starts with يَـ and ends in ـُ: يَكْتُبُ (he writes). The middle vowel can be a, u or i, so learn each verb as a pair: ذَهَبَ يَذْهَبُ، كَتَبَ يَكْتُبُ، جَلَسَ يَجْلِسُ. بَيْنَ means \"between\". For 21–29 we say the ones first, then وَ and the tens: خَمْسَةٌ وَعِشْرُونَ (25).",
+    "explanationUz": "Hozirgi-kelasi zamon (muḍāri') hozir yoki keyin bo'ladigan ish uchun. يَذْهَبُ — \"u boradi\" yoki \"u boryapti\". \"U\" uchun يَـ bilan boshlanib, ـُ bilan tugaydi: يَكْتُبُ (u yozadi). O'rta unli a, u yoki i bo'lishi mumkin, shuning uchun har bir fe'lni juft qilib yodlang: ذَهَبَ يَذْهَبُ، كَتَبَ يَكْتُبُ، جَلَسَ يَجْلِسُ. بَيْنَ — \"orasida\". 21–29 da avval birlar, keyin وَ va o'nliklar aytiladi: خَمْسَةٌ وَعِشْرُونَ (25).",
     "words": [
       {
         "arabic": "يَذْهَبُ",
-        "english": "he goes"
+        "english": "he goes",
+        "uzbek": "u boradi"
       },
       {
         "arabic": "يَكْتُبُ",
-        "english": "he writes"
+        "english": "he writes",
+        "uzbek": "u yozadi"
       },
       {
         "arabic": "يَجْلِسُ",
-        "english": "he sits"
+        "english": "he sits",
+        "uzbek": "u o'tiradi"
       },
       {
         "arabic": "يَفْتَحُ",
-        "english": "he opens"
+        "english": "he opens",
+        "uzbek": "u ochadi"
       },
       {
         "arabic": "يَشْرَبُ",
-        "english": "he drinks"
+        "english": "he drinks",
+        "uzbek": "u ichadi"
       },
       {
         "arabic": "يَسْمَعُ",
-        "english": "he hears, listens"
+        "english": "he hears, listens",
+        "uzbek": "u eshitadi, tinglaydi"
       },
       {
         "arabic": "بَيْنَ",
-        "english": "between"
+        "english": "between",
+        "uzbek": "orasida"
       },
       {
         "arabic": "اَلْآنَ",
-        "english": "now"
+        "english": "now",
+        "uzbek": "hozir"
       },
       {
         "arabic": "وَاحِدٌ وَعِشْرُونَ",
-        "english": "twenty-one"
+        "english": "twenty-one",
+        "uzbek": "yigirma bir"
       }
     ],
     "examples": [
       {
         "arabic": "يَذْهَبُ بِلَالٌ إِلَى الْمَدْرَسَةِ الْآنَ.",
-        "english": "Bilal is going to school now."
+        "english": "Bilal is going to school now.",
+        "uzbek": "Bilol hozir maktabga ketyapti."
       },
       {
         "arabic": "أَيْنَ يَجْلِسُ الْمُدَرِّسُ؟ يَجْلِسُ بَيْنَ الطُّلَّابِ.",
-        "english": "Where does the teacher sit? He sits among the students."
+        "english": "Where does the teacher sit? He sits among the students.",
+        "uzbek": "O'qituvchi qayerda o'tiradi? U talabalar orasida o'tiradi."
       },
       {
         "arabic": "يَشْرَبُ الْوَلَدُ الْحَلِيبَ.",
-        "english": "The boy drinks milk."
+        "english": "The boy drinks milk.",
+        "uzbek": "Bola sut ichadi."
       },
       {
         "arabic": "فِي الْفَصْلِ خَمْسَةٌ وَعِشْرُونَ طَالِبًا.",
-        "english": "There are twenty-five students in the class."
+        "english": "There are twenty-five students in the class.",
+        "uzbek": "Sinfda yigirma beshta talaba bor."
       },
       {
         "arabic": "اَلْمَسْجِدُ بَيْنَ الْبَيْتِ وَالسُّوقِ.",
-        "english": "The mosque is between the house and the market."
+        "english": "The mosque is between the house and the market.",
+        "uzbek": "Masjid uy bilan bozor orasida."
       }
     ],
     "quiz": [
@@ -1280,7 +1801,14 @@
           "write!",
           "I write"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u yozdi",
+          "u yozadi",
+          "yoz!",
+          "men yozaman"
+        ]
       },
       {
         "question": "What is the present tense of جَلَسَ?",
@@ -1291,7 +1819,8 @@
           "يَجْلِسُ",
           "جَالِسٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "جَلَسَ ning hozirgi zamoni qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -1302,7 +1831,14 @@
           "behind",
           "in front of"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "orasida",
+          "tagida",
+          "orqasida",
+          "oldida"
+        ]
       },
       {
         "question": "How do you say \"He is drinking now\"?",
@@ -1313,7 +1849,8 @@
           "شَرِبْتُ الْآنَ",
           "يَشْرَبُ الْآنَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"U hozir ichyapti\" arabchada qanday?"
       },
       {
         "question": "How do you say \"twenty-five students\"?",
@@ -1324,7 +1861,8 @@
           "خَمْسَةٌ وَعِشْرُونَ طُلَّابًا",
           "عِشْرُونَ وَخَمْسَةٌ طَالِبًا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Yigirma beshta talaba\" arabchada qanday?"
       },
       {
         "question": "For \"he\", the present tense starts with…",
@@ -1335,7 +1873,8 @@
           "تَـ",
           "يَـ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"U (erkak)\" uchun hozirgi zamon nima bilan boshlanadi?"
       }
     ]
   },
@@ -1343,65 +1882,106 @@
     "id": 211,
     "title": "أَذْهَبُ · سَأَذْهَبُ",
     "topic": "I go, she goes, they go; will",
-    "explanation": "More present forms: هُمْ يَذْهَبُونَ (they go), هُنَّ يَذْهَبْنَ (they go, women), هِيَ تَذْهَبُ (she goes), أَنْتَ تَذْهَبُ (you go), أَنْتُمْ تَذْهَبُونَ (you all go), أَنَا أَذْهَبُ (I go). Add سَـ or سَوْفَ for the future: سَأَذْهَبُ (I will go). Use لَا for \"not\": لَا أَعْرِفُ (I do not know). أَحَدٌ means \"one\": أَحَدُ الطُّلَّابِ (one of the students).",
+    "topicUz": "Boraman, boradi, borishadi; kelasi zamon; masdar",
+    "explanation": "More present forms: هُمْ يَذْهَبُونَ (they go), هُنَّ يَذْهَبْنَ (they go, women), هِيَ تَذْهَبُ (she goes), أَنْتَ تَذْهَبُ (you go), أَنْتُمْ تَذْهَبُونَ (you all go), أَنَا أَذْهَبُ (I go). Add سَـ or سَوْفَ for the future: سَأَذْهَبُ (I will go). Use لَا for \"not\": لَا أَعْرِفُ (I do not know). أَحَدٌ means \"one\": أَحَدُ الطُّلَّابِ (one of the students). The maṣdar names the action: كِتَابَةٌ (writing), دُخُولٌ (entering). أَمَّا … فَـ means \"as for …\": أَمَّا أَنَا فَطَالِبٌ. أَخٌ لِي means \"a brother of mine\".",
+    "explanationUz": "Yana hozirgi zamon shakllari: هُمْ يَذْهَبُونَ (ular boradi), هُنَّ يَذْهَبْنَ (ular boradi, ayollar), هِيَ تَذْهَبُ (u ayol boradi), أَنْتَ تَذْهَبُ (sen borasan), أَنْتُمْ تَذْهَبُونَ (sizlar borasiz), أَنَا أَذْهَبُ (men boraman). Kelasi zamon uchun سَـ yoki سَوْفَ qo'shiladi: سَأَذْهَبُ (boraman). \"Emas\" uchun لَا: لَا أَعْرِفُ (bilmayman). أَحَدٌ — \"bir(i)\": أَحَدُ الطُّلَّابِ (talabalardan biri). Masdar ishning nomi: كِتَابَةٌ (yozish), دُخُولٌ (kirish). أَمَّا … فَـ — \"...ga kelsak\": أَمَّا أَنَا فَطَالِبٌ. أَخٌ لِي — \"mening bir akam\".",
     "words": [
       {
         "arabic": "يَذْهَبُونَ",
-        "english": "they (men) go"
+        "english": "they (men) go",
+        "uzbek": "ular (erkaklar) boradi"
       },
       {
         "arabic": "يَذْهَبْنَ",
-        "english": "they (women) go"
+        "english": "they (women) go",
+        "uzbek": "ular (ayollar) boradi"
       },
       {
         "arabic": "تَذْهَبُ",
-        "english": "she goes / you go"
+        "english": "she goes / you go",
+        "uzbek": "u (ayol) boradi / sen borasan"
       },
       {
         "arabic": "تَذْهَبُونَ",
-        "english": "you (all) go"
+        "english": "you (all) go",
+        "uzbek": "sizlar borasiz"
       },
       {
         "arabic": "أَذْهَبُ",
-        "english": "I go"
+        "english": "I go",
+        "uzbek": "men boraman"
       },
       {
         "arabic": "سَوْفَ",
-        "english": "will"
+        "english": "will",
+        "uzbek": "...adi (kelasi zamon)"
       },
       {
         "arabic": "غَدًا",
-        "english": "tomorrow"
+        "english": "tomorrow",
+        "uzbek": "ertaga"
       },
       {
         "arabic": "أَحَدٌ",
-        "english": "one, someone"
+        "english": "one, someone",
+        "uzbek": "bir(i), kimdir"
+      },
+      {
+        "arabic": "كِتَابَةٌ",
+        "english": "writing",
+        "uzbek": "yozish"
+      },
+      {
+        "arabic": "دُخُولٌ",
+        "english": "entering",
+        "uzbek": "kirish"
+      },
+      {
+        "arabic": "أَمَّا … فَـ",
+        "english": "as for …",
+        "uzbek": "...ga kelsak"
+      },
+      {
+        "arabic": "أَخٌ لِي",
+        "english": "a brother of mine",
+        "uzbek": "mening bir akam"
       }
     ],
     "examples": [
       {
         "arabic": "اَلطُّلَّابُ يَكْتُبُونَ الدَّرْسَ.",
-        "english": "The students are writing the lesson."
+        "english": "The students are writing the lesson.",
+        "uzbek": "Talabalar darsni yozishyapti."
       },
       {
         "arabic": "مَاذَا تَقْرَأُ يَا حَامِدُ؟ أَقْرَأُ كِتَابًا.",
-        "english": "What are you reading, Hamid? I am reading a book."
+        "english": "What are you reading, Hamid? I am reading a book.",
+        "uzbek": "Nima o'qiyapsan, Homid? Kitob o'qiyapman."
       },
       {
         "arabic": "سَأَذْهَبُ إِلَى السُّوقِ غَدًا.",
-        "english": "I will go to the market tomorrow."
+        "english": "I will go to the market tomorrow.",
+        "uzbek": "Ertaga bozorga boraman."
       },
       {
         "arabic": "لَا أَفْهَمُ هٰذَا الدَّرْسَ.",
-        "english": "I do not understand this lesson."
+        "english": "I do not understand this lesson.",
+        "uzbek": "Bu darsni tushunmayapman."
       },
       {
         "arabic": "أَحَدُ الطُّلَّابِ فِي الْمَكْتَبَةِ.",
-        "english": "One of the students is in the library."
+        "english": "One of the students is in the library.",
+        "uzbek": "Talabalardan biri kutubxonada."
       },
       {
         "arabic": "اَلْبَنَاتُ يَلْعَبْنَ فِي الْحَدِيقَةِ.",
-        "english": "The girls are playing in the garden."
+        "english": "The girls are playing in the garden.",
+        "uzbek": "Qizlar bog'da o'ynashyapti."
+      },
+      {
+        "arabic": "أَمَّا أَخِي فَمُدَرِّسٌ، وَأَمَّا أَنَا فَطَالِبٌ.",
+        "english": "As for my brother, he is a teacher; as for me, I am a student.",
+        "uzbek": "Akamga kelsak, u o'qituvchi; menga kelsak, men talabaman."
       }
     ],
     "quiz": [
@@ -1414,7 +1994,8 @@
           "أَذْهَبُ",
           "نَذْهَبُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Men boraman\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -1425,7 +2006,14 @@
           "I do not write",
           "write!"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "men yozdim",
+          "men yozaman (kelajakda)",
+          "men yozmayman",
+          "yoz!"
+        ]
       },
       {
         "question": "How do you say \"I do not know\"?",
@@ -1436,7 +2024,8 @@
           "لَمْ عَرَفْتُ",
           "لَا عَرَفْتُ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Bilmayman\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -1447,7 +2036,14 @@
           "they (women) write",
           "they (men) write"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u yozadi",
+          "biz yozamiz",
+          "ular (ayollar) yozadi",
+          "ular (erkaklar) yozadi"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1458,7 +2054,14 @@
           "the first student",
           "no student"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "hamma talabalar",
+          "talabalardan biri",
+          "birinchi talaba",
+          "hech bir talaba"
+        ]
       },
       {
         "question": "How do you say \"she goes\"?",
@@ -1469,7 +2072,8 @@
           "أَذْهَبُ",
           "يَذْهَبْنَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"U (ayol) boradi\" arabchada qanday?"
       }
     ]
   },
@@ -1477,61 +2081,111 @@
     "id": 212,
     "title": "تَذْهَبِينَ · نَذْهَبُ",
     "topic": "You go (woman), we go; time words",
-    "explanation": "To one woman: أَنْتِ تَذْهَبِينَ (you go). To a group of women: أَنْتُنَّ تَذْهَبْنَ. For \"we\": نَحْنُ نَذْهَبُ. Time words like صَبَاحًا (in the morning), مَسَاءً (in the evening) and يَوْمَ الْجُمُعَةِ (on Friday) end in fatha, because they tell when the action happens.",
+    "topicUz": "Ayolga \"borasan\", biz boramiz; vaqt so'zlari, hafta kunlari",
+    "explanation": "To one woman: أَنْتِ تَذْهَبِينَ (you go). To a group of women: أَنْتُنَّ تَذْهَبْنَ. For \"we\": نَحْنُ نَذْهَبُ. Time words like صَبَاحًا (in the morning), مَسَاءً (in the evening) and يَوْمَ الْجُمُعَةِ (on Friday) end in fatha, because they tell when the action happens. After قَالَ we say إِنَّ (with kasra): قَالَ إِنَّهُ مَرِيضٌ. After other verbs it is أَنَّ: عَرَفْتُ أَنَّهُ مَرِيضٌ. Days: اَلسَّبْتُ، اَلْأَحَدُ، اَلِاثْنَيْنِ، اَلثُّلَاثَاءُ، اَلْأَرْبِعَاءُ، اَلْخَمِيسُ، اَلْجُمُعَةُ.",
+    "explanationUz": "Bitta ayolga: أَنْتِ تَذْهَبِينَ (borasan). Ayollar guruhiga: أَنْتُنَّ تَذْهَبْنَ. \"Biz\" uchun: نَحْنُ نَذْهَبُ. صَبَاحًا (ertalab), مَسَاءً (kechqurun) va يَوْمَ الْجُمُعَةِ (juma kuni) kabi vaqt so'zlari fatha bilan tugaydi, chunki ular ish qachon bo'lishini bildiradi. قَالَ dan keyin إِنَّ (kasra bilan) aytiladi: قَالَ إِنَّهُ مَرِيضٌ. Boshqa fe'llardan keyin أَنَّ: عَرَفْتُ أَنَّهُ مَرِيضٌ. Hafta kunlari: اَلسَّبْتُ، اَلْأَحَدُ، اَلِاثْنَيْنِ، اَلثُّلَاثَاءُ، اَلْأَرْبِعَاءُ، اَلْخَمِيسُ، اَلْجُمُعَةُ.",
     "words": [
       {
         "arabic": "تَذْهَبِينَ",
-        "english": "you go (to a woman)"
+        "english": "you go (to a woman)",
+        "uzbek": "borasan (ayolga)"
       },
       {
         "arabic": "تَذْهَبْنَ",
-        "english": "you go (to women)"
+        "english": "you go (to women)",
+        "uzbek": "borasizlar (ayollarga)"
       },
       {
         "arabic": "نَذْهَبُ",
-        "english": "we go"
+        "english": "we go",
+        "uzbek": "biz boramiz"
       },
       {
         "arabic": "صَبَاحًا",
-        "english": "in the morning"
+        "english": "in the morning",
+        "uzbek": "ertalab"
       },
       {
         "arabic": "مَسَاءً",
-        "english": "in the evening"
+        "english": "in the evening",
+        "uzbek": "kechqurun"
       },
       {
         "arabic": "يَوْمَ الْجُمُعَةِ",
-        "english": "on Friday"
+        "english": "on Friday",
+        "uzbek": "juma kuni"
       },
       {
         "arabic": "كُلَّ يَوْمٍ",
-        "english": "every day"
+        "english": "every day",
+        "uzbek": "har kuni"
       },
       {
         "arabic": "نَفْهَمُ",
-        "english": "we understand"
+        "english": "we understand",
+        "uzbek": "biz tushunamiz"
+      },
+      {
+        "arabic": "يَوْمُ السَّبْتِ",
+        "english": "Saturday",
+        "uzbek": "shanba"
+      },
+      {
+        "arabic": "يَوْمُ الْأَحَدِ",
+        "english": "Sunday",
+        "uzbek": "yakshanba"
+      },
+      {
+        "arabic": "يَوْمُ الِاثْنَيْنِ",
+        "english": "Monday",
+        "uzbek": "dushanba"
+      },
+      {
+        "arabic": "يَوْمُ الْخَمِيسِ",
+        "english": "Thursday",
+        "uzbek": "payshanba"
+      },
+      {
+        "arabic": "أَنَّ",
+        "english": "that",
+        "uzbek": "...ki, ekanini"
       }
     ],
     "examples": [
       {
         "arabic": "أَيْنَ تَذْهَبِينَ يَا مَرْيَمُ؟",
-        "english": "Where are you going, Maryam?"
+        "english": "Where are you going, Maryam?",
+        "uzbek": "Qayerga ketyapsan, Maryam?"
       },
       {
         "arabic": "يَا أَخَوَاتُ، مَاذَا تَطْبُخْنَ الْيَوْمَ؟",
-        "english": "Sisters, what are you cooking today?"
+        "english": "Sisters, what are you cooking today?",
+        "uzbek": "Opa-singillar, bugun nima pishiryapsizlar?"
       },
       {
         "arabic": "نَحْنُ نَذْهَبُ إِلَى الْمَسْجِدِ يَوْمَ الْجُمُعَةِ.",
-        "english": "We go to the mosque on Friday."
+        "english": "We go to the mosque on Friday.",
+        "uzbek": "Biz juma kuni masjidga boramiz."
       },
       {
         "arabic": "أَشْرَبُ الشَّايَ صَبَاحًا.",
-        "english": "I drink tea in the morning."
+        "english": "I drink tea in the morning.",
+        "uzbek": "Ertalab choy ichaman."
       },
       {
         "arabic": "نَقْرَأُ الْقُرْآنَ كُلَّ يَوْمٍ.",
-        "english": "We read the Quran every day."
+        "english": "We read the Quran every day.",
+        "uzbek": "Har kuni Qur'on o'qiymiz."
+      },
+      {
+        "arabic": "قَالَ الْمُدَرِّسُ إِنَّ الِامْتِحَانَ يَوْمَ الْأَحَدِ.",
+        "english": "The teacher said that the exam is on Sunday.",
+        "uzbek": "O'qituvchi imtihon yakshanba kuni ekanini aytdi."
+      },
+      {
+        "arabic": "عَرَفْتُ أَنَّ أَخَاكَ مَرِيضٌ.",
+        "english": "I learned that your brother is sick.",
+        "uzbek": "Akangiz kasal ekanini bildim."
       }
     ],
     "quiz": [
@@ -1544,7 +2198,8 @@
           "تَذْهَبْنَ",
           "يَذْهَبْنَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Ayolga \"borasan\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -1555,7 +2210,14 @@
           "I go",
           "you go"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "biz boramiz",
+          "ular boradi",
+          "men boraman",
+          "sen borasan"
+        ]
       },
       {
         "question": "Which word fits? \"أَشْرَبُ الْقَهْوَةَ ___.\" (in the evening)",
@@ -1566,7 +2228,8 @@
           "مَسَاءً",
           "الْمَسَاءُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"أَشْرَبُ الْقَهْوَةَ ___.\" (kechqurun)"
       },
       {
         "question": "How do you ask a group of women \"Do you understand?\"",
@@ -1577,7 +2240,8 @@
           "هَلْ يَفْهَمْنَ؟",
           "هَلْ تَفْهَمْنَ؟"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Ayollar guruhidan \"Tushunasizlarmi?\" deb qanday so'raladi?"
       },
       {
         "question": "What does this mean?",
@@ -1588,7 +2252,14 @@
           "one day",
           "on Friday"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "bugun",
+          "har kuni",
+          "bir kuni",
+          "juma kuni"
+        ]
       },
       {
         "question": "How do you say \"we understand\"?",
@@ -1599,7 +2270,8 @@
           "نَفْهَمُ",
           "يَفْهَمُونَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Biz tushunamiz\" arabchada qanday?"
       }
     ]
   },
@@ -1607,69 +2279,86 @@
     "id": 213,
     "title": "يَكْتُبُ · نَكْتُبُ",
     "topic": "Review: the present tense",
-    "explanation": "This is a review of the present tense. Learn it with the pronouns: هُوَ يَكْتُبُ، هِيَ تَكْتُبُ، هُمْ يَكْتُبُونَ، هُنَّ يَكْتُبْنَ. أَنْتَ تَكْتُبُ، أَنْتِ تَكْتُبِينَ، أَنْتُمْ تَكْتُبُونَ، أَنْتُنَّ تَكْتُبْنَ. أَنَا أَكْتُبُ، نَحْنُ نَكْتُبُ. Notice that تَكْتُبُ can mean \"she writes\" or \"you write\".",
+    "topicUz": "Takrorlash: hozirgi-kelasi zamon",
+    "explanation": "This is a review of the present tense. Learn it with the pronouns: هُوَ يَكْتُبُ، هِيَ تَكْتُبُ، هُمْ يَكْتُبُونَ، هُنَّ يَكْتُبْنَ. أَنْتَ تَكْتُبُ، أَنْتِ تَكْتُبِينَ، أَنْتُمْ تَكْتُبُونَ، أَنْتُنَّ تَكْتُبْنَ. أَنَا أَكْتُبُ، نَحْنُ نَكْتُبُ. Notice that تَكْتُبُ can mean \"she writes\" or \"you write\". The normal present ends in damma (يَكْتُبُ) or keeps its ـنَ (يَكْتُبُونَ، تَكْتُبِينَ): this is the marfūʿ form.",
+    "explanationUz": "Bu hozirgi-kelasi zamonni takrorlash darsi. Uni olmoshlar bilan yodlang: هُوَ يَكْتُبُ، هِيَ تَكْتُبُ، هُمْ يَكْتُبُونَ، هُنَّ يَكْتُبْنَ. أَنْتَ تَكْتُبُ، أَنْتِ تَكْتُبِينَ، أَنْتُمْ تَكْتُبُونَ، أَنْتُنَّ تَكْتُبْنَ. أَنَا أَكْتُبُ، نَحْنُ نَكْتُبُ. E'tibor bering: تَكْتُبُ \"u ayol yozadi\" yoki \"sen yozasan\" degani bo'lishi mumkin. Oddiy holatda fe'l damma bilan tugaydi (يَكْتُبُ) yoki ـنَ ni saqlaydi (يَكْتُبُونَ، تَكْتُبِينَ): bu marfū' shakl.",
     "words": [
       {
         "arabic": "هُوَ يَكْتُبُ",
-        "english": "he writes"
+        "english": "he writes",
+        "uzbek": "u yozadi"
       },
       {
         "arabic": "هِيَ تَكْتُبُ",
-        "english": "she writes"
+        "english": "she writes",
+        "uzbek": "u (ayol) yozadi"
       },
       {
         "arabic": "هُمْ يَكْتُبُونَ",
-        "english": "they (men) write"
+        "english": "they (men) write",
+        "uzbek": "ular (erkaklar) yozadi"
       },
       {
         "arabic": "هُنَّ يَكْتُبْنَ",
-        "english": "they (women) write"
+        "english": "they (women) write",
+        "uzbek": "ular (ayollar) yozadi"
       },
       {
         "arabic": "أَنْتَ تَكْتُبُ",
-        "english": "you write (to a man)"
+        "english": "you write (to a man)",
+        "uzbek": "sen yozasan (erkakka)"
       },
       {
         "arabic": "أَنْتِ تَكْتُبِينَ",
-        "english": "you write (to a woman)"
+        "english": "you write (to a woman)",
+        "uzbek": "sen yozasan (ayolga)"
       },
       {
         "arabic": "أَنْتُمْ تَكْتُبُونَ",
-        "english": "you write (to men)"
+        "english": "you write (to men)",
+        "uzbek": "sizlar yozasiz (erkaklarga)"
       },
       {
         "arabic": "أَنْتُنَّ تَكْتُبْنَ",
-        "english": "you write (to women)"
+        "english": "you write (to women)",
+        "uzbek": "sizlar yozasiz (ayollarga)"
       },
       {
         "arabic": "أَنَا أَكْتُبُ",
-        "english": "I write"
+        "english": "I write",
+        "uzbek": "men yozaman"
       },
       {
         "arabic": "نَحْنُ نَكْتُبُ",
-        "english": "we write"
+        "english": "we write",
+        "uzbek": "biz yozamiz"
       }
     ],
     "examples": [
       {
         "arabic": "هِيَ تَغْسِلُ الثِّيَابَ.",
-        "english": "She is washing the clothes."
+        "english": "She is washing the clothes.",
+        "uzbek": "U kiyimlarni yuvyapti."
       },
       {
         "arabic": "هُمْ يَلْعَبُونَ فِي الْمَلْعَبِ.",
-        "english": "They are playing in the playground."
+        "english": "They are playing in the playground.",
+        "uzbek": "Ular o'yingohda o'ynashyapti."
       },
       {
         "arabic": "أَنْتُمْ تَسْكُنُونَ قَرِيبًا مِنَ الْمَسْجِدِ.",
-        "english": "You live near the mosque."
+        "english": "You live near the mosque.",
+        "uzbek": "Sizlar masjidga yaqin yashaysiz."
       },
       {
         "arabic": "أَنَا أَدْرُسُ مَسَاءً.",
-        "english": "I study in the evening."
+        "english": "I study in the evening.",
+        "uzbek": "Men kechqurun o'qiyman."
       },
       {
         "arabic": "هُنَّ يَطْبُخْنَ الطَّعَامَ.",
-        "english": "They (women) are cooking the food."
+        "english": "They (women) are cooking the food.",
+        "uzbek": "Ular (ayollar) ovqat pishirishyapti."
       }
     ],
     "quiz": [
@@ -1682,7 +2371,8 @@
           "تَكْتُبِينَ",
           "يَكْتُبْنَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "أَنْتِ bilan qaysi shakl keladi?"
       },
       {
         "question": "Which form goes with نَحْنُ?",
@@ -1693,7 +2383,8 @@
           "تَكْتُبُ",
           "نَكْتُبُ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "نَحْنُ bilan qaysi shakl keladi?"
       },
       {
         "question": "What does this mean?",
@@ -1704,7 +2395,14 @@
           "you play",
           "he plays"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ular o'ynaydi",
+          "biz o'ynaymiz",
+          "sen o'ynaysan",
+          "u o'ynaydi"
+        ]
       },
       {
         "question": "Which form goes with هُنَّ?",
@@ -1715,7 +2413,8 @@
           "تَكْتُبُونَ",
           "تَكْتُبُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "هُنَّ bilan qaysi shakl keladi?"
       },
       {
         "question": "What does this mean?",
@@ -1726,7 +2425,14 @@
           "you (all) live",
           "she lives"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ular yashaydi",
+          "biz yashaymiz",
+          "sizlar yashaysiz",
+          "u (ayol) yashaydi"
+        ]
       },
       {
         "question": "تَكْتُبُ can mean…",
@@ -1737,7 +2443,14 @@
           "\"I write\"",
           "\"they write\""
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "تَكْتُبُ nimani anglatishi mumkin?",
+        "optionsUz": [
+          "faqat \"u yozadi\"",
+          "\"u (ayol) yozadi\" yoki \"sen yozasan\"",
+          "\"men yozaman\"",
+          "\"ular yozadi\""
+        ]
       }
     ]
   },
@@ -1745,65 +2458,81 @@
     "id": 214,
     "title": "اُكْتُبْ",
     "topic": "Commands (Do it!)",
+    "topicUz": "Buyruq (Qil!)",
     "explanation": "The command (amr) comes from the present. Take تَكْتُبُ, drop تَـ and the last ـُ, then add اُ: اُكْتُبْ (write!). If the middle vowel is u, start with اُ. If it is a or i, start with اِ: اِفْتَحْ (open!), اِجْلِسْ (sit!). To a woman add ـِي: اُكْتُبِي. To a group of men add ـُوا: اُكْتُبُوا. To a group of women add ـْنَ: اُكْتُبْنَ. لِأَنَّ means \"because\".",
+    "explanationUz": "Buyruq (amr) hozirgi zamondan yasaladi. تَكْتُبُ dan تَـ va oxirgi ـُ olib tashlanadi, keyin اُ qo'shiladi: اُكْتُبْ (yoz!). O'rta unli u bo'lsa, اُ bilan boshlanadi. a yoki i bo'lsa, اِ bilan: اِفْتَحْ (och!), اِجْلِسْ (o'tir!). Ayolga ـِي qo'shiladi: اُكْتُبِي. Erkaklar guruhiga ـُوا: اُكْتُبُوا. Ayollar guruhiga ـْنَ: اُكْتُبْنَ. لِأَنَّ — \"chunki\".",
     "words": [
       {
         "arabic": "اُكْتُبْ",
-        "english": "write!"
+        "english": "write!",
+        "uzbek": "yoz!"
       },
       {
         "arabic": "اِجْلِسْ",
-        "english": "sit!"
+        "english": "sit!",
+        "uzbek": "o'tir!"
       },
       {
         "arabic": "اِفْتَحْ",
-        "english": "open!"
+        "english": "open!",
+        "uzbek": "och!"
       },
       {
         "arabic": "اُدْخُلْ",
-        "english": "come in!"
+        "english": "come in!",
+        "uzbek": "kir!"
       },
       {
         "arabic": "اِسْمَعْ",
-        "english": "listen!"
+        "english": "listen!",
+        "uzbek": "eshit! tingla!"
       },
       {
         "arabic": "اِقْرَأْ",
-        "english": "read!"
+        "english": "read!",
+        "uzbek": "o'qi!"
       },
       {
         "arabic": "اُكْتُبِي",
-        "english": "write! (to a woman)"
+        "english": "write! (to a woman)",
+        "uzbek": "yoz! (ayolga)"
       },
       {
         "arabic": "اُكْتُبُوا",
-        "english": "write! (to a group)"
+        "english": "write! (to a group)",
+        "uzbek": "yozinglar! (guruhga)"
       },
       {
         "arabic": "لِأَنَّ",
-        "english": "because"
+        "english": "because",
+        "uzbek": "chunki"
       }
     ],
     "examples": [
       {
         "arabic": "اِفْتَحِ النَّافِذَةَ يَا بِلَالُ.",
-        "english": "Open the window, Bilal."
+        "english": "Open the window, Bilal.",
+        "uzbek": "Derazani och, Bilol."
       },
       {
         "arabic": "اِجْلِسِي هُنَا يَا زَيْنَبُ.",
-        "english": "Sit here, Zaynab."
+        "english": "Sit here, Zaynab.",
+        "uzbek": "Bu yerga o'tir, Zaynab."
       },
       {
         "arabic": "اُدْخُلُوا الْفَصْلَ.",
-        "english": "Come into the classroom (all of you)."
+        "english": "Come into the classroom (all of you).",
+        "uzbek": "Sinfga kiringlar."
       },
       {
         "arabic": "اِقْرَأْ هٰذَا الْكِتَابَ لِأَنَّهُ مُفِيدٌ.",
-        "english": "Read this book, because it is useful."
+        "english": "Read this book, because it is useful.",
+        "uzbek": "Bu kitobni o'qi, chunki u foydali."
       },
       {
         "arabic": "اُكْتُبْنَ الدَّرْسَ يَا أَخَوَاتُ.",
-        "english": "Write the lesson, sisters."
+        "english": "Write the lesson, sisters.",
+        "uzbek": "Darsni yozinglar, opa-singillar."
       }
     ],
     "quiz": [
@@ -1816,7 +2545,8 @@
           "أَكْتُبُ",
           "كَتَبَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "تَكْتُبُ ning buyrug'i qaysi?"
       },
       {
         "question": "What is the command of تَجْلِسُ?",
@@ -1827,7 +2557,8 @@
           "اِجْلِسْ",
           "جَلَسَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "تَجْلِسُ ning buyrug'i qaysi?"
       },
       {
         "question": "How do you say \"sit!\" to a woman?",
@@ -1838,7 +2569,8 @@
           "اِجْلِسْنَ",
           "اِجْلِسِي"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Ayolga \"o'tir!\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -1849,7 +2581,14 @@
           "as if",
           "indeed"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "chunki",
+          "lekin",
+          "go'yo",
+          "albatta"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1860,7 +2599,14 @@
           "Listen! (to a woman)",
           "We listen."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Ular tinglashdi.",
+          "Tinglanglar! (guruhga)",
+          "Tingla! (ayolga)",
+          "Biz tinglaymiz."
+        ]
       },
       {
         "question": "Which word is a command?",
@@ -1871,7 +2617,8 @@
           "اِفْتَحْ",
           "فَتَحْتُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z buyruq?"
       }
     ]
   },
@@ -1879,61 +2626,81 @@
     "id": 215,
     "title": "لَا تَذْهَبْ",
     "topic": "Don't…! and almost, only",
-    "explanation": "To say \"Don't…!\", put لَا before the present \"you\" form and end it with sukūn: تَذْهَبُ → لَا تَذْهَبْ (Don't go!). To a woman: لَا تَذْهَبِي. To a group: لَا تَذْهَبُوا. كَادَ means \"almost\": كَادَ الطِّفْلُ يَسْقُطُ (The child almost fell). إِنَّمَا means \"only\".",
+    "topicUz": "Qilma…! va deyarli, faqat",
+    "explanation": "To say \"Don't…!\", put لَا before the present \"you\" form and end it with sukūn: تَذْهَبُ → لَا تَذْهَبْ (Don't go!). To a woman: لَا تَذْهَبِي. To a group: لَا تَذْهَبُوا. كَادَ means \"almost\": كَادَ الطِّفْلُ يَسْقُطُ (The child almost fell). إِنَّمَا means \"only\". لَا + present means \"does not\": لَا أَذْهَبُ. مَا + past means \"did not\": مَا ذَهَبْتُ.",
+    "explanationUz": "\"Qilma…!\" deyish uchun \"sen\" shaklidagi hozirgi zamon fe'li oldidan لَا qo'yiladi va oxiri sukun bo'ladi: تَذْهَبُ → لَا تَذْهَبْ (borma!). Ayolga: لَا تَذْهَبِي. Guruhga: لَا تَذْهَبُوا. كَادَ — \"deyarli\": كَادَ الطِّفْلُ يَسْقُطُ (bola yiqilib tushishiga sal qoldi). إِنَّمَا — \"faqat\". لَا + hozirgi zamon \"qilmaydi\": لَا أَذْهَبُ. مَا + o'tgan zamon \"qilmadi\": مَا ذَهَبْتُ.",
     "words": [
       {
         "arabic": "لَا تَذْهَبْ",
-        "english": "don't go! (to a man)"
+        "english": "don't go! (to a man)",
+        "uzbek": "borma!"
       },
       {
         "arabic": "لَا تَذْهَبِي",
-        "english": "don't go! (to a woman)"
+        "english": "don't go! (to a woman)",
+        "uzbek": "borma! (ayolga)"
       },
       {
         "arabic": "لَا تَذْهَبُوا",
-        "english": "don't go! (to a group)"
+        "english": "don't go! (to a group)",
+        "uzbek": "bormanglar! (guruhga)"
       },
       {
         "arabic": "كَادَ",
-        "english": "almost (he almost…)"
+        "english": "almost (he almost…)",
+        "uzbek": "deyarli (...ishiga sal qoldi)"
       },
       {
         "arabic": "إِنَّمَا",
-        "english": "only"
+        "english": "only",
+        "uzbek": "faqat"
       },
       {
         "arabic": "سَقَطَ",
-        "english": "he fell"
+        "english": "he fell",
+        "uzbek": "u yiqildi"
       },
       {
         "arabic": "ضَحِكَ",
-        "english": "he laughed"
+        "english": "he laughed",
+        "uzbek": "u kuldi"
       },
       {
         "arabic": "طِفْلٌ",
-        "english": "a child"
+        "english": "a child",
+        "uzbek": "bola, go'dak"
       }
     ],
     "examples": [
       {
         "arabic": "لَا تَذْهَبْ إِلَى السُّوقِ الْآنَ.",
-        "english": "Don't go to the market now."
+        "english": "Don't go to the market now.",
+        "uzbek": "Hozir bozorga borma."
       },
       {
         "arabic": "لَا تَأْكُلِي هٰذَا الطَّعَامَ يَا مَرْيَمُ.",
-        "english": "Don't eat this food, Maryam."
+        "english": "Don't eat this food, Maryam.",
+        "uzbek": "Bu ovqatni yema, Maryam."
       },
       {
         "arabic": "لَا تَلْعَبُوا فِي الْفَصْلِ.",
-        "english": "Don't play in the classroom."
+        "english": "Don't play in the classroom.",
+        "uzbek": "Sinfda o'ynamanglar."
       },
       {
         "arabic": "كَادَ الطِّفْلُ يَسْقُطُ.",
-        "english": "The child almost fell."
+        "english": "The child almost fell.",
+        "uzbek": "Bola yiqilib tushishiga sal qoldi."
       },
       {
         "arabic": "إِنَّمَا أَشْرَبُ الْمَاءَ.",
-        "english": "I drink only water."
+        "english": "I drink only water.",
+        "uzbek": "Men faqat suv ichaman."
+      },
+      {
+        "arabic": "لَا أَشْرَبُ الْقَهْوَةَ، وَمَا شَرِبْتُهَا أَمْسِ.",
+        "english": "I don't drink coffee, and I didn't drink it yesterday.",
+        "uzbek": "Men qahva ichmayman, kecha ham ichmadim."
       }
     ],
     "quiz": [
@@ -1946,7 +2713,8 @@
           "مَا ذَهَبْتَ",
           "لَا ذَهَبَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Erkakka \"Borma!\" arabchada qanday?"
       },
       {
         "question": "How do you say \"Don't sit!\" to a woman?",
@@ -1957,7 +2725,8 @@
           "لَا تَجْلِسِي",
           "لَا تَجْلِسُوا"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Ayolga \"O'tirma!\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -1968,7 +2737,14 @@
           "because",
           "still"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "deyarli",
+          "faqat",
+          "chunki",
+          "hali ham"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1979,7 +2755,14 @@
           "Write! (to a group)",
           "Don't write! (to a group)"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Sen yozmaysan.",
+          "Ular yozmadi.",
+          "Yozinglar! (guruhga)",
+          "Yozmanglar! (guruhga)"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1990,7 +2773,14 @@
           "indeed",
           "maybe"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "lekin",
+          "faqat",
+          "albatta",
+          "balki"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2001,7 +2791,14 @@
           "The boy almost laughed.",
           "The boy will laugh."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bola kuldi.",
+          "Bola kulmadi.",
+          "Bola kulib yuborishiga sal qoldi.",
+          "Bola kuladi."
+        ]
       }
     ]
   },
@@ -2009,61 +2806,111 @@
     "id": 216,
     "title": "أَرَادَ · يُرِيدُ",
     "topic": "To want",
-    "explanation": "أَرَادَ means \"he wanted\", and يُرِيدُ means \"he wants\". Its present starts with a damma: أُرِيدُ (I want), تُرِيدُ (you want), تُرِيدِينَ (you want, to a woman), نُرِيدُ (we want), يُرِيدُونَ (they want). In the past the long ā becomes short before an ending like تُ: أَرَدْتُ (I wanted). شَيْءٌ means \"thing\": مَا أَكَلْتُ شَيْئًا (I ate nothing).",
+    "topicUz": "Xohlamoq; ranglar, ghayr",
+    "explanation": "أَرَادَ means \"he wanted\", and يُرِيدُ means \"he wants\". Its present starts with a damma: أُرِيدُ (I want), تُرِيدُ (you want), تُرِيدِينَ (you want, to a woman), نُرِيدُ (we want), يُرِيدُونَ (they want). In the past the long ā becomes short before an ending like تُ: أَرَدْتُ (I wanted). شَيْءٌ means \"thing\": مَا أَكَلْتُ شَيْئًا (I ate nothing). Colours have a feminine on the pattern فَعْلَاءُ: أَحْمَرُ / حَمْرَاءُ (red), أَبْيَضُ / بَيْضَاءُ (white), أَسْوَدُ / سَوْدَاءُ (black). Names like عُمَرُ take no tanween; عَمْرٌو is written with a silent و. مَا can mean \"what (that)\": خُذْ مَا تُرِيدُ. ذُو becomes ذَا as an object, and غَيْرُ means \"other than, not\".",
+    "explanationUz": "أَرَادَ — \"u xohladi\", يُرِيدُ — \"u xohlaydi\". Hozirgi zamoni damma bilan boshlanadi: أُرِيدُ (xohlayman), تُرِيدُ (xohlaysan), تُرِيدِينَ (xohlaysan, ayolga), نُرِيدُ (xohlaymiz), يُرِيدُونَ (xohlashadi). O'tgan zamonda تُ kabi qo'shimcha oldidan cho'ziq ā qisqaradi: أَرَدْتُ (xohladim). شَيْءٌ — \"narsa\": مَا أَكَلْتُ شَيْئًا (hech narsa yemadim). Ranglarning muannasi فَعْلَاءُ qolipida: أَحْمَرُ / حَمْرَاءُ (qizil), أَبْيَضُ / بَيْضَاءُ (oq), أَسْوَدُ / سَوْدَاءُ (qora). عُمَرُ kabi ismlar tanvin olmaydi; عَمْرٌو o'qilmaydigan و bilan yoziladi. مَا \"...gan narsa\" ma'nosida ham keladi: خُذْ مَا تُرِيدُ. ذُو to'ldiruvchi bo'lganda ذَا bo'ladi, غَيْرُ — \"...dan boshqa, ...emas\".",
     "words": [
       {
         "arabic": "أَرَادَ",
-        "english": "he wanted"
+        "english": "he wanted",
+        "uzbek": "u xohladi"
       },
       {
         "arabic": "يُرِيدُ",
-        "english": "he wants"
+        "english": "he wants",
+        "uzbek": "u xohlaydi"
       },
       {
         "arabic": "أُرِيدُ",
-        "english": "I want"
+        "english": "I want",
+        "uzbek": "xohlayman"
       },
       {
         "arabic": "أَرَدْتُ",
-        "english": "I wanted"
+        "english": "I wanted",
+        "uzbek": "xohladim"
       },
       {
         "arabic": "تُرِيدِينَ",
-        "english": "you want (to a woman)"
+        "english": "you want (to a woman)",
+        "uzbek": "xohlaysan (ayolga)"
       },
       {
         "arabic": "شَيْءٌ",
-        "english": "a thing, something"
+        "english": "a thing, something",
+        "uzbek": "narsa"
       },
       {
         "arabic": "آخَرُ",
-        "english": "another (masculine)"
+        "english": "another (masculine)",
+        "uzbek": "boshqa (muzakkar)"
       },
       {
         "arabic": "أُخْرَى",
-        "english": "another (feminine)"
+        "english": "another (feminine)",
+        "uzbek": "boshqa (muannas)"
+      },
+      {
+        "arabic": "أَحْمَرُ / حَمْرَاءُ",
+        "english": "red",
+        "uzbek": "qizil"
+      },
+      {
+        "arabic": "أَبْيَضُ / بَيْضَاءُ",
+        "english": "white",
+        "uzbek": "oq"
+      },
+      {
+        "arabic": "أَسْوَدُ / سَوْدَاءُ",
+        "english": "black",
+        "uzbek": "qora"
+      },
+      {
+        "arabic": "غَيْرُ",
+        "english": "other than, not",
+        "uzbek": "...dan boshqa, ...emas"
       }
     ],
     "examples": [
       {
         "arabic": "مَاذَا تُرِيدُ يَا حَامِدُ؟ أُرِيدُ قَلَمًا.",
-        "english": "What do you want, Hamid? I want a pen."
+        "english": "What do you want, Hamid? I want a pen.",
+        "uzbek": "Nima xohlaysan, Homid? Ruchka xohlayman."
       },
       {
         "arabic": "أَرَدْتُ كِتَابًا آخَرَ.",
-        "english": "I wanted another book."
+        "english": "I wanted another book.",
+        "uzbek": "Boshqa kitob xohladim."
       },
       {
         "arabic": "هَلْ تُرِيدِينَ شَيْئًا يَا أُمِّي؟",
-        "english": "Do you want anything, Mother?"
+        "english": "Do you want anything, Mother?",
+        "uzbek": "Biror narsa xohlaysizmi, onajon?"
       },
       {
         "arabic": "مَا أَكَلْتُ شَيْئًا الْيَوْمَ.",
-        "english": "I didn't eat anything today."
+        "english": "I didn't eat anything today.",
+        "uzbek": "Bugun hech narsa yemadim."
       },
       {
         "arabic": "اَلطُّلَّابُ يُرِيدُونَ الْمَاءَ.",
-        "english": "The students want water."
+        "english": "The students want water.",
+        "uzbek": "Talabalar suv xohlashadi."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ سَيَّارَةً بَيْضَاءَ.",
+        "english": "I bought a white car.",
+        "uzbek": "Oq mashina sotib oldim."
+      },
+      {
+        "arabic": "خُذْ مَا تُرِيدُ.",
+        "english": "Take what you want.",
+        "uzbek": "Xohlaganingni ol."
+      },
+      {
+        "arabic": "هٰذَا كِتَابُ عُمَرَ.",
+        "english": "This is Umar's book.",
+        "uzbek": "Bu Umarning kitobi."
       }
     ],
     "quiz": [
@@ -2076,7 +2923,14 @@
           "I want",
           "we want"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u xohlaydi",
+          "u xohladi",
+          "xohlayman",
+          "biz xohlaymiz"
+        ]
       },
       {
         "question": "How do you say \"I wanted\"?",
@@ -2087,7 +2941,8 @@
           "أَرَدْتُ",
           "أَرَادَتْ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Xohladim\" arabchada qanday?"
       },
       {
         "question": "How do you ask a woman \"Do you want…?\"",
@@ -2098,7 +2953,8 @@
           "هَلْ يُرِيدُ؟",
           "هَلْ نُرِيدُ؟"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Ayoldan \"…xohlaysanmi?\" deb qanday so'raladi?"
       },
       {
         "question": "What does this mean?",
@@ -2109,7 +2965,14 @@
           "a place",
           "a thing"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "boshqa",
+          "hech narsa",
+          "joy",
+          "narsa"
+        ]
       },
       {
         "question": "What is the feminine of آخَرُ?",
@@ -2120,7 +2983,8 @@
           "آخَرَةٌ",
           "أَخِيرَةٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "آخَرُ ning muannasi qaysi?"
       },
       {
         "question": "How do you say \"we want\"?",
@@ -2131,7 +2995,8 @@
           "نُرِيدُ",
           "أُرِيدُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Biz xohlaymiz\" arabchada qanday?"
       }
     ]
   },
@@ -2139,61 +3004,111 @@
     "id": 217,
     "title": "أَنْ أَذْهَبَ",
     "topic": "I want to go (an + verb)",
-    "explanation": "To say \"I want to go\", use أَنْ + a present verb: أُرِيدُ أَنْ أَذْهَبَ. After أَنْ the last vowel becomes fatha: أَذْهَبُ → أَنْ أَذْهَبَ. لِـ (in order to) works the same way: لِأَشْتَرِيَ (to buy). مُنْذُ means \"since\" or \"for (a time)\". يُمْكِنُ means \"it is possible\".",
+    "topicUz": "Bormoqchiman (an + fe'l); fasllar",
+    "explanation": "To say \"I want to go\", use أَنْ + a present verb: أُرِيدُ أَنْ أَذْهَبَ. After أَنْ the last vowel becomes fatha: أَذْهَبُ → أَنْ أَذْهَبَ. لِـ (in order to) works the same way: لِأَشْتَرِيَ (to buy). مُنْذُ means \"since\" or \"for (a time)\". يُمْكِنُ means \"it is possible\". يَرَى (he sees): أَرَى، تَرَى، نَرَى. The seasons: اَلرَّبِيعُ (spring), اَلصَّيْفُ (summer), اَلْخَرِيفُ (autumn), اَلشِّتَاءُ (winter).",
+    "explanationUz": "\"Bormoqchiman\" deyish uchun أَنْ + hozirgi zamon fe'li: أُرِيدُ أَنْ أَذْهَبَ. أَنْ dan keyin oxirgi unli fatha bo'ladi: أَذْهَبُ → أَنْ أَذْهَبَ. لِـ (...ish uchun) ham shunday ishlaydi: لِأَشْتَرِيَ (sotib olish uchun). مُنْذُ — \"...dan beri\". يُمْكِنُ — \"mumkin\". يَرَى (u ko'radi): أَرَى، تَرَى، نَرَى. Fasllar: اَلرَّبِيعُ (bahor), اَلصَّيْفُ (yoz), اَلْخَرِيفُ (kuz), اَلشِّتَاءُ (qish).",
     "words": [
       {
         "arabic": "أَنْ",
-        "english": "to (before a verb)"
+        "english": "to (before a verb)",
+        "uzbek": "...moq, ...ish (fe'l oldidan)"
       },
       {
         "arabic": "لِـ",
-        "english": "in order to"
+        "english": "in order to",
+        "uzbek": "...ish uchun"
       },
       {
         "arabic": "مُنْذُ",
-        "english": "since, for (a time)"
+        "english": "since, for (a time)",
+        "uzbek": "...dan beri"
       },
       {
         "arabic": "يُمْكِنُ",
-        "english": "it is possible"
+        "english": "it is possible",
+        "uzbek": "mumkin"
       },
       {
         "arabic": "أَشْتَرِي",
-        "english": "I buy"
+        "english": "I buy",
+        "uzbek": "sotib olaman"
       },
       {
         "arabic": "سَافَرَ",
-        "english": "he travelled"
+        "english": "he travelled",
+        "uzbek": "u safar qildi"
       },
       {
         "arabic": "أُسْبُوعٌ",
-        "english": "a week"
+        "english": "a week",
+        "uzbek": "hafta"
       },
       {
         "arabic": "مَعًا",
-        "english": "together"
+        "english": "together",
+        "uzbek": "birga"
+      },
+      {
+        "arabic": "أَرَى",
+        "english": "I see",
+        "uzbek": "ko'raman"
+      },
+      {
+        "arabic": "اَلرَّبِيعُ",
+        "english": "spring",
+        "uzbek": "bahor"
+      },
+      {
+        "arabic": "اَلصَّيْفُ",
+        "english": "summer",
+        "uzbek": "yoz"
+      },
+      {
+        "arabic": "اَلْخَرِيفُ",
+        "english": "autumn",
+        "uzbek": "kuz"
+      },
+      {
+        "arabic": "اَلشِّتَاءُ",
+        "english": "winter",
+        "uzbek": "qish"
       }
     ],
     "examples": [
       {
         "arabic": "أُرِيدُ أَنْ أَشْرَبَ الشَّايَ.",
-        "english": "I want to drink tea."
+        "english": "I want to drink tea.",
+        "uzbek": "Choy ichmoqchiman."
       },
       {
         "arabic": "هَلْ تُرِيدُ أَنْ تَجْلِسَ هُنَا؟",
-        "english": "Do you want to sit here?"
+        "english": "Do you want to sit here?",
+        "uzbek": "Bu yerda o'tirmoqchimisan?"
       },
       {
         "arabic": "ذَهَبْتُ إِلَى السُّوقِ لِأَشْتَرِيَ خُبْزًا.",
-        "english": "I went to the market to buy bread."
+        "english": "I went to the market to buy bread.",
+        "uzbek": "Non sotib olish uchun bozorga bordim."
       },
       {
         "arabic": "مَا رَأَيْتُهُ مُنْذُ أُسْبُوعٍ.",
-        "english": "I have not seen him for a week."
+        "english": "I have not seen him for a week.",
+        "uzbek": "Uni bir haftadan beri ko'rmadim."
       },
       {
         "arabic": "يُمْكِنُ أَنْ نَدْرُسَ مَعًا.",
-        "english": "We can study together."
+        "english": "We can study together.",
+        "uzbek": "Birga o'qishimiz mumkin."
+      },
+      {
+        "arabic": "اَلْجَوُّ حَارٌّ فِي الصَّيْفِ وَبَارِدٌ فِي الشِّتَاءِ.",
+        "english": "The weather is hot in summer and cold in winter.",
+        "uzbek": "Yozda havo issiq, qishda sovuq."
+      },
+      {
+        "arabic": "أَرَى الْمَسْجِدَ مِنْ بَيْتِي.",
+        "english": "I see the mosque from my house.",
+        "uzbek": "Uyimdan masjidni ko'raman."
       }
     ],
     "quiz": [
@@ -2206,7 +3121,8 @@
           "أُرِيدُ أَنْ ذَهَبْتُ",
           "أُرِيدُ أَذْهَبَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi gap to'g'ri?"
       },
       {
         "question": "After أَنْ, the present verb ends in…",
@@ -2217,7 +3133,14 @@
           "sukūn (ـْ)",
           "fatha (ـَ)"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "أَنْ dan keyin hozirgi zamon fe'li nima bilan tugaydi?",
+        "optionsUz": [
+          "damma (ـُ)",
+          "kasra (ـِ)",
+          "sukun (ـْ)",
+          "fatha (ـَ)"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2228,7 +3151,14 @@
           "before",
           "after"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "...dan beri",
+          "...gacha",
+          "oldin",
+          "keyin"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2239,7 +3169,14 @@
           "I came to learn.",
           "I came from school."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "O'rgandim va keldim.",
+          "O'rganmoqchiman.",
+          "O'rganish uchun keldim.",
+          "Maktabdan keldim."
+        ]
       },
       {
         "question": "Which word fits? \"هَلْ تُرِيدُ أَنْ ___ مَعَنَا؟\" (eat)",
@@ -2250,7 +3187,8 @@
           "أَكَلْتَ",
           "كُلْ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos keladi? \"هَلْ تُرِيدُ أَنْ ___ مَعَنَا؟\" (yemoq)"
       },
       {
         "question": "What does this mean?",
@@ -2261,7 +3199,14 @@
           "it is easy",
           "it is possible"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "kerak",
+          "man qilingan",
+          "oson",
+          "mumkin"
+        ]
       }
     ]
   },
@@ -2269,61 +3214,76 @@
     "id": 218,
     "title": "أَنْ تَذْهَبُوا",
     "topic": "Verbs that drop the nūn; like (ka)",
+    "topicUz": "Nuni tushadigan fe'llar; kabi (ka)",
     "explanation": "Some present forms end in ـنَ: تَذْهَبِينَ، تَذْهَبُونَ، يَذْهَبُونَ. After أَنْ or لِـ they lose the نَ: أَنْ تَذْهَبِي، أَنْ تَذْهَبُوا، أَنْ يَذْهَبُوا (the last ا is silent). The women's forms تَذْهَبْنَ and يَذْهَبْنَ do not change. كَـ means \"like\", and the noun after it ends in kasra: كَالْعَسَلِ (like honey).",
+    "explanationUz": "Ba'zi hozirgi zamon shakllari ـنَ bilan tugaydi: تَذْهَبِينَ، تَذْهَبُونَ، يَذْهَبُونَ. أَنْ yoki لِـ dan keyin ular نَ ni yo'qotadi: أَنْ تَذْهَبِي، أَنْ تَذْهَبُوا، أَنْ يَذْهَبُوا (oxirgi ا o'qilmaydi). Ayollar shakllari تَذْهَبْنَ va يَذْهَبْنَ o'zgarmaydi. كَـ — \"kabi\", undan keyingi ot kasra bilan tugaydi: كَالْعَسَلِ (asal kabi).",
     "words": [
       {
         "arabic": "أَنْ تَذْهَبِي",
-        "english": "that you go (to a woman)"
+        "english": "that you go (to a woman)",
+        "uzbek": "borishing (ayolga)"
       },
       {
         "arabic": "أَنْ تَذْهَبُوا",
-        "english": "that you go (to a group)"
+        "english": "that you go (to a group)",
+        "uzbek": "borishingiz (guruhga)"
       },
       {
         "arabic": "أَنْ يَذْهَبُوا",
-        "english": "that they go"
+        "english": "that they go",
+        "uzbek": "ularning borishi"
       },
       {
         "arabic": "كَـ",
-        "english": "like"
+        "english": "like",
+        "uzbek": "kabi"
       },
       {
         "arabic": "مِثْلُ",
-        "english": "like, similar to"
+        "english": "like, similar to",
+        "uzbek": "kabi, o'xshash"
       },
       {
         "arabic": "عَسَلٌ",
-        "english": "honey"
+        "english": "honey",
+        "uzbek": "asal"
       },
       {
         "arabic": "حُلْوٌ",
-        "english": "sweet"
+        "english": "sweet",
+        "uzbek": "shirin"
       },
       {
         "arabic": "قَمَرٌ",
-        "english": "the moon"
+        "english": "the moon",
+        "uzbek": "oy"
       }
     ],
     "examples": [
       {
         "arabic": "مَتَى تُرِيدِينَ أَنْ تَرْجِعِي يَا خَدِيجَةُ؟",
-        "english": "When do you want to come back, Khadija?"
+        "english": "When do you want to come back, Khadija?",
+        "uzbek": "Qachon qaytmoqchisan, Xadicha?"
       },
       {
         "arabic": "أَيْنَ تُرِيدُونَ أَنْ تَجْلِسُوا؟",
-        "english": "Where do you (all) want to sit?"
+        "english": "Where do you (all) want to sit?",
+        "uzbek": "Qayerda o'tirmoqchisizlar?"
       },
       {
         "arabic": "اَلطُّلَّابُ يُرِيدُونَ أَنْ يَلْعَبُوا.",
-        "english": "The students want to play."
+        "english": "The students want to play.",
+        "uzbek": "Talabalar o'ynamoqchi."
       },
       {
         "arabic": "اَلْبَنَاتُ يُرِدْنَ أَنْ يَكْتُبْنَ.",
-        "english": "The girls want to write."
+        "english": "The girls want to write.",
+        "uzbek": "Qizlar yozmoqchi."
       },
       {
         "arabic": "هٰذَا الشَّايُ حُلْوٌ كَالْعَسَلِ.",
-        "english": "This tea is sweet like honey."
+        "english": "This tea is sweet like honey.",
+        "uzbek": "Bu choy asaldek shirin."
       }
     ],
     "quiz": [
@@ -2336,7 +3296,8 @@
           "أَنْ تَذْهَبُو",
           "أَنْ ذَهَبْتُمْ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi biri to'g'ri?"
       },
       {
         "question": "After أَنْ, تَكْتُبِينَ becomes…",
@@ -2347,7 +3308,8 @@
           "تَكْتُبْ",
           "تَكْتُبَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "أَنْ dan keyin تَكْتُبِينَ qanday bo'ladi?"
       },
       {
         "question": "After أَنْ, يَكْتُبْنَ becomes…",
@@ -2358,7 +3320,8 @@
           "يَكْتُبْنَ",
           "يَكْتُبَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "أَنْ dan keyin يَكْتُبْنَ qanday bo'ladi?"
       },
       {
         "question": "What does this mean?",
@@ -2369,7 +3332,14 @@
           "the moon",
           "in the moon"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "oy ostida",
+          "oy kabi",
+          "oy",
+          "oyda"
+        ]
       },
       {
         "question": "Which word fits? \"هٰذَا الْبَيْتُ كَـ___\" (like a palace)",
@@ -2380,7 +3350,8 @@
           "قَصْرٍ",
           "الْقَصْرُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"هٰذَا الْبَيْتُ كَـ___\" (saroy kabi)"
       },
       {
         "question": "What does this mean?",
@@ -2391,7 +3362,14 @@
           "We want to sleep.",
           "They want to sleep."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Ular uxlashdi.",
+          "Ular uxlamaydi.",
+          "Biz uxlamoqchimiz.",
+          "Ular uxlamoqchi."
+        ]
       }
     ]
   },
@@ -2399,57 +3377,71 @@
     "id": 219,
     "title": "لَنْ",
     "topic": "Will not (lan)",
-    "explanation": "لَنْ means \"will not\". Put it before a present verb, and the verb ends in fatha, like after أَنْ: أَذْهَبُ → لَنْ أَذْهَبَ (I will not go). Forms with ـنَ lose the nūn: لَنْ يَذْهَبُوا. لَنْ … أَبَدًا means \"will never\".",
+    "topicUz": "Qilmaydi (lan)",
+    "explanation": "لَنْ means \"will not\". Put it before a present verb, and the verb ends in fatha, like after أَنْ: أَذْهَبُ → لَنْ أَذْهَبَ (I will not go). Forms with ـنَ lose the nūn: لَنْ يَذْهَبُوا. لَنْ … أَبَدًا means \"will never\". To say \"not\" in each time: past مَا ذَهَبَ، present لَا يَذْهَبُ، future لَنْ يَذْهَبَ.",
+    "explanationUz": "لَنْ — \"qilmaydi (kelajakda)\". U hozirgi zamon fe'li oldidan keladi va fe'l أَنْ dan keyingidek fatha bilan tugaydi: أَذْهَبُ → لَنْ أَذْهَبَ (bormayman). ـنَ li shakllar نَ ni yo'qotadi: لَنْ يَذْهَبُوا. لَنْ … أَبَدًا — \"hech qachon …maydi\". Har bir zamonda inkor: o'tgan مَا ذَهَبَ، hozirgi لَا يَذْهَبُ، kelasi لَنْ يَذْهَبَ.",
     "words": [
       {
         "arabic": "لَنْ",
-        "english": "will not"
+        "english": "will not",
+        "uzbek": "...maydi (kelajakda)"
       },
       {
         "arabic": "أَبَدًا",
-        "english": "never, ever"
+        "english": "never, ever",
+        "uzbek": "hech qachon, aslo"
       },
       {
         "arabic": "كَذَبَ يَكْذِبُ",
-        "english": "to lie"
+        "english": "to lie",
+        "uzbek": "yolg'on gapirmoq"
       },
       {
         "arabic": "نَسِيَ يَنْسَى",
-        "english": "to forget"
+        "english": "to forget",
+        "uzbek": "unutmoq"
       },
       {
         "arabic": "تَرَكَ يَتْرُكُ",
-        "english": "to leave"
+        "english": "to leave",
+        "uzbek": "tashlab ketmoq, qoldirmoq"
       },
       {
         "arabic": "غَدًا",
-        "english": "tomorrow"
+        "english": "tomorrow",
+        "uzbek": "ertaga"
       },
       {
         "arabic": "رَجَعَ يَرْجِعُ",
-        "english": "to come back"
+        "english": "to come back",
+        "uzbek": "qaytmoq"
       }
     ],
     "examples": [
       {
         "arabic": "لَنْ أَذْهَبَ إِلَى السُّوقِ غَدًا.",
-        "english": "I will not go to the market tomorrow."
+        "english": "I will not go to the market tomorrow.",
+        "uzbek": "Ertaga bozorga bormayman."
       },
       {
         "arabic": "لَنْ أَنْسَاكَ أَبَدًا.",
-        "english": "I will never forget you."
+        "english": "I will never forget you.",
+        "uzbek": "Seni hech qachon unutmayman."
       },
       {
         "arabic": "لَنْ أَكْذِبَ أَبَدًا.",
-        "english": "I will never lie."
+        "english": "I will never lie.",
+        "uzbek": "Hech qachon yolg'on gapirmayman."
       },
       {
         "arabic": "لَنْ يَتْرُكُوا الْمَدْرَسَةَ.",
-        "english": "They will not leave the school."
+        "english": "They will not leave the school.",
+        "uzbek": "Ular maktabni tashlab ketishmaydi."
       },
       {
         "arabic": "هَلْ سَتَرْجِعِينَ الْيَوْمَ؟ لَا، لَنْ أَرْجِعَ الْيَوْمَ.",
-        "english": "Will you come back today? No, I will not come back today."
+        "english": "Will you come back today? No, I will not come back today.",
+        "uzbek": "Bugun qaytasanmi? Yo'q, bugun qaytmayman."
       }
     ],
     "quiz": [
@@ -2462,7 +3454,14 @@
           "does not",
           "is not"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "...maydi (kelajakda)",
+          "...madi",
+          "...maydi",
+          "emas"
+        ]
       },
       {
         "question": "How do you say \"I will not go\"?",
@@ -2473,7 +3472,8 @@
           "لَنْ ذَهَبْتُ",
           "لَا ذَهَبْتُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Bormayman (kelajakda)\" arabchada qanday?"
       },
       {
         "question": "After لَنْ, يَكْتُبُونَ becomes…",
@@ -2484,7 +3484,8 @@
           "يَكْتُبَ",
           "يَكْتُبُوا"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "لَنْ dan keyin يَكْتُبُونَ qanday bo'ladi?"
       },
       {
         "question": "What does this mean?",
@@ -2495,7 +3496,14 @@
           "I will never forget you.",
           "I will remember you tomorrow."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Seni unutdim.",
+          "Meni unutma.",
+          "Seni hech qachon unutmayman.",
+          "Ertaga seni eslayman."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2506,7 +3514,14 @@
           "today",
           "maybe"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "hech qachon, aslo",
+          "doim",
+          "bugun",
+          "balki"
+        ]
       },
       {
         "question": "How do you say \"She will not come back\"?",
@@ -2517,7 +3532,8 @@
           "لَنْ رَجَعَتْ",
           "لَا رَجَعَتْ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"U (ayol) qaytmaydi\" arabchada qanday?"
       }
     ]
   },
@@ -2525,65 +3541,81 @@
     "id": 220,
     "title": "كِتَابَيْنِ",
     "topic": "The dual as object (-ayni)",
+    "topicUz": "Ikkilik — to'ldiruvchi sifatida (-ayni)",
     "explanation": "The dual (two things) ends in ـَانِ when it is the subject: كِتَابَانِ (two books). As an object, or after a word like فِي or عَلَى, it ends in ـَيْنِ: قَرَأْتُ كِتَابَيْنِ، فِي بَيْتَيْنِ. Feminine: سَيَّارَتَانِ → سَيَّارَتَيْنِ. أَحَدُهُمَا … وَالْآخَرُ means \"one of them … and the other\".",
+    "explanationUz": "Ikkilik (ikki narsa) ega bo'lganda ـَانِ bilan tugaydi: كِتَابَانِ (ikki kitob). To'ldiruvchi bo'lganda yoki فِي، عَلَى kabi so'zdan keyin ـَيْنِ bilan tugaydi: قَرَأْتُ كِتَابَيْنِ، فِي بَيْتَيْنِ. Muannas: سَيَّارَتَانِ → سَيَّارَتَيْنِ. أَحَدُهُمَا … وَالْآخَرُ — \"ulardan biri … ikkinchisi esa\".",
     "words": [
       {
         "arabic": "كِتَابَانِ",
-        "english": "two books (subject)"
+        "english": "two books (subject)",
+        "uzbek": "ikki kitob (ega)"
       },
       {
         "arabic": "كِتَابَيْنِ",
-        "english": "two books (object, after a preposition)"
+        "english": "two books (object, after a preposition)",
+        "uzbek": "ikki kitob (to'ldiruvchi, ko'makchidan keyin)"
       },
       {
         "arabic": "بِنْتَيْنِ",
-        "english": "two girls (object)"
+        "english": "two girls (object)",
+        "uzbek": "ikki qiz (to'ldiruvchi)"
       },
       {
         "arabic": "اِثْنَانِ",
-        "english": "two (masculine)"
+        "english": "two (masculine)",
+        "uzbek": "ikki (muzakkar)"
       },
       {
         "arabic": "اِثْنَتَانِ",
-        "english": "two (feminine)"
+        "english": "two (feminine)",
+        "uzbek": "ikki (muannas)"
       },
       {
         "arabic": "أَحَدُهُمَا",
-        "english": "one of them (masculine)"
+        "english": "one of them (masculine)",
+        "uzbek": "ulardan biri (muzakkar)"
       },
       {
         "arabic": "إِحْدَاهُمَا",
-        "english": "one of them (feminine)"
+        "english": "one of them (feminine)",
+        "uzbek": "ulardan biri (muannas)"
       },
       {
         "arabic": "اَلْآخَرُ",
-        "english": "the other"
+        "english": "the other",
+        "uzbek": "boshqasi, ikkinchisi"
       },
       {
         "arabic": "صَدِيقٌ",
-        "english": "a friend"
+        "english": "a friend",
+        "uzbek": "do'st"
       }
     ],
     "examples": [
       {
         "arabic": "عِنْدِي أَخَوَانِ.",
-        "english": "I have two brothers."
+        "english": "I have two brothers.",
+        "uzbek": "Mening ikkita akam bor."
       },
       {
         "arabic": "اِشْتَرَيْتُ قَلَمَيْنِ.",
-        "english": "I bought two pens."
+        "english": "I bought two pens.",
+        "uzbek": "Ikkita ruchka sotib oldim."
       },
       {
         "arabic": "سَلَّمْتُ عَلَى الْمُدَرِّسَيْنِ.",
-        "english": "I greeted the two teachers."
+        "english": "I greeted the two teachers.",
+        "uzbek": "Ikki o'qituvchiga salom berdim."
       },
       {
         "arabic": "لِي صَدِيقَانِ، أَحَدُهُمَا طَبِيبٌ وَالْآخَرُ مُهَنْدِسٌ.",
-        "english": "I have two friends; one of them is a doctor and the other is an engineer."
+        "english": "I have two friends; one of them is a doctor and the other is an engineer.",
+        "uzbek": "Ikki do'stim bor: biri shifokor, ikkinchisi muhandis."
       },
       {
         "arabic": "رَأَيْتُ بِنْتَيْنِ فِي الْحَدِيقَةِ.",
-        "english": "I saw two girls in the garden."
+        "english": "I saw two girls in the garden.",
+        "uzbek": "Bog'da ikki qizni ko'rdim."
       }
     ],
     "quiz": [
@@ -2596,7 +3628,8 @@
           "رَأَيْتُ أَوْلَادًا",
           "رَأَيْتُ وَلَدًا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Ikki bolani ko'rdim\" arabchada qanday?"
       },
       {
         "question": "Which word fits? \"عِنْدِي ___\" (two cars)",
@@ -2607,7 +3640,8 @@
           "سَيَّارَاتٌ",
           "سَيَّارَةٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi so'z mos keladi? \"عِنْدِي ___\" (ikkita mashina)"
       },
       {
         "question": "Which word fits? \"فِي ___\" (in two houses)",
@@ -2618,7 +3652,8 @@
           "بَيْتَيْنِ",
           "بَيْتٍ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"فِي ___\" (ikki uyda)"
       },
       {
         "question": "What does this mean?",
@@ -2629,7 +3664,14 @@
           "neither of them",
           "the first and the last"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ikkalasi ham",
+          "ulardan biri … ikkinchisi esa",
+          "ikkalasi ham emas",
+          "birinchisi va oxirgisi"
+        ]
       },
       {
         "question": "The dual ending for an object is…",
@@ -2640,7 +3682,8 @@
           "ـَاتِ",
           "ـَيْنِ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "To'ldiruvchi uchun ikkilik qo'shimchasi qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -2651,7 +3694,14 @@
           "I bought two pens.",
           "I bought the pen."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Ko'p ruchka sotib oldim.",
+          "Bitta ruchka sotib oldim.",
+          "Ikkita ruchka sotib oldim.",
+          "Ruchkani sotib oldim."
+        ]
       }
     ]
   },
@@ -2659,61 +3709,96 @@
     "id": 221,
     "title": "لَمْ · لَمَّا",
     "topic": "Did not (lam), not yet (lammā)",
-    "explanation": "لَمْ + a present verb means \"did not\": لَمْ أَذْهَبْ (I did not go). The verb ends in sukūn, and forms with ـنَ lose the nūn: لَمْ يَذْهَبُوا. لَمَّا + a present verb means \"not yet\": لَمَّا يَرْجِعْ (he has not come back yet). Arabic words are of three kinds: اِسْمٌ (noun), فِعْلٌ (verb) and حَرْفٌ (particle). لَا … وَلَا means \"neither … nor\".",
+    "topicUz": "Qilmadi (lam), hali qilmadi (lammā); gap turlari",
+    "explanation": "لَمْ + a present verb means \"did not\": لَمْ أَذْهَبْ (I did not go). The verb ends in sukūn, and forms with ـنَ lose the nūn: لَمْ يَذْهَبُوا. لَمَّا + a present verb means \"not yet\": لَمَّا يَرْجِعْ (he has not come back yet). Arabic words are of three kinds: اِسْمٌ (noun), فِعْلٌ (verb) and حَرْفٌ (particle). لَا … وَلَا means \"neither … nor\". A sentence that starts with a noun is nominal (مُبْتَدَأٌ + خَبَرٌ): اَلْبَيْتُ كَبِيرٌ. A sentence that starts with a verb is verbal (فِعْلٌ + فَاعِلٌ): ذَهَبَ حَامِدٌ. اَللَّاتِي and اَللَّائِي mean \"who\" for a group of women.",
+    "explanationUz": "لَمْ + hozirgi zamon fe'li \"qilmadi\" degani: لَمْ أَذْهَبْ (bormadim). Fe'l sukun bilan tugaydi, ـنَ li shakllar نَ ni yo'qotadi: لَمْ يَذْهَبُوا. لَمَّا + hozirgi zamon fe'li \"hali qilmadi\": لَمَّا يَرْجِعْ (u hali qaytmadi). Arabcha so'zlar uch turli: اِسْمٌ (ot), فِعْلٌ (fe'l) va حَرْفٌ (yordamchi so'z). لَا … وَلَا — \"na … na\". Ot bilan boshlangan gap ismiy gap (مُبْتَدَأٌ + خَبَرٌ): اَلْبَيْتُ كَبِيرٌ. Fe'l bilan boshlangan gap fe'liy gap (فِعْلٌ + فَاعِلٌ): ذَهَبَ حَامِدٌ. اَللَّاتِي va اَللَّائِي — ayollar guruhi uchun \"...gan\".",
     "words": [
       {
         "arabic": "لَمْ",
-        "english": "did not"
+        "english": "did not",
+        "uzbek": "...madi"
       },
       {
         "arabic": "لَمَّا",
-        "english": "not yet"
+        "english": "not yet",
+        "uzbek": "hali ...madi"
       },
       {
         "arabic": "اِسْمٌ",
-        "english": "a noun"
+        "english": "a noun",
+        "uzbek": "ot"
       },
       {
         "arabic": "فِعْلٌ",
-        "english": "a verb"
+        "english": "a verb",
+        "uzbek": "fe'l"
       },
       {
         "arabic": "حَرْفٌ",
-        "english": "a particle (like فِي، لَمْ)"
+        "english": "a particle (like فِي، لَمْ)",
+        "uzbek": "yordamchi so'z (فِي، لَمْ kabi)"
       },
       {
         "arabic": "حَفِظَ",
-        "english": "he memorised"
+        "english": "he memorised",
+        "uzbek": "u yod oldi"
       },
       {
         "arabic": "لَا … وَلَا",
-        "english": "neither … nor"
+        "english": "neither … nor",
+        "uzbek": "na … na"
       },
       {
         "arabic": "أَمْسِ",
-        "english": "yesterday"
+        "english": "yesterday",
+        "uzbek": "kecha"
+      },
+      {
+        "arabic": "مُبْتَدَأٌ",
+        "english": "subject of a nominal sentence",
+        "uzbek": "ega (mubtado)"
+      },
+      {
+        "arabic": "خَبَرٌ",
+        "english": "predicate",
+        "uzbek": "kesim (xabar)"
+      },
+      {
+        "arabic": "اَللَّاتِي",
+        "english": "who (women, plural)",
+        "uzbek": "...gan (ayollar)"
       }
     ],
     "examples": [
       {
         "arabic": "لَمْ أَذْهَبْ إِلَى الْمَدْرَسَةِ أَمْسِ.",
-        "english": "I did not go to school yesterday."
+        "english": "I did not go to school yesterday.",
+        "uzbek": "Kecha maktabga bormadim."
       },
       {
         "arabic": "لَمْ يَأْكُلُوا الطَّعَامَ.",
-        "english": "They did not eat the food."
+        "english": "They did not eat the food.",
+        "uzbek": "Ular ovqatni yemadi."
       },
       {
         "arabic": "أَلَمْ تَكْتُبِي الدَّرْسَ يَا مَرْيَمُ؟",
-        "english": "Didn't you write the lesson, Maryam?"
+        "english": "Didn't you write the lesson, Maryam?",
+        "uzbek": "Darsni yozmadingmi, Maryam?"
       },
       {
         "arabic": "خَرَجَ أَخِي صَبَاحًا وَلَمَّا يَرْجِعْ.",
-        "english": "My brother went out in the morning and has not come back yet."
+        "english": "My brother went out in the morning and has not come back yet.",
+        "uzbek": "Akam ertalab chiqib ketdi va hali qaytmadi."
       },
       {
         "arabic": "لَا أَشْرَبُ الشَّايَ وَلَا الْقَهْوَةَ.",
-        "english": "I drink neither tea nor coffee."
+        "english": "I drink neither tea nor coffee.",
+        "uzbek": "Men na choy, na qahva ichaman."
+      },
+      {
+        "arabic": "جَاءَتِ الطَّالِبَاتُ اللَّاتِي نَجَحْنَ.",
+        "english": "The female students who passed came.",
+        "uzbek": "Imtihondan o'tgan talaba qizlar keldi."
       }
     ],
     "quiz": [
@@ -2726,7 +3811,8 @@
           "لَنْ أَذْهَبْ",
           "لَمْ ذَهَبْتُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Men bormadim\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -2737,7 +3823,14 @@
           "He will not come back.",
           "He has not come back yet."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "U hech qachon qaytmaydi.",
+          "U qaytmadi.",
+          "U qaytmaydi (kelajakda).",
+          "U hali qaytmadi."
+        ]
       },
       {
         "question": "After لَمْ, يَكْتُبُونَ becomes…",
@@ -2748,7 +3841,8 @@
           "يَكْتُبْ",
           "يَكْتُبَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "لَمْ dan keyin يَكْتُبُونَ qanday bo'ladi?"
       },
       {
         "question": "Which word is a فِعْلٌ (verb)?",
@@ -2759,7 +3853,8 @@
           "فِي",
           "هٰذَا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z فِعْلٌ (fe'l)?"
       },
       {
         "question": "What kind of word is فِي?",
@@ -2770,7 +3865,14 @@
           "a particle",
           "a sentence"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "فِي qanday so'z?",
+        "optionsUz": [
+          "ot",
+          "fe'l",
+          "yordamchi so'z",
+          "gap"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2781,7 +3883,14 @@
           "I drink tea, not coffee.",
           "Don't drink tea or coffee."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Men na choy, na qahva ichaman.",
+          "Men choy va qahva ichaman.",
+          "Men qahva emas, choy ichaman.",
+          "Choy ham, qahva ham ichma."
+        ]
       }
     ]
   },
@@ -2789,65 +3898,101 @@
     "id": 222,
     "title": "مَا · لَا · لَمْ · لَنْ",
     "topic": "Review: ways to say \"not\"",
-    "explanation": "This is a review lesson. You now know many ways to say \"not\". مَا + past: مَا ذَهَبْتُ (I did not go). لَمْ + present: لَمْ أَذْهَبْ (I did not go). لَا + present: لَا أَذْهَبُ (I do not go). لَنْ + present: لَنْ أَذْهَبَ (I will not go). لَيْسَ is for sentences without a verb, and لَا تَـ…ْ is \"Don't!\": لَا تَذْهَبْ.",
+    "topicUz": "Takrorlash: hozirgi-kelasi zamonning uch holati, inkor",
+    "explanation": "This is a review lesson. You now know many ways to say \"not\". مَا + past: مَا ذَهَبْتُ (I did not go). لَمْ + present: لَمْ أَذْهَبْ (I did not go). لَا + present: لَا أَذْهَبُ (I do not go). لَنْ + present: لَنْ أَذْهَبَ (I will not go). لَيْسَ is for sentences without a verb, and لَا تَـ…ْ is \"Don't!\": لَا تَذْهَبْ. The present verb has three states: marfūʿ in damma (يَكْتُبُ), manṣūb in fatha after أَنْ and لَنْ (يَكْتُبَ), and majzūm in sukūn after لَمْ and the لَا of \"don't\" (يَكْتُبْ).",
+    "explanationUz": "Bu takrorlash darsi. Endi \"emas\"ning ko'p usullarini bilasiz. مَا + o'tgan zamon: مَا ذَهَبْتُ (bormadim). لَمْ + hozirgi zamon: لَمْ أَذْهَبْ (bormadim). لَا + hozirgi zamon: لَا أَذْهَبُ (bormayman). لَنْ + hozirgi zamon: لَنْ أَذْهَبَ (bormayman, kelajakda). لَيْسَ fe'lsiz gaplar uchun, لَا تَـ…ْ esa \"qilma!\": لَا تَذْهَبْ. Hozirgi zamon fe'lining uch holati bor: marfū' — damma bilan (يَكْتُبُ), manṣūb — أَنْ va لَنْ dan keyin fatha bilan (يَكْتُبَ), majzūm — لَمْ va \"qilma\" ma'nosidagi لَا dan keyin sukun bilan (يَكْتُبْ).",
     "words": [
       {
         "arabic": "مَا",
-        "english": "not (+ past verb)"
+        "english": "not (+ past verb)",
+        "uzbek": "emas (+ o'tgan zamon fe'li)"
       },
       {
         "arabic": "لَمْ",
-        "english": "did not (+ present verb)"
+        "english": "did not (+ present verb)",
+        "uzbek": "...madi (+ hozirgi zamon fe'li)"
       },
       {
         "arabic": "لَا",
-        "english": "not (+ present verb)"
+        "english": "not (+ present verb)",
+        "uzbek": "...maydi (+ hozirgi zamon fe'li)"
       },
       {
         "arabic": "لَنْ",
-        "english": "will not"
+        "english": "will not",
+        "uzbek": "...maydi (kelajakda)"
       },
       {
         "arabic": "لَيْسَ",
-        "english": "is not"
+        "english": "is not",
+        "uzbek": "emas"
       },
       {
         "arabic": "لَمَّا",
-        "english": "not yet"
+        "english": "not yet",
+        "uzbek": "hali ...madi"
       },
       {
         "arabic": "لَا تَذْهَبْ",
-        "english": "don't go!"
+        "english": "don't go!",
+        "uzbek": "borma!"
       },
       {
         "arabic": "حَارٌّ",
-        "english": "hot"
+        "english": "hot",
+        "uzbek": "issiq"
+      },
+      {
+        "arabic": "مَرْفُوعٌ",
+        "english": "in damma (marfūʿ)",
+        "uzbek": "marfu' (damma bilan)"
+      },
+      {
+        "arabic": "مَنْصُوبٌ",
+        "english": "in fatha (manṣūb)",
+        "uzbek": "mansub (fatha bilan)"
+      },
+      {
+        "arabic": "مَجْزُومٌ",
+        "english": "in sukūn (majzūm)",
+        "uzbek": "majzum (sukun bilan)"
       }
     ],
     "examples": [
       {
         "arabic": "مَا فَتَحْتُ الْبَابَ.",
-        "english": "I did not open the door."
+        "english": "I did not open the door.",
+        "uzbek": "Eshikni ochmadim."
       },
       {
         "arabic": "لَمْ نَفْهَمِ الدَّرْسَ.",
-        "english": "We did not understand the lesson."
+        "english": "We did not understand the lesson.",
+        "uzbek": "Darsni tushunmadik."
       },
       {
         "arabic": "لَا يَأْكُلُ اللَّحْمَ.",
-        "english": "He does not eat meat."
+        "english": "He does not eat meat.",
+        "uzbek": "U go'sht yemaydi."
       },
       {
         "arabic": "لَنْ نَتَأَخَّرَ.",
-        "english": "We will not be late."
+        "english": "We will not be late.",
+        "uzbek": "Biz kechikmaymiz."
       },
       {
         "arabic": "لَيْسَ الْجَوُّ حَارًّا الْيَوْمَ.",
-        "english": "The weather is not hot today."
+        "english": "The weather is not hot today.",
+        "uzbek": "Bugun havo issiq emas."
       },
       {
         "arabic": "لَا تَضْحَكْ يَا وَلَدُ.",
-        "english": "Don't laugh, boy."
+        "english": "Don't laugh, boy.",
+        "uzbek": "Kulma, bola."
+      },
+      {
+        "arabic": "أُرِيدُ أَنْ أَكْتُبَ، لٰكِنِّي لَمْ أَكْتُبْ.",
+        "english": "I want to write, but I did not write.",
+        "uzbek": "Yozmoqchiman, lekin yozmadim."
       }
     ],
     "quiz": [
@@ -2860,7 +4005,8 @@
           "مَا ذَهَبْتُ",
           "لَنْ أَذْهَبَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Bormayman (kelajakda)\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -2871,7 +4017,14 @@
           "I will not write.",
           "Don't write!"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Men yozmayman.",
+          "Men yozmadim.",
+          "Men yozmayman (kelajakda).",
+          "Yozma!"
+        ]
       },
       {
         "question": "Which word fits a sentence with no verb? \"___ الْبَابُ مَفْتُوحًا.\"",
@@ -2882,7 +4035,8 @@
           "لَنْ",
           "لَا"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Fe'lsiz gapga qaysi so'z mos? \"___ الْبَابُ مَفْتُوحًا.\""
       },
       {
         "question": "What does this mean?",
@@ -2893,7 +4047,14 @@
           "Don't drink!",
           "You will not drink."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "U ichmaydi.",
+          "Men ichmadim.",
+          "Ichma!",
+          "Sen ichmaysan (kelajakda)."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2904,7 +4065,14 @@
           "I will not know.",
           "Don't know!"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bilmayman.",
+          "Bilmadim.",
+          "Bilmayman (kelajakda).",
+          "Bilma!"
+        ]
       },
       {
         "question": "Which sentence is correct?",
@@ -2915,7 +4083,8 @@
           "لَمْ يَذْهَبُوا",
           "مَا يَذْهَبُوا"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi gap to'g'ri?"
       }
     ]
   },
@@ -2923,65 +4092,86 @@
     "id": 223,
     "title": "مُسْلِمُونَ · عِشْرُونَ",
     "topic": "Plurals in -ūna/-īna; tens 20–90",
-    "explanation": "Plurals like مُسْلِمُونَ end in ـُونَ when they are the subject. As an object, or after a preposition, they end in ـِينَ: رَأَيْتُ الْمُسْلِمِينَ، مَعَ الْمُسْلِمِينَ. The tens work the same way: عِشْرُونَ (20), ثَلَاثُونَ (30), أَرْبَعُونَ (40) … تِسْعُونَ (90), and عِشْرِينَ as an object. The counted noun after them is singular with fatha: ثَلَاثُونَ طَالِبًا.",
+    "topicUz": "-ūna/-īna ko'pligi; o'nliklar 20–90",
+    "explanation": "Plurals like مُسْلِمُونَ end in ـُونَ when they are the subject. As an object, or after a preposition, they end in ـِينَ: رَأَيْتُ الْمُسْلِمِينَ، مَعَ الْمُسْلِمِينَ. The tens work the same way: عِشْرُونَ (20), ثَلَاثُونَ (30), أَرْبَعُونَ (40) … تِسْعُونَ (90), and عِشْرِينَ as an object. The counted noun after them is singular with fatha: ثَلَاثُونَ طَالِبًا. لَا + past is used in prayers and in لَا … وَلَا: فَلَا أَكَلَ وَلَا شَرِبَ (he neither ate nor drank).",
+    "explanationUz": "مُسْلِمُونَ kabi ko'pliklar ega bo'lganda ـُونَ bilan tugaydi. To'ldiruvchi bo'lganda yoki old ko'makchidan keyin ـِينَ bilan tugaydi: رَأَيْتُ الْمُسْلِمِينَ، مَعَ الْمُسْلِمِينَ. O'nliklar ham shunday: عِشْرُونَ (20), ثَلَاثُونَ (30), أَرْبَعُونَ (40) … تِسْعُونَ (90), to'ldiruvchi bo'lsa عِشْرِينَ. Ulardan keyingi sanalgan ot birlikda, fatha bilan: ثَلَاثُونَ طَالِبًا. لَا + o'tgan zamon duolarda va لَا … وَلَا da ishlatiladi: فَلَا أَكَلَ وَلَا شَرِبَ (u na yedi, na ichdi).",
     "words": [
       {
         "arabic": "مُسْلِمُونَ",
-        "english": "Muslims (subject)"
+        "english": "Muslims (subject)",
+        "uzbek": "musulmonlar (ega)"
       },
       {
         "arabic": "مُسْلِمِينَ",
-        "english": "Muslims (object, after a preposition)"
+        "english": "Muslims (object, after a preposition)",
+        "uzbek": "musulmonlar (to'ldiruvchi, ko'makchidan keyin)"
       },
       {
         "arabic": "مُهَنْدِسُونَ",
-        "english": "engineers"
+        "english": "engineers",
+        "uzbek": "muhandislar"
       },
       {
         "arabic": "عِشْرُونَ",
-        "english": "twenty"
+        "english": "twenty",
+        "uzbek": "yigirma"
       },
       {
         "arabic": "ثَلَاثُونَ",
-        "english": "thirty"
+        "english": "thirty",
+        "uzbek": "o'ttiz"
       },
       {
         "arabic": "أَرْبَعُونَ",
-        "english": "forty"
+        "english": "forty",
+        "uzbek": "qirq"
       },
       {
         "arabic": "خَمْسُونَ",
-        "english": "fifty"
+        "english": "fifty",
+        "uzbek": "ellik"
       },
       {
         "arabic": "سِتُّونَ",
-        "english": "sixty"
+        "english": "sixty",
+        "uzbek": "oltmish"
       },
       {
         "arabic": "تِسْعُونَ",
-        "english": "ninety"
+        "english": "ninety",
+        "uzbek": "to'qson"
       }
     ],
     "examples": [
       {
         "arabic": "اَلْمُدَرِّسُونَ فِي الْفَصْلِ.",
-        "english": "The teachers are in the classroom."
+        "english": "The teachers are in the classroom.",
+        "uzbek": "O'qituvchilar sinfda."
       },
       {
         "arabic": "سَأَلْتُ الْمُهَنْدِسِينَ.",
-        "english": "I asked the engineers."
+        "english": "I asked the engineers.",
+        "uzbek": "Muhandislardan so'radim."
       },
       {
         "arabic": "سَلَّمْتُ عَلَى الْمُسْلِمِينَ فِي الْمَسْجِدِ.",
-        "english": "I greeted the Muslims in the mosque."
+        "english": "I greeted the Muslims in the mosque.",
+        "uzbek": "Masjidda musulmonlarga salom berdim."
       },
       {
         "arabic": "فِي مَدْرَسَتِنَا أَرْبَعُونَ مُدَرِّسًا.",
-        "english": "There are forty teachers in our school."
+        "english": "There are forty teachers in our school.",
+        "uzbek": "Maktabimizda qirqta o'qituvchi bor."
       },
       {
         "arabic": "قَرَأْتُ خَمْسِينَ صَفْحَةً.",
-        "english": "I read fifty pages."
+        "english": "I read fifty pages.",
+        "uzbek": "Ellik sahifa o'qidim."
+      },
+      {
+        "arabic": "فَلَا أَكَلَ وَلَا شَرِبَ.",
+        "english": "He neither ate nor drank.",
+        "uzbek": "U na yedi, na ichdi."
       }
     ],
     "quiz": [
@@ -2994,7 +4184,8 @@
           "رَأَيْتُ الْمُدَرِّسَاتُ",
           "رَأَيْتُ مُدَرِّسُونَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"O'qituvchilarni (erkaklar) ko'rdim\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -3005,7 +4196,14 @@
           "fourteen",
           "four hundred"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "qirq",
+          "to'rt",
+          "o'n to'rt",
+          "to'rt yuz"
+        ]
       },
       {
         "question": "How do you say \"ninety\"?",
@@ -3016,7 +4214,8 @@
           "تِسْعَ عَشْرَةَ",
           "تِسْعُونَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"To'qson\" arabchada qanday?"
       },
       {
         "question": "Which word fits? \"فِي الْفَصْلِ ثَلَاثُونَ ___.\"",
@@ -3027,7 +4226,8 @@
           "طَالِبًا",
           "طَالِبٍ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"فِي الْفَصْلِ ثَلَاثُونَ ___.\""
       },
       {
         "question": "Which word fits? \"جَلَسْتُ مَعَ ___.\" (the engineers)",
@@ -3038,7 +4238,8 @@
           "الْمُهَنْدِسَانِ",
           "مُهَنْدِسُونَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos keladi? \"جَلَسْتُ مَعَ ___.\" (muhandislar)"
       },
       {
         "question": "How do you say \"I read twenty books\"?",
@@ -3049,7 +4250,8 @@
           "قَرَأْتُ عِشْرِينَ كُتُبًا",
           "قَرَأْتُ عِشْرِينَ كِتَابٍ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Yigirmata kitob o'qidim\" arabchada qanday?"
       }
     ]
   },
@@ -3057,69 +4259,86 @@
     "id": 224,
     "title": "ثَلَاثَةُ كُتُبٍ",
     "topic": "Numbers 3–10, 100 and 1000",
+    "topicUz": "Sonlar 3–10, 100 va 1000",
     "explanation": "Numbers 3 to 10 take the opposite gender of the noun. With a masculine noun they have ة: ثَلَاثَةُ كُتُبٍ (three books). With a feminine noun they have no ة: ثَلَاثُ سَيَّارَاتٍ. After 3–10 the noun is plural with kasra. After 11–99 it is singular with fatha: أَحَدَ عَشَرَ طَالِبًا. After مِئَةٌ (100) and أَلْفٌ (1000) it is singular with kasra: مِئَةُ طَالِبٍ.",
+    "explanationUz": "3 dan 10 gacha sonlar otning teskari jinsini oladi. Muzakkar ot bilan ة bo'ladi: ثَلَاثَةُ كُتُبٍ (uchta kitob). Muannas ot bilan ة bo'lmaydi: ثَلَاثُ سَيَّارَاتٍ. 3–10 dan keyin ot ko'plikda, kasra bilan. 11–99 dan keyin birlikda, fatha bilan: أَحَدَ عَشَرَ طَالِبًا. مِئَةٌ (100) va أَلْفٌ (1000) dan keyin birlikda, kasra bilan: مِئَةُ طَالِبٍ.",
     "words": [
       {
         "arabic": "ثَلَاثَةٌ",
-        "english": "three"
+        "english": "three",
+        "uzbek": "uch"
       },
       {
         "arabic": "أَرْبَعَةٌ",
-        "english": "four"
+        "english": "four",
+        "uzbek": "to'rt"
       },
       {
         "arabic": "خَمْسَةٌ",
-        "english": "five"
+        "english": "five",
+        "uzbek": "besh"
       },
       {
         "arabic": "سِتَّةٌ",
-        "english": "six"
+        "english": "six",
+        "uzbek": "olti"
       },
       {
         "arabic": "سَبْعَةٌ",
-        "english": "seven"
+        "english": "seven",
+        "uzbek": "yetti"
       },
       {
         "arabic": "ثَمَانِيَةٌ",
-        "english": "eight"
+        "english": "eight",
+        "uzbek": "sakkiz"
       },
       {
         "arabic": "تِسْعَةٌ",
-        "english": "nine"
+        "english": "nine",
+        "uzbek": "to'qqiz"
       },
       {
         "arabic": "عَشَرَةٌ",
-        "english": "ten"
+        "english": "ten",
+        "uzbek": "o'n"
       },
       {
         "arabic": "مِئَةٌ",
-        "english": "a hundred"
+        "english": "a hundred",
+        "uzbek": "yuz"
       },
       {
         "arabic": "أَلْفٌ",
-        "english": "a thousand"
+        "english": "a thousand",
+        "uzbek": "ming"
       }
     ],
     "examples": [
       {
         "arabic": "عِنْدِي ثَلَاثَةُ إِخْوَةٍ وَأَرْبَعُ أَخَوَاتٍ.",
-        "english": "I have three brothers and four sisters."
+        "english": "I have three brothers and four sisters.",
+        "uzbek": "Mening uchta akam va to'rtta opam bor."
       },
       {
         "arabic": "فِي الْأُسْبُوعِ سَبْعَةُ أَيَّامٍ.",
-        "english": "There are seven days in a week."
+        "english": "There are seven days in a week.",
+        "uzbek": "Haftada yetti kun bor."
       },
       {
         "arabic": "اِشْتَرَيْتُ خَمْسَ بَيْضَاتٍ.",
-        "english": "I bought five eggs."
+        "english": "I bought five eggs.",
+        "uzbek": "Beshta tuxum sotib oldim."
       },
       {
         "arabic": "فِي الْمَدْرَسَةِ مِئَةُ طَالِبٍ.",
-        "english": "There are a hundred students in the school."
+        "english": "There are a hundred students in the school.",
+        "uzbek": "Maktabda yuzta talaba bor."
       },
       {
         "arabic": "قَرَأْتُ عَشَرَةَ كُتُبٍ.",
-        "english": "I read ten books."
+        "english": "I read ten books.",
+        "uzbek": "O'nta kitob o'qidim."
       }
     ],
     "quiz": [
@@ -3132,7 +4351,8 @@
           "ثَلَاثَةُ كِتَابٍ",
           "ثَلَاثَةٌ كُتُبٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Uchta kitob\" arabchada qanday?"
       },
       {
         "question": "How do you say \"four girls\"?",
@@ -3143,7 +4363,8 @@
           "أَرْبَعُ بَنَاتٍ",
           "أَرْبَعَةٌ بَنَاتٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"To'rtta qiz\" arabchada qanday?"
       },
       {
         "question": "After 3–10, the counted noun is…",
@@ -3154,7 +4375,14 @@
           "singular with kasra",
           "plural with damma"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "3–10 dan keyin sanalgan ot qanday bo'ladi?",
+        "optionsUz": [
+          "ko'plikda, kasra bilan",
+          "birlikda, fatha bilan",
+          "birlikda, kasra bilan",
+          "ko'plikda, damma bilan"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -3165,7 +4393,14 @@
           "a week and a day",
           "seven days"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "o'n yetti kun",
+          "yetmish kun",
+          "bir hafta-yu bir kun",
+          "yetti kun"
+        ]
       },
       {
         "question": "How do you say \"a hundred students\"?",
@@ -3176,7 +4411,8 @@
           "مِئَةُ طَالِبٍ",
           "مِئَةٌ طَالِبٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Yuzta talaba\" arabchada qanday?"
       },
       {
         "question": "How do you say \"eight\"?",
@@ -3187,7 +4423,8 @@
           "ثَلَاثَةٌ",
           "تِسْعَةٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Sakkiz\" arabchada qanday?"
       }
     ]
   },
@@ -3195,69 +4432,86 @@
     "id": 225,
     "title": "كَانَ · مَا زَالَ",
     "topic": "Was, still; abū / abā / abī",
+    "topicUz": "Edi, hali ham; abū / abā / abī",
     "explanation": "After كَانَ, a one-word description ends in fatha: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (The weather was cold). مَا زَالَ (still) works the same way: مَا زَالَ أَخِي مَرِيضًا (My brother is still sick). Some nouns show their case with a long vowel when a noun follows them: أَبُو حَامِدٍ (subject), أَبَا حَامِدٍ (object), أَبِي حَامِدٍ (after a preposition). أَخُو and ذُو change in the same way.",
+    "explanationUz": "كَانَ dan keyin bir so'zli sifat fatha bilan tugaydi: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (havo sovuq edi). مَا زَالَ (hali ham) ham shunday ishlaydi: مَا زَالَ أَخِي مَرِيضًا (akam hali ham kasal). Ba'zi otlar keyin ot kelganda holatini cho'ziq unli bilan ko'rsatadi: أَبُو حَامِدٍ (ega), أَبَا حَامِدٍ (to'ldiruvchi), أَبِي حَامِدٍ (old ko'makchidan keyin). أَخُو va ذُو ham shunday o'zgaradi.",
     "words": [
       {
         "arabic": "كَانَ",
-        "english": "was"
+        "english": "was",
+        "uzbek": "edi"
       },
       {
         "arabic": "مَا زَالَ",
-        "english": "still (is)"
+        "english": "still (is)",
+        "uzbek": "hali ham"
       },
       {
         "arabic": "أَبُو",
-        "english": "father of (subject)"
+        "english": "father of (subject)",
+        "uzbek": "...ning otasi (ega)"
       },
       {
         "arabic": "أَبَا",
-        "english": "father of (object)"
+        "english": "father of (object)",
+        "uzbek": "...ning otasi (to'ldiruvchi)"
       },
       {
         "arabic": "أَبِي",
-        "english": "father of (after a preposition)"
+        "english": "father of (after a preposition)",
+        "uzbek": "...ning otasi (ko'makchidan keyin)"
       },
       {
         "arabic": "أَخُو",
-        "english": "brother of"
+        "english": "brother of",
+        "uzbek": "...ning akasi"
       },
       {
         "arabic": "ذُو",
-        "english": "having, owner of"
+        "english": "having, owner of",
+        "uzbek": "egasi, ...li"
       },
       {
         "arabic": "بَارِدٌ",
-        "english": "cold"
+        "english": "cold",
+        "uzbek": "sovuq"
       },
       {
         "arabic": "مَشْغُولٌ",
-        "english": "busy"
+        "english": "busy",
+        "uzbek": "band"
       },
       {
         "arabic": "نَائِمٌ",
-        "english": "sleeping"
+        "english": "sleeping",
+        "uzbek": "uxlayotgan"
       }
     ],
     "examples": [
       {
         "arabic": "كَانَ الْجَوُّ بَارِدًا أَمْسِ.",
-        "english": "The weather was cold yesterday."
+        "english": "The weather was cold yesterday.",
+        "uzbek": "Kecha havo sovuq edi."
       },
       {
         "arabic": "كَانَتِ الْمُدَرِّسَةُ مَشْغُولَةً.",
-        "english": "The teacher was busy."
+        "english": "The teacher was busy.",
+        "uzbek": "O'qituvchi (ayol) band edi."
       },
       {
         "arabic": "مَا زَالَ أَخِي نَائِمًا.",
-        "english": "My brother is still sleeping."
+        "english": "My brother is still sleeping.",
+        "uzbek": "Akam hali ham uxlayapti."
       },
       {
         "arabic": "رَأَيْتُ أَبَا حَامِدٍ فِي الْمَسْجِدِ.",
-        "english": "I saw Abu Hamid in the mosque."
+        "english": "I saw Abu Hamid in the mosque.",
+        "uzbek": "Abu Homidni masjidda ko'rdim."
       },
       {
         "arabic": "هٰذَا رَجُلٌ ذُو مَالٍ.",
-        "english": "This is a rich man (a man with money)."
+        "english": "This is a rich man (a man with money).",
+        "uzbek": "Bu boy (mol-mulkli) odam."
       }
     ],
     "quiz": [
@@ -3270,7 +4524,8 @@
           "كَانَ الْبَيْتُ كَبِيرًا",
           "كَانَ الْبَيْتُ كَبِيرٍ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Uy katta edi\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -3281,7 +4536,14 @@
           "no longer",
           "was not"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "hech qachon",
+          "hali ham",
+          "endi emas",
+          "emas edi"
+        ]
       },
       {
         "question": "Which word fits? \"رَأَيْتُ ___ بِلَالٍ.\"",
@@ -3292,7 +4554,8 @@
           "أَبِي",
           "أَبٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi so'z mos keladi? \"رَأَيْتُ ___ بِلَالٍ.\""
       },
       {
         "question": "Which word fits? \"ذَهَبْتُ مَعَ ___ زَيْنَبَ.\" (Zaynab's brother)",
@@ -3303,7 +4566,8 @@
           "أَخِي",
           "أَخٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos keladi? \"ذَهَبْتُ مَعَ ___ زَيْنَبَ.\" (Zaynabning akasi)"
       },
       {
         "question": "What does this mean?",
@@ -3314,7 +4578,14 @@
           "a school",
           "having knowledge"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ilmsiz",
+          "ilm kitobi",
+          "maktab",
+          "ilmli"
+        ]
       },
       {
         "question": "Which word fits? \"كَانَتِ الْبِنْتُ ___.\" (sick)",
@@ -3325,7 +4596,8 @@
           "مَرِيضَةٍ",
           "مَرِيضًا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos keladi? \"كَانَتِ الْبِنْتُ ___.\" (kasal)"
       }
     ]
   },
@@ -3333,61 +4605,111 @@
     "id": 226,
     "title": "وَجَدَ · يَجِدُ",
     "topic": "Verbs that start with wāw",
-    "explanation": "Some verbs start with و, like وَجَدَ (he found). In the present the و usually drops: يَجِدُ (he finds), يَصِلُ (he arrives). The command is short: قِفْ (stop! / stand!), ضَعْ (put!). يَجِبُ means \"it is necessary\" or \"must\": يَجِبُ أَنْ أَذْهَبَ (I must go).",
+    "topicUz": "Vov bilan boshlanadigan fe'llar; kichraytirish",
+    "explanation": "Some verbs start with و, like وَجَدَ (he found). In the present the و usually drops: يَجِدُ (he finds), يَصِلُ (he arrives). The command is short: قِفْ (stop! / stand!), ضَعْ (put!). يَجِبُ means \"it is necessary\" or \"must\": يَجِبُ أَنْ أَذْهَبَ (I must go). The small form (taṣghīr): كِتَابٌ → كُتَيِّبٌ (a booklet), وَلَدٌ → وُلَيْدٌ (a little boy). From a doubled verb the comparison is أَشَدُّ (stronger). هَا هُوَ ذَا means \"here he is\". The maṣdar of ذَهَبَ is ذَهَابٌ.",
+    "explanationUz": "Ba'zi fe'llar و bilan boshlanadi, masalan وَجَدَ (topdi). Hozirgi zamonda و odatda tushib qoladi: يَجِدُ (topadi), يَصِلُ (yetib keladi). Buyrug'i qisqa: قِفْ (to'xta! / tur!), ضَعْ (qo'y!). يَجِبُ — \"kerak, shart\": يَجِبُ أَنْ أَذْهَبَ (borishim kerak). Kichraytirish (taṣghīr): كِتَابٌ → كُتَيِّبٌ (kitobcha), وَلَدٌ → وُلَيْدٌ (bolakay). Qo'sh harfli fe'ldan qiyoslash أَشَدُّ (kuchliroq). هَا هُوَ ذَا — \"mana u\". ذَهَبَ ning masdari ذَهَابٌ.",
     "words": [
       {
         "arabic": "وَجَدَ يَجِدُ",
-        "english": "to find"
+        "english": "to find",
+        "uzbek": "topmoq"
       },
       {
         "arabic": "وَصَلَ يَصِلُ",
-        "english": "to arrive"
+        "english": "to arrive",
+        "uzbek": "yetib kelmoq"
       },
       {
         "arabic": "وَقَفَ يَقِفُ",
-        "english": "to stand, stop"
+        "english": "to stand, stop",
+        "uzbek": "turmoq, to'xtamoq"
       },
       {
         "arabic": "وَضَعَ يَضَعُ",
-        "english": "to put"
+        "english": "to put",
+        "uzbek": "qo'ymoq"
       },
       {
         "arabic": "وَعَدَ يَعِدُ",
-        "english": "to promise"
+        "english": "to promise",
+        "uzbek": "va'da bermoq"
       },
       {
         "arabic": "قِفْ",
-        "english": "stop! / stand!"
+        "english": "stop! / stand!",
+        "uzbek": "to'xta! / tur!"
       },
       {
         "arabic": "ضَعْ",
-        "english": "put!"
+        "english": "put!",
+        "uzbek": "qo'y!"
       },
       {
         "arabic": "يَجِبُ",
-        "english": "it is necessary, must"
+        "english": "it is necessary, must",
+        "uzbek": "kerak, shart"
+      },
+      {
+        "arabic": "كُتَيِّبٌ",
+        "english": "a booklet",
+        "uzbek": "kitobcha"
+      },
+      {
+        "arabic": "وُلَيْدٌ",
+        "english": "a little boy",
+        "uzbek": "bolakay"
+      },
+      {
+        "arabic": "أَشَدُّ",
+        "english": "stronger",
+        "uzbek": "kuchliroq"
+      },
+      {
+        "arabic": "هَا هُوَ ذَا",
+        "english": "here he is",
+        "uzbek": "mana u"
+      },
+      {
+        "arabic": "ذَهَابٌ",
+        "english": "going",
+        "uzbek": "borish"
       }
     ],
     "examples": [
       {
         "arabic": "وَجَدْتُ مِفْتَاحِي تَحْتَ الْكُرْسِيِّ.",
-        "english": "I found my key under the chair."
+        "english": "I found my key under the chair.",
+        "uzbek": "Kalitimni stul tagidan topdim."
       },
       {
         "arabic": "مَتَى تَصِلُ الطَّائِرَةُ؟",
-        "english": "When does the plane arrive?"
+        "english": "When does the plane arrive?",
+        "uzbek": "Samolyot qachon yetib keladi?"
       },
       {
         "arabic": "ضَعِ الْكِتَابَ عَلَى الْمَكْتَبِ.",
-        "english": "Put the book on the desk."
+        "english": "Put the book on the desk.",
+        "uzbek": "Kitobni stol ustiga qo'y."
       },
       {
         "arabic": "قِفْ هُنَا يَا خَالِدُ.",
-        "english": "Stand here, Khalid."
+        "english": "Stand here, Khalid.",
+        "uzbek": "Shu yerda tur, Xolid."
       },
       {
         "arabic": "يَجِبُ أَنْ نَصِلَ قَبْلَ الصَّلَاةِ.",
-        "english": "We must arrive before the prayer."
+        "english": "We must arrive before the prayer.",
+        "uzbek": "Namozdan oldin yetib kelishimiz kerak."
+      },
+      {
+        "arabic": "أَيْنَ حَامِدٌ؟ هَا هُوَ ذَا.",
+        "english": "Where is Hamid? Here he is.",
+        "uzbek": "Homid qayerda? Mana u."
+      },
+      {
+        "arabic": "اَلْبَرْدُ الْيَوْمَ أَشَدُّ مِنْ أَمْسِ.",
+        "english": "The cold today is stronger than yesterday.",
+        "uzbek": "Bugun sovuq kechagidan qattiqroq."
       }
     ],
     "quiz": [
@@ -3400,7 +4722,8 @@
           "يَوْجُدُ",
           "يَجْدُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "وَجَدَ ning hozirgi zamoni qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -3411,7 +4734,14 @@
           "he finds",
           "he puts"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u yetib keladi",
+          "u turadi",
+          "u topadi",
+          "u qo'yadi"
+        ]
       },
       {
         "question": "What is the command of يَضَعُ?",
@@ -3422,7 +4752,8 @@
           "وَضَعَ",
           "يَضَعْ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "يَضَعُ ning buyrug'i qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -3433,7 +4764,14 @@
           "I can study.",
           "I must study."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "O'qidim.",
+          "O'qishni xohlamayman.",
+          "O'qiy olaman.",
+          "O'qishim kerak."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -3444,7 +4782,14 @@
           "go!",
           "come!"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "o'tir!",
+          "to'xta! / tur!",
+          "bor!",
+          "kel!"
+        ]
       },
       {
         "question": "How do you say \"I found\"?",
@@ -3455,7 +4800,8 @@
           "وَجَدْتُ",
           "وَجَدَتْ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Topdim\" arabchada qanday?"
       }
     ]
   },
@@ -3463,61 +4809,76 @@
     "id": 227,
     "title": "قَالَ · يَقُولُ",
     "topic": "Verbs with a long vowel in the middle",
-    "explanation": "Some verbs have a long vowel in the middle, like قَالَ (he said). In the present it can be و, ي or ا: يَقُولُ، يَبِيعُ، يَنَامُ. When an ending like تُ or نَا comes, the long vowel becomes short: قُلْتُ (I said), بِعْتُ (I sold), نِمْتُ (I slept). The command is short too: قُلْ (say!), بِعْ (sell!), نَمْ (sleep!).",
+    "topicUz": "O'rtasida cho'ziq unli bor fe'llar",
+    "explanation": "Some verbs have a long vowel in the middle, like قَالَ (he said). In the present it can be و, ي or ا: يَقُولُ، يَبِيعُ، يَنَامُ. When an ending like تُ or نَا comes, the long vowel becomes short: قُلْتُ (I said), بِعْتُ (I sold), نِمْتُ (I slept). The command is short too: قُلْ (say!), بِعْ (sell!), نَمْ (sleep!). The long vowel drops when two sukūns meet: يَقُولُ → قُلْ، لَمْ يَقُلْ.",
+    "explanationUz": "Ba'zi fe'llarning o'rtasida cho'ziq unli bor, masalan قَالَ (aytdi). Hozirgi zamonda u و، ي yoki ا bo'lishi mumkin: يَقُولُ، يَبِيعُ، يَنَامُ. تُ yoki نَا kabi qo'shimcha kelganda cho'ziq unli qisqaradi: قُلْتُ (aytdim), بِعْتُ (sotdim), نِمْتُ (uxladim). Buyrug'i ham qisqa: قُلْ (ayt!), بِعْ (sot!), نَمْ (uxla!). Ikki sukun uchrashganda cho'ziq unli tushadi: يَقُولُ → قُلْ، لَمْ يَقُلْ.",
     "words": [
       {
         "arabic": "قَالَ يَقُولُ",
-        "english": "to say"
+        "english": "to say",
+        "uzbek": "aytmoq"
       },
       {
         "arabic": "بَاعَ يَبِيعُ",
-        "english": "to sell"
+        "english": "to sell",
+        "uzbek": "sotmoq"
       },
       {
         "arabic": "نَامَ يَنَامُ",
-        "english": "to sleep"
+        "english": "to sleep",
+        "uzbek": "uxlamoq"
       },
       {
         "arabic": "زَارَ يَزُورُ",
-        "english": "to visit"
+        "english": "to visit",
+        "uzbek": "ziyorat qilmoq, borib ko'rmoq"
       },
       {
         "arabic": "قُلْتُ",
-        "english": "I said"
+        "english": "I said",
+        "uzbek": "aytdim"
       },
       {
         "arabic": "نِمْتُ",
-        "english": "I slept"
+        "english": "I slept",
+        "uzbek": "uxladim"
       },
       {
         "arabic": "بِعْتُ",
-        "english": "I sold"
+        "english": "I sold",
+        "uzbek": "sotdim"
       },
       {
         "arabic": "قُلْ",
-        "english": "say!"
+        "english": "say!",
+        "uzbek": "ayt!"
       }
     ],
     "examples": [
       {
         "arabic": "قَالَ الْمُدَرِّسُ: اِفْتَحُوا الْكُتُبَ.",
-        "english": "The teacher said: Open the books."
+        "english": "The teacher said: Open the books.",
+        "uzbek": "O'qituvchi aytdi: Kitoblarni ochinglar."
       },
       {
         "arabic": "مَاذَا قُلْتَ؟",
-        "english": "What did you say?"
+        "english": "What did you say?",
+        "uzbek": "Nima deding?"
       },
       {
         "arabic": "نِمْتُ مُبَكِّرًا أَمْسِ.",
-        "english": "I slept early yesterday."
+        "english": "I slept early yesterday.",
+        "uzbek": "Kecha erta uxladim."
       },
       {
         "arabic": "يَبِيعُ التَّاجِرُ الْفَوَاكِهَ فِي السُّوقِ.",
-        "english": "The merchant sells fruit in the market."
+        "english": "The merchant sells fruit in the market.",
+        "uzbek": "Savdogar bozorda meva sotadi."
       },
       {
         "arabic": "زُرْنَا جَدَّتَنَا يَوْمَ الْجُمُعَةِ.",
-        "english": "We visited our grandmother on Friday."
+        "english": "We visited our grandmother on Friday.",
+        "uzbek": "Juma kuni buvimiznikiga bordik."
       }
     ],
     "quiz": [
@@ -3530,7 +4891,8 @@
           "يَقَالُ",
           "يَقْوَلُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "قَالَ ning hozirgi zamoni qaysi?"
       },
       {
         "question": "How do you say \"I said\"?",
@@ -3541,7 +4903,8 @@
           "قُلْتُ",
           "قِلْتُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Aytdim\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -3552,7 +4915,14 @@
           "I slept",
           "I said"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "sotdim",
+          "sotib oldim",
+          "uxladim",
+          "aytdim"
+        ]
       },
       {
         "question": "What is the command of يَنَامُ (to a man)?",
@@ -3563,7 +4933,8 @@
           "اِنْمَ",
           "نَمْ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "يَنَامُ ning buyrug'i (erkakka) qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -3574,7 +4945,14 @@
           "he says",
           "he sells"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u uxlaydi",
+          "u ziyorat qiladi",
+          "u aytadi",
+          "u sotadi"
+        ]
       },
       {
         "question": "How do you say \"we slept\"?",
@@ -3585,7 +4963,8 @@
           "نِمْنَا",
           "نُمْنَا"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Biz uxladik\" arabchada qanday?"
       }
     ]
   },
@@ -3593,61 +4972,86 @@
     "id": 228,
     "title": "مَشَى · يَمْشِي",
     "topic": "Verbs that end in a vowel",
-    "explanation": "Some verbs end in a long vowel: دَعَا (he called), مَشَى (he walked). In the present: يَدْعُو، يَمْشِي، يَنْسَى. In the past with تُ: دَعَوْتُ، مَشَيْتُ، نَسِيتُ. رَأَى (he saw) becomes يَرَى (he sees) in the present. In a command or after لَمْ, the last long vowel is cut: اِمْشِ (walk!), لَمْ يَمْشِ (he did not walk).",
+    "topicUz": "Unli bilan tugaydigan fe'llar; arinī",
+    "explanation": "Some verbs end in a long vowel: دَعَا (he called), مَشَى (he walked). In the present: يَدْعُو، يَمْشِي، يَنْسَى. In the past with تُ: دَعَوْتُ، مَشَيْتُ، نَسِيتُ. رَأَى (he saw) becomes يَرَى (he sees) in the present. In a command or after لَمْ, the last long vowel is cut: اِمْشِ (walk!), لَمْ يَمْشِ (he did not walk). أَرِنِي means \"show me\": أَرِنِي كِتَابَكَ.",
+    "explanationUz": "Ba'zi fe'llar cho'ziq unli bilan tugaydi: دَعَا (chaqirdi), مَشَى (yurdi). Hozirgi zamonda: يَدْعُو، يَمْشِي، يَنْسَى. تُ bilan o'tgan zamonda: دَعَوْتُ، مَشَيْتُ، نَسِيتُ. رَأَى (ko'rdi) hozirgi zamonda يَرَى (ko'radi) bo'ladi. Buyruqda yoki لَمْ dan keyin oxirgi cho'ziq unli qisqaradi: اِمْشِ (yur!), لَمْ يَمْشِ (yurmadi). أَرِنِي — \"menga ko'rsat\": أَرِنِي كِتَابَكَ.",
     "words": [
       {
         "arabic": "دَعَا يَدْعُو",
-        "english": "to call, to pray"
+        "english": "to call, to pray",
+        "uzbek": "chaqirmoq, duo qilmoq"
       },
       {
         "arabic": "مَشَى يَمْشِي",
-        "english": "to walk"
+        "english": "to walk",
+        "uzbek": "yurmoq"
       },
       {
         "arabic": "نَسِيَ يَنْسَى",
-        "english": "to forget"
+        "english": "to forget",
+        "uzbek": "unutmoq"
       },
       {
         "arabic": "رَأَى يَرَى",
-        "english": "to see"
+        "english": "to see",
+        "uzbek": "ko'rmoq"
       },
       {
         "arabic": "بَكَى يَبْكِي",
-        "english": "to cry"
+        "english": "to cry",
+        "uzbek": "yig'lamoq"
       },
       {
         "arabic": "اِمْشِ",
-        "english": "walk!"
+        "english": "walk!",
+        "uzbek": "yur!"
       },
       {
         "arabic": "دَعَوْتُ",
-        "english": "I called"
+        "english": "I called",
+        "uzbek": "chaqirdim"
       },
       {
         "arabic": "نَسِيتُ",
-        "english": "I forgot"
+        "english": "I forgot",
+        "uzbek": "unutdim"
+      },
+      {
+        "arabic": "أَرِنِي",
+        "english": "show me",
+        "uzbek": "menga ko'rsat"
       }
     ],
     "examples": [
       {
         "arabic": "أَمْشِي إِلَى الْمَدْرَسَةِ كُلَّ يَوْمٍ.",
-        "english": "I walk to school every day."
+        "english": "I walk to school every day.",
+        "uzbek": "Har kuni maktabga piyoda boraman."
       },
       {
         "arabic": "نَسِيتُ قَلَمِي فِي الْبَيْتِ.",
-        "english": "I forgot my pen at home."
+        "english": "I forgot my pen at home.",
+        "uzbek": "Ruchkamni uyda unutib qoldirdim."
       },
       {
         "arabic": "يَدْعُو الْمُسْلِمُ رَبَّهُ.",
-        "english": "The Muslim prays to his Lord."
+        "english": "The Muslim prays to his Lord.",
+        "uzbek": "Musulmon Robbiga duo qiladi."
       },
       {
         "arabic": "هَلْ تَرَى ذٰلِكَ الْجَبَلَ؟",
-        "english": "Do you see that mountain?"
+        "english": "Do you see that mountain?",
+        "uzbek": "Anavi tog'ni ko'ryapsanmi?"
       },
       {
         "arabic": "لِمَاذَا يَبْكِي الطِّفْلُ؟",
-        "english": "Why is the child crying?"
+        "english": "Why is the child crying?",
+        "uzbek": "Bola nega yig'layapti?"
+      },
+      {
+        "arabic": "أَرِنِي كِتَابَكَ يَا بِلَالُ.",
+        "english": "Show me your book, Bilal.",
+        "uzbek": "Kitobingni menga ko'rsat, Bilol."
       }
     ],
     "quiz": [
@@ -3660,7 +5064,8 @@
           "يَمْشَى",
           "يَمْشَا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "مَشَى ning hozirgi zamoni qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -3671,7 +5076,14 @@
           "I cried",
           "I saw"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "unutdim",
+          "yurdim",
+          "yig'ladim",
+          "ko'rdim"
+        ]
       },
       {
         "question": "What is the present tense of رَأَى?",
@@ -3682,7 +5094,8 @@
           "يَرُو",
           "يَرَى"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "رَأَى ning hozirgi zamoni qaysi?"
       },
       {
         "question": "How do you say \"Walk!\" to a man?",
@@ -3693,7 +5106,8 @@
           "يَمْشِي",
           "مَشَى"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Erkakka \"Yur!\" arabchada qanday?"
       },
       {
         "question": "How do you say \"I called\"?",
@@ -3704,7 +5118,8 @@
           "دَعَوْتُ",
           "دُعْتُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Chaqirdim\" arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -3715,7 +5130,14 @@
           "he walks",
           "he forgets"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u yig'laydi",
+          "u kuladi",
+          "u yuradi",
+          "u unutadi"
+        ]
       }
     ]
   },
@@ -3723,61 +5145,101 @@
     "id": 229,
     "title": "رَدَّ · رَدَدْتُ",
     "topic": "Verbs with a doubled letter; never (qaṭṭu)",
-    "explanation": "Some verbs have the same 2nd and 3rd letter, written with shadda: رَدَّ (he answered), يَرُدُّ (he answers). When an ending like تُ or نَا comes, the shadda opens into two letters: رَدَدْتُ (I answered), ظَنَنْتُ (I thought). قَطُّ means \"ever / never\" with the past: مَا رَأَيْتُهُ قَطُّ (I have never seen him). For the future we use أَبَدًا.",
+    "topicUz": "Qo'sh harfli fe'llar; hech qachon (qaṭṭu)",
+    "explanation": "Some verbs have the same 2nd and 3rd letter, written with shadda: رَدَّ (he answered), يَرُدُّ (he answers). When an ending like تُ or نَا comes, the shadda opens into two letters: رَدَدْتُ (I answered), ظَنَنْتُ (I thought). قَطُّ means \"ever / never\" with the past: مَا رَأَيْتُهُ قَطُّ (I have never seen him). For the future we use أَبَدًا. After لَمْ a doubled verb can keep its shadda with fatha: لَمْ يَرُدَّ (or لَمْ يَرْدُدْ). Comparisons from طَابَ and لَانَ: أَطْيَبُ (nicer), أَلْيَنُ (softer).",
+    "explanationUz": "Ba'zi fe'llarning 2- va 3-harfi bir xil, shadda bilan yoziladi: رَدَّ (javob berdi), يَرُدُّ (javob beradi). تُ yoki نَا kabi qo'shimcha kelganda shadda ikki harfga ochiladi: رَدَدْتُ (javob berdim), ظَنَنْتُ (o'yladim). قَطُّ o'tgan zamon bilan \"hech qachon\": مَا رَأَيْتُهُ قَطُّ (uni hech qachon ko'rmaganman). Kelajak uchun أَبَدًا ishlatiladi. لَمْ dan keyin qo'sh harfli fe'l shaddani fatha bilan saqlashi mumkin: لَمْ يَرُدَّ (yoki لَمْ يَرْدُدْ). طَابَ va لَانَ dan qiyoslash: أَطْيَبُ (yoqimliroq), أَلْيَنُ (yumshoqroq).",
     "words": [
       {
         "arabic": "رَدَّ يَرُدُّ",
-        "english": "to answer, to give back"
+        "english": "to answer, to give back",
+        "uzbek": "javob bermoq, qaytarmoq"
       },
       {
         "arabic": "ظَنَّ يَظُنُّ",
-        "english": "to think"
+        "english": "to think",
+        "uzbek": "o'ylamoq"
       },
       {
         "arabic": "عَدَّ يَعُدُّ",
-        "english": "to count"
+        "english": "to count",
+        "uzbek": "sanamoq"
       },
       {
         "arabic": "أَحَبَّ يُحِبُّ",
-        "english": "to love"
+        "english": "to love",
+        "uzbek": "sevmoq"
       },
       {
         "arabic": "رَدَدْتُ",
-        "english": "I answered"
+        "english": "I answered",
+        "uzbek": "javob berdim"
       },
       {
         "arabic": "ظَنَنْتُ",
-        "english": "I thought"
+        "english": "I thought",
+        "uzbek": "o'yladim"
       },
       {
         "arabic": "قَطُّ",
-        "english": "never (with the past)"
+        "english": "never (with the past)",
+        "uzbek": "hech qachon (o'tgan zamon bilan)"
       },
       {
         "arabic": "لَا، شُكْرًا",
-        "english": "no, thank you"
+        "english": "no, thank you",
+        "uzbek": "yo'q, rahmat"
+      },
+      {
+        "arabic": "أَطْيَبُ",
+        "english": "nicer, more pleasant",
+        "uzbek": "yoqimliroq"
+      },
+      {
+        "arabic": "أَلْيَنُ",
+        "english": "softer",
+        "uzbek": "yumshoqroq"
+      },
+      {
+        "arabic": "لَمْ يَرُدَّ",
+        "english": "he did not answer",
+        "uzbek": "javob bermadi"
       }
     ],
     "examples": [
       {
         "arabic": "أُحِبُّ أُمِّي كَثِيرًا.",
-        "english": "I love my mother very much."
+        "english": "I love my mother very much.",
+        "uzbek": "Onamni juda yaxshi ko'raman."
       },
       {
         "arabic": "رَدَدْتُ عَلَى رِسَالَتِهِ.",
-        "english": "I answered his letter."
+        "english": "I answered his letter.",
+        "uzbek": "Uning xatiga javob berdim."
       },
       {
         "arabic": "ظَنَنْتُ أَنَّ الدَّرْسَ صَعْبٌ.",
-        "english": "I thought that the lesson was hard."
+        "english": "I thought that the lesson was hard.",
+        "uzbek": "Darsni qiyin deb o'yladim."
       },
       {
         "arabic": "مَا سَافَرْتُ إِلَى الْيَابَانِ قَطُّ.",
-        "english": "I have never travelled to Japan."
+        "english": "I have never travelled to Japan.",
+        "uzbek": "Yaponiyaga hech qachon bormaganman."
       },
       {
         "arabic": "يَعُدُّ الطِّفْلُ مِنْ وَاحِدٍ إِلَى عَشَرَةٍ.",
-        "english": "The child counts from one to ten."
+        "english": "The child counts from one to ten.",
+        "uzbek": "Bola birdan o'ngacha sanaydi."
+      },
+      {
+        "arabic": "هٰذَا الْخُبْزُ أَطْيَبُ مِنْ ذٰلِكَ.",
+        "english": "This bread is nicer than that one.",
+        "uzbek": "Bu non anavisidan mazaliroq."
+      },
+      {
+        "arabic": "سَأَلْتُهُ فَلَمْ يَرُدَّ.",
+        "english": "I asked him, but he did not answer.",
+        "uzbek": "Undan so'radim, lekin javob bermadi."
       }
     ],
     "quiz": [
@@ -3790,7 +5252,8 @@
           "رَدْدَتُ",
           "رُدْتُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Javob berdim\" arabchada qanday?"
       },
       {
         "question": "What is the present tense of ظَنَّ?",
@@ -3801,7 +5264,8 @@
           "يَظُنُّ",
           "يَظَنُّ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "ظَنَّ ning hozirgi zamoni qaysi?"
       },
       {
         "question": "What does this mean?",
@@ -3812,7 +5276,14 @@
           "I see him every day.",
           "I have never seen him."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Uni bir marta ko'rdim.",
+          "Uni hech qachon ko'rmayman.",
+          "Uni har kuni ko'raman.",
+          "Uni hech qachon ko'rmaganman."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -3823,7 +5294,14 @@
           "I count",
           "I answer"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "sevaman",
+          "o'ylayman",
+          "sanayman",
+          "javob beraman"
+        ]
       },
       {
         "question": "قَطُّ is used with…",
@@ -3834,7 +5312,14 @@
           "commands",
           "nouns only"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "قَطُّ nima bilan ishlatiladi?",
+        "optionsUz": [
+          "kelasi zamon",
+          "o'tgan zamon",
+          "buyruqlar",
+          "faqat otlar"
+        ]
       },
       {
         "question": "How do you say \"we thought\"?",
@@ -3845,7 +5330,8 @@
           "ظَنْنَا",
           "ظُنَّا"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Biz o'yladik\" arabchada qanday?"
       }
     ]
   },
@@ -3853,61 +5339,91 @@
     "id": 230,
     "title": "ذَهَبَا · يَذْهَبَانِ",
     "topic": "Verbs for two people",
-    "explanation": "For two people, verbs have special forms. Past: ذَهَبَا (they two went, men), ذَهَبَتَا (they two went, women), ذَهَبْتُمَا (you two went). Present: يَذْهَبَانِ (they two go), تَذْهَبَانِ (you two go). After أَنْ، لَنْ and لَمْ the ـنِ drops: لَمْ يَذْهَبَا. The pronouns are هُمَا (they two) and أَنْتُمَا (you two).",
+    "topicUz": "Ikki kishi uchun fe'llar",
+    "explanation": "For two people, verbs have special forms. Past: ذَهَبَا (they two went, men), ذَهَبَتَا (they two went, women), ذَهَبْتُمَا (you two went). Present: يَذْهَبَانِ (they two go), تَذْهَبَانِ (you two go). After أَنْ، لَنْ and لَمْ the ـنِ drops: لَمْ يَذْهَبَا. The pronouns are هُمَا (they two) and أَنْتُمَا (you two). Object pronouns for two: ـهُمَا and ـكُمَا: رَأَيْتُهُمَا (I saw them both), كِتَابُكُمَا (your book, you two). The \"five verbs\" (يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ) keep ـنَ, and drop it after أَنْ، لَنْ، لَمْ.",
+    "explanationUz": "Ikki kishi uchun fe'llarning maxsus shakllari bor. O'tgan zamon: ذَهَبَا (ikkisi bordi, erkaklar), ذَهَبَتَا (ikkisi bordi, ayollar), ذَهَبْتُمَا (ikkingiz bordingiz). Hozirgi zamon: يَذْهَبَانِ (ikkisi boradi), تَذْهَبَانِ (ikkingiz borasiz). أَنْ، لَنْ va لَمْ dan keyin ـنِ tushadi: لَمْ يَذْهَبَا. Olmoshlar: هُمَا (ular ikkisi) va أَنْتُمَا (sizlar ikkingiz). Ikkilik uchun to'ldiruvchi olmoshlar ـهُمَا va ـكُمَا: رَأَيْتُهُمَا (ikkisini ko'rdim), كِتَابُكُمَا (ikkingizning kitobingiz). \"Besh fe'l\" (يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ) ـنَ ni saqlaydi va أَنْ، لَنْ، لَمْ dan keyin uni yo'qotadi.",
     "words": [
       {
         "arabic": "هُمَا",
-        "english": "they two"
+        "english": "they two",
+        "uzbek": "ular ikkisi"
       },
       {
         "arabic": "أَنْتُمَا",
-        "english": "you two"
+        "english": "you two",
+        "uzbek": "sizlar ikkingiz"
       },
       {
         "arabic": "ذَهَبَا",
-        "english": "they two went (men)"
+        "english": "they two went (men)",
+        "uzbek": "ikkisi bordi (erkaklar)"
       },
       {
         "arabic": "ذَهَبَتَا",
-        "english": "they two went (women)"
+        "english": "they two went (women)",
+        "uzbek": "ikkisi bordi (ayollar)"
       },
       {
         "arabic": "ذَهَبْتُمَا",
-        "english": "you two went"
+        "english": "you two went",
+        "uzbek": "ikkingiz bordingiz"
       },
       {
         "arabic": "يَذْهَبَانِ",
-        "english": "they two go (men)"
+        "english": "they two go (men)",
+        "uzbek": "ikkisi boradi (erkaklar)"
       },
       {
         "arabic": "تَذْهَبَانِ",
-        "english": "you two go / they two go (women)"
+        "english": "you two go / they two go (women)",
+        "uzbek": "ikkingiz borasiz / ikkisi boradi (ayollar)"
       },
       {
         "arabic": "اِذْهَبَا",
-        "english": "go! (to two people)"
+        "english": "go! (to two people)",
+        "uzbek": "boringlar! (ikki kishiga)"
+      },
+      {
+        "arabic": "رَأَيْتُهُمَا",
+        "english": "I saw them both",
+        "uzbek": "ikkisini ko'rdim"
+      },
+      {
+        "arabic": "كِتَابُكُمَا",
+        "english": "your book (you two)",
+        "uzbek": "ikkingizning kitobingiz"
       }
     ],
     "examples": [
       {
         "arabic": "اَلْوَلَدَانِ لَعِبَا فِي الْحَدِيقَةِ.",
-        "english": "The two boys played in the garden."
+        "english": "The two boys played in the garden.",
+        "uzbek": "Ikki bola bog'da o'ynadi."
       },
       {
         "arabic": "خَرَجَتِ الْبِنْتَانِ مِنَ الْمَدْرَسَةِ.",
-        "english": "The two girls went out of the school."
+        "english": "The two girls went out of the school.",
+        "uzbek": "Ikki qiz maktabdan chiqdi."
       },
       {
         "arabic": "هَلْ أَكَلْتُمَا الطَّعَامَ؟",
-        "english": "Did you two eat the food?"
+        "english": "Did you two eat the food?",
+        "uzbek": "Ikkingiz ovqatni yedingizmi?"
       },
       {
         "arabic": "هُمَا يَدْرُسَانِ فِي الْجَامِعَةِ.",
-        "english": "They two study at the university."
+        "english": "They two study at the university.",
+        "uzbek": "Ular ikkisi universitetda o'qiydi."
       },
       {
         "arabic": "اِجْلِسَا هُنَا.",
-        "english": "Sit here, you two."
+        "english": "Sit here, you two.",
+        "uzbek": "Ikkingiz shu yerga o'tiringlar."
+      },
+      {
+        "arabic": "رَأَيْتُهُمَا فِي الْمَسْجِدِ.",
+        "english": "I saw the two of them in the mosque.",
+        "uzbek": "Ikkisini masjidda ko'rdim."
       }
     ],
     "quiz": [
@@ -3920,7 +5436,8 @@
           "ذَهَبَتَا",
           "ذَهَبْتُمَا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Ikkisi bordi\" (erkaklar) arabchada qanday?"
       },
       {
         "question": "What does this mean?",
@@ -3931,7 +5448,14 @@
           "we",
           "you all"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "sizlar ikkingiz",
+          "ular ikkisi",
+          "biz",
+          "sizlar hammangiz"
+        ]
       },
       {
         "question": "How do you say \"they two write\" (men)?",
@@ -3942,7 +5466,8 @@
           "يَكْتُبَانِ",
           "يَكْتُبَا"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Ikkisi yozadi\" (erkaklar) arabchada qanday?"
       },
       {
         "question": "After لَمْ, يَذْهَبَانِ becomes…",
@@ -3953,7 +5478,8 @@
           "يَذْهَبُوا",
           "يَذْهَبَا"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "لَمْ dan keyin يَذْهَبَانِ qanday bo'ladi?"
       },
       {
         "question": "What does this mean?",
@@ -3964,7 +5490,14 @@
           "you two went",
           "they (women) went"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u (ayol) bordi",
+          "ikkisi (ayollar) bordi",
+          "ikkingiz bordingiz",
+          "ular (ayollar) bordi"
+        ]
       },
       {
         "question": "How do you ask two people \"Did you understand?\"",
@@ -3975,7 +5508,8 @@
           "هَلْ فَهِمْتُمْ؟",
           "هَلْ فَهِمْتُنَّ؟"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Ikki kishidan \"Tushundingizmi?\" deb qanday so'raladi?"
       }
     ]
   },
@@ -3983,69 +5517,86 @@
     "id": 231,
     "title": "اَلنَّعْتُ",
     "topic": "Adjectives that match their noun",
+    "topicUz": "Otiga moslashadigan sifatlar",
     "explanation": "An adjective (naʿt) comes after its noun and matches it in four things. 1) The: بَيْتٌ كَبِيرٌ / اَلْبَيْتُ الْكَبِيرُ. 2) The ending: رَأَيْتُ الْمُدَرِّسَ الْجَدِيدَ. 3) Number: وَلَدَانِ صَغِيرَانِ، رِجَالٌ كِبَارٌ. 4) Gender: بِنْتٌ صَغِيرَةٌ. For plurals of things (not people), use a feminine singular adjective: كُتُبٌ جَدِيدَةٌ.",
+    "explanationUz": "Sifat (na't) otidan keyin keladi va unga to'rt narsada moslashadi. 1) Aniqlik: بَيْتٌ كَبِيرٌ / اَلْبَيْتُ الْكَبِيرُ. 2) Oxiri (holati): رَأَيْتُ الْمُدَرِّسَ الْجَدِيدَ. 3) Son: وَلَدَانِ صَغِيرَانِ، رِجَالٌ كِبَارٌ. 4) Jins: بِنْتٌ صَغِيرَةٌ. Narsalar (odamlar emas) ko'pligi uchun muannas birlik sifat ishlatiladi: كُتُبٌ جَدِيدَةٌ.",
     "words": [
       {
         "arabic": "كَبِيرٌ",
-        "english": "big"
+        "english": "big",
+        "uzbek": "katta"
       },
       {
         "arabic": "كِبَارٌ",
-        "english": "big (plural, people)"
+        "english": "big (plural, people)",
+        "uzbek": "katta (ko'plik, odamlar)"
       },
       {
         "arabic": "صَغِيرٌ",
-        "english": "small"
+        "english": "small",
+        "uzbek": "kichik"
       },
       {
         "arabic": "صِغَارٌ",
-        "english": "small (plural, people)"
+        "english": "small (plural, people)",
+        "uzbek": "kichik (ko'plik, odamlar)"
       },
       {
         "arabic": "جَدِيدٌ",
-        "english": "new"
+        "english": "new",
+        "uzbek": "yangi"
       },
       {
         "arabic": "قَدِيمٌ",
-        "english": "old"
+        "english": "old",
+        "uzbek": "eski"
       },
       {
         "arabic": "طَوِيلٌ",
-        "english": "tall, long"
+        "english": "tall, long",
+        "uzbek": "uzun, baland bo'yli"
       },
       {
         "arabic": "قَصِيرٌ",
-        "english": "short"
+        "english": "short",
+        "uzbek": "qisqa, past bo'yli"
       },
       {
         "arabic": "نَظِيفٌ",
-        "english": "clean"
+        "english": "clean",
+        "uzbek": "toza"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَا بَيْتٌ كَبِيرٌ.",
-        "english": "This is a big house."
+        "english": "This is a big house.",
+        "uzbek": "Bu katta uy."
       },
       {
         "arabic": "رَأَيْتُ الْمُدَرِّسَ الْجَدِيدَ.",
-        "english": "I saw the new teacher."
+        "english": "I saw the new teacher.",
+        "uzbek": "Yangi o'qituvchini ko'rdim."
       },
       {
         "arabic": "جَلَسْتُ مَعَ الطَّالِبَةِ الْجَدِيدَةِ.",
-        "english": "I sat with the new (female) student."
+        "english": "I sat with the new (female) student.",
+        "uzbek": "Yangi talaba qiz bilan o'tirdim."
       },
       {
         "arabic": "عِنْدِي أَخَوَانِ صَغِيرَانِ.",
-        "english": "I have two little brothers."
+        "english": "I have two little brothers.",
+        "uzbek": "Mening ikkita kichik ukam bor."
       },
       {
         "arabic": "هٰؤُلَاءِ رِجَالٌ طِوَالٌ.",
-        "english": "These are tall men."
+        "english": "These are tall men.",
+        "uzbek": "Bular baland bo'yli erkaklar."
       },
       {
         "arabic": "اِشْتَرَيْتُ كُتُبًا جَدِيدَةً.",
-        "english": "I bought new books."
+        "english": "I bought new books.",
+        "uzbek": "Yangi kitoblar sotib oldim."
       }
     ],
     "quiz": [
@@ -4058,7 +5609,8 @@
           "بَيْتٌ الْكَبِيرُ",
           "اَلْبَيْتَ الْكَبِيرُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Katta uy\" (aniq) arabchada qanday?"
       },
       {
         "question": "How do you say \"I saw a tall man\"?",
@@ -4069,7 +5621,8 @@
           "رَأَيْتُ رَجُلًا الطَّوِيلَ",
           "رَأَيْتُ رَجُلًا طَوِيلًا"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Baland bo'yli bir erkakni ko'rdim\" arabchada qanday?"
       },
       {
         "question": "Which word fits? \"هٰذِهِ سَيَّارَةٌ ___.\"",
@@ -4080,7 +5633,8 @@
           "الْجَدِيدَةُ",
           "جَدِيدَةً"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos keladi? \"هٰذِهِ سَيَّارَةٌ ___.\""
       },
       {
         "question": "How do you say \"two small girls\"?",
@@ -4091,7 +5645,8 @@
           "بِنْتَانِ صَغِيرَةٌ",
           "بِنْتَيْنِ صَغِيرَتَانِ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Ikki kichik qiz\" arabchada qanday?"
       },
       {
         "question": "In how many things does an adjective match its noun?",
@@ -4102,7 +5657,14 @@
           "four",
           "five"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Sifat otiga nechta narsada moslashadi?",
+        "optionsUz": [
+          "ikki",
+          "uch",
+          "to'rt",
+          "besh"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -4113,7 +5675,14 @@
           "in an old house",
           "the old house is in"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "eski uyda",
+          "uy eski",
+          "bir eski uyda",
+          "eski uy ...da"
+        ]
       }
     ]
   }
