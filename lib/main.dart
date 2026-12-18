@@ -46,8 +46,8 @@ void main() {
       );
     },
     (error, stack) {
-      if (true) {
-        print('ZONE ERROR: $error');
+      if (kDebugMode) {
+        print(error);
         print(stack);
       }
       // if you need crashlytics
