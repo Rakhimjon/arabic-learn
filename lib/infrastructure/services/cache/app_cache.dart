@@ -1,5 +1,6 @@
 import 'package:hive_ce/hive.dart';
 
+import '../../../domain/models/progress/progress.dart';
 import '../../../domain/models/progress/word_card.dart';
 import 'package:injectable/injectable.dart';
 
@@ -33,6 +34,7 @@ class AppCache {
 
   /// Keeps only the best result.
   Future<void> saveLessonScore(int lessonId, int percent) async {
+    await markActiveToday();
     if (percent > (lessonScore(lessonId) ?? -1)) {
       await _box.put('score_$lessonId', percent);
     }
@@ -44,29 +46,78 @@ class AppCache {
       WordCard.fromJson(v as Map),
   ];
 
-  Future<void> saveCard(WordCard card) =>
-      _putDeck({for (final c in deck) c.arabic: c, card.arabic: card});
+  Future<void> saveCard(WordCard card) async {
+    await markActiveToday();
+    await _putDeck({for (final c in deck) c.arabic: c, card.arabic: card});
+  }
+
+  /// Days with a finished quiz or a reviewed card, as Progress.dayKey.
+  List<int> get activeDays => [...?(_box.get('days') as List?)?.cast<int>()];
+
+  Future<void> markActiveToday() async {
+    final today = Progress.dayKey(DateTime.now());
+    final days = activeDays;
+    if (days.contains(today)) return;
+    // Keep the last year only: enough for any streak shown.
+    await _box.put('days', [...days.skip(days.length > 365 ? 1 : 0), today]);
+  }
+
+  /// Last lesson opened, for the Continue card.
+  int? get lastLessonId => _box.get('last_lesson');
+
+  Future<void> setLastLesson(int lessonId) => _box.put('last_lesson', lessonId);
 
   /// Adds only words not in the deck yet, so their boxes are kept.
+  /// Cards saved before Uzbek meanings existed get theirs filled in.
   Future<void> addToDeck(List<WordCard> cards) {
     final current = {for (final c in deck) c.arabic: c};
-    final fresh = cards.where((c) => !current.containsKey(c.arabic));
-    if (fresh.isEmpty) return Future.value();
-    return _putDeck({...current, for (final c in fresh) c.arabic: c});
+    final changed = <String, WordCard>{
+      for (final c in cards)
+        if (!current.containsKey(c.arabic))
+          c.arabic: c
+        else if (current[c.arabic]!.meaningUz == null && c.meaningUz != null)
+          c.arabic: current[c.arabic]!.withMeaningUz(c.meaningUz),
+    };
+    if (changed.isEmpty) return Future.value();
+    return _putDeck({...current, ...changed});
   }
+
+  /// Words answered wrong in a quiz come back in today's review.
+  Future<void> markMissed(Iterable<String> arabic) {
+    final current = {for (final c in deck) c.arabic: c};
+    final now = DateTime.now();
+    final missed = {
+      for (final a in arabic)
+        if (current[a] != null) a: current[a]!.missed(now),
+    };
+    if (missed.isEmpty) return Future.value();
+    return _putDeck({...current, ...missed});
+  }
+
+  /// Step the user reached in a lesson (0 = start), to resume there.
+  int lessonStep(int lessonId) => _box.get('step_$lessonId') ?? 0;
+
+  Future<void> saveLessonStep(int lessonId, int step) =>
+      _box.put('step_$lessonId', step);
 
   /// Emits whenever the deck changes (tab badge).
   Stream<void> get deckChanges => _box.watch(key: 'deck');
 
   /// Emits when a quiz score or the deck changes, so open pages refresh.
   Stream<void> get progressChanges => _box.watch().where(
-    (e) => e.key == 'deck' || '${e.key}'.startsWith('score_'),
+    (e) =>
+        const {'deck', 'days', 'last_lesson'}.contains(e.key) ||
+        '${e.key}'.startsWith('score_'),
   );
 
   /// Deletes quiz scores and flashcards; theme and language stay.
   Future<void> resetProgress() => _box.deleteAll([
     'deck',
-    ..._box.keys.where((k) => '$k'.startsWith('score_')),
+    'days',
+    'last_lesson',
+    ..._box.keys.where(
+      (k) => '$k'.startsWith('score_') || '$k'.startsWith('step_'),
+    ),
   ]);
 
   Future<void> _putDeck(Map<String, WordCard> cards) => _box.put('deck', {

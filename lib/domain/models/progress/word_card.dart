@@ -15,6 +15,9 @@ class WordCard {
 
   final String arabic;
   final String meaning;
+
+  /// Uzbek meaning; null for words without one.
+  final String? meaningUz;
   final String? image;
   final int lessonId;
   final int box;
@@ -23,6 +26,7 @@ class WordCard {
   const WordCard({
     required this.arabic,
     required this.meaning,
+    this.meaningUz,
     this.image,
     required this.lessonId,
     this.box = 1,
@@ -30,6 +34,9 @@ class WordCard {
   });
 
   bool isDue(DateTime now) => !due.isAfter(now);
+
+  String meaningIn(String lang) =>
+      lang == 'uz' ? meaningUz ?? meaning : meaning;
 
   /// "I knew it" moves the card up one box; "Again" sends it back to box 1, due now.
   WordCard answered({required bool knewIt, required DateTime now}) {
@@ -43,9 +50,20 @@ class WordCard {
     );
   }
 
-  WordCard _copy({required int box, required DateTime due}) => WordCard(
+  /// Wrong answer in a quiz: back to box 1, due now.
+  WordCard missed(DateTime now) => _copy(box: 1, due: now);
+
+  WordCard withMeaningUz(String? value) =>
+      _copy(box: box, due: due, meaningUz: value);
+
+  WordCard _copy({
+    required int box,
+    required DateTime due,
+    String? meaningUz,
+  }) => WordCard(
     arabic: arabic,
     meaning: meaning,
+    meaningUz: meaningUz ?? this.meaningUz,
     image: image,
     lessonId: lessonId,
     box: box,
@@ -55,6 +73,7 @@ class WordCard {
   Map<String, dynamic> toJson() => {
     'arabic': arabic,
     'meaning': meaning,
+    'meaningUz': meaningUz,
     'image': image,
     'lessonId': lessonId,
     'box': box,
@@ -64,6 +83,7 @@ class WordCard {
   factory WordCard.fromJson(Map json) => WordCard(
     arabic: json['arabic'],
     meaning: json['meaning'],
+    meaningUz: json['meaningUz'],
     image: json['image'],
     lessonId: json['lessonId'],
     box: json['box'],

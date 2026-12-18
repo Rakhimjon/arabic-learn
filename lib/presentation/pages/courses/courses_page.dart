@@ -1,8 +1,13 @@
 import 'package:arabic_learn/application/courses/courses_cubit.dart';
+import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../routes/routes_path.dart';
 
 import '../../widgets/ios_page.dart';
 import 'widgets/course_card.dart';
@@ -29,6 +34,8 @@ class CoursesPage extends StatelessWidget {
         status: state.loadStatus,
         onRetry: () => context.read<CoursesCubit>().load(),
         slivers: [
+          if (state.next != null)
+            SliverToBoxAdapter(child: _ContinueCard(state: state)),
           SliverPadding(
             padding: const .fromLTRB(20, 8, 20, 6),
             sliver: SliverToBoxAdapter(child: SectionHeader(Words.courses.str)),
@@ -55,4 +62,47 @@ class CoursesPage extends StatelessWidget {
       ),
     ),
   );
+}
+
+/// Next lesson to open, with the day streak and today's review count.
+class _ContinueCard extends StatelessWidget {
+  final CoursesState state;
+
+  const _ContinueCard({required this.state});
+
+  @override
+  Widget build(BuildContext context) {
+    final lesson = state.next!;
+    final colors = context.appColors;
+    final footer = [
+      if (state.streak > 0) Words.streakDays.tr(args: ['${state.streak}']),
+      if (state.due > 0) Words.dueWords.tr(args: ['${state.due}']),
+    ].join('  ·  ');
+    return CupertinoListSection.insetGrouped(
+      header: SectionHeader(Words.continueLearning.str),
+      footer: footer.isEmpty ? null : SectionFooter(footer),
+      children: [
+        CupertinoListTile(
+          padding: const .symmetric(horizontal: 16, vertical: 12),
+          leadingSize: 44,
+          leading: Container(
+            decoration: BoxDecoration(
+              color: colors.primary,
+              borderRadius: .circular(10),
+            ),
+            child: Icon(CupertinoIcons.play_fill, color: colors.onPrimary),
+          ),
+          title: Text(
+            lesson.topicIn(context.locale.languageCode),
+            style: context.textStyles.headline,
+          ),
+          subtitle: Text(
+            '${state.nextCourse!.title} · ${Words.lessonNumber.tr(args: ['${lesson.number}'])}',
+          ),
+          trailing: const CupertinoListTileChevron(),
+          onTap: () => context.push(RoutesPath.lessonOf(lesson.id)),
+        ),
+      ],
+    );
+  }
 }

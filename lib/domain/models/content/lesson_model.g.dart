@@ -11,6 +11,8 @@ _LessonModel _$LessonModelFromJson(Map<String, dynamic> json) => _LessonModel(
   title: json['title'] as String,
   topic: json['topic'] as String,
   explanation: json['explanation'] as String,
+  topicUz: json['topicUz'] as String?,
+  explanationUz: json['explanationUz'] as String?,
   words:
       (json['words'] as List<dynamic>?)
           ?.map((e) => WordModel.fromJson(e as Map<String, dynamic>))
@@ -34,6 +36,8 @@ Map<String, dynamic> _$LessonModelToJson(_LessonModel instance) =>
       'title': instance.title,
       'topic': instance.topic,
       'explanation': instance.explanation,
+      'topicUz': instance.topicUz,
+      'explanationUz': instance.explanationUz,
       'words': instance.words,
       'examples': instance.examples,
       'quiz': instance.quiz,
@@ -42,6 +46,7 @@ Map<String, dynamic> _$LessonModelToJson(_LessonModel instance) =>
 _WordModel _$WordModelFromJson(Map<String, dynamic> json) => _WordModel(
   arabic: json['arabic'] as String,
   english: json['english'] as String,
+  uzbek: json['uzbek'] as String?,
   image: json['image'] as String?,
 );
 
@@ -49,6 +54,7 @@ Map<String, dynamic> _$WordModelToJson(_WordModel instance) =>
     <String, dynamic>{
       'arabic': instance.arabic,
       'english': instance.english,
+      'uzbek': instance.uzbek,
       'image': instance.image,
     };
 
@@ -56,10 +62,15 @@ _ExampleModel _$ExampleModelFromJson(Map<String, dynamic> json) =>
     _ExampleModel(
       arabic: json['arabic'] as String,
       english: json['english'] as String,
+      uzbek: json['uzbek'] as String?,
     );
 
 Map<String, dynamic> _$ExampleModelToJson(_ExampleModel instance) =>
-    <String, dynamic>{'arabic': instance.arabic, 'english': instance.english};
+    <String, dynamic>{
+      'arabic': instance.arabic,
+      'english': instance.english,
+      'uzbek': instance.uzbek,
+    };
 
 _QuizQuestionModel _$QuizQuestionModelFromJson(Map<String, dynamic> json) =>
     _QuizQuestionModel(
@@ -69,6 +80,10 @@ _QuizQuestionModel _$QuizQuestionModelFromJson(Map<String, dynamic> json) =>
           .map((e) => e as String)
           .toList(),
       answerIndex: (json['answerIndex'] as num).toInt(),
+      questionUz: json['questionUz'] as String?,
+      optionsUz: (json['optionsUz'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toList(),
     );
 
 Map<String, dynamic> _$QuizQuestionModelToJson(_QuizQuestionModel instance) =>
@@ -77,4 +92,6 @@ Map<String, dynamic> _$QuizQuestionModelToJson(_QuizQuestionModel instance) =>
       'arabic': instance.arabic,
       'options': instance.options,
       'answerIndex': instance.answerIndex,
+      'questionUz': instance.questionUz,
+      'optionsUz': instance.optionsUz,
     };

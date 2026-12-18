@@ -3,70 +3,105 @@
     "id": 1,
     "title": "هٰذَا",
     "topic": "This is…",
-    "explanation": "هٰذَا means \"this\" (for something near you). مَا هٰذَا؟ means \"What is this?\". To make a yes/no question, put أَ at the start: أَهٰذَا بَيْتٌ؟ means \"Is this a house?\". Answer with نَعَمْ (yes) or لَا (no).",
+    "topicUz": "Bu…",
+    "explanation": "هٰذَا means \"this\" (for something near you). مَا هٰذَا؟ means \"What is this?\". To make a yes/no question, put أَ at the start: أَهٰذَا بَيْتٌ؟ means \"Is this a house?\". Answer with نَعَمْ (yes) or لَا (no). For people, ask مَنْ هٰذَا؟ (Who is this?).",
+    "explanationUz": "هٰذَا – \"bu\" (yaqindagi narsa uchun). مَا هٰذَا؟ – \"Bu nima?\". Ha/yo'q savoli uchun gap boshiga أَ qo'shing: أَهٰذَا بَيْتٌ؟ – \"Bu uymi?\". Javob: نَعَمْ (ha) yoki لَا (yo'q). Odamlar haqida مَنْ هٰذَا؟ (Bu kim?) deb so'raladi.",
     "words": [
       {
         "arabic": "بَيْتٌ",
         "english": "a house",
-        "image": "house"
+        "image": "house",
+        "uzbek": "uy"
       },
       {
         "arabic": "مَسْجِدٌ",
         "english": "a mosque",
-        "image": "mosque"
+        "image": "mosque",
+        "uzbek": "masjid"
       },
       {
         "arabic": "بَابٌ",
         "english": "a door",
-        "image": "door"
+        "image": "door",
+        "uzbek": "eshik"
       },
       {
         "arabic": "كِتَابٌ",
         "english": "a book",
-        "image": "book"
+        "image": "book",
+        "uzbek": "kitob"
       },
       {
         "arabic": "قَلَمٌ",
         "english": "a pen",
-        "image": "pen"
+        "image": "pen",
+        "uzbek": "qalam"
       },
       {
         "arabic": "مِفْتَاحٌ",
         "english": "a key",
-        "image": "key"
+        "image": "key",
+        "uzbek": "kalit"
       },
       {
         "arabic": "مَكْتَبٌ",
         "english": "a desk",
-        "image": "desk"
+        "image": "desk",
+        "uzbek": "parta"
       },
       {
         "arabic": "سَرِيرٌ",
         "english": "a bed",
-        "image": "bed"
+        "image": "bed",
+        "uzbek": "karavot"
       },
       {
         "arabic": "كُرْسِيٌّ",
         "english": "a chair",
-        "image": "chair"
+        "image": "chair",
+        "uzbek": "stul"
+      },
+      {
+        "arabic": "قَمِيصٌ",
+        "english": "a shirt",
+        "uzbek": "ko'ylak"
+      },
+      {
+        "arabic": "نَجْمٌ",
+        "english": "a star",
+        "uzbek": "yulduz"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَا بَيْتٌ.",
-        "english": "This is a house."
+        "english": "This is a house.",
+        "uzbek": "Bu uy."
       },
       {
         "arabic": "مَا هٰذَا؟ هٰذَا مَسْجِدٌ.",
-        "english": "What is this? This is a mosque."
+        "english": "What is this? This is a mosque.",
+        "uzbek": "Bu nima? Bu masjid."
       },
       {
         "arabic": "أَهٰذَا قَلَمٌ؟ نَعَمْ، هٰذَا قَلَمٌ.",
-        "english": "Is this a pen? Yes, this is a pen."
+        "english": "Is this a pen? Yes, this is a pen.",
+        "uzbek": "Bu qalammi? Ha, bu qalam."
       },
       {
         "arabic": "أَهٰذَا بَابٌ؟ لَا، هٰذَا مِفْتَاحٌ.",
-        "english": "Is this a door? No, this is a key."
+        "english": "Is this a door? No, this is a key.",
+        "uzbek": "Bu eshikmi? Yo'q, bu kalit."
+      },
+      {
+        "arabic": "أَهٰذَا قَمِيصٌ؟ نَعَمْ، هٰذَا قَمِيصٌ.",
+        "english": "Is this a shirt? Yes, this is a shirt.",
+        "uzbek": "Bu ko'ylakmi? Ha, bu ko'ylak."
+      },
+      {
+        "arabic": "مَنْ هٰذَا؟ هٰذَا وَلَدٌ.",
+        "english": "Who is this? This is a boy.",
+        "uzbek": "Bu kim? Bu o'g'il bola."
       }
     ],
     "quiz": [
@@ -79,7 +114,14 @@
           "a door",
           "a house"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "kitob",
+          "qalam",
+          "eshik",
+          "uy"
+        ]
       },
       {
         "question": "How do you say \"a chair\"?",
@@ -90,7 +132,8 @@
           "مَكْتَبٌ",
           "بَابٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Stul\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -101,7 +144,14 @@
           "What is this?",
           "This is a mosque."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bu kim?",
+          "Bu uymi?",
+          "Bu nima?",
+          "Bu masjid."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -112,7 +162,14 @@
           "what",
           "this"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "yo'q",
+          "ha",
+          "nima",
+          "bu"
+        ]
       },
       {
         "question": "Which word means \"a mosque\"?",
@@ -123,7 +180,8 @@
           "بَيْتٌ",
           "قَلَمٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi so'z \"masjid\" degani?"
       }
     ]
   },
@@ -131,61 +189,76 @@
     "id": 2,
     "title": "ذٰلِكَ",
     "topic": "That is…",
+    "topicUz": "Ana u…",
     "explanation": "ذٰلِكَ means \"that\" (for something far from you). مَنْ means \"who\", and we use it for people: مَنْ هٰذَا؟ means \"Who is this?\". For things we use مَا (what).",
+    "explanationUz": "ذٰلِكَ – \"ana u\" (uzoqdagi narsa uchun). مَنْ – \"kim\", odamlar uchun ishlatiladi: مَنْ هٰذَا؟ – \"Bu kim?\". Narsalar uchun مَا (nima) ishlatiladi.",
     "words": [
       {
         "arabic": "طَالِبٌ",
-        "english": "a student"
+        "english": "a student",
+        "uzbek": "talaba"
       },
       {
         "arabic": "مُدَرِّسٌ",
-        "english": "a teacher"
+        "english": "a teacher",
+        "uzbek": "o'qituvchi"
       },
       {
         "arabic": "طَبِيبٌ",
-        "english": "a doctor"
+        "english": "a doctor",
+        "uzbek": "shifokor"
       },
       {
         "arabic": "تَاجِرٌ",
-        "english": "a merchant"
+        "english": "a merchant",
+        "uzbek": "savdogar"
       },
       {
         "arabic": "وَلَدٌ",
-        "english": "a boy"
+        "english": "a boy",
+        "uzbek": "o'g'il bola"
       },
       {
         "arabic": "رَجُلٌ",
-        "english": "a man"
+        "english": "a man",
+        "uzbek": "erkak"
       },
       {
         "arabic": "كَلْبٌ",
-        "english": "a dog"
+        "english": "a dog",
+        "uzbek": "it"
       },
       {
         "arabic": "قِطٌّ",
-        "english": "a cat"
+        "english": "a cat",
+        "uzbek": "mushuk"
       },
       {
         "arabic": "حِمَارٌ",
-        "english": "a donkey"
+        "english": "a donkey",
+        "uzbek": "eshak"
       }
     ],
     "examples": [
       {
         "arabic": "ذٰلِكَ مَسْجِدٌ، وَهٰذَا بَيْتٌ.",
-        "english": "That is a mosque, and this is a house."
+        "english": "That is a mosque, and this is a house.",
+        "uzbek": "Ana u masjid, bu esa uy."
       },
       {
         "arabic": "مَنْ هٰذَا؟ هٰذَا طَالِبٌ.",
-        "english": "Who is this? This is a student."
+        "english": "Who is this? This is a student.",
+        "uzbek": "Bu kim? Bu talaba."
       },
       {
         "arabic": "مَنْ ذٰلِكَ؟ ذٰلِكَ مُدَرِّسٌ.",
-        "english": "Who is that? That is a teacher."
+        "english": "Who is that? That is a teacher.",
+        "uzbek": "Ana u kim? Ana u o'qituvchi."
       },
       {
         "arabic": "أَذٰلِكَ طَبِيبٌ؟ لَا، ذٰلِكَ تَاجِرٌ.",
-        "english": "Is that a doctor? No, that is a merchant."
+        "english": "Is that a doctor? No, that is a merchant.",
+        "uzbek": "Ana u shifokormi? Yo'q, ana u savdogar."
       }
     ],
     "quiz": [
@@ -198,7 +271,14 @@
           "who",
           "what"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "bu",
+          "ana u",
+          "kim",
+          "nima"
+        ]
       },
       {
         "question": "Which question word do we use for people?",
@@ -209,7 +289,8 @@
           "نَعَمْ",
           "لَا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Odamlar uchun qaysi savol so'zi ishlatiladi?"
       },
       {
         "question": "What does this mean?",
@@ -220,7 +301,14 @@
           "a doctor",
           "a merchant"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "o'qituvchi",
+          "talaba",
+          "shifokor",
+          "savdogar"
+        ]
       },
       {
         "question": "How do you say \"a cat\"?",
@@ -231,7 +319,8 @@
           "حِمَارٌ",
           "وَلَدٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Mushuk\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -242,7 +331,14 @@
           "Is that a boy?",
           "That is a man."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Ana u kim?",
+          "Ana u nima?",
+          "Ana u o'g'il bolami?",
+          "Ana u erkak."
+        ]
       }
     ]
   },
@@ -250,61 +346,91 @@
     "id": 3,
     "title": "اَلْ",
     "topic": "The…",
-    "explanation": "Put اَلْ at the start of a word to say \"the\": بَيْتٌ (a house) becomes اَلْبَيْتُ (the house). With اَلْ, the ending ـٌ (-un) changes to ـُ (-u). With moon letters, like ب ق ك م, you say the ل: اَلْقَمَرُ (al-qamar). With sun letters, like ت د ر س ش ن, the ل is silent and the next letter is doubled: اَلشَّمْسُ (ash-shams).",
+    "topicUz": "Aniqlik qo'shimchasi اَلْ",
+    "explanation": "Put اَلْ at the start of a word to say \"the\": بَيْتٌ (a house) becomes اَلْبَيْتُ (the house). With اَلْ, the ending ـٌ (-un) changes to ـُ (-u). With moon letters, like ب ق ك م, you say the ل: اَلْقَمَرُ (al-qamar). With sun letters, like ت د ر س ش ن, the ل is silent and the next letter is doubled: اَلشَّمْسُ (ash-shams). A short sentence can start with a word with اَلْ and end with a describing word: اَلْبَابُ مَفْتُوحٌ (The door is open).",
+    "explanationUz": "\"Aniq\" ma'no berish uchun so'z boshiga اَلْ qo'shiladi: بَيْتٌ (bir uy) – اَلْبَيْتُ (o'sha uy). اَلْ bilan oxiridagi ـٌ (-un) ـُ (-u) ga aylanadi. Qamariy harflarda (ب ق ك م kabi) ل o'qiladi: اَلْقَمَرُ (al-qamar). Shamsiy harflarda (ت د ر س ش ن kabi) ل o'qilmaydi, keyingi harf ikkilanadi: اَلشَّمْسُ (ash-shams). Qisqa gap اَلْ li so'z bilan boshlanib, sifat bilan tugashi mumkin: اَلْبَابُ مَفْتُوحٌ (Eshik ochiq).",
     "words": [
       {
         "arabic": "اَلْبَيْتُ",
-        "english": "the house"
+        "english": "the house",
+        "uzbek": "uy (o'sha)"
       },
       {
         "arabic": "اَلْكِتَابُ",
-        "english": "the book"
+        "english": "the book",
+        "uzbek": "kitob (o'sha)"
       },
       {
         "arabic": "اَلْقَمَرُ",
-        "english": "the moon (moon letter ق)"
+        "english": "the moon (moon letter ق)",
+        "uzbek": "oy (qamariy harf ق)"
       },
       {
         "arabic": "اَلشَّمْسُ",
-        "english": "the sun (sun letter ش)"
+        "english": "the sun (sun letter ش)",
+        "uzbek": "quyosh (shamsiy harf ش)"
       },
       {
         "arabic": "اَلنَّجْمُ",
-        "english": "the star (sun letter ن)"
+        "english": "the star (sun letter ن)",
+        "uzbek": "yulduz (shamsiy harf ن)"
       },
       {
         "arabic": "اَلرَّجُلُ",
-        "english": "the man (sun letter ر)"
+        "english": "the man (sun letter ر)",
+        "uzbek": "erkak (shamsiy harf ر)"
       },
       {
         "arabic": "جَدِيدٌ",
-        "english": "new"
+        "english": "new",
+        "uzbek": "yangi"
       },
       {
         "arabic": "كَبِيرٌ",
-        "english": "big"
+        "english": "big",
+        "uzbek": "katta"
       },
       {
         "arabic": "مَفْتُوحٌ",
-        "english": "open"
+        "english": "open",
+        "uzbek": "ochiq"
+      },
+      {
+        "arabic": "جَالِسٌ",
+        "english": "sitting",
+        "uzbek": "o'tirgan"
+      },
+      {
+        "arabic": "وَاقِفٌ",
+        "english": "standing",
+        "uzbek": "tik turgan"
       }
     ],
     "examples": [
       {
         "arabic": "اَلْقَلَمُ جَدِيدٌ.",
-        "english": "The pen is new."
+        "english": "The pen is new.",
+        "uzbek": "Qalam yangi."
       },
       {
         "arabic": "اَلْبَيْتُ كَبِيرٌ.",
-        "english": "The house is big."
+        "english": "The house is big.",
+        "uzbek": "Uy katta."
       },
       {
         "arabic": "اَلْبَابُ مَفْتُوحٌ.",
-        "english": "The door is open."
+        "english": "The door is open.",
+        "uzbek": "Eshik ochiq."
       },
       {
         "arabic": "هٰذَا كِتَابٌ، وَالْكِتَابُ جَدِيدٌ.",
-        "english": "This is a book, and the book is new."
+        "english": "This is a book, and the book is new.",
+        "uzbek": "Bu kitob, kitob yangi."
+      },
+      {
+        "arabic": "اَلطَّالِبُ جَالِسٌ، وَالرَّجُلُ وَاقِفٌ.",
+        "english": "The student is sitting, and the man is standing.",
+        "uzbek": "Talaba o'tiribdi, erkak esa tik turibdi."
       }
     ],
     "quiz": [
@@ -317,7 +443,8 @@
           "هٰذَا كِتَابٌ",
           "كِتَابُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Kitob (o'sha)\" qanday aytiladi?"
       },
       {
         "question": "Is ش a sun letter or a moon letter?",
@@ -326,7 +453,12 @@
           "a sun letter",
           "a moon letter"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "ش shamsiy harfmi yoki qamariy harfmi?",
+        "optionsUz": [
+          "shamsiy harf",
+          "qamariy harf"
+        ]
       },
       {
         "question": "Is ق a sun letter or a moon letter?",
@@ -335,7 +467,12 @@
           "a sun letter",
           "a moon letter"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "ق shamsiy harfmi yoki qamariy harfmi?",
+        "optionsUz": [
+          "shamsiy harf",
+          "qamariy harf"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -346,7 +483,14 @@
           "This is a pen.",
           "The book is new."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "yangi qalam",
+          "Qalam yangi.",
+          "Bu qalam.",
+          "Kitob yangi."
+        ]
       },
       {
         "question": "What does اَلْ mean?",
@@ -357,7 +501,14 @@
           "this",
           "that"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "اَلْ nimani bildiradi?",
+        "optionsUz": [
+          "bir (noaniq)",
+          "aniqlik qo'shimchasi",
+          "bu",
+          "ana u"
+        ]
       }
     ]
   },
@@ -365,61 +516,91 @@
     "id": 4,
     "title": "فِي · عَلَى",
     "topic": "In, On, Where",
-    "explanation": "فِي means \"in\" and عَلَى means \"on\". After them, the last vowel of the next word becomes kasra (ـِ): اَلْبَيْتُ → فِي الْبَيْتِ (in the house). أَيْنَ means \"where\". هُوَ means \"he\", or \"it\" for a masculine thing.",
+    "topicUz": "Ichida, ustida, qayerda",
+    "explanation": "فِي means \"in\" and عَلَى means \"on\". After them, the last vowel of the next word becomes kasra (ـِ): اَلْبَيْتُ → فِي الْبَيْتِ (in the house). أَيْنَ means \"where\". هُوَ means \"he\", or \"it\" for a masculine thing. هِيَ means \"she\", or \"it\" for a feminine thing: أَيْنَ السَّاعَةُ؟ هِيَ فِي الْغُرْفَةِ.",
+    "explanationUz": "فِي – \"ichida\", عَلَى – \"ustida\". Ulardan keyingi so'zning oxirgi harakati kasra (ـِ) bo'ladi: اَلْبَيْتُ – فِي الْبَيْتِ (uyda). أَيْنَ – \"qayerda\". هُوَ – \"u\" (erkak) yoki erkak jinsidagi narsa. هِيَ – \"u\" (ayol) yoki ayol jinsidagi narsa: أَيْنَ السَّاعَةُ؟ هِيَ فِي الْغُرْفَةِ.",
     "words": [
       {
         "arabic": "أَيْنَ",
-        "english": "where"
+        "english": "where",
+        "uzbek": "qayerda"
       },
       {
         "arabic": "فِي",
-        "english": "in"
+        "english": "in",
+        "uzbek": "ichida"
       },
       {
         "arabic": "عَلَى",
-        "english": "on"
+        "english": "on",
+        "uzbek": "ustida"
       },
       {
         "arabic": "هُوَ",
-        "english": "he / it"
+        "english": "he / it",
+        "uzbek": "u (erkak) / u (narsa)"
       },
       {
         "arabic": "اَلْفَصْلُ",
-        "english": "the classroom"
+        "english": "the classroom",
+        "uzbek": "sinf"
       },
       {
         "arabic": "اَلْمَطْبَخُ",
-        "english": "the kitchen"
+        "english": "the kitchen",
+        "uzbek": "oshxona"
       },
       {
         "arabic": "اَلْحَمَّامُ",
-        "english": "the bathroom"
+        "english": "the bathroom",
+        "uzbek": "hammom"
       },
       {
         "arabic": "اَلْمُدِيرُ",
-        "english": "the principal"
+        "english": "the principal",
+        "uzbek": "direktor"
       },
       {
         "arabic": "اَلْكُرْسِيُّ",
-        "english": "the chair"
+        "english": "the chair",
+        "uzbek": "stul (o'sha)"
+      },
+      {
+        "arabic": "هِيَ",
+        "english": "she / it",
+        "uzbek": "u (ayol) / u (narsa)"
+      },
+      {
+        "arabic": "اَلْغُرْفَةُ",
+        "english": "the room",
+        "uzbek": "xona (o'sha)"
       }
     ],
     "examples": [
       {
         "arabic": "أَيْنَ مُحَمَّدٌ؟ هُوَ فِي الْفَصْلِ.",
-        "english": "Where is Muhammad? He is in the classroom."
+        "english": "Where is Muhammad? He is in the classroom.",
+        "uzbek": "Muhammad qayerda? U sinfda."
       },
       {
         "arabic": "اَلْكِتَابُ عَلَى الْمَكْتَبِ.",
-        "english": "The book is on the desk."
+        "english": "The book is on the desk.",
+        "uzbek": "Kitob parta ustida."
       },
       {
         "arabic": "أَيْنَ الْقَلَمُ؟ هُوَ عَلَى الْكُرْسِيِّ.",
-        "english": "Where is the pen? It is on the chair."
+        "english": "Where is the pen? It is on the chair.",
+        "uzbek": "Qalam qayerda? U stul ustida."
       },
       {
         "arabic": "اَلْمُدَرِّسُ فِي الْمَسْجِدِ.",
-        "english": "The teacher is in the mosque."
+        "english": "The teacher is in the mosque.",
+        "uzbek": "O'qituvchi masjidda."
+      },
+      {
+        "arabic": "أَيْنَ السَّاعَةُ؟ هِيَ فِي الْغُرْفَةِ.",
+        "english": "Where is the watch? It is in the room.",
+        "uzbek": "Soat qayerda? U xonada."
       }
     ],
     "quiz": [
@@ -432,7 +613,14 @@
           "who",
           "in"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "nima",
+          "qayerda",
+          "kim",
+          "ichida"
+        ]
       },
       {
         "question": "How do you say \"on\"?",
@@ -443,7 +631,8 @@
           "هُوَ",
           "أَيْنَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Ustida\" qanday aytiladi?"
       },
       {
         "question": "Choose the right ending for \"in the house\":",
@@ -454,7 +643,8 @@
           "فِي الْبَيْتَ",
           "فِي بَيْتٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Uyda\" uchun to'g'ri oxirni tanlang:"
       },
       {
         "question": "What does this mean?",
@@ -465,7 +655,14 @@
           "Where is the book?",
           "The desk is on the book."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Kitob parta ustida.",
+          "Kitob parta ichida.",
+          "Kitob qayerda?",
+          "Parta kitob ustida."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -476,7 +673,14 @@
           "he / it",
           "you"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u (ayol)",
+          "men",
+          "u (erkak) / u (narsa)",
+          "sen"
+        ]
       }
     ]
   },
@@ -484,57 +688,81 @@
     "id": 5,
     "title": "كِتَابُ بِلَالٍ",
     "topic": "Whose? (Iḍāfa)",
-    "explanation": "To say \"Bilal's book\" (the book of Bilal), put two nouns together: كِتَابُ بِلَالٍ. The first word has no اَلْ and no tanween. The second word ends in kasra (ـِ or ـٍ). This is called iḍāfa. تَحْتَ means \"under\". يَا is used to call someone: يَا بِلَالُ! (O Bilal!)",
+    "topicUz": "Kimniki? (Izofa)",
+    "explanation": "To say \"Bilal's book\" (the book of Bilal), put two nouns together: كِتَابُ بِلَالٍ. The first word has no اَلْ and no tanween. The second word ends in kasra (ـِ or ـٍ). This is called iḍāfa. تَحْتَ means \"under\". يَا is used to call someone: يَا بِلَالُ! (O Bilal!) هُنَاكَ means \"there\".",
+    "explanationUz": "\"Bilolning kitobi\" deyish uchun ikki ot yonma-yon qo'yiladi: كِتَابُ بِلَالٍ. Birinchi so'zda اَلْ ham, tanvin ham bo'lmaydi. Ikkinchi so'z kasra (ـِ yoki ـٍ) bilan tugaydi. Bu izofa deyiladi. تَحْتَ – \"ostida\". يَا – kimnidir chaqirish uchun: يَا بِلَالُ! (Ey Bilol!). هُنَاكَ – \"u yerda\".",
     "words": [
       {
         "arabic": "كِتَابُ بِلَالٍ",
-        "english": "Bilal's book"
+        "english": "Bilal's book",
+        "uzbek": "Bilolning kitobi"
       },
       {
         "arabic": "بَيْتُ الْمُدَرِّسِ",
-        "english": "the teacher's house"
+        "english": "the teacher's house",
+        "uzbek": "o'qituvchining uyi"
       },
       {
         "arabic": "قَلَمُ الطَّالِبِ",
-        "english": "the student's pen"
+        "english": "the student's pen",
+        "uzbek": "talabaning qalami"
       },
       {
         "arabic": "بَابُ الْمَسْجِدِ",
-        "english": "the door of the mosque"
+        "english": "the door of the mosque",
+        "uzbek": "masjid eshigi"
       },
       {
         "arabic": "مِفْتَاحُ الْبَيْتِ",
-        "english": "the key of the house"
+        "english": "the key of the house",
+        "uzbek": "uy kaliti"
       },
       {
         "arabic": "اِسْمٌ",
-        "english": "a name"
+        "english": "a name",
+        "uzbek": "ism"
       },
       {
         "arabic": "تَحْتَ",
-        "english": "under"
+        "english": "under",
+        "uzbek": "ostida"
       },
       {
         "arabic": "يَا",
-        "english": "O (calling someone)"
+        "english": "O (calling someone)",
+        "uzbek": "ey (chaqirish)"
+      },
+      {
+        "arabic": "هُنَاكَ",
+        "english": "there",
+        "uzbek": "u yerda"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَا كِتَابُ بِلَالٍ.",
-        "english": "This is Bilal's book."
+        "english": "This is Bilal's book.",
+        "uzbek": "Bu Bilolning kitobi."
       },
       {
         "arabic": "اَلْقَلَمُ تَحْتَ الْكِتَابِ.",
-        "english": "The pen is under the book."
+        "english": "The pen is under the book.",
+        "uzbek": "Qalam kitob ostida."
       },
       {
         "arabic": "يَا مُحَمَّدُ، أَيْنَ بَيْتُ الْمُدَرِّسِ؟",
-        "english": "O Muhammad, where is the teacher's house?"
+        "english": "O Muhammad, where is the teacher's house?",
+        "uzbek": "Ey Muhammad, o'qituvchining uyi qayerda?"
       },
       {
         "arabic": "مِفْتَاحُ الْبَيْتِ عَلَى الْمَكْتَبِ.",
-        "english": "The house key is on the desk."
+        "english": "The house key is on the desk.",
+        "uzbek": "Uy kaliti parta ustida."
+      },
+      {
+        "arabic": "أَيْنَ الْقَلَمُ؟ هُوَ هُنَاكَ، عَلَى الْكُرْسِيِّ.",
+        "english": "Where is the pen? It is there, on the chair.",
+        "uzbek": "Qalam qayerda? U u yerda, stul ustida."
       }
     ],
     "quiz": [
@@ -547,7 +775,8 @@
           "كِتَابٌ بِلَالٍ",
           "بِلَالٌ كِتَابٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Bilolning kitobi\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -558,7 +787,14 @@
           "under",
           "where"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ustida",
+          "ichida",
+          "ostida",
+          "qayerda"
+        ]
       },
       {
         "question": "In iḍāfa, the first word has…",
@@ -568,7 +804,13 @@
           "tanween",
           "no اَلْ and no tanween"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Izofada birinchi so'zda…",
+        "optionsUz": [
+          "اَلْ",
+          "tanvin",
+          "no اَلْ and no tanween"
+        ]
       },
       {
         "question": "What is يَا used for?",
@@ -579,7 +821,14 @@
           "saying \"and\"",
           "saying \"the\""
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "يَا nima uchun ishlatiladi?",
+        "optionsUz": [
+          "savol berish",
+          "kimnidir chaqirish",
+          "\"va\" deyish",
+          "aniqlik (\"o'sha\") bildirish"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -590,7 +839,14 @@
           "This is a mosque.",
           "Where is the mosque?"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Eshik masjid ichida.",
+          "masjid eshigi",
+          "Bu masjid.",
+          "Masjid qayerda?"
+        ]
       }
     ]
   },
@@ -598,61 +854,76 @@
     "id": 6,
     "title": "هٰذِهِ",
     "topic": "This (Feminine)",
+    "topicUz": "Bu (ayol jinsi)",
     "explanation": "Arabic words are masculine or feminine. Most feminine words end in ة (tā' marbūṭa): مَدْرَسَةٌ (a school). For feminine words say هٰذِهِ (this) instead of هٰذَا: هٰذِهِ سَيَّارَةٌ (this is a car). A few words are feminine without ة, like أُمٌّ (a mother). لِـ means \"belongs to\": اَلسَّيَّارَةُ لِلْمُدَرِّسِ (the car belongs to the teacher).",
+    "explanationUz": "Arab tilida so'zlar erkak yoki ayol jinsida bo'ladi. Ayol jinsidagi so'zlarning ko'pi ة (toi marbuta) bilan tugaydi: مَدْرَسَةٌ (maktab). Ayol jinsidagi so'zlar uchun هٰذَا o'rniga هٰذِهِ deyiladi: هٰذِهِ سَيَّارَةٌ (bu mashina). Ba'zi so'zlar ة siz ham ayol jinsida bo'ladi, masalan أُمٌّ (ona). لِـ – \"…niki\": اَلسَّيَّارَةُ لِلْمُدَرِّسِ (mashina o'qituvchiniki).",
     "words": [
       {
         "arabic": "هٰذِهِ",
-        "english": "this (feminine)"
+        "english": "this (feminine)",
+        "uzbek": "bu (ayol jinsi)"
       },
       {
         "arabic": "مَدْرَسَةٌ",
-        "english": "a school"
+        "english": "a school",
+        "uzbek": "maktab"
       },
       {
         "arabic": "سَيَّارَةٌ",
-        "english": "a car"
+        "english": "a car",
+        "uzbek": "mashina"
       },
       {
         "arabic": "سَاعَةٌ",
-        "english": "a watch"
+        "english": "a watch",
+        "uzbek": "soat"
       },
       {
         "arabic": "نَافِذَةٌ",
-        "english": "a window"
+        "english": "a window",
+        "uzbek": "deraza"
       },
       {
         "arabic": "بِنْتٌ",
-        "english": "a girl"
+        "english": "a girl",
+        "uzbek": "qiz"
       },
       {
         "arabic": "أُمٌّ",
-        "english": "a mother"
+        "english": "a mother",
+        "uzbek": "ona"
       },
       {
         "arabic": "طَالِبَةٌ",
-        "english": "a (female) student"
+        "english": "a (female) student",
+        "uzbek": "talaba qiz"
       },
       {
         "arabic": "مُدَرِّسَةٌ",
-        "english": "a (female) teacher"
+        "english": "a (female) teacher",
+        "uzbek": "o'qituvchi ayol"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذِهِ مَدْرَسَةٌ.",
-        "english": "This is a school."
+        "english": "This is a school.",
+        "uzbek": "Bu maktab."
       },
       {
         "arabic": "مَنْ هٰذِهِ؟ هٰذِهِ مُدَرِّسَةٌ.",
-        "english": "Who is this? This is a teacher."
+        "english": "Who is this? This is a teacher.",
+        "uzbek": "Bu kim? Bu o'qituvchi."
       },
       {
         "arabic": "اَلسَّيَّارَةُ لِلْمُدَرِّسِ.",
-        "english": "The car belongs to the teacher."
+        "english": "The car belongs to the teacher.",
+        "uzbek": "Mashina o'qituvchiniki."
       },
       {
         "arabic": "أَهٰذِهِ نَافِذَةٌ؟ نَعَمْ، هٰذِهِ نَافِذَةٌ.",
-        "english": "Is this a window? Yes, this is a window."
+        "english": "Is this a window? Yes, this is a window.",
+        "uzbek": "Bu derazami? Ha, bu deraza."
       }
     ],
     "quiz": [
@@ -665,7 +936,8 @@
           "قَلَمٌ",
           "بَيْتٌ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z ayol jinsida?"
       },
       {
         "question": "Which word fits? \"___ سَيَّارَةٌ\" (This is a car.)",
@@ -676,7 +948,8 @@
           "ذٰلِكَ",
           "مَنْ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos? \"___ سَيَّارَةٌ\" (Bu mashina.)"
       },
       {
         "question": "What does this mean?",
@@ -687,7 +960,14 @@
           "a mother",
           "a window"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "o'g'il bola",
+          "qiz",
+          "ona",
+          "deraza"
+        ]
       },
       {
         "question": "What does لِـ mean?",
@@ -698,7 +978,14 @@
           "belongs to",
           "under"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "لِـ nimani bildiradi?",
+        "optionsUz": [
+          "ichida",
+          "ustida",
+          "…niki",
+          "ostida"
+        ]
       },
       {
         "question": "Is this word masculine or feminine?",
@@ -707,7 +994,12 @@
           "masculine",
           "feminine"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu so'z erkak jinsidami yoki ayol jinsidami?",
+        "optionsUz": [
+          "erkak jinsi",
+          "ayol jinsi"
+        ]
       }
     ]
   },
@@ -715,61 +1007,76 @@
     "id": 7,
     "title": "تِلْكَ",
     "topic": "That (Feminine)",
+    "topicUz": "Ana u (ayol jinsi)",
     "explanation": "تِلْكَ means \"that\" for a feminine word that is far from you: تِلْكَ سَيَّارَةٌ (That is a car). For masculine words we use ذٰلِكَ. So for near things say هٰذَا / هٰذِهِ, and for far things say ذٰلِكَ / تِلْكَ. You can ask: مَا تِلْكَ؟ (What is that?)",
+    "explanationUz": "تِلْكَ – uzoqdagi ayol jinsidagi narsa uchun \"ana u\": تِلْكَ سَيَّارَةٌ (Ana u mashina). Erkak jinsidagi so'zlar uchun ذٰلِكَ ishlatiladi. Demak, yaqin uchun هٰذَا / هٰذِهِ, uzoq uchun ذٰلِكَ / تِلْكَ. So'rash mumkin: مَا تِلْكَ؟ (Ana u nima?)",
     "words": [
       {
         "arabic": "تِلْكَ",
-        "english": "that (feminine)"
+        "english": "that (feminine)",
+        "uzbek": "ana u (ayol jinsi)"
       },
       {
         "arabic": "شَجَرَةٌ",
-        "english": "a tree"
+        "english": "a tree",
+        "uzbek": "daraxt"
       },
       {
         "arabic": "حَدِيقَةٌ",
-        "english": "a garden"
+        "english": "a garden",
+        "uzbek": "bog'"
       },
       {
         "arabic": "غُرْفَةٌ",
-        "english": "a room"
+        "english": "a room",
+        "uzbek": "xona"
       },
       {
         "arabic": "طَاوِلَةٌ",
-        "english": "a table"
+        "english": "a table",
+        "uzbek": "stol"
       },
       {
         "arabic": "بَقَرَةٌ",
-        "english": "a cow"
+        "english": "a cow",
+        "uzbek": "sigir"
       },
       {
         "arabic": "دَجَاجَةٌ",
-        "english": "a hen"
+        "english": "a hen",
+        "uzbek": "tovuq"
       },
       {
         "arabic": "مُمَرِّضَةٌ",
-        "english": "a nurse"
+        "english": "a nurse",
+        "uzbek": "hamshira"
       }
     ],
     "examples": [
       {
         "arabic": "تِلْكَ شَجَرَةٌ، وَهٰذِهِ حَدِيقَةٌ.",
-        "english": "That is a tree, and this is a garden."
+        "english": "That is a tree, and this is a garden.",
+        "uzbek": "Ana u daraxt, bu esa bog'."
       },
       {
         "arabic": "مَا تِلْكَ؟ تِلْكَ بَقَرَةٌ.",
-        "english": "What is that? That is a cow."
+        "english": "What is that? That is a cow.",
+        "uzbek": "Ana u nima? Ana u sigir."
       },
       {
         "arabic": "مَنْ تِلْكَ؟ تِلْكَ مُمَرِّضَةٌ.",
-        "english": "Who is that? That is a nurse."
+        "english": "Who is that? That is a nurse.",
+        "uzbek": "Ana u kim? Ana u hamshira."
       },
       {
         "arabic": "أَتِلْكَ غُرْفَةٌ؟ نَعَمْ، تِلْكَ غُرْفَةٌ.",
-        "english": "Is that a room? Yes, that is a room."
+        "english": "Is that a room? Yes, that is a room.",
+        "uzbek": "Ana u xonami? Ha, ana u xona."
       },
       {
         "arabic": "ذٰلِكَ بَيْتٌ، وَتِلْكَ سَيَّارَةٌ.",
-        "english": "That is a house, and that is a car."
+        "english": "That is a house, and that is a car.",
+        "uzbek": "Ana u uy, ana u esa mashina."
       }
     ],
     "quiz": [
@@ -782,7 +1089,14 @@
           "that (masculine)",
           "who"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "bu (ayol jinsi)",
+          "ana u (ayol jinsi)",
+          "ana u (erkak jinsi)",
+          "kim"
+        ]
       },
       {
         "question": "Which word fits? \"___ شَجَرَةٌ\" (That is a tree.)",
@@ -793,7 +1107,8 @@
           "هٰذِهِ",
           "تِلْكَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Qaysi so'z mos? \"___ شَجَرَةٌ\" (Ana u daraxt.)"
       },
       {
         "question": "How do you say \"a garden\"?",
@@ -804,7 +1119,8 @@
           "حَدِيقَةٌ",
           "دَجَاجَةٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Bog'\" qanday aytiladi?"
       },
       {
         "question": "Which two words are for far things?",
@@ -815,7 +1131,8 @@
           "مَا / مَنْ",
           "نَعَمْ / لَا"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi ikki so'z uzoqdagi narsalar uchun?"
       },
       {
         "question": "What does this mean?",
@@ -826,7 +1143,14 @@
           "That is a nurse.",
           "Who is that?"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Ana u nima?",
+          "Ana u qizmi?",
+          "Ana u hamshira.",
+          "Ana u kim?"
+        ]
       },
       {
         "question": "Which word fits? \"___ بَيْتٌ\" (That is a house.)",
@@ -837,7 +1161,8 @@
           "هٰذِهِ",
           "مَنْ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos? \"___ بَيْتٌ\" (Ana u uy.)"
       }
     ]
   },
@@ -845,65 +1170,96 @@
     "id": 8,
     "title": "هٰذَا الْكِتَابُ",
     "topic": "This Book…",
-    "explanation": "هٰذَا كِتَابٌ is a full sentence: \"This is a book.\" But هٰذَا الْكِتَابُ (with اَلْ) means \"this book\", and the sentence is not finished yet. Add a word to finish it: هٰذَا الْكِتَابُ جَدِيدٌ (This book is new). It works the same with هٰذِهِ, ذٰلِكَ and تِلْكَ: تِلْكَ السَّيَّارَةُ كَبِيرَةٌ (That car is big).",
+    "topicUz": "Bu kitob…",
+    "explanation": "هٰذَا كِتَابٌ is a full sentence: \"This is a book.\" But هٰذَا الْكِتَابُ (with اَلْ) means \"this book\", and the sentence is not finished yet. Add a word to finish it: هٰذَا الْكِتَابُ جَدِيدٌ (This book is new). It works the same with هٰذِهِ, ذٰلِكَ and تِلْكَ: تِلْكَ السَّيَّارَةُ كَبِيرَةٌ (That car is big). أَمَامَ means \"in front of\" and خَلْفَ means \"behind\". As in iḍāfa, the next word ends in kasra: خَلْفَ الْبَيْتِ (behind the house).",
+    "explanationUz": "هٰذَا كِتَابٌ – to'liq gap: \"Bu kitob.\" Lekin هٰذَا الْكِتَابُ (اَلْ bilan) – \"shu kitob\", gap hali tugamagan. Uni tugatish uchun so'z qo'shing: هٰذَا الْكِتَابُ جَدِيدٌ (Shu kitob yangi). هٰذِهِ, ذٰلِكَ va تِلْكَ bilan ham shunday: تِلْكَ السَّيَّارَةُ كَبِيرَةٌ (Ana u mashina katta). أَمَامَ – \"oldida\", خَلْفَ – \"orqasida\". Izofadagidek, keyingi so'z kasra bilan tugaydi: خَلْفَ الْبَيْتِ (uyning orqasida).",
     "words": [
       {
         "arabic": "صَغِيرٌ",
-        "english": "small"
+        "english": "small",
+        "uzbek": "kichik"
       },
       {
         "arabic": "قَدِيمٌ",
-        "english": "old"
+        "english": "old",
+        "uzbek": "eski"
       },
       {
         "arabic": "جَمِيلٌ",
-        "english": "beautiful"
+        "english": "beautiful",
+        "uzbek": "chiroyli"
       },
       {
         "arabic": "نَظِيفٌ",
-        "english": "clean"
+        "english": "clean",
+        "uzbek": "toza"
       },
       {
         "arabic": "مُغْلَقٌ",
-        "english": "closed"
+        "english": "closed",
+        "uzbek": "yopiq"
       },
       {
         "arabic": "ثَقِيلٌ",
-        "english": "heavy"
+        "english": "heavy",
+        "uzbek": "og'ir"
       },
       {
         "arabic": "خَفِيفٌ",
-        "english": "light (not heavy)"
+        "english": "light (not heavy)",
+        "uzbek": "yengil"
       },
       {
         "arabic": "مَكْسُورٌ",
-        "english": "broken"
+        "english": "broken",
+        "uzbek": "singan"
+      },
+      {
+        "arabic": "أَمَامَ",
+        "english": "in front of",
+        "uzbek": "oldida"
+      },
+      {
+        "arabic": "خَلْفَ",
+        "english": "behind",
+        "uzbek": "orqasida"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَا الْكِتَابُ جَدِيدٌ.",
-        "english": "This book is new."
+        "english": "This book is new.",
+        "uzbek": "Shu kitob yangi."
       },
       {
         "arabic": "ذٰلِكَ الْبَيْتُ قَدِيمٌ.",
-        "english": "That house is old."
+        "english": "That house is old.",
+        "uzbek": "Ana u uy eski."
       },
       {
         "arabic": "هٰذِهِ السَّيَّارَةُ صَغِيرَةٌ.",
-        "english": "This car is small."
+        "english": "This car is small.",
+        "uzbek": "Shu mashina kichik."
       },
       {
         "arabic": "تِلْكَ الْحَدِيقَةُ جَمِيلَةٌ.",
-        "english": "That garden is beautiful."
+        "english": "That garden is beautiful.",
+        "uzbek": "Ana u bog' chiroyli."
       },
       {
         "arabic": "مَنْ هٰذَا الرَّجُلُ؟ هُوَ مُدَرِّسٌ.",
-        "english": "Who is this man? He is a teacher."
+        "english": "Who is this man? He is a teacher.",
+        "uzbek": "Shu erkak kim? U o'qituvchi."
       },
       {
         "arabic": "أَهٰذَا الْقَلَمُ مَكْسُورٌ؟ لَا، هُوَ جَدِيدٌ.",
-        "english": "Is this pen broken? No, it is new."
+        "english": "Is this pen broken? No, it is new.",
+        "uzbek": "Shu qalam singanmi? Yo'q, u yangi."
+      },
+      {
+        "arabic": "اَلسَّيَّارَةُ أَمَامَ الْمَسْجِدِ.",
+        "english": "The car is in front of the mosque.",
+        "uzbek": "Mashina masjid oldida."
       }
     ],
     "quiz": [
@@ -916,7 +1272,14 @@
           "This is a new book.",
           "The new book"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Shu kitob yangi.",
+          "Bu kitob.",
+          "Bu yangi kitob.",
+          "Yangi kitob"
+        ]
       },
       {
         "question": "Which one is a full sentence: \"This is a pen.\"?",
@@ -927,7 +1290,8 @@
           "هٰذَا قَلَمٌ.",
           "اَلْقَلَمُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi biri to'liq gap: \"Bu qalam.\"?"
       },
       {
         "question": "What does this mean?",
@@ -938,7 +1302,14 @@
           "old",
           "clean"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "katta",
+          "kichik",
+          "eski",
+          "toza"
+        ]
       },
       {
         "question": "How do you say \"That car is big.\"?",
@@ -949,7 +1320,8 @@
           "هٰذِهِ السَّيَّارَةُ كَبِيرَةٌ.",
           "تِلْكَ السَّيَّارَةُ كَبِيرَةٌ."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Ana u mashina katta.\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -960,7 +1332,14 @@
           "Who is this man?",
           "This is a man."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bu kim?",
+          "Erkak qayerda?",
+          "Shu erkak kim?",
+          "Bu erkak."
+        ]
       },
       {
         "question": "How do you say \"old\"?",
@@ -971,7 +1350,8 @@
           "ثَقِيلٌ",
           "مُغْلَقٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Eski\" qanday aytiladi?"
       }
     ]
   },
@@ -979,61 +1359,76 @@
     "id": 9,
     "title": "بَيْتٌ كَبِيرٌ",
     "topic": "Describing Words (Adjectives)",
+    "topicUz": "Sifatlar",
     "explanation": "A describing word (adjective) comes after its noun and copies it. If the noun has tanween, the adjective has tanween: بَيْتٌ كَبِيرٌ (a big house). If the noun has اَلْ, the adjective has اَلْ too: اَلْبَيْتُ الْكَبِيرُ (the big house). If the noun is feminine, the adjective gets ة: سَيَّارَةٌ جَدِيدَةٌ (a new car). It copies the last vowel too: فِي الْبَيْتِ الْكَبِيرِ (in the big house).",
+    "explanationUz": "Sifat otdan keyin keladi va unga moslashadi. Otda tanvin bo'lsa, sifatda ham tanvin bo'ladi: بَيْتٌ كَبِيرٌ (katta uy). Otda اَلْ bo'lsa, sifatda ham اَلْ bo'ladi: اَلْبَيْتُ الْكَبِيرُ (katta uy, o'sha). Ot ayol jinsida bo'lsa, sifatga ة qo'shiladi: سَيَّارَةٌ جَدِيدَةٌ (yangi mashina). Oxirgi harakat ham moslashadi: فِي الْبَيْتِ الْكَبِيرِ (katta uyda).",
     "words": [
       {
         "arabic": "طَوِيلٌ",
-        "english": "tall / long"
+        "english": "tall / long",
+        "uzbek": "baland / uzun"
       },
       {
         "arabic": "قَصِيرٌ",
-        "english": "short"
+        "english": "short",
+        "uzbek": "qisqa / past"
       },
       {
         "arabic": "حَارٌّ",
-        "english": "hot"
+        "english": "hot",
+        "uzbek": "issiq"
       },
       {
         "arabic": "بَارِدٌ",
-        "english": "cold"
+        "english": "cold",
+        "uzbek": "sovuq"
       },
       {
         "arabic": "غَنِيٌّ",
-        "english": "rich"
+        "english": "rich",
+        "uzbek": "boy"
       },
       {
         "arabic": "فَقِيرٌ",
-        "english": "poor"
+        "english": "poor",
+        "uzbek": "kambag'al"
       },
       {
         "arabic": "سَهْلٌ",
-        "english": "easy"
+        "english": "easy",
+        "uzbek": "oson"
       },
       {
         "arabic": "صَعْبٌ",
-        "english": "difficult"
+        "english": "difficult",
+        "uzbek": "qiyin"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَا بَيْتٌ كَبِيرٌ.",
-        "english": "This is a big house."
+        "english": "This is a big house.",
+        "uzbek": "Bu katta uy."
       },
       {
         "arabic": "اَلْمُدَرِّسُ الْجَدِيدُ فِي الْفَصْلِ.",
-        "english": "The new teacher is in the classroom."
+        "english": "The new teacher is in the classroom.",
+        "uzbek": "Yangi o'qituvchi sinfda."
       },
       {
         "arabic": "هٰذِهِ سَيَّارَةٌ جَمِيلَةٌ.",
-        "english": "This is a beautiful car."
+        "english": "This is a beautiful car.",
+        "uzbek": "Bu chiroyli mashina."
       },
       {
         "arabic": "اَلْكِتَابُ عَلَى الْكُرْسِيِّ الصَّغِيرِ.",
-        "english": "The book is on the small chair."
+        "english": "The book is on the small chair.",
+        "uzbek": "Kitob kichik stul ustida."
       },
       {
         "arabic": "اَلرَّجُلُ الطَّوِيلُ طَبِيبٌ.",
-        "english": "The tall man is a doctor."
+        "english": "The tall man is a doctor.",
+        "uzbek": "Baland bo'yli erkak shifokor."
       }
     ],
     "quiz": [
@@ -1046,7 +1441,8 @@
           "اَلْبَيْتُ الْكَبِيرُ",
           "بَيْتٌ كَبِيرٌ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Katta uy\" qanday aytiladi?"
       },
       {
         "question": "Which word fits? \"سَيَّارَةٌ ___\" (a new car)",
@@ -1057,7 +1453,8 @@
           "اَلْجَدِيدَةُ",
           "جَدِيدُونَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos? \"سَيَّارَةٌ ___\" (yangi mashina)"
       },
       {
         "question": "What does this mean?",
@@ -1068,7 +1465,14 @@
           "a big house",
           "This house is big."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "katta uy (o'sha)",
+          "Uy katta.",
+          "katta uy",
+          "Shu uy katta."
+        ]
       },
       {
         "question": "Choose the right ending: \"فِي الْمَسْجِدِ ___\" (in the big mosque)",
@@ -1079,7 +1483,8 @@
           "الْكَبِيرِ",
           "الْكَبِيرَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "To'g'ri oxirni tanlang: \"فِي الْمَسْجِدِ ___\" (katta masjidda)"
       },
       {
         "question": "What does this mean?",
@@ -1090,7 +1495,14 @@
           "easy",
           "short"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "issiq",
+          "sovuq",
+          "oson",
+          "qisqa / past"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1101,7 +1513,14 @@
           "This is a tall man.",
           "The tall man is a doctor."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Erkak baland bo'yli.",
+          "Shifokor – baland bo'yli erkak.",
+          "Bu baland bo'yli erkak.",
+          "Baland bo'yli erkak shifokor."
+        ]
       }
     ]
   },
@@ -1109,69 +1528,86 @@
     "id": 10,
     "title": "كِتَابِي · كِتَابُكَ",
     "topic": "My, Your, His, Her",
+    "topicUz": "Mening, sening, uning",
     "explanation": "Add a small ending to a noun to say whose it is: كِتَابِي (my book), كِتَابُكَ (your book, to a man), كِتَابُكِ (your book, to a woman), كِتَابُهُ (his book), كِتَابُهَا (her book). These words never have اَلْ or tanween. If a word ends in ة, the ة becomes ت: سَيَّارَتُهَا (her car). \"I\" is أَنَا, \"you\" is أَنْتَ (to a man) and أَنْتِ (to a woman), and \"she\" is هِيَ.",
+    "explanationUz": "Narsa kimniki ekanini aytish uchun otga kichik qo'shimcha qo'shiladi: كِتَابِي (mening kitobim), كِتَابُكَ (sening kitobing, erkakka), كِتَابُكِ (sening kitobing, ayolga), كِتَابُهُ (uning kitobi, erkak), كِتَابُهَا (uning kitobi, ayol). Bunday so'zlarda اَلْ ham, tanvin ham bo'lmaydi. So'z ة bilan tugasa, ة ت ga aylanadi: سَيَّارَتُهَا (uning mashinasi). \"Men\" – أَنَا, \"sen\" – أَنْتَ (erkakka) va أَنْتِ (ayolga), \"u\" (ayol) – هِيَ.",
     "words": [
       {
         "arabic": "أَنَا",
-        "english": "I"
+        "english": "I",
+        "uzbek": "men"
       },
       {
         "arabic": "أَنْتَ",
-        "english": "you (to a man)"
+        "english": "you (to a man)",
+        "uzbek": "sen (erkakka)"
       },
       {
         "arabic": "أَنْتِ",
-        "english": "you (to a woman)"
+        "english": "you (to a woman)",
+        "uzbek": "sen (ayolga)"
       },
       {
         "arabic": "هِيَ",
-        "english": "she / it"
+        "english": "she / it",
+        "uzbek": "u (ayol) / u (narsa)"
       },
       {
         "arabic": "كِتَابِي",
-        "english": "my book"
+        "english": "my book",
+        "uzbek": "mening kitobim"
       },
       {
         "arabic": "كِتَابُكَ",
-        "english": "your book (to a man)"
+        "english": "your book (to a man)",
+        "uzbek": "sening kitobing (erkakka)"
       },
       {
         "arabic": "كِتَابُكِ",
-        "english": "your book (to a woman)"
+        "english": "your book (to a woman)",
+        "uzbek": "sening kitobing (ayolga)"
       },
       {
         "arabic": "كِتَابُهُ",
-        "english": "his book"
+        "english": "his book",
+        "uzbek": "uning (erkak) kitobi"
       },
       {
         "arabic": "كِتَابُهَا",
-        "english": "her book"
+        "english": "her book",
+        "uzbek": "uning (ayol) kitobi"
       }
     ],
     "examples": [
       {
         "arabic": "مَا اسْمُكَ؟ اِسْمِي بِلَالٌ.",
-        "english": "What is your name? My name is Bilal."
+        "english": "What is your name? My name is Bilal.",
+        "uzbek": "Isming nima? Mening ismim Bilol."
       },
       {
         "arabic": "مَنْ أَنْتَ؟ أَنَا طَالِبٌ جَدِيدٌ.",
-        "english": "Who are you? I am a new student."
+        "english": "Who are you? I am a new student.",
+        "uzbek": "Sen kimsan? Men yangi talabaman."
       },
       {
         "arabic": "أَيْنَ قَلَمُكِ يَا فَاطِمَةُ؟ قَلَمِي فِي الْحَقِيبَةِ.",
-        "english": "Where is your pen, Fatima? My pen is in the bag."
+        "english": "Where is your pen, Fatima? My pen is in the bag.",
+        "uzbek": "Qalaming qayerda, Fotima? Qalamim sumkada."
       },
       {
         "arabic": "هٰذَا مُدَرِّسٌ، وَبَيْتُهُ كَبِيرٌ.",
-        "english": "This is a teacher, and his house is big."
+        "english": "This is a teacher, and his house is big.",
+        "uzbek": "Bu o'qituvchi, uning uyi katta."
       },
       {
         "arabic": "هٰذِهِ أُمِّي، وَهِيَ طَبِيبَةٌ.",
-        "english": "This is my mother, and she is a doctor."
+        "english": "This is my mother, and she is a doctor.",
+        "uzbek": "Bu mening onam, u shifokor."
       },
       {
         "arabic": "سَيَّارَتُهَا جَدِيدَةٌ.",
-        "english": "Her car is new."
+        "english": "Her car is new.",
+        "uzbek": "Uning mashinasi yangi."
       }
     ],
     "quiz": [
@@ -1184,7 +1620,8 @@
           "كِتَابِي",
           "اَلْكِتَابُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Mening kitobim\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1195,7 +1632,14 @@
           "your book",
           "my book"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "uning (ayol) kitobi",
+          "uning (erkak) kitobi",
+          "sening kitobing",
+          "mening kitobim"
+        ]
       },
       {
         "question": "You talk to a woman. How do you say \"your pen\"?",
@@ -1206,7 +1650,8 @@
           "قَلَمِي",
           "قَلَمُكِ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Ayolga gapiryapsiz. \"Sening qalaming\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1217,7 +1662,14 @@
           "Who are you?",
           "Where is your house?"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Mening ismim Bilol.",
+          "Isming nima?",
+          "Sen kimsan?",
+          "Uying qayerda?"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1228,7 +1680,14 @@
           "you (to a woman)",
           "she"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "men",
+          "sen (erkakka)",
+          "sen (ayolga)",
+          "u (ayol)"
+        ]
       },
       {
         "question": "How do you say \"Her car is new.\"?",
@@ -1239,7 +1698,8 @@
           "سَيَّارَتُهَا جَدِيدَةٌ.",
           "اَلسَّيَّارَةُ جَدِيدَةٌ."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Uning mashinasi yangi.\" qanday aytiladi?"
       }
     ]
   },
@@ -1247,65 +1707,96 @@
     "id": 11,
     "title": "عِنْدِي · مَعِي",
     "topic": "I Have, With Me",
-    "explanation": "The endings ـِي, ـكَ, ـكِ, ـهُ, ـهَا can also join small words like عِنْدَ, مَعَ and لِـ: مَعِي (with me), لَكَ (for you). عِنْدِي means \"I have\": عِنْدِي سَيَّارَةٌ (I have a car). After فِي and عَلَى, ـهُ becomes ـهِ: فِيهِ (in it), عَلَيْهِ (on it). This lesson is also a good time to look back at lessons 1–10.",
+    "topicUz": "Menda bor, men bilan",
+    "explanation": "The endings ـِي, ـكَ, ـكِ, ـهُ, ـهَا can also join small words like عِنْدَ, مَعَ and لِـ: مَعِي (with me), لَكَ (for you). عِنْدِي means \"I have\": عِنْدِي سَيَّارَةٌ (I have a car). After فِي and عَلَى, ـهُ becomes ـهِ: فِيهِ (in it), عَلَيْهِ (on it). This lesson is also a good time to look back at lessons 1–10. أَبٌ (father) and أَخٌ (brother) get a long ū before an ending: أَبُوكَ (your father), أَخُوهُ (his brother). But \"my father\" is أَبِي.",
+    "explanationUz": "ـِي, ـكَ, ـكِ, ـهُ, ـهَا qo'shimchalari عِنْدَ, مَعَ va لِـ kabi kichik so'zlarga ham qo'shiladi: مَعِي (men bilan), لَكَ (sen uchun). عِنْدِي – \"menda bor\": عِنْدِي سَيَّارَةٌ (Mening mashinam bor). فِي va عَلَى dan keyin ـهُ ـهِ ga aylanadi: فِيهِ (uning ichida), عَلَيْهِ (uning ustida). أَبٌ (ota) va أَخٌ (aka-uka) qo'shimchadan oldin uzun ū oladi: أَبُوكَ (otang), أَخُوهُ (uning akasi). Lekin \"otam\" – أَبِي. 1–10-darslarni takrorlash uchun ham yaxshi payt.",
     "words": [
       {
         "arabic": "عِنْدِي",
-        "english": "I have"
+        "english": "I have",
+        "uzbek": "menda bor"
       },
       {
         "arabic": "عِنْدَكَ",
-        "english": "you have (to a man)"
+        "english": "you have (to a man)",
+        "uzbek": "senda bor (erkakka)"
       },
       {
         "arabic": "مَعِي",
-        "english": "with me"
+        "english": "with me",
+        "uzbek": "men bilan"
       },
       {
         "arabic": "مَعَهُ",
-        "english": "with him"
+        "english": "with him",
+        "uzbek": "u bilan"
       },
       {
         "arabic": "لِي",
-        "english": "for me / mine"
+        "english": "for me / mine",
+        "uzbek": "men uchun / meniki"
       },
       {
         "arabic": "لَهَا",
-        "english": "for her / hers"
+        "english": "for her / hers",
+        "uzbek": "u (ayol) uchun / uniki"
       },
       {
         "arabic": "فِيهِ",
-        "english": "in it"
+        "english": "in it",
+        "uzbek": "uning ichida"
       },
       {
         "arabic": "عَلَيْهِ",
-        "english": "on it"
+        "english": "on it",
+        "uzbek": "uning ustida"
+      },
+      {
+        "arabic": "أَبِي",
+        "english": "my father",
+        "uzbek": "otam"
+      },
+      {
+        "arabic": "أَبُوكَ",
+        "english": "your father (to a man)",
+        "uzbek": "otang (erkakka)"
       }
     ],
     "examples": [
       {
         "arabic": "عِنْدِي كِتَابٌ جَدِيدٌ.",
-        "english": "I have a new book."
+        "english": "I have a new book.",
+        "uzbek": "Menda yangi kitob bor."
       },
       {
         "arabic": "أَعِنْدَكَ قَلَمٌ؟ نَعَمْ، عِنْدِي قَلَمٌ.",
-        "english": "Do you have a pen? Yes, I have a pen."
+        "english": "Do you have a pen? Yes, I have a pen.",
+        "uzbek": "Senda qalam bormi? Ha, menda qalam bor."
       },
       {
         "arabic": "مَنْ مَعَكَ؟ مَعِي صَدِيقِي.",
-        "english": "Who is with you? My friend is with me."
+        "english": "Who is with you? My friend is with me.",
+        "uzbek": "Sen bilan kim bor? Do'stim men bilan."
       },
       {
         "arabic": "هٰذَا الْبَيْتُ لِي.",
-        "english": "This house is mine."
+        "english": "This house is mine.",
+        "uzbek": "Bu uy meniki."
       },
       {
         "arabic": "هٰذِهِ غُرْفَةٌ، وَفِيهَا سَرِيرٌ.",
-        "english": "This is a room, and there is a bed in it."
+        "english": "This is a room, and there is a bed in it.",
+        "uzbek": "Bu xona, uning ichida karavot bor."
       },
       {
         "arabic": "اَلْمَكْتَبُ قَدِيمٌ، وَعَلَيْهِ كِتَابٌ.",
-        "english": "The desk is old, and there is a book on it."
+        "english": "The desk is old, and there is a book on it.",
+        "uzbek": "Parta eski, uning ustida kitob bor."
+      },
+      {
+        "arabic": "أَيْنَ أَبُوكَ؟ أَبِي فِي الْمَسْجِدِ.",
+        "english": "Where is your father? My father is in the mosque.",
+        "uzbek": "Otang qayerda? Otam masjidda."
       }
     ],
     "quiz": [
@@ -1318,7 +1809,14 @@
           "with me",
           "for him"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "senda bor",
+          "menda bor",
+          "men bilan",
+          "u (erkak) uchun"
+        ]
       },
       {
         "question": "How do you say \"with me\"?",
@@ -1329,7 +1827,8 @@
           "عِنْدَهُ",
           "مَعِي"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Men bilan\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1340,7 +1839,14 @@
           "This house is mine.",
           "Is this house mine?"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bu mening uy kalitim.",
+          "Men uydaman.",
+          "Bu uy meniki.",
+          "Bu uy menikimi?"
+        ]
       },
       {
         "question": "How do you say \"on it\" (masculine)?",
@@ -1351,7 +1857,8 @@
           "عَلَيْكَ",
           "فِيهِ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Uning ustida\" (erkak jinsi) qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1362,7 +1869,14 @@
           "Is this your car?",
           "Do you have a car?"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Menda mashina bor.",
+          "Mashinang qayerda?",
+          "Bu sening mashinangmi?",
+          "Senda mashina bormi?"
+        ]
       },
       {
         "question": "Which word means \"for her\"?",
@@ -1373,7 +1887,8 @@
           "لَكِ",
           "لِي"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z \"u (ayol) uchun\" degani?"
       }
     ]
   },
@@ -1381,65 +1896,81 @@
     "id": 12,
     "title": "ذَهَبَ · ذَهَبَتْ",
     "topic": "He Went, She Went",
+    "topicUz": "U bordi (erkak va ayol)",
     "explanation": "A past verb like ذَهَبَ means \"he went\". For \"she went\", add ـتْ: ذَهَبَتْ. For example: ذَهَبَ مُحَمَّدٌ إِلَى الْمَسْجِدِ, and ذَهَبَتْ مَرْيَمُ إِلَى الْمَدْرَسَةِ. إِلَى means \"to\" and مِنْ means \"from\". Before اَلْ, مِنْ becomes مِنَ: مِنَ الْبَيْتِ (from the house).",
+    "explanationUz": "ذَهَبَ kabi o'tgan zamon fe'li \"u (erkak) bordi\" degani. \"U (ayol) bordi\" uchun ـتْ qo'shiladi: ذَهَبَتْ. Masalan: ذَهَبَ مُحَمَّدٌ إِلَى الْمَسْجِدِ va ذَهَبَتْ مَرْيَمُ إِلَى الْمَدْرَسَةِ. إِلَى – \"…ga\", مِنْ – \"…dan\". اَلْ dan oldin مِنْ مِنَ bo'ladi: مِنَ الْبَيْتِ (uydan).",
     "words": [
       {
         "arabic": "ذَهَبَ",
-        "english": "he went"
+        "english": "he went",
+        "uzbek": "u bordi"
       },
       {
         "arabic": "ذَهَبَتْ",
-        "english": "she went"
+        "english": "she went",
+        "uzbek": "u (ayol) bordi"
       },
       {
         "arabic": "خَرَجَ",
-        "english": "he went out"
+        "english": "he went out",
+        "uzbek": "u chiqdi"
       },
       {
         "arabic": "رَجَعَ",
-        "english": "he came back"
+        "english": "he came back",
+        "uzbek": "u qaytdi"
       },
       {
         "arabic": "جَلَسَ",
-        "english": "he sat"
+        "english": "he sat",
+        "uzbek": "u o'tirdi"
       },
       {
         "arabic": "إِلَى",
-        "english": "to"
+        "english": "to",
+        "uzbek": "…ga"
       },
       {
         "arabic": "مِنْ",
-        "english": "from"
+        "english": "from",
+        "uzbek": "…dan"
       },
       {
         "arabic": "اَلسُّوقُ",
-        "english": "the market"
+        "english": "the market",
+        "uzbek": "bozor"
       }
     ],
     "examples": [
       {
         "arabic": "ذَهَبَ الْمُدَرِّسُ إِلَى الْمَدْرَسَةِ.",
-        "english": "The teacher went to the school."
+        "english": "The teacher went to the school.",
+        "uzbek": "O'qituvchi maktabga bordi."
       },
       {
         "arabic": "ذَهَبَتْ مَرْيَمُ إِلَى الْبَيْتِ.",
-        "english": "Maryam went to the house."
+        "english": "Maryam went to the house.",
+        "uzbek": "Maryam uyga bordi."
       },
       {
         "arabic": "خَرَجَ الطَّالِبُ مِنَ الْفَصْلِ.",
-        "english": "The student went out of the classroom."
+        "english": "The student went out of the classroom.",
+        "uzbek": "Talaba sinfdan chiqdi."
       },
       {
         "arabic": "رَجَعَتْ أُمِّي مِنَ السُّوقِ.",
-        "english": "My mother came back from the market."
+        "english": "My mother came back from the market.",
+        "uzbek": "Onam bozordan qaytdi."
       },
       {
         "arabic": "أَيْنَ فَاطِمَةُ؟ هِيَ فِي الْمَطْبَخِ.",
-        "english": "Where is Fatima? She is in the kitchen."
+        "english": "Where is Fatima? She is in the kitchen.",
+        "uzbek": "Fotima qayerda? U oshxonada."
       },
       {
         "arabic": "مِنْ أَيْنَ أَنْتِ يَا زَيْنَبُ؟ أَنَا مِنَ الْهِنْدِ.",
-        "english": "Where are you from, Zaynab? I am from India."
+        "english": "Where are you from, Zaynab? I am from India.",
+        "uzbek": "Qayerdansan, Zaynab? Men Hindistondanman."
       }
     ],
     "quiz": [
@@ -1452,7 +1983,8 @@
           "ذَهَبْتُ",
           "ذَهَبُوا"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"U (ayol) bordi\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1463,7 +1995,14 @@
           "to",
           "in"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "…dan",
+          "ustida",
+          "…ga",
+          "ichida"
+        ]
       },
       {
         "question": "Which word fits? \"___ فَاطِمَةُ إِلَى الْمَدْرَسَةِ.\"",
@@ -1474,7 +2013,8 @@
           "ذَهَبْنَا",
           "ذَهَبُوا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Qaysi so'z mos? \"___ فَاطِمَةُ إِلَى الْمَدْرَسَةِ.\""
       },
       {
         "question": "What does this mean?",
@@ -1485,7 +2025,14 @@
           "The student came back to the house.",
           "The student went out of the classroom."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Talaba sinfga bordi.",
+          "Talaba sinfda.",
+          "Talaba uyga qaytdi.",
+          "Talaba sinfdan chiqdi."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1496,7 +2043,14 @@
           "he came back",
           "she went"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u o'tirdi",
+          "u chiqdi",
+          "u qaytdi",
+          "u (ayol) bordi"
+        ]
       },
       {
         "question": "Choose the right form: \"from the house\"",
@@ -1507,7 +2061,8 @@
           "مِنْ بَيْتٌ",
           "مِنِ الْبَيْتَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "To'g'ri shaklni tanlang: \"uydan\""
       }
     ]
   },
@@ -1515,65 +2070,81 @@
     "id": 13,
     "title": "هٰؤُلَاءِ · هُمْ",
     "topic": "These, They (Plural)",
+    "topicUz": "Bular, ular (ko'plik)",
     "explanation": "For many people we use plural words. Some plurals add ـُونَ: مُدَرِّسٌ → مُدَرِّسُونَ (teachers). Many others change inside the word: طَالِبٌ → طُلَّابٌ, رَجُلٌ → رِجَالٌ. هٰؤُلَاءِ means \"these\", أُولٰئِكَ means \"those\", and هُمْ means \"they\". For \"they went\" say ذَهَبُوا.",
+    "explanationUz": "Ko'p odamlar uchun ko'plik so'zlar ishlatiladi. Ba'zilariga ـُونَ qo'shiladi: مُدَرِّسٌ – مُدَرِّسُونَ (o'qituvchilar). Ko'plari esa ichidan o'zgaradi: طَالِبٌ – طُلَّابٌ, رَجُلٌ – رِجَالٌ. هٰؤُلَاءِ – \"bular\", أُولٰئِكَ – \"anavilar\", هُمْ – \"ular\". \"Ular bordilar\" – ذَهَبُوا.",
     "words": [
       {
         "arabic": "هٰؤُلَاءِ",
-        "english": "these (people)"
+        "english": "these (people)",
+        "uzbek": "bular (odamlar)"
       },
       {
         "arabic": "أُولٰئِكَ",
-        "english": "those (people)"
+        "english": "those (people)",
+        "uzbek": "anavilar (odamlar)"
       },
       {
         "arabic": "هُمْ",
-        "english": "they"
+        "english": "they",
+        "uzbek": "ular"
       },
       {
         "arabic": "مُدَرِّسُونَ",
-        "english": "teachers"
+        "english": "teachers",
+        "uzbek": "o'qituvchilar"
       },
       {
         "arabic": "مُسْلِمُونَ",
-        "english": "Muslims"
+        "english": "Muslims",
+        "uzbek": "musulmonlar"
       },
       {
         "arabic": "طُلَّابٌ",
-        "english": "students"
+        "english": "students",
+        "uzbek": "talabalar"
       },
       {
         "arabic": "رِجَالٌ",
-        "english": "men"
+        "english": "men",
+        "uzbek": "erkaklar"
       },
       {
         "arabic": "أَوْلَادٌ",
-        "english": "boys / children"
+        "english": "boys / children",
+        "uzbek": "o'g'il bolalar / bolalar"
       },
       {
         "arabic": "ذَهَبُوا",
-        "english": "they went"
+        "english": "they went",
+        "uzbek": "ular bordilar"
       }
     ],
     "examples": [
       {
         "arabic": "هٰؤُلَاءِ طُلَّابٌ.",
-        "english": "These are students."
+        "english": "These are students.",
+        "uzbek": "Bular talabalar."
       },
       {
         "arabic": "أُولٰئِكَ مُدَرِّسُونَ.",
-        "english": "Those are teachers."
+        "english": "Those are teachers.",
+        "uzbek": "Anavilar o'qituvchilar."
       },
       {
         "arabic": "أَيْنَ الرِّجَالُ؟ هُمْ فِي الْمَسْجِدِ.",
-        "english": "Where are the men? They are in the mosque."
+        "english": "Where are the men? They are in the mosque.",
+        "uzbek": "Erkaklar qayerda? Ular masjidda."
       },
       {
         "arabic": "اَلْأَوْلَادُ ذَهَبُوا إِلَى الْمَدْرَسَةِ.",
-        "english": "The boys went to the school."
+        "english": "The boys went to the school.",
+        "uzbek": "O'g'il bolalar maktabga bordilar."
       },
       {
         "arabic": "مَنْ هٰؤُلَاءِ؟ هٰؤُلَاءِ مُهَنْدِسُونَ.",
-        "english": "Who are these? These are engineers."
+        "english": "Who are these? These are engineers.",
+        "uzbek": "Bular kim? Bular muhandislar."
       }
     ],
     "quiz": [
@@ -1586,7 +2157,14 @@
           "who",
           "these (people)"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "anavilar (odamlar)",
+          "ular",
+          "kim",
+          "bular (odamlar)"
+        ]
       },
       {
         "question": "What is the plural of مُدَرِّسٌ?",
@@ -1597,7 +2175,8 @@
           "مُدَرِّسَانِ",
           "اَلْمُدَرِّسُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "مُدَرِّسٌ ning ko'pligi qanday?"
       },
       {
         "question": "What is the plural of طَالِبٌ?",
@@ -1608,7 +2187,8 @@
           "طَالِبَانِ",
           "اَلطَّالِبُ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "طَالِبٌ ning ko'pligi qanday?"
       },
       {
         "question": "How do you say \"they went\"?",
@@ -1619,7 +2199,8 @@
           "ذَهَبُوا",
           "ذَهَبْنَا"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Ular bordilar\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1630,7 +2211,14 @@
           "Who are these men?",
           "The men went to the mosque."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Erkak qayerda? U masjidda.",
+          "Erkaklar qayerda? Ular masjidda.",
+          "Bu erkaklar kim?",
+          "Erkaklar masjidga bordilar."
+        ]
       },
       {
         "question": "How do you say \"those\" (people)?",
@@ -1641,7 +2229,8 @@
           "ذٰلِكَ",
           "أُولٰئِكَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Anavilar\" (odamlar) qanday aytiladi?"
       }
     ]
   },
@@ -1649,69 +2238,86 @@
     "id": 14,
     "title": "قَرَأَ الطَّالِبُ الْكِتَابَ",
     "topic": "Who Did What?",
+    "topicUz": "Kim nima qildi?",
     "explanation": "In a verb sentence, the verb often comes first, then the doer, then the thing the action happens to. The doer ends in ـُ, and the thing ends in ـَ (fatḥa): قَرَأَ الطَّالِبُ الْكِتَابَ (The student read the book). Without اَلْ, it ends in ـً: كَتَبَ مُحَمَّدٌ رِسَالَةً (Muhammad wrote a letter). Most words also add an alif: حَلِيبًا, كِتَابًا.",
+    "explanationUz": "Fe'lli gapda odatda avval fe'l, keyin bajaruvchi, keyin ish tushgan narsa keladi. Bajaruvchi ـُ bilan, narsa ـَ (fatha) bilan tugaydi: قَرَأَ الطَّالِبُ الْكِتَابَ (Talaba kitobni o'qidi). اَلْ siz bo'lsa ـً bilan tugaydi: كَتَبَ مُحَمَّدٌ رِسَالَةً (Muhammad xat yozdi). Ko'p so'zlarga alif ham qo'shiladi: حَلِيبًا, كِتَابًا.",
     "words": [
       {
         "arabic": "قَرَأَ",
-        "english": "he read"
+        "english": "he read",
+        "uzbek": "u o'qidi"
       },
       {
         "arabic": "كَتَبَ",
-        "english": "he wrote"
+        "english": "he wrote",
+        "uzbek": "u yozdi"
       },
       {
         "arabic": "فَتَحَ",
-        "english": "he opened"
+        "english": "he opened",
+        "uzbek": "u ochdi"
       },
       {
         "arabic": "أَغْلَقَ",
-        "english": "he closed"
+        "english": "he closed",
+        "uzbek": "u yopdi"
       },
       {
         "arabic": "أَكَلَ",
-        "english": "he ate"
+        "english": "he ate",
+        "uzbek": "u yedi"
       },
       {
         "arabic": "شَرِبَ",
-        "english": "he drank"
+        "english": "he drank",
+        "uzbek": "u ichdi"
       },
       {
         "arabic": "رِسَالَةٌ",
-        "english": "a letter"
+        "english": "a letter",
+        "uzbek": "xat"
       },
       {
         "arabic": "تُفَّاحَةٌ",
-        "english": "an apple"
+        "english": "an apple",
+        "uzbek": "olma"
       },
       {
         "arabic": "حَلِيبٌ",
-        "english": "milk"
+        "english": "milk",
+        "uzbek": "sut"
       }
     ],
     "examples": [
       {
         "arabic": "قَرَأَ الطَّالِبُ الْكِتَابَ.",
-        "english": "The student read the book."
+        "english": "The student read the book.",
+        "uzbek": "Talaba kitobni o'qidi."
       },
       {
         "arabic": "فَتَحَ الْمُدَرِّسُ الْبَابَ.",
-        "english": "The teacher opened the door."
+        "english": "The teacher opened the door.",
+        "uzbek": "O'qituvchi eshikni ochdi."
       },
       {
         "arabic": "أَكَلَ الْوَلَدُ تُفَّاحَةً.",
-        "english": "The boy ate an apple."
+        "english": "The boy ate an apple.",
+        "uzbek": "O'g'il bola olma yedi."
       },
       {
         "arabic": "شَرِبَتْ مَرْيَمُ حَلِيبًا.",
-        "english": "Maryam drank milk."
+        "english": "Maryam drank milk.",
+        "uzbek": "Maryam sut ichdi."
       },
       {
         "arabic": "كَتَبَ مُحَمَّدٌ رِسَالَةً.",
-        "english": "Muhammad wrote a letter."
+        "english": "Muhammad wrote a letter.",
+        "uzbek": "Muhammad xat yozdi."
       },
       {
         "arabic": "أَغْلَقَ الرَّجُلُ النَّافِذَةَ.",
-        "english": "The man closed the window."
+        "english": "The man closed the window.",
+        "uzbek": "Erkak derazani yopdi."
       }
     ],
     "quiz": [
@@ -1724,7 +2330,8 @@
           "الْكِتَابَ",
           "كِتَابٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "To'g'ri oxirni tanlang: \"قَرَأَ الطَّالِبُ ___\" (kitobni)"
       },
       {
         "question": "Who opened the door?",
@@ -1735,7 +2342,14 @@
           "the student",
           "a man"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Eshikni kim ochdi?",
+        "optionsUz": [
+          "o'qituvchi (o'sha)",
+          "eshik (o'sha)",
+          "talaba (o'sha)",
+          "erkak"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1746,7 +2360,14 @@
           "he opened",
           "he wrote"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u o'qidi",
+          "u yedi",
+          "u ochdi",
+          "u yozdi"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1757,7 +2378,14 @@
           "The boy drank milk.",
           "The apple is for the boy."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "O'g'il bola – olma.",
+          "O'g'il bola olma yedi.",
+          "O'g'il bola sut ichdi.",
+          "Olma o'g'il bola uchun."
+        ]
       },
       {
         "question": "Which word fits? \"كَتَبَ مُحَمَّدٌ ___\" (a letter)",
@@ -1768,7 +2396,8 @@
           "رِسَالَةٍ",
           "اَلرِّسَالَةُ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi so'z mos? \"كَتَبَ مُحَمَّدٌ ___\" (xat)"
       },
       {
         "question": "What does this mean?",
@@ -1779,7 +2408,14 @@
           "he drank",
           "he sat"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "u yopdi",
+          "u yozdi",
+          "u ichdi",
+          "u o'tirdi"
+        ]
       }
     ]
   },
@@ -1787,65 +2423,96 @@
     "id": 15,
     "title": "ذَهَبْتُ · ذَهَبْتَ",
     "topic": "I Went, You Went, We Went",
-    "explanation": "A past verb changes its ending for each person: ذَهَبْتُ (I went), ذَهَبْتَ (you went, to a man), ذَهَبْتِ (you went, to a woman), ذَهَبْنَا (we went), ذَهَبْتُمْ (you all went). نَحْنُ means \"we\" and أَنْتُمْ means \"you all\". The ending already shows who did it, so we often don't say أَنَا or نَحْنُ. مَاذَا means \"what\" before a verb: مَاذَا قَرَأْتَ؟",
+    "topicUz": "Men bordim, sen bording, biz bordik",
+    "explanation": "A past verb changes its ending for each person: ذَهَبْتُ (I went), ذَهَبْتَ (you went, to a man), ذَهَبْتِ (you went, to a woman), ذَهَبْنَا (we went), ذَهَبْتُمْ (you all went). نَحْنُ means \"we\" and أَنْتُمْ means \"you all\". The ending already shows who did it, so we often don't say أَنَا or نَحْنُ. مَاذَا means \"what\" before a verb: مَاذَا قَرَأْتَ؟ The endings ـنَا (our) and ـكُمْ (your, to many) join nouns too: بَيْتُنَا (our house), بَيْتُكُمْ (your house).",
+    "explanationUz": "O'tgan zamon fe'li har bir shaxs uchun oxirini o'zgartiradi: ذَهَبْتُ (men bordim), ذَهَبْتَ (sen bording, erkakka), ذَهَبْتِ (sen bording, ayolga), ذَهَبْنَا (biz bordik), ذَهَبْتُمْ (sizlar bordingiz). نَحْنُ – \"biz\", أَنْتُمْ – \"sizlar\". Qo'shimchaning o'zi kim qilganini ko'rsatadi, shuning uchun أَنَا yoki نَحْنُ ko'pincha aytilmaydi. مَاذَا – fe'ldan oldin \"nima\": مَاذَا قَرَأْتَ؟ ـنَا (bizning) va ـكُمْ (sizlarning) qo'shimchalari otlarga ham qo'shiladi: بَيْتُنَا (bizning uyimiz), بَيْتُكُمْ (sizlarning uyingiz).",
     "words": [
       {
         "arabic": "نَحْنُ",
-        "english": "we"
+        "english": "we",
+        "uzbek": "biz"
       },
       {
         "arabic": "أَنْتُمْ",
-        "english": "you (to many people)"
+        "english": "you (to many people)",
+        "uzbek": "sizlar"
       },
       {
         "arabic": "ذَهَبْتُ",
-        "english": "I went"
+        "english": "I went",
+        "uzbek": "men bordim"
       },
       {
         "arabic": "ذَهَبْتَ",
-        "english": "you went (to a man)"
+        "english": "you went (to a man)",
+        "uzbek": "sen bording (erkakka)"
       },
       {
         "arabic": "ذَهَبْتِ",
-        "english": "you went (to a woman)"
+        "english": "you went (to a woman)",
+        "uzbek": "sen bording (ayolga)"
       },
       {
         "arabic": "ذَهَبْنَا",
-        "english": "we went"
+        "english": "we went",
+        "uzbek": "biz bordik"
       },
       {
         "arabic": "ذَهَبْتُمْ",
-        "english": "you all went"
+        "english": "you all went",
+        "uzbek": "sizlar bordingiz"
       },
       {
         "arabic": "أَمْسِ",
-        "english": "yesterday"
+        "english": "yesterday",
+        "uzbek": "kecha"
       },
       {
         "arabic": "مَاذَا",
-        "english": "what (before a verb)"
+        "english": "what (before a verb)",
+        "uzbek": "nima (fe'ldan oldin)"
+      },
+      {
+        "arabic": "بَيْتُنَا",
+        "english": "our house",
+        "uzbek": "bizning uyimiz"
+      },
+      {
+        "arabic": "بَيْتُكُمْ",
+        "english": "your house (to many)",
+        "uzbek": "sizlarning uyingiz"
       }
     ],
     "examples": [
       {
         "arabic": "أَيْنَ ذَهَبْتَ يَا عَلِيُّ؟ ذَهَبْتُ إِلَى الْمَسْجِدِ.",
-        "english": "Where did you go, Ali? I went to the mosque."
+        "english": "Where did you go, Ali? I went to the mosque.",
+        "uzbek": "Qayerga bording, Ali? Men masjidga bordim."
       },
       {
         "arabic": "أَيْنَ ذَهَبْتِ يَا مَرْيَمُ؟ ذَهَبْتُ إِلَى السُّوقِ.",
-        "english": "Where did you go, Maryam? I went to the market."
+        "english": "Where did you go, Maryam? I went to the market.",
+        "uzbek": "Qayerga bording, Maryam? Men bozorga bordim."
       },
       {
         "arabic": "ذَهَبْنَا إِلَى الْمَدْرَسَةِ أَمْسِ.",
-        "english": "We went to the school yesterday."
+        "english": "We went to the school yesterday.",
+        "uzbek": "Biz kecha maktabga bordik."
       },
       {
         "arabic": "أَخَرَجْتُمْ مِنَ الْفَصْلِ؟ نَعَمْ، خَرَجْنَا.",
-        "english": "Did you all go out of the classroom? Yes, we went out."
+        "english": "Did you all go out of the classroom? Yes, we went out.",
+        "uzbek": "Sizlar sinfdan chiqdingizmi? Ha, chiqdik."
       },
       {
         "arabic": "مَاذَا قَرَأْتَ؟ قَرَأْتُ كِتَابًا جَدِيدًا.",
-        "english": "What did you read? I read a new book."
+        "english": "What did you read? I read a new book.",
+        "uzbek": "Nima o'qiding? Men yangi kitob o'qidim."
+      },
+      {
+        "arabic": "أَيْنَ بَيْتُكُمْ؟ بَيْتُنَا أَمَامَ الْمَسْجِدِ.",
+        "english": "Where is your house? Our house is in front of the mosque.",
+        "uzbek": "Uyingiz qayerda? Bizning uyimiz masjid oldida."
       }
     ],
     "quiz": [
@@ -1858,7 +2525,8 @@
           "ذَهَبَتْ",
           "ذَهَبْنَا"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Men bordim\" qanday aytiladi?"
       },
       {
         "question": "You talk to a woman. How do you say \"you went\"?",
@@ -1869,7 +2537,8 @@
           "ذَهَبْتُمْ",
           "ذَهَبْتِ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Ayolga gapiryapsiz. \"Sen bording\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -1880,7 +2549,14 @@
           "we",
           "I"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "sizlar",
+          "ular",
+          "biz",
+          "men"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1891,7 +2567,14 @@
           "I went",
           "you all went"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "biz bordik",
+          "ular bordilar",
+          "men bordim",
+          "sizlar bordingiz"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1902,7 +2585,14 @@
           "I read a book.",
           "What did you read?"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bu nima?",
+          "Qayerga bording?",
+          "Men kitob o'qidim.",
+          "Nima o'qiding?"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -1913,7 +2603,14 @@
           "tomorrow",
           "now"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "bugun",
+          "kecha",
+          "ertaga",
+          "hozir"
+        ]
       }
     ]
   },
@@ -1921,61 +2618,76 @@
     "id": 16,
     "title": "هٰذِهِ كُتُبٌ",
     "topic": "Plural of Things",
+    "topicUz": "Narsalarning ko'pligi",
     "explanation": "The plural of things and animals is treated like one feminine word. So we say هٰذِهِ كُتُبٌ (These are books), not هٰؤُلَاءِ. We also use هِيَ for them, and the describing word gets ة: اَلْبُيُوتُ كَبِيرَةٌ (The houses are big). Remember: هٰؤُلَاءِ is only for people.",
+    "explanationUz": "Narsalar va hayvonlarning ko'pligi bitta ayol jinsidagi so'z kabi ishlatiladi. Shuning uchun هٰؤُلَاءِ emas, هٰذِهِ كُتُبٌ (Bular kitoblar) deyiladi. Ular uchun هِيَ ishlatiladi, sifatga esa ة qo'shiladi: اَلْبُيُوتُ كَبِيرَةٌ (Uylar katta). Eslang: هٰؤُلَاءِ faqat odamlar uchun.",
     "words": [
       {
         "arabic": "كُتُبٌ",
-        "english": "books"
+        "english": "books",
+        "uzbek": "kitoblar"
       },
       {
         "arabic": "أَقْلَامٌ",
-        "english": "pens"
+        "english": "pens",
+        "uzbek": "qalamlar"
       },
       {
         "arabic": "بُيُوتٌ",
-        "english": "houses"
+        "english": "houses",
+        "uzbek": "uylar"
       },
       {
         "arabic": "سَيَّارَاتٌ",
-        "english": "cars"
+        "english": "cars",
+        "uzbek": "mashinalar"
       },
       {
         "arabic": "أَبْوَابٌ",
-        "english": "doors"
+        "english": "doors",
+        "uzbek": "eshiklar"
       },
       {
         "arabic": "كِلَابٌ",
-        "english": "dogs"
+        "english": "dogs",
+        "uzbek": "itlar"
       },
       {
         "arabic": "دُرُوسٌ",
-        "english": "lessons"
+        "english": "lessons",
+        "uzbek": "darslar"
       },
       {
         "arabic": "أَشْجَارٌ",
-        "english": "trees"
+        "english": "trees",
+        "uzbek": "daraxtlar"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذِهِ كُتُبٌ، وَتِلْكَ أَقْلَامٌ.",
-        "english": "These are books, and those are pens."
+        "english": "These are books, and those are pens.",
+        "uzbek": "Bular kitoblar, anavilar esa qalamlar."
       },
       {
         "arabic": "اَلْبُيُوتُ كَبِيرَةٌ.",
-        "english": "The houses are big."
+        "english": "The houses are big.",
+        "uzbek": "Uylar katta."
       },
       {
         "arabic": "أَيْنَ الْكُتُبُ؟ هِيَ عَلَى الْمَكْتَبِ.",
-        "english": "Where are the books? They are on the desk."
+        "english": "Where are the books? They are on the desk.",
+        "uzbek": "Kitoblar qayerda? Ular parta ustida."
       },
       {
         "arabic": "هٰذِهِ سَيَّارَاتٌ جَدِيدَةٌ.",
-        "english": "These are new cars."
+        "english": "These are new cars.",
+        "uzbek": "Bular yangi mashinalar."
       },
       {
         "arabic": "اَلدُّرُوسُ سَهْلَةٌ.",
-        "english": "The lessons are easy."
+        "english": "The lessons are easy.",
+        "uzbek": "Darslar oson."
       }
     ],
     "quiz": [
@@ -1988,7 +2700,8 @@
           "هٰذَا",
           "أُولٰئِكَ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi so'z mos? \"___ كُتُبٌ\" (Bular kitoblar.)"
       },
       {
         "question": "How do you say \"The houses are big.\"?",
@@ -1999,7 +2712,8 @@
           "اَلْبُيُوتُ كَبِيرَةٌ.",
           "بُيُوتٌ الْكَبِيرَةُ."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Uylar katta.\" qanday aytiladi?"
       },
       {
         "question": "What is the plural of قَلَمٌ?",
@@ -2010,7 +2724,8 @@
           "قَلَمُونَ",
           "اَلْقَلَمُ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "قَلَمٌ ning ko'pligi qanday?"
       },
       {
         "question": "What does this mean?",
@@ -2021,7 +2736,14 @@
           "Where is the desk?",
           "Where are the books? They are on the desk."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Kitob qayerda? U parta ustida.",
+          "Kitoblar parta ichida.",
+          "Parta qayerda?",
+          "Kitoblar qayerda? Ular parta ustida."
+        ]
       },
       {
         "question": "We use هٰؤُلَاءِ for…",
@@ -2032,7 +2754,14 @@
           "people",
           "one thing"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "هٰؤُلَاءِ nima uchun ishlatiladi?",
+        "optionsUz": [
+          "narsalar",
+          "hayvonlar",
+          "odamlar",
+          "bitta narsa"
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2043,7 +2772,14 @@
           "lessons",
           "houses"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "daraxtlar",
+          "eshiklar",
+          "darslar",
+          "uylar"
+        ]
       }
     ]
   },
@@ -2051,65 +2787,81 @@
     "id": 17,
     "title": "هُنَّ · طَالِبَاتٌ",
     "topic": "Women in Plural",
+    "topicUz": "Ayollar uchun ko'plik",
     "explanation": "For many women or girls, change ـَةٌ to ـَاتٌ: طَالِبَةٌ → طَالِبَاتٌ (female students), مُدَرِّسَةٌ → مُدَرِّسَاتٌ. هُنَّ means \"they\" for women, and أَنْتُنَّ means \"you\" when you talk to many women. For \"they (women) went\" say ذَهَبْنَ. Women are people, so we use هٰؤُلَاءِ: هٰؤُلَاءِ مُدَرِّسَاتٌ.",
+    "explanationUz": "Ko'p ayol yoki qizlar uchun ـَةٌ ـَاتٌ ga o'zgaradi: طَالِبَةٌ – طَالِبَاتٌ (talaba qizlar), مُدَرِّسَةٌ – مُدَرِّسَاتٌ. هُنَّ – ayollar uchun \"ular\", أَنْتُنَّ – ko'p ayollarga \"sizlar\". \"Ular (ayollar) bordilar\" – ذَهَبْنَ. Ayollar ham odam, shuning uchun هٰؤُلَاءِ ishlatiladi: هٰؤُلَاءِ مُدَرِّسَاتٌ.",
     "words": [
       {
         "arabic": "هُنَّ",
-        "english": "they (women)"
+        "english": "they (women)",
+        "uzbek": "ular (ayollar)"
       },
       {
         "arabic": "أَنْتُنَّ",
-        "english": "you (to many women)"
+        "english": "you (to many women)",
+        "uzbek": "sizlar (ayollarga)"
       },
       {
         "arabic": "طَالِبَاتٌ",
-        "english": "female students"
+        "english": "female students",
+        "uzbek": "talaba qizlar"
       },
       {
         "arabic": "مُدَرِّسَاتٌ",
-        "english": "female teachers"
+        "english": "female teachers",
+        "uzbek": "o'qituvchi ayollar"
       },
       {
         "arabic": "مُسْلِمَاتٌ",
-        "english": "Muslim women"
+        "english": "Muslim women",
+        "uzbek": "musulmon ayollar"
       },
       {
         "arabic": "مُمَرِّضَاتٌ",
-        "english": "nurses (women)"
+        "english": "nurses (women)",
+        "uzbek": "hamshiralar"
       },
       {
         "arabic": "بَنَاتٌ",
-        "english": "girls"
+        "english": "girls",
+        "uzbek": "qizlar"
       },
       {
         "arabic": "أَخَوَاتٌ",
-        "english": "sisters"
+        "english": "sisters",
+        "uzbek": "opa-singillar"
       },
       {
         "arabic": "ذَهَبْنَ",
-        "english": "they (women) went"
+        "english": "they (women) went",
+        "uzbek": "ular (ayollar) bordilar"
       }
     ],
     "examples": [
       {
         "arabic": "هٰؤُلَاءِ طَالِبَاتٌ.",
-        "english": "These are female students."
+        "english": "These are female students.",
+        "uzbek": "Bular talaba qizlar."
       },
       {
         "arabic": "أَيْنَ الْبَنَاتُ؟ هُنَّ فِي الْحَدِيقَةِ.",
-        "english": "Where are the girls? They are in the garden."
+        "english": "Where are the girls? They are in the garden.",
+        "uzbek": "Qizlar qayerda? Ular bog'da."
       },
       {
         "arabic": "اَلْمُدَرِّسَاتُ ذَهَبْنَ إِلَى الْمَدْرَسَةِ.",
-        "english": "The (female) teachers went to the school."
+        "english": "The (female) teachers went to the school.",
+        "uzbek": "O'qituvchi ayollar maktabga bordilar."
       },
       {
         "arabic": "مَنْ أَنْتُنَّ؟ نَحْنُ مُمَرِّضَاتٌ.",
-        "english": "Who are you (women)? We are nurses."
+        "english": "Who are you (women)? We are nurses.",
+        "uzbek": "Sizlar kimsizlar? Biz hamshiralarmiz."
       },
       {
         "arabic": "أَخَوَاتِي فِي الْبَيْتِ.",
-        "english": "My sisters are in the house."
+        "english": "My sisters are in the house.",
+        "uzbek": "Opa-singillarim uyda."
       }
     ],
     "quiz": [
@@ -2122,7 +2874,8 @@
           "طَالِبَتَانِ",
           "طَالِبَاتٌ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "طَالِبَةٌ ning ko'pligi qanday?"
       },
       {
         "question": "What does this mean?",
@@ -2133,7 +2886,14 @@
           "we",
           "you (to many women)"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "ular (erkaklar)",
+          "ular (ayollar)",
+          "biz",
+          "sizlar (ayollarga)"
+        ]
       },
       {
         "question": "How do you say \"they (women) went\"?",
@@ -2144,7 +2904,8 @@
           "ذَهَبَتْ",
           "ذَهَبْنَا"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Ular (ayollar) bordilar\" qanday aytiladi?"
       },
       {
         "question": "Which word fits? \"___ مُدَرِّسَاتٌ\" (These are teachers.)",
@@ -2155,7 +2916,8 @@
           "هٰؤُلَاءِ",
           "تِلْكَ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi so'z mos? \"___ مُدَرِّسَاتٌ\" (Bular o'qituvchi ayollar.)"
       },
       {
         "question": "You talk to many women. How do you say \"you\"?",
@@ -2166,7 +2928,8 @@
           "أَنْتِ",
           "أَنْتَ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Ko'p ayollarga gapiryapsiz. \"Sizlar\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -2177,7 +2940,14 @@
           "boys",
           "girls"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "opa-singillar",
+          "onalar",
+          "o'g'il bolalar",
+          "qizlar"
+        ]
       }
     ]
   },
@@ -2185,65 +2955,81 @@
     "id": 18,
     "title": "كِتَابَانِ",
     "topic": "Two (Dual)",
+    "topicUz": "Ikkita (ikkilik)",
     "explanation": "For two of something, add ـَانِ: كِتَابٌ → كِتَابَانِ (two books). If the word ends in ة, it becomes ت: سَيَّارَةٌ → سَيَّارَتَانِ (two cars). \"These two\" is هٰذَانِ for masculine and هَاتَانِ for feminine, and هُمَا means \"they two\". After small words like فِي and in iḍāfa, ـَانِ changes to ـَيْنِ: بَيْتُ الطَّالِبَيْنِ (the house of the two students).",
+    "explanationUz": "Ikkita narsa uchun ـَانِ qo'shiladi: كِتَابٌ – كِتَابَانِ (ikkita kitob). So'z ة bilan tugasa, u ت bo'ladi: سَيَّارَةٌ – سَيَّارَتَانِ (ikkita mashina). \"Bu ikkisi\" – erkak jinsi uchun هٰذَانِ, ayol jinsi uchun هَاتَانِ; هُمَا – \"ular ikkisi\". فِي kabi so'zlardan keyin va izofada ـَانِ ـَيْنِ ga o'zgaradi: بَيْتُ الطَّالِبَيْنِ (ikki talabaning uyi).",
     "words": [
       {
         "arabic": "كِتَابَانِ",
-        "english": "two books"
+        "english": "two books",
+        "uzbek": "ikkita kitob"
       },
       {
         "arabic": "قَلَمَانِ",
-        "english": "two pens"
+        "english": "two pens",
+        "uzbek": "ikkita qalam"
       },
       {
         "arabic": "وَلَدَانِ",
-        "english": "two boys"
+        "english": "two boys",
+        "uzbek": "ikkita o'g'il bola"
       },
       {
         "arabic": "سَيَّارَتَانِ",
-        "english": "two cars"
+        "english": "two cars",
+        "uzbek": "ikkita mashina"
       },
       {
         "arabic": "بِنْتَانِ",
-        "english": "two girls"
+        "english": "two girls",
+        "uzbek": "ikkita qiz"
       },
       {
         "arabic": "هٰذَانِ",
-        "english": "these two (masculine)"
+        "english": "these two (masculine)",
+        "uzbek": "bu ikkisi (erkak jinsi)"
       },
       {
         "arabic": "هَاتَانِ",
-        "english": "these two (feminine)"
+        "english": "these two (feminine)",
+        "uzbek": "bu ikkisi (ayol jinsi)"
       },
       {
         "arabic": "هُمَا",
-        "english": "they two"
+        "english": "they two",
+        "uzbek": "ular ikkisi"
       },
       {
         "arabic": "اِثْنَانِ",
-        "english": "two"
+        "english": "two",
+        "uzbek": "ikki"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَانِ كِتَابَانِ جَدِيدَانِ.",
-        "english": "These are two new books."
+        "english": "These are two new books.",
+        "uzbek": "Bular ikkita yangi kitob."
       },
       {
         "arabic": "هَاتَانِ سَيَّارَتَانِ.",
-        "english": "These are two cars."
+        "english": "These are two cars.",
+        "uzbek": "Bular ikkita mashina."
       },
       {
         "arabic": "عِنْدِي قَلَمَانِ.",
-        "english": "I have two pens."
+        "english": "I have two pens.",
+        "uzbek": "Menda ikkita qalam bor."
       },
       {
         "arabic": "أَيْنَ الْوَلَدَانِ؟ هُمَا فِي الْمَسْجِدِ.",
-        "english": "Where are the two boys? They are in the mosque."
+        "english": "Where are the two boys? They are in the mosque.",
+        "uzbek": "Ikki o'g'il bola qayerda? Ular masjidda."
       },
       {
         "arabic": "هٰذَا بَيْتُ الطَّالِبَيْنِ.",
-        "english": "This is the house of the two students."
+        "english": "This is the house of the two students.",
+        "uzbek": "Bu ikki talabaning uyi."
       }
     ],
     "quiz": [
@@ -2256,7 +3042,8 @@
           "كِتَابَانِ",
           "اَلْكِتَابُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Ikkita kitob\" qanday aytiladi?"
       },
       {
         "question": "How do you say \"these two\" (feminine)?",
@@ -2267,7 +3054,8 @@
           "هٰؤُلَاءِ",
           "هٰذِهِ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Bu ikkisi\" (ayol jinsi) qanday aytiladi?"
       },
       {
         "question": "What is the dual (two) of سَيَّارَةٌ?",
@@ -2278,7 +3066,8 @@
           "سَيَّارَةٌ",
           "سَيَّارَتَانِ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "سَيَّارَةٌ ning ikkiligi qanday?"
       },
       {
         "question": "What does this mean?",
@@ -2289,7 +3078,14 @@
           "they (women)",
           "you"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "biz",
+          "ular ikkisi",
+          "ular (ayollar)",
+          "sen"
+        ]
       },
       {
         "question": "Choose the right form: \"هٰذَا بَيْتُ ___\" (of the two students)",
@@ -2300,7 +3096,8 @@
           "الطُّلَّابُ",
           "طَالِبَانِ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "To'g'ri shaklni tanlang: \"هٰذَا بَيْتُ ___\" (ikki talabaning)"
       },
       {
         "question": "What does this mean?",
@@ -2311,7 +3108,14 @@
           "I have two pens.",
           "These are two pens."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Menda qalam bor.",
+          "Menda qalamlar ko'p.",
+          "Menda ikkita qalam bor.",
+          "Bular ikkita qalam."
+        ]
       }
     ]
   },
@@ -2319,69 +3123,86 @@
     "id": 19,
     "title": "ثَلَاثَةُ كُتُبٍ",
     "topic": "Numbers 1–10 (Masculine)",
+    "topicUz": "Sonlar 1–10 (erkak jinsi)",
     "explanation": "One and two come after the noun and match it: بَيْتٌ وَاحِدٌ (one house). From 3 to 10, the number comes first, and the noun after it is plural with kasra: ثَلَاثَةُ كُتُبٍ (three books). With a masculine noun like كِتَابٌ, the number has ة: خَمْسَةُ أَقْلَامٍ. كَمْ means \"how many\", and the noun after it has ـً: كَمْ قَلَمًا عِنْدَكَ؟",
+    "explanationUz": "Bir va ikki otdan keyin keladi va unga moslashadi: بَيْتٌ وَاحِدٌ (bitta uy). 3 dan 10 gacha son oldin keladi, undan keyingi ot ko'plikda va kasra bilan bo'ladi: ثَلَاثَةُ كُتُبٍ (uchta kitob). كِتَابٌ kabi erkak jinsidagi ot bilan son ة oladi: خَمْسَةُ أَقْلَامٍ. كَمْ – \"nechta\", undan keyingi ot ـً bilan keladi: كَمْ قَلَمًا عِنْدَكَ؟",
     "words": [
       {
         "arabic": "وَاحِدٌ",
-        "english": "one"
+        "english": "one",
+        "uzbek": "bir"
       },
       {
         "arabic": "اِثْنَانِ",
-        "english": "two"
+        "english": "two",
+        "uzbek": "ikki"
       },
       {
         "arabic": "ثَلَاثَةٌ",
-        "english": "three"
+        "english": "three",
+        "uzbek": "uch"
       },
       {
         "arabic": "أَرْبَعَةٌ",
-        "english": "four"
+        "english": "four",
+        "uzbek": "to'rt"
       },
       {
         "arabic": "خَمْسَةٌ",
-        "english": "five"
+        "english": "five",
+        "uzbek": "besh"
       },
       {
         "arabic": "سِتَّةٌ",
-        "english": "six"
+        "english": "six",
+        "uzbek": "olti"
       },
       {
         "arabic": "سَبْعَةٌ",
-        "english": "seven"
+        "english": "seven",
+        "uzbek": "yetti"
       },
       {
         "arabic": "ثَمَانِيَةٌ",
-        "english": "eight"
+        "english": "eight",
+        "uzbek": "sakkiz"
       },
       {
         "arabic": "تِسْعَةٌ",
-        "english": "nine"
+        "english": "nine",
+        "uzbek": "to'qqiz"
       },
       {
         "arabic": "عَشَرَةٌ",
-        "english": "ten"
+        "english": "ten",
+        "uzbek": "o'n"
       }
     ],
     "examples": [
       {
         "arabic": "عِنْدِي ثَلَاثَةُ كُتُبٍ.",
-        "english": "I have three books."
+        "english": "I have three books.",
+        "uzbek": "Menda uchta kitob bor."
       },
       {
         "arabic": "فِي الْفَصْلِ عَشَرَةُ طُلَّابٍ.",
-        "english": "There are ten students in the classroom."
+        "english": "There are ten students in the classroom.",
+        "uzbek": "Sinfda o'nta talaba bor."
       },
       {
         "arabic": "كَمْ قَلَمًا عِنْدَكَ؟ عِنْدِي خَمْسَةُ أَقْلَامٍ.",
-        "english": "How many pens do you have? I have five pens."
+        "english": "How many pens do you have? I have five pens.",
+        "uzbek": "Senda nechta qalam bor? Menda beshta qalam bor."
       },
       {
         "arabic": "فِي الْبَيْتِ أَرْبَعَةُ أَبْوَابٍ.",
-        "english": "There are four doors in the house."
+        "english": "There are four doors in the house.",
+        "uzbek": "Uyda to'rtta eshik bor."
       },
       {
         "arabic": "هٰذَا بَيْتٌ وَاحِدٌ.",
-        "english": "This is one house."
+        "english": "This is one house.",
+        "uzbek": "Bu bitta uy."
       }
     ],
     "quiz": [
@@ -2394,7 +3215,14 @@
           "seven",
           "ten"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu qaysi son?",
+        "optionsUz": [
+          "uch",
+          "besh",
+          "yetti",
+          "o'n"
+        ]
       },
       {
         "question": "How do you say \"three books\"?",
@@ -2405,7 +3233,8 @@
           "ثَلَاثَةٌ كُتُبٌ",
           "ثَلَاثَةُ كُتُبٍ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Uchta kitob\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -2416,7 +3245,14 @@
           "how many",
           "what"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "qayerda",
+          "kim",
+          "nechta",
+          "nima"
+        ]
       },
       {
         "question": "How do you say \"eight\"?",
@@ -2427,7 +3263,8 @@
           "تِسْعَةٌ",
           "أَرْبَعَةٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Sakkiz\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -2438,7 +3275,14 @@
           "The classroom has ten doors.",
           "There are ten students in the classroom."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Sinfda ikkita talaba bor.",
+          "O'nta talaba sinfga bordi.",
+          "Sinfda o'nta eshik bor.",
+          "Sinfda o'nta talaba bor."
+        ]
       },
       {
         "question": "How do you say \"one house\"?",
@@ -2449,7 +3293,8 @@
           "بَيْتٌ وَاحِدَةٌ",
           "بَيْتَانِ"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "\"Bitta uy\" qanday aytiladi?"
       }
     ]
   },
@@ -2457,73 +3302,91 @@
     "id": 20,
     "title": "ثَلَاثُ سَيَّارَاتٍ",
     "topic": "Numbers 1–10 (Feminine)",
+    "topicUz": "Sonlar 1–10 (ayol jinsi)",
     "explanation": "With a feminine noun, one and two are وَاحِدَةٌ and اِثْنَتَانِ: سَاعَةٌ وَاحِدَةٌ (one watch). From 3 to 10, the number has no ة: ثَلَاثُ سَيَّارَاتٍ (three cars), خَمْسُ بَنَاتٍ (five girls). It is the opposite of masculine nouns, so take it slowly. Ten is عَشْرُ here, with sukūn on the ش.",
+    "explanationUz": "Ayol jinsidagi ot bilan bir va ikki وَاحِدَةٌ va اِثْنَتَانِ bo'ladi: سَاعَةٌ وَاحِدَةٌ (bitta soat). 3 dan 10 gacha sonda ة bo'lmaydi: ثَلَاثُ سَيَّارَاتٍ (uchta mashina), خَمْسُ بَنَاتٍ (beshta qiz). Bu erkak jinsidagi otlarning teskarisi, shuning uchun shoshilmang. O'n bu yerda عَشْرُ, ش da sukun bilan.",
     "words": [
       {
         "arabic": "سَاعَةٌ وَاحِدَةٌ",
-        "english": "one watch"
+        "english": "one watch",
+        "uzbek": "bitta soat"
       },
       {
         "arabic": "بِنْتَانِ اثْنَتَانِ",
-        "english": "two girls"
+        "english": "two girls",
+        "uzbek": "ikkita qiz"
       },
       {
         "arabic": "ثَلَاثُ سَيَّارَاتٍ",
-        "english": "three cars"
+        "english": "three cars",
+        "uzbek": "uchta mashina"
       },
       {
         "arabic": "أَرْبَعُ غُرَفٍ",
-        "english": "four rooms"
+        "english": "four rooms",
+        "uzbek": "to'rtta xona"
       },
       {
         "arabic": "خَمْسُ مُدَرِّسَاتٍ",
-        "english": "five (female) teachers"
+        "english": "five (female) teachers",
+        "uzbek": "beshta o'qituvchi ayol"
       },
       {
         "arabic": "سِتُّ طَالِبَاتٍ",
-        "english": "six (female) students"
+        "english": "six (female) students",
+        "uzbek": "oltita talaba qiz"
       },
       {
         "arabic": "سَبْعُ شَجَرَاتٍ",
-        "english": "seven trees"
+        "english": "seven trees",
+        "uzbek": "yettita daraxt"
       },
       {
         "arabic": "ثَمَانِي سَاعَاتٍ",
-        "english": "eight hours"
+        "english": "eight hours",
+        "uzbek": "sakkiz soat"
       },
       {
         "arabic": "تِسْعُ بَقَرَاتٍ",
-        "english": "nine cows"
+        "english": "nine cows",
+        "uzbek": "to'qqizta sigir"
       },
       {
         "arabic": "عَشْرُ بَنَاتٍ",
-        "english": "ten girls"
+        "english": "ten girls",
+        "uzbek": "o'nta qiz"
       }
     ],
     "examples": [
       {
         "arabic": "عِنْدِي ثَلَاثُ أَخَوَاتٍ.",
-        "english": "I have three sisters."
+        "english": "I have three sisters.",
+        "uzbek": "Mening uchta opa-singlim bor."
       },
       {
         "arabic": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ.",
-        "english": "There are four rooms in the house."
+        "english": "There are four rooms in the house.",
+        "uzbek": "Uyda to'rtta xona bor."
       },
       {
         "arabic": "كَمْ طَالِبَةً فِي الْفَصْلِ؟ فِي الْفَصْلِ عَشْرُ طَالِبَاتٍ.",
-        "english": "How many female students are in the classroom? There are ten female students in the classroom."
+        "english": "How many female students are in the classroom? There are ten female students in the classroom.",
+        "uzbek": "Sinfda nechta talaba qiz bor? Sinfda o'nta talaba qiz bor."
       },
       {
         "arabic": "قَرَأْتُ خَمْسَ قِصَصٍ.",
-        "english": "I read five stories."
+        "english": "I read five stories.",
+        "uzbek": "Men beshta hikoya o'qidim."
       },
       {
         "arabic": "عِنْدَهُ سَيَّارَةٌ وَاحِدَةٌ.",
-        "english": "He has one car."
+        "english": "He has one car.",
+        "uzbek": "Uning bitta mashinasi bor."
       },
       {
         "arabic": "فِي الْحَدِيقَةِ سَبْعُ شَجَرَاتٍ.",
-        "english": "There are seven trees in the garden."
+        "english": "There are seven trees in the garden.",
+        "uzbek": "Bog'da yettita daraxt bor."
       }
     ],
     "quiz": [
@@ -2536,7 +3399,8 @@
           "ثَلَاثُ سَيَّارَةٍ",
           "ثَلَاثٌ سَيَّارَاتٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Uchta mashina\" qanday aytiladi?"
       },
       {
         "question": "How do you say \"five (female) teachers\"?",
@@ -2547,7 +3411,8 @@
           "خَمْسُ مُدَرِّسَاتٍ",
           "مُدَرِّسَاتٌ خَمْسَةٌ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "\"Beshta o'qituvchi ayol\" qanday aytiladi?"
       },
       {
         "question": "With a feminine noun, the numbers 3 to 10…",
@@ -2558,7 +3423,14 @@
           "come after the noun",
           "always have tanween"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Ayol jinsidagi ot bilan 3 dan 10 gacha sonlar…",
+        "optionsUz": [
+          "have ة",
+          "have no ة",
+          "otdan keyin keladi",
+          "doim tanvin oladi"
+        ]
       },
       {
         "question": "How do you say \"one watch\"?",
@@ -2569,7 +3441,8 @@
           "سَاعَتَانِ",
           "سَاعَةٌ وَاحِدَةٌ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Bitta soat\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -2580,7 +3453,14 @@
           "There are four rooms in the house.",
           "I have four rooms."
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "To'rtta uy bor.",
+          "Uyda bitta xona bor.",
+          "Uyda to'rtta xona bor.",
+          "Menda to'rtta xona bor."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2591,7 +3471,14 @@
           "My sister has three books.",
           "These are three girls."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Mening uchta opa-singlim bor.",
+          "Mening uchta akam bor.",
+          "Singlimning uchta kitobi bor.",
+          "Bular uchta qiz."
+        ]
       }
     ]
   },
@@ -2599,61 +3486,76 @@
     "id": 21,
     "title": "مُرَاجَعَةٌ",
     "topic": "Review: Asking Questions",
+    "topicUz": "Takrorlash: savol so'zlari",
     "explanation": "Well done, you are almost at the end of Book 1! This lesson puts together the question words you know. مَا = what (for things), مَنْ = who, أَيْنَ = where, مِنْ أَيْنَ = where from, كَمْ = how many, مَاذَا = what (before a verb). أَ at the start makes a yes/no question. لِمَنْ means \"whose\": لِمَنْ هٰذَا الْقَلَمُ؟ (Whose pen is this?)",
+    "explanationUz": "Barakalla, 1-kitobning oxiriga oz qoldi! Bu darsda o'rgangan savol so'zlaringiz jamlangan. مَا – nima (narsalar uchun), مَنْ – kim, أَيْنَ – qayerda, مِنْ أَيْنَ – qayerdan, كَمْ – nechta, مَاذَا – nima (fe'ldan oldin). Boshdagi أَ ha/yo'q savolini yasaydi. لِمَنْ – \"kimniki\": لِمَنْ هٰذَا الْقَلَمُ؟ (Bu qalam kimniki?)",
     "words": [
       {
         "arabic": "مَا",
-        "english": "what (for things)"
+        "english": "what (for things)",
+        "uzbek": "nima (narsalar uchun)"
       },
       {
         "arabic": "مَنْ",
-        "english": "who"
+        "english": "who",
+        "uzbek": "kim"
       },
       {
         "arabic": "أَيْنَ",
-        "english": "where"
+        "english": "where",
+        "uzbek": "qayerda"
       },
       {
         "arabic": "مِنْ أَيْنَ",
-        "english": "where from"
+        "english": "where from",
+        "uzbek": "qayerdan"
       },
       {
         "arabic": "كَمْ",
-        "english": "how many"
+        "english": "how many",
+        "uzbek": "nechta"
       },
       {
         "arabic": "مَاذَا",
-        "english": "what (before a verb)"
+        "english": "what (before a verb)",
+        "uzbek": "nima (fe'ldan oldin)"
       },
       {
         "arabic": "لِمَنْ",
-        "english": "whose / for whom"
+        "english": "whose / for whom",
+        "uzbek": "kimniki / kim uchun"
       },
       {
         "arabic": "أَ",
-        "english": "(starts a yes/no question)"
+        "english": "(starts a yes/no question)",
+        "uzbek": "(ha/yo'q savolini boshlaydi)"
       }
     ],
     "examples": [
       {
         "arabic": "لِمَنْ هٰذِهِ السَّيَّارَةُ؟ هِيَ لِلْمُدِيرِ.",
-        "english": "Whose car is this? It is the principal's."
+        "english": "Whose car is this? It is the principal's.",
+        "uzbek": "Bu mashina kimniki? Direktorniki."
       },
       {
         "arabic": "مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنَ الْيَابَانِ.",
-        "english": "Where are you from? I am from Japan."
+        "english": "Where are you from? I am from Japan.",
+        "uzbek": "Qayerdansan? Men Yaponiyadanman."
       },
       {
         "arabic": "مَاذَا أَكَلْتَ؟ أَكَلْتُ خُبْزًا.",
-        "english": "What did you eat? I ate bread."
+        "english": "What did you eat? I ate bread.",
+        "uzbek": "Nima yeding? Men non yedim."
       },
       {
         "arabic": "كَمْ كِتَابًا قَرَأْتَ؟ قَرَأْتُ ثَلَاثَةَ كُتُبٍ.",
-        "english": "How many books did you read? I read three books."
+        "english": "How many books did you read? I read three books.",
+        "uzbek": "Nechta kitob o'qiding? Men uchta kitob o'qidim."
       },
       {
         "arabic": "أَأَنْتِ مُدَرِّسَةٌ؟ نَعَمْ، أَنَا مُدَرِّسَةٌ.",
-        "english": "Are you a teacher? Yes, I am a teacher."
+        "english": "Are you a teacher? Yes, I am a teacher.",
+        "uzbek": "Sen o'qituvchimisan? Ha, men o'qituvchiman."
       }
     ],
     "quiz": [
@@ -2666,7 +3568,8 @@
           "لِمَنْ",
           "كَمْ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Qaysi so'z \"nechta\" deb so'raydi?"
       },
       {
         "question": "What does this mean?",
@@ -2677,7 +3580,14 @@
           "Where is this book?",
           "This book is mine."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Bu qanday kitob?",
+          "Bu kitob kimniki?",
+          "Bu kitob qayerda?",
+          "Bu kitob meniki."
+        ]
       },
       {
         "question": "Which word fits? \"___ أَكَلْتَ؟\" (What did you eat?)",
@@ -2688,7 +3598,8 @@
           "أَيْنَ",
           "كَمْ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi so'z mos? \"___ أَكَلْتَ؟\" (Nima yeding?)"
       },
       {
         "question": "What does this mean?",
@@ -2699,7 +3610,14 @@
           "Where are you from?",
           "Where did you go?"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Qayerdasan?",
+          "Sen kimsan?",
+          "Qayerdansan?",
+          "Qayerga bording?"
+        ]
       },
       {
         "question": "Choose the best answer:",
@@ -2710,7 +3628,8 @@
           "هُوَ فِي الْبَيْتِ.",
           "هٰذَا كِتَابِي."
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Eng to'g'ri javobni tanlang:"
       },
       {
         "question": "Which one is a yes/no question?",
@@ -2721,7 +3640,8 @@
           "مِنْ أَيْنَ أَنْتِ؟",
           "أَأَنْتِ مُدَرِّسَةٌ؟"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Qaysi biri ha/yo'q savoli?"
       }
     ]
   },
@@ -2729,69 +3649,86 @@
     "id": 22,
     "title": "أَحْمَدُ · فَاطِمَةُ",
     "topic": "Names Without Tanween",
+    "topicUz": "Tanvinsiz ismlar",
     "explanation": "Some nouns never take tanween. They are called مَمْنُوعٌ مِنَ الصَّرْفِ (diptotes). Many names are like this: girls' names like فَاطِمَةُ and مَرْيَمُ, names like أَحْمَدُ and عُمَرُ, and many places like مَكَّةُ and مِصْرُ. After فِي, مِنْ, إِلَى or in iḍāfa they end in ـَ, not ـِ: ذَهَبْتُ إِلَى مَكَّةَ. Colours like أَحْمَرُ (red) are the same. But مُحَمَّدٌ and بِلَالٌ are normal and take tanween.",
+    "explanationUz": "Ba'zi otlar hech qachon tanvin olmaydi. Ular مَمْنُوعٌ مِنَ الصَّرْفِ deyiladi. Ko'p ismlar shunday: فَاطِمَةُ va مَرْيَمُ kabi qiz ismlari, أَحْمَدُ va عُمَرُ kabi ismlar, مَكَّةُ va مِصْرُ kabi ko'p joy nomlari. فِي, مِنْ, إِلَى dan keyin yoki izofada ular ـِ emas, ـَ bilan tugaydi: ذَهَبْتُ إِلَى مَكَّةَ. أَحْمَرُ (qizil) kabi ranglar ham shunday. Lekin مُحَمَّدٌ va بِلَالٌ oddiy, tanvin oladi.",
     "words": [
       {
         "arabic": "أَحْمَدُ",
-        "english": "Ahmad (name)"
+        "english": "Ahmad (name)",
+        "uzbek": "Ahmad (ism)"
       },
       {
         "arabic": "عُمَرُ",
-        "english": "Umar (name)"
+        "english": "Umar (name)",
+        "uzbek": "Umar (ism)"
       },
       {
         "arabic": "فَاطِمَةُ",
-        "english": "Fatima (name)"
+        "english": "Fatima (name)",
+        "uzbek": "Fotima (ism)"
       },
       {
         "arabic": "مَرْيَمُ",
-        "english": "Maryam (name)"
+        "english": "Maryam (name)",
+        "uzbek": "Maryam (ism)"
       },
       {
         "arabic": "مَكَّةُ",
-        "english": "Makkah"
+        "english": "Makkah",
+        "uzbek": "Makka"
       },
       {
         "arabic": "مِصْرُ",
-        "english": "Egypt"
+        "english": "Egypt",
+        "uzbek": "Misr"
       },
       {
         "arabic": "أَحْمَرُ",
-        "english": "red"
+        "english": "red",
+        "uzbek": "qizil"
       },
       {
         "arabic": "أَبْيَضُ",
-        "english": "white"
+        "english": "white",
+        "uzbek": "oq"
       },
       {
         "arabic": "أَسْوَدُ",
-        "english": "black"
+        "english": "black",
+        "uzbek": "qora"
       }
     ],
     "examples": [
       {
         "arabic": "هٰذَا أَحْمَدُ، وَهٰذَا مُحَمَّدٌ.",
-        "english": "This is Ahmad, and this is Muhammad."
+        "english": "This is Ahmad, and this is Muhammad.",
+        "uzbek": "Bu Ahmad, bu esa Muhammad."
       },
       {
         "arabic": "ذَهَبَ عُمَرُ إِلَى مَكَّةَ.",
-        "english": "Umar went to Makkah."
+        "english": "Umar went to Makkah.",
+        "uzbek": "Umar Makkaga bordi."
       },
       {
         "arabic": "هٰذَا كِتَابُ فَاطِمَةَ.",
-        "english": "This is Fatima's book."
+        "english": "This is Fatima's book.",
+        "uzbek": "Bu Fotimaning kitobi."
       },
       {
         "arabic": "رَجَعَتْ زَيْنَبُ مِنْ مِصْرَ.",
-        "english": "Zaynab came back from Egypt."
+        "english": "Zaynab came back from Egypt.",
+        "uzbek": "Zaynab Misrdan qaytdi."
       },
       {
         "arabic": "عِنْدِي قَلَمٌ أَحْمَرُ.",
-        "english": "I have a red pen."
+        "english": "I have a red pen.",
+        "uzbek": "Menda qizil qalam bor."
       },
       {
         "arabic": "هٰذَا بَيْتٌ أَبْيَضُ.",
-        "english": "This is a white house."
+        "english": "This is a white house.",
+        "uzbek": "Bu oq uy."
       }
     ],
     "quiz": [
@@ -2804,7 +3741,8 @@
           "مُحَمَّدٌ",
           "زَيْنَبُ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Qaysi ism tanvin oladi?"
       },
       {
         "question": "How do you say \"Umar went to Makkah.\"?",
@@ -2815,7 +3753,8 @@
           "ذَهَبَ عُمَرُ إِلَى مَكَّةِ.",
           "ذَهَبَ عُمَرٍ إِلَى مَكَّةَ."
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "\"Umar Makkaga bordi.\" qanday aytiladi?"
       },
       {
         "question": "How do you say \"Fatima's book\"?",
@@ -2826,7 +3765,8 @@
           "كِتَابٌ فَاطِمَةُ",
           "كِتَابُ فَاطِمَةَ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Fotimaning kitobi\" qanday aytiladi?"
       },
       {
         "question": "What does this mean?",
@@ -2837,7 +3777,14 @@
           "black",
           "big"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "oq",
+          "qizil",
+          "qora",
+          "katta"
+        ]
       },
       {
         "question": "After فِي, مِنْ or إِلَى, a word like مَكَّةُ ends in…",
@@ -2848,7 +3795,8 @@
           "ـٍ (tanween)",
           "ـٌ (tanween)"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "فِي, مِنْ yoki إِلَى dan keyin مَكَّةُ kabi so'z qanday tugaydi?"
       },
       {
         "question": "What does this mean?",
@@ -2859,7 +3807,14 @@
           "white",
           "beautiful"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "qizil",
+          "qora",
+          "oq",
+          "chiroyli"
+        ]
       }
     ]
   },
@@ -2867,65 +3822,81 @@
     "id": 23,
     "title": "مَسَاجِدُ",
     "topic": "Plurals Without Tanween",
+    "topicUz": "Tanvinsiz ko'pliklar",
     "explanation": "Some plurals also never take tanween. They look like مَسَاجِدُ (mosques) or مَفَاتِيحُ (keys): a long ā after the second letter, and two letters after it. Like the names in lesson 22, they end in ـَ after فِي, مِنْ, إِلَى: إِلَى مَدَارِسَ جَدِيدَةٍ. But with اَلْ or in iḍāfa they are normal again: فِي الْمَسَاجِدِ. Congratulations, this is the last lesson of Book 1!",
+    "explanationUz": "Ba'zi ko'pliklar ham hech qachon tanvin olmaydi. Ular مَسَاجِدُ (masjidlar) yoki مَفَاتِيحُ (kalitlar) ga o'xshaydi: ikkinchi harfdan keyin uzun ā, undan keyin ikki harf. 22-darsdagi ismlar kabi, فِي, مِنْ, إِلَى dan keyin ـَ bilan tugaydi: إِلَى مَدَارِسَ جَدِيدَةٍ. Lekin اَلْ bilan yoki izofada yana oddiy bo'ladi: فِي الْمَسَاجِدِ. Tabriklaymiz, bu 1-kitobning oxirgi darsi!",
     "words": [
       {
         "arabic": "مَسَاجِدُ",
-        "english": "mosques"
+        "english": "mosques",
+        "uzbek": "masjidlar"
       },
       {
         "arabic": "مَدَارِسُ",
-        "english": "schools"
+        "english": "schools",
+        "uzbek": "maktablar"
       },
       {
         "arabic": "مَكَاتِبُ",
-        "english": "offices / desks"
+        "english": "offices / desks",
+        "uzbek": "idoralar / partalar"
       },
       {
         "arabic": "مَفَاتِيحُ",
-        "english": "keys"
+        "english": "keys",
+        "uzbek": "kalitlar"
       },
       {
         "arabic": "شَوَارِعُ",
-        "english": "streets"
+        "english": "streets",
+        "uzbek": "ko'chalar"
       },
       {
         "arabic": "فَنَادِقُ",
-        "english": "hotels"
+        "english": "hotels",
+        "uzbek": "mehmonxonalar"
       },
       {
         "arabic": "نَوَافِذُ",
-        "english": "windows"
+        "english": "windows",
+        "uzbek": "derazalar"
       },
       {
         "arabic": "كَثِيرٌ",
-        "english": "many / a lot"
+        "english": "many / a lot",
+        "uzbek": "ko'p"
       }
     ],
     "examples": [
       {
         "arabic": "فِي الْمَدِينَةِ مَسَاجِدُ كَثِيرَةٌ.",
-        "english": "There are many mosques in the city."
+        "english": "There are many mosques in the city.",
+        "uzbek": "Shaharda masjidlar ko'p."
       },
       {
         "arabic": "هٰذِهِ مَفَاتِيحُ.",
-        "english": "These are keys."
+        "english": "These are keys.",
+        "uzbek": "Bular kalitlar."
       },
       {
         "arabic": "ذَهَبْتُ إِلَى مَدَارِسَ جَدِيدَةٍ.",
-        "english": "I went to new schools."
+        "english": "I went to new schools.",
+        "uzbek": "Men yangi maktablarga bordim."
       },
       {
         "arabic": "اَلْمَفَاتِيحُ عَلَى الْمَكْتَبِ.",
-        "english": "The keys are on the desk."
+        "english": "The keys are on the desk.",
+        "uzbek": "Kalitlar parta ustida."
       },
       {
         "arabic": "صَلَّيْتُ فِي مَسَاجِدِ الْمَدِينَةِ.",
-        "english": "I prayed in the mosques of the city."
+        "english": "I prayed in the mosques of the city.",
+        "uzbek": "Men shahar masjidlarida namoz o'qidim."
       },
       {
         "arabic": "فِي الشَّوَارِعِ سَيَّارَاتٌ كَثِيرَةٌ.",
-        "english": "There are many cars in the streets."
+        "english": "There are many cars in the streets.",
+        "uzbek": "Ko'chalarda mashinalar ko'p."
       }
     ],
     "quiz": [
@@ -2938,7 +3909,14 @@
           "keys",
           "streets"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "maktablar",
+          "masjidlar",
+          "kalitlar",
+          "ko'chalar"
+        ]
       },
       {
         "question": "How do you say \"to new schools\"?",
@@ -2949,7 +3927,8 @@
           "إِلَى مَدَارِسِ جَدِيدَةٌ",
           "إِلَى مَدَارِسَ جَدِيدَةٍ"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "\"Yangi maktablarga\" qanday aytiladi?"
       },
       {
         "question": "With اَلْ, these plurals are normal. How do you say \"in the mosques\"?",
@@ -2960,7 +3939,8 @@
           "فِي الْمَسَاجِدِ",
           "فِي مَسَاجِدٍ"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "questionUz": "اَلْ bilan bu ko'pliklar oddiy bo'ladi. \"Masjidlarda\" qanday aytiladi?"
       },
       {
         "question": "Which plural never takes tanween?",
@@ -2971,7 +3951,8 @@
           "بُيُوتٌ",
           "أَقْلَامٌ"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "questionUz": "Qaysi ko'plik hech qachon tanvin olmaydi?"
       },
       {
         "question": "What does this mean?",
@@ -2982,7 +3963,14 @@
           "I prayed in the mosque.",
           "There are many mosques in the city."
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "Shaharda bitta masjid bor.",
+          "Masjidlar shaharda.",
+          "Men masjidda namoz o'qidim.",
+          "Shaharda masjidlar ko'p."
+        ]
       },
       {
         "question": "What does this mean?",
@@ -2993,7 +3981,14 @@
           "windows",
           "offices"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "questionUz": "Bu nimani anglatadi?",
+        "optionsUz": [
+          "mehmonxonalar",
+          "ko'chalar",
+          "derazalar",
+          "idoralar"
+        ]
       }
     ]
   }

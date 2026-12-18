@@ -4,8 +4,12 @@
 //
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
-//  Runs a lesson's quiz and saves the best result.
+//  Runs a lesson's practice: word exercises made from the lesson's words,
+//  its grammar questions, then sentences to build. Saves the best result
+//  and sends missed words back to review.
 //
+
+import 'dart:math';
 
 import 'package:bloc/bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
@@ -23,35 +27,146 @@ part 'quiz_state.dart';
 class QuizCubit extends Cubit<QuizState> {
   final ContentFacade _content;
   final AppCache _cache;
+  final _random = Random();
 
   QuizCubit(this._content, this._cache) : super(const .initial());
 
-  Future<void> load(int lessonId) async {
+  Future<void> load(int lessonId, String lang) async {
     emit(state.copyWith(loadStatus: .loading()));
     final result = await _content.lesson(lessonId);
     result.fold(
       (e) => emit(state.copyWith(loadStatus: .fail(e))),
-      (value) => emit(QuizState.initial(loadStatus: .success(), lesson: value)),
+      (value) => emit(
+        QuizState.initial(
+          loadStatus: .success(),
+          lesson: value,
+          questions: buildExercises(value, lang, _random),
+        ),
+      ),
     );
   }
 
   void answer(int option) {
-    if (state.picked != null || state.isFinished) return;
-    final right = option == state.question!.answerIndex;
+    final q = state.question;
+    if (q == null || state.picked != null) return;
+    final right = option == q.answerIndex;
     emit(
-      state.copyWith(picked: option, correct: state.correct + (right ? 1 : 0)),
+      state.copyWith(
+        picked: option,
+        correct: state.correct + (right ? 1 : 0),
+        missed: right || q.kind == .question
+            ? state.missed
+            : {...state.missed, q.arabic!},
+      ),
+    );
+  }
+
+  void addTile(int tile) {
+    if (state.picked != null || state.built.contains(tile)) return;
+    emit(state.copyWith(built: [...state.built, tile]));
+  }
+
+  void removeTile(int position) {
+    if (state.picked != null) return;
+    emit(state.copyWith(built: [...state.built]..removeAt(position)));
+  }
+
+  void check() {
+    final q = state.question;
+    if (q == null || q.kind != .build || state.picked != null) return;
+    final right = state.built.map((i) => q.tiles[i]).join(' ') == q.arabic;
+    emit(
+      state.copyWith(
+        picked: right ? 0 : 1,
+        correct: state.correct + (right ? 1 : 0),
+      ),
     );
   }
 
   Future<void> next() async {
     if (state.picked == null) return;
-    final index = state.index + 1;
-    emit(state.copyWith(index: index, picked: null));
+    emit(state.copyWith(index: state.index + 1, picked: null, built: []));
     if (state.isFinished) {
       await _cache.saveLessonScore(state.lesson!.id, state.percent);
+      await _cache.markMissed(state.missed);
     }
   }
 
-  void restart() =>
-      emit(QuizState.initial(loadStatus: .success(), lesson: state.lesson));
+  void restart(String lang) => emit(
+    QuizState.initial(
+      loadStatus: .success(),
+      lesson: state.lesson,
+      questions: buildExercises(state.lesson!, lang, _random),
+    ),
+  );
+}
+
+/// Up to 6 word exercises (meaning, Arabic, listen in turn), the lesson's
+/// grammar questions in the user's language, then up to 2 sentences to build.
+List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
+  final words = [...lesson.words]..shuffle(random);
+  final result = <Exercise>[];
+  const kinds = [
+    ExerciseKind.meaning,
+    ExerciseKind.arabic,
+    ExerciseKind.listen,
+  ];
+  if (words.length >= 2) {
+    for (var i = 0; i < min(6, words.length); i++) {
+      final word = words[i];
+      final others = [...lesson.words.where((w) => w.arabic != word.arabic)]
+        ..shuffle(random);
+      final choices = [word, ...others.take(3)]..shuffle(random);
+      final kind = kinds[i % kinds.length];
+      final showMeaning = kind == .meaning;
+      result.add(
+        Exercise(
+          kind: kind,
+          prompt: word.meaningIn(lang),
+          arabic: word.arabic,
+          options: [
+            for (final c in choices) showMeaning ? c.meaningIn(lang) : c.arabic,
+          ],
+          answerIndex: choices.indexOf(word),
+        ),
+      );
+    }
+  }
+  for (final q in lesson.quiz) {
+    if (lang == 'uz' && q.questionUz == null) continue;
+    final uz = lang == 'uz';
+    final options = uz ? q.optionsUz ?? q.options : q.options;
+    // Content often puts the right answer first: shuffle the options.
+    final order = [for (var i = 0; i < options.length; i++) i]..shuffle(random);
+    result.add(
+      Exercise(
+        kind: .question,
+        prompt: uz ? q.questionUz! : q.question,
+        arabic: q.arabic,
+        options: [for (final i in order) options[i]],
+        answerIndex: order.indexOf(q.answerIndex),
+      ),
+    );
+  }
+  final sentences = [
+    for (final e in lesson.examples)
+      if (e.arabic.split(' ').length case final n when n >= 3 && n <= 7) e,
+  ]..shuffle(random);
+  for (final e in sentences.take(2)) {
+    final tiles = e.arabic.split(' ');
+    // Shuffle until the order changes, so the answer is never given away.
+    final shuffled = [...tiles];
+    for (var i = 0; i < 5 && shuffled.join(' ') == e.arabic; i++) {
+      shuffled.shuffle(random);
+    }
+    result.add(
+      Exercise(
+        kind: .build,
+        prompt: e.meaningIn(lang),
+        arabic: e.arabic,
+        tiles: shuffled,
+      ),
+    );
+  }
+  return result;
 }

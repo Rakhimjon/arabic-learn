@@ -6,6 +6,7 @@ import 'package:injectable/injectable.dart';
 
 import '../../domain/facades/content_facade.dart';
 import '../../domain/models/content/course_model.dart';
+import '../../domain/models/content/lesson_model.dart';
 import '../../domain/models/progress/progress.dart';
 import '../../infrastructure/services/cache/app_cache.dart';
 import '../var_status.dart';
@@ -19,13 +20,11 @@ class CoursesCubit extends Cubit<CoursesState> {
   final AppCache _cache;
   late final StreamSubscription<void> _sub;
 
-  /// Lesson ids by course, to count passed lessons without reloading files.
-  final _lessonIds = <String, List<int>>{};
+  /// Lessons by course, to count passed lessons without reloading files.
+  final _lessons = <String, List<LessonModel>>{};
 
   CoursesCubit(this._content, this._cache) : super(const .initial()) {
-    _sub = _cache.progressChanges.listen(
-      (_) => emit(state.copyWith(passed: _passed())),
-    );
+    _sub = _cache.progressChanges.listen((_) => _refresh());
   }
 
   @override
@@ -42,26 +41,54 @@ class CoursesCubit extends Cubit<CoursesState> {
     ) async {
       for (final c in courses) {
         final lessons = await _content.lessons(c.id);
-        _lessonIds[c.id] = lessons.fold(
-          (_) => const [],
-          (l) => [for (final x in l) x.id],
-        );
+        _lessons[c.id] = lessons.fold((_) => const [], (l) => l);
       }
       emit(
         state.copyWith(
           loadStatus: .success(),
           courses: courses,
-          total: {for (final e in _lessonIds.entries) e.key: e.value.length},
-          passed: _passed(),
+          total: {for (final e in _lessons.entries) e.key: e.value.length},
         ),
       );
+      _refresh();
     });
   }
 
-  Map<String, int> _passed() => {
-    for (final e in _lessonIds.entries)
-      e.key: e.value
-          .where((id) => Progress.passed(_cache.lessonScore(id)))
-          .length,
-  };
+  void _refresh() {
+    final now = DateTime.now();
+    final (lesson, course) = _next();
+    emit(
+      state.copyWith(
+        passed: {
+          for (final e in _lessons.entries)
+            e.key: e.value
+                .where((l) => Progress.passed(_cache.lessonScore(l.id)))
+                .length,
+        },
+        next: lesson,
+        nextCourse: course,
+        streak: Progress.streak(_cache.activeDays, now),
+        due: _cache.deck.where((c) => c.isDue(now)).length,
+      ),
+    );
+  }
+
+  /// The last opened lesson until it is passed, then the one after it.
+  /// A new user gets the first lesson of the first course.
+  (LessonModel?, CourseModel?) _next() {
+    if (state.courses.isEmpty) return (null, null);
+    final last = _cache.lastLessonId;
+    for (final course in state.courses) {
+      final lessons = _lessons[course.id] ?? const [];
+      final i = lessons.indexWhere((l) => l.id == last);
+      if (i < 0) continue;
+      if (!Progress.passed(_cache.lessonScore(last!))) {
+        return (lessons[i], course);
+      }
+      return i + 1 < lessons.length ? (lessons[i + 1], course) : (null, null);
+    }
+    final first = state.courses.first;
+    final lessons = _lessons[first.id] ?? const [];
+    return lessons.isEmpty ? (null, null) : (lessons.first, first);
+  }
 }

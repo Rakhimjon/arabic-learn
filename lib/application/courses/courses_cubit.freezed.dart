@@ -16,7 +16,10 @@ mixin _$CoursesState {
 
  VarStatus get loadStatus; List<CourseModel> get courses;/// Lesson count by course id.
  Map<String, int> get total;/// Passed lessons by course id.
- Map<String, int> get passed;
+ Map<String, int> get passed;/// Lesson for the Continue card, and its course.
+ LessonModel? get next; CourseModel? get nextCourse;/// Days in a row with practice.
+ int get streak;/// Flashcards due now.
+ int get due;
 /// Create a copy of CoursesState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -27,16 +30,16 @@ $CoursesStateCopyWith<CoursesState> get copyWith => _$CoursesStateCopyWithImpl<C
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CoursesState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&const DeepCollectionEquality().equals(other.courses, courses)&&const DeepCollectionEquality().equals(other.total, total)&&const DeepCollectionEquality().equals(other.passed, passed));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CoursesState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&const DeepCollectionEquality().equals(other.courses, courses)&&const DeepCollectionEquality().equals(other.total, total)&&const DeepCollectionEquality().equals(other.passed, passed)&&(identical(other.next, next) || other.next == next)&&(identical(other.nextCourse, nextCourse) || other.nextCourse == nextCourse)&&(identical(other.streak, streak) || other.streak == streak)&&(identical(other.due, due) || other.due == due));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,const DeepCollectionEquality().hash(courses),const DeepCollectionEquality().hash(total),const DeepCollectionEquality().hash(passed));
+int get hashCode => Object.hash(runtimeType,loadStatus,const DeepCollectionEquality().hash(courses),const DeepCollectionEquality().hash(total),const DeepCollectionEquality().hash(passed),next,nextCourse,streak,due);
 
 @override
 String toString() {
-  return 'CoursesState(loadStatus: $loadStatus, courses: $courses, total: $total, passed: $passed)';
+  return 'CoursesState(loadStatus: $loadStatus, courses: $courses, total: $total, passed: $passed, next: $next, nextCourse: $nextCourse, streak: $streak, due: $due)';
 }
 
 
@@ -47,11 +50,11 @@ abstract mixin class $CoursesStateCopyWith<$Res>  {
   factory $CoursesStateCopyWith(CoursesState value, $Res Function(CoursesState) _then) = _$CoursesStateCopyWithImpl;
 @useResult
 $Res call({
- VarStatus loadStatus, List<CourseModel> courses, Map<String, int> total, Map<String, int> passed
+ VarStatus loadStatus, List<CourseModel> courses, Map<String, int> total, Map<String, int> passed, LessonModel? next, CourseModel? nextCourse, int streak, int due
 });
 
 
-
+$LessonModelCopyWith<$Res>? get next;$CourseModelCopyWith<$Res>? get nextCourse;
 
 }
 /// @nodoc
@@ -64,16 +67,44 @@ class _$CoursesStateCopyWithImpl<$Res>
 
 /// Create a copy of CoursesState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? courses = null,Object? total = null,Object? passed = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? courses = null,Object? total = null,Object? passed = null,Object? next = freezed,Object? nextCourse = freezed,Object? streak = null,Object? due = null,}) {
   return _then(_self.copyWith(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,courses: null == courses ? _self.courses : courses // ignore: cast_nullable_to_non_nullable
 as List<CourseModel>,total: null == total ? _self.total : total // ignore: cast_nullable_to_non_nullable
 as Map<String, int>,passed: null == passed ? _self.passed : passed // ignore: cast_nullable_to_non_nullable
-as Map<String, int>,
+as Map<String, int>,next: freezed == next ? _self.next : next // ignore: cast_nullable_to_non_nullable
+as LessonModel?,nextCourse: freezed == nextCourse ? _self.nextCourse : nextCourse // ignore: cast_nullable_to_non_nullable
+as CourseModel?,streak: null == streak ? _self.streak : streak // ignore: cast_nullable_to_non_nullable
+as int,due: null == due ? _self.due : due // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
+/// Create a copy of CoursesState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LessonModelCopyWith<$Res>? get next {
+    if (_self.next == null) {
+    return null;
+  }
 
+  return $LessonModelCopyWith<$Res>(_self.next!, (value) {
+    return _then(_self.copyWith(next: value));
+  });
+}/// Create a copy of CoursesState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CourseModelCopyWith<$Res>? get nextCourse {
+    if (_self.nextCourse == null) {
+    return null;
+  }
+
+  return $CourseModelCopyWith<$Res>(_self.nextCourse!, (value) {
+    return _then(_self.copyWith(nextCourse: value));
+  });
+}
 }
 
 
@@ -155,10 +186,10 @@ return initial(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  List<CourseModel> courses,  Map<String, int> total,  Map<String, int> passed)?  initial,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  List<CourseModel> courses,  Map<String, int> total,  Map<String, int> passed,  LessonModel? next,  CourseModel? nextCourse,  int streak,  int due)?  initial,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.courses,_that.total,_that.passed);case _:
+return initial(_that.loadStatus,_that.courses,_that.total,_that.passed,_that.next,_that.nextCourse,_that.streak,_that.due);case _:
   return orElse();
 
 }
@@ -176,10 +207,10 @@ return initial(_that.loadStatus,_that.courses,_that.total,_that.passed);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  List<CourseModel> courses,  Map<String, int> total,  Map<String, int> passed)  initial,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  List<CourseModel> courses,  Map<String, int> total,  Map<String, int> passed,  LessonModel? next,  CourseModel? nextCourse,  int streak,  int due)  initial,}) {final _that = this;
 switch (_that) {
 case _Initial():
-return initial(_that.loadStatus,_that.courses,_that.total,_that.passed);case _:
+return initial(_that.loadStatus,_that.courses,_that.total,_that.passed,_that.next,_that.nextCourse,_that.streak,_that.due);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -196,10 +227,10 @@ return initial(_that.loadStatus,_that.courses,_that.total,_that.passed);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  List<CourseModel> courses,  Map<String, int> total,  Map<String, int> passed)?  initial,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  List<CourseModel> courses,  Map<String, int> total,  Map<String, int> passed,  LessonModel? next,  CourseModel? nextCourse,  int streak,  int due)?  initial,}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.courses,_that.total,_that.passed);case _:
+return initial(_that.loadStatus,_that.courses,_that.total,_that.passed,_that.next,_that.nextCourse,_that.streak,_that.due);case _:
   return null;
 
 }
@@ -211,7 +242,7 @@ return initial(_that.loadStatus,_that.courses,_that.total,_that.passed);case _:
 
 
 class _Initial implements CoursesState {
-  const _Initial({this.loadStatus = const VarStatus(), final  List<CourseModel> courses = const [], final  Map<String, int> total = const {}, final  Map<String, int> passed = const {}}): _courses = courses,_total = total,_passed = passed;
+  const _Initial({this.loadStatus = const VarStatus(), final  List<CourseModel> courses = const [], final  Map<String, int> total = const {}, final  Map<String, int> passed = const {}, this.next, this.nextCourse, this.streak = 0, this.due = 0}): _courses = courses,_total = total,_passed = passed;
   
 
 @override@JsonKey() final  VarStatus loadStatus;
@@ -240,6 +271,13 @@ class _Initial implements CoursesState {
   return EqualUnmodifiableMapView(_passed);
 }
 
+/// Lesson for the Continue card, and its course.
+@override final  LessonModel? next;
+@override final  CourseModel? nextCourse;
+/// Days in a row with practice.
+@override@JsonKey() final  int streak;
+/// Flashcards due now.
+@override@JsonKey() final  int due;
 
 /// Create a copy of CoursesState
 /// with the given fields replaced by the non-null parameter values.
@@ -251,16 +289,16 @@ _$InitialCopyWith<_Initial> get copyWith => __$InitialCopyWithImpl<_Initial>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&const DeepCollectionEquality().equals(other._courses, _courses)&&const DeepCollectionEquality().equals(other._total, _total)&&const DeepCollectionEquality().equals(other._passed, _passed));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&const DeepCollectionEquality().equals(other._courses, _courses)&&const DeepCollectionEquality().equals(other._total, _total)&&const DeepCollectionEquality().equals(other._passed, _passed)&&(identical(other.next, next) || other.next == next)&&(identical(other.nextCourse, nextCourse) || other.nextCourse == nextCourse)&&(identical(other.streak, streak) || other.streak == streak)&&(identical(other.due, due) || other.due == due));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,const DeepCollectionEquality().hash(_courses),const DeepCollectionEquality().hash(_total),const DeepCollectionEquality().hash(_passed));
+int get hashCode => Object.hash(runtimeType,loadStatus,const DeepCollectionEquality().hash(_courses),const DeepCollectionEquality().hash(_total),const DeepCollectionEquality().hash(_passed),next,nextCourse,streak,due);
 
 @override
 String toString() {
-  return 'CoursesState.initial(loadStatus: $loadStatus, courses: $courses, total: $total, passed: $passed)';
+  return 'CoursesState.initial(loadStatus: $loadStatus, courses: $courses, total: $total, passed: $passed, next: $next, nextCourse: $nextCourse, streak: $streak, due: $due)';
 }
 
 
@@ -271,11 +309,11 @@ abstract mixin class _$InitialCopyWith<$Res> implements $CoursesStateCopyWith<$R
   factory _$InitialCopyWith(_Initial value, $Res Function(_Initial) _then) = __$InitialCopyWithImpl;
 @override @useResult
 $Res call({
- VarStatus loadStatus, List<CourseModel> courses, Map<String, int> total, Map<String, int> passed
+ VarStatus loadStatus, List<CourseModel> courses, Map<String, int> total, Map<String, int> passed, LessonModel? next, CourseModel? nextCourse, int streak, int due
 });
 
 
-
+@override $LessonModelCopyWith<$Res>? get next;@override $CourseModelCopyWith<$Res>? get nextCourse;
 
 }
 /// @nodoc
@@ -288,17 +326,45 @@ class __$InitialCopyWithImpl<$Res>
 
 /// Create a copy of CoursesState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? courses = null,Object? total = null,Object? passed = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? courses = null,Object? total = null,Object? passed = null,Object? next = freezed,Object? nextCourse = freezed,Object? streak = null,Object? due = null,}) {
   return _then(_Initial(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,courses: null == courses ? _self._courses : courses // ignore: cast_nullable_to_non_nullable
 as List<CourseModel>,total: null == total ? _self._total : total // ignore: cast_nullable_to_non_nullable
 as Map<String, int>,passed: null == passed ? _self._passed : passed // ignore: cast_nullable_to_non_nullable
-as Map<String, int>,
+as Map<String, int>,next: freezed == next ? _self.next : next // ignore: cast_nullable_to_non_nullable
+as LessonModel?,nextCourse: freezed == nextCourse ? _self.nextCourse : nextCourse // ignore: cast_nullable_to_non_nullable
+as CourseModel?,streak: null == streak ? _self.streak : streak // ignore: cast_nullable_to_non_nullable
+as int,due: null == due ? _self.due : due // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 
+/// Create a copy of CoursesState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LessonModelCopyWith<$Res>? get next {
+    if (_self.next == null) {
+    return null;
+  }
 
+  return $LessonModelCopyWith<$Res>(_self.next!, (value) {
+    return _then(_self.copyWith(next: value));
+  });
+}/// Create a copy of CoursesState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CourseModelCopyWith<$Res>? get nextCourse {
+    if (_self.nextCourse == null) {
+    return null;
+  }
+
+  return $CourseModelCopyWith<$Res>(_self.nextCourse!, (value) {
+    return _then(_self.copyWith(nextCourse: value));
+  });
+}
 }
 
 // dart format on

@@ -18,19 +18,25 @@ abstract class Words {
   static const String appearance = 'appearance';
   static const String backToLesson = 'back_to_lesson';
   static const String bestScore = 'best_score';
+  static const String buildSentence = 'build_sentence';
   static const String cancel = 'cancel';
+  static const String check = 'check';
   static const String close = 'close';
+  static const String continueLearning = 'continue_learning';
   static const String correct = 'correct';
   static const String correctOf = 'correct_of';
   static const String courses = 'courses';
   static const String dark = 'dark';
   static const String done = 'done';
   static const String dueTodayBox = 'due_today_box';
+  static const String dueWords = 'due_words';
   static const String en = 'en';
   static const String examples = 'examples';
   static const String explanation = 'explanation';
   static const String finish = 'finish';
+  static const String finishLesson = 'finish_lesson';
   static const String happenError = 'happen_error';
+  static const String howSay = 'how_say';
   static const String knewIt = 'knew_it';
   static const String language = 'language';
   static const String learnArabic = 'learn_arabic';
@@ -39,7 +45,9 @@ abstract class Words {
   static const String lessonsDone = 'lessons_done';
   static const String light = 'light';
   static const String listen = 'listen';
+  static const String listenPick = 'listen_pick';
   static const String locked = 'locked';
+  static const String missedToReview = 'missed_to_review';
   static const String newChat = 'new_chat';
   static const String newWords = 'new_words';
   static const String next = 'next';
@@ -70,6 +78,7 @@ abstract class Words {
   static const String soon = 'soon';
   static const String speed = 'speed';
   static const String startQuiz = 'start_quiz';
+  static const String streakDays = 'streak_days';
   static const String system = 'system';
   static const String tapToSee = 'tap_to_see';
   static const String testVoice = 'test_voice';
@@ -92,5 +101,6 @@ abstract class Words {
   static const String voiceFooterIos = 'voice_footer_ios';
   static const String voiceFooterWeb = 'voice_footer_web';
   static const String watchVideo = 'watch_video';
+  static const String whatMeans = 'what_means';
   static const String yes = 'yes';
 }

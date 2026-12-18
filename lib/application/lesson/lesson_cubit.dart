@@ -35,6 +35,15 @@ class LessonCubit extends Cubit<LessonState> {
     return super.close();
   }
 
+  static const steps = 4;
+
+  void setStep(int step) {
+    final id = state.lesson?.id;
+    if (id == null || step < 0 || step >= steps) return;
+    emit(state.copyWith(step: step));
+    _cache.saveLessonStep(id, step);
+  }
+
   Future<void> load(int lessonId) async {
     emit(state.copyWith(loadStatus: .loading()));
     final result = await _content.lesson(lessonId);
@@ -48,18 +57,21 @@ class LessonCubit extends Cubit<LessonState> {
           lesson: value,
           video: video,
           bestScore: _cache.lessonScore(value.id),
+          step: _cache.lessonStep(value.id),
         ),
       ),
     );
     // Opening a lesson puts its new words into the review deck.
     final lesson = state.lesson;
     if (lesson == null) return;
+    await _cache.setLastLesson(lesson.id);
     final now = DateTime.now();
     await _cache.addToDeck([
       for (final w in lesson.words)
         WordCard(
           arabic: w.arabic,
           meaning: w.english,
+          meaningUz: w.uzbek,
           image: w.image,
           lessonId: lesson.id,
           due: now,
