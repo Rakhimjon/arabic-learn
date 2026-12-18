@@ -52,7 +52,10 @@ class LessonTile extends StatelessWidget {
                 )
               : Icon(CupertinoIcons.lock_fill, size: 15, color: colors.hint),
         ),
-        title: Text(lesson.topic, style: context.textStyles.headline),
+        title: Text(
+          lesson.topicIn(context.locale.languageCode),
+          style: context.textStyles.headline,
+        ),
         subtitle: Row(
           children: [
             Text(Words.lessonNumber.tr(args: ['${lesson.number}'])),

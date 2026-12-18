@@ -91,7 +91,9 @@ class _CardScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      state.isFlipped ? card.meaning : Words.tapToSee.str,
+                      state.isFlipped
+                          ? card.meaningIn(context.locale.languageCode)
+                          : Words.tapToSee.str,
                       textAlign: .center,
                       style: state.isFlipped
                           ? context.textStyles.pageTitle

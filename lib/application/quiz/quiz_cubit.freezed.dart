@@ -14,8 +14,11 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$QuizState {
 
- VarStatus get loadStatus; LessonModel? get lesson; int get index;/// Option chosen for the current question; null until the user taps one.
- int? get picked; int get correct;
+ VarStatus get loadStatus; LessonModel? get lesson; List<Exercise> get questions; int get index;/// Option chosen for the current question; null until the user answers.
+/// For build questions: 0 = right, 1 = wrong.
+ int? get picked;/// Tile indexes placed so far (build questions).
+ List<int> get built; int get correct;/// Words answered wrong; they go back into today's review.
+ Set<String> get missed;
 /// Create a copy of QuizState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -26,16 +29,16 @@ $QuizStateCopyWith<QuizState> get copyWith => _$QuizStateCopyWithImpl<QuizState>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QuizState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.index, index) || other.index == index)&&(identical(other.picked, picked) || other.picked == picked)&&(identical(other.correct, correct) || other.correct == correct));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QuizState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&const DeepCollectionEquality().equals(other.questions, questions)&&(identical(other.index, index) || other.index == index)&&(identical(other.picked, picked) || other.picked == picked)&&const DeepCollectionEquality().equals(other.built, built)&&(identical(other.correct, correct) || other.correct == correct)&&const DeepCollectionEquality().equals(other.missed, missed));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,lesson,index,picked,correct);
+int get hashCode => Object.hash(runtimeType,loadStatus,lesson,const DeepCollectionEquality().hash(questions),index,picked,const DeepCollectionEquality().hash(built),correct,const DeepCollectionEquality().hash(missed));
 
 @override
 String toString() {
-  return 'QuizState(loadStatus: $loadStatus, lesson: $lesson, index: $index, picked: $picked, correct: $correct)';
+  return 'QuizState(loadStatus: $loadStatus, lesson: $lesson, questions: $questions, index: $index, picked: $picked, built: $built, correct: $correct, missed: $missed)';
 }
 
 
@@ -46,7 +49,7 @@ abstract mixin class $QuizStateCopyWith<$Res>  {
   factory $QuizStateCopyWith(QuizState value, $Res Function(QuizState) _then) = _$QuizStateCopyWithImpl;
 @useResult
 $Res call({
- VarStatus loadStatus, LessonModel? lesson, int index, int? picked, int correct
+ VarStatus loadStatus, LessonModel? lesson, List<Exercise> questions, int index, int? picked, List<int> built, int correct, Set<String> missed
 });
 
 
@@ -63,14 +66,17 @@ class _$QuizStateCopyWithImpl<$Res>
 
 /// Create a copy of QuizState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? index = null,Object? picked = freezed,Object? correct = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? questions = null,Object? index = null,Object? picked = freezed,Object? built = null,Object? correct = null,Object? missed = null,}) {
   return _then(_self.copyWith(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
-as LessonModel?,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
+as LessonModel?,questions: null == questions ? _self.questions : questions // ignore: cast_nullable_to_non_nullable
+as List<Exercise>,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
 as int,picked: freezed == picked ? _self.picked : picked // ignore: cast_nullable_to_non_nullable
-as int?,correct: null == correct ? _self.correct : correct // ignore: cast_nullable_to_non_nullable
-as int,
+as int?,built: null == built ? _self.built : built // ignore: cast_nullable_to_non_nullable
+as List<int>,correct: null == correct ? _self.correct : correct // ignore: cast_nullable_to_non_nullable
+as int,missed: null == missed ? _self.missed : missed // ignore: cast_nullable_to_non_nullable
+as Set<String>,
   ));
 }
 /// Create a copy of QuizState
@@ -167,10 +173,10 @@ return initial(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  LessonModel? lesson,  int index,  int? picked,  int correct)?  initial,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  LessonModel? lesson,  List<Exercise> questions,  int index,  int? picked,  List<int> built,  int correct,  Set<String> missed)?  initial,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lesson,_that.index,_that.picked,_that.correct);case _:
+return initial(_that.loadStatus,_that.lesson,_that.questions,_that.index,_that.picked,_that.built,_that.correct,_that.missed);case _:
   return orElse();
 
 }
@@ -188,10 +194,10 @@ return initial(_that.loadStatus,_that.lesson,_that.index,_that.picked,_that.corr
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  LessonModel? lesson,  int index,  int? picked,  int correct)  initial,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  LessonModel? lesson,  List<Exercise> questions,  int index,  int? picked,  List<int> built,  int correct,  Set<String> missed)  initial,}) {final _that = this;
 switch (_that) {
 case _Initial():
-return initial(_that.loadStatus,_that.lesson,_that.index,_that.picked,_that.correct);case _:
+return initial(_that.loadStatus,_that.lesson,_that.questions,_that.index,_that.picked,_that.built,_that.correct,_that.missed);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -208,10 +214,10 @@ return initial(_that.loadStatus,_that.lesson,_that.index,_that.picked,_that.corr
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  LessonModel? lesson,  int index,  int? picked,  int correct)?  initial,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  LessonModel? lesson,  List<Exercise> questions,  int index,  int? picked,  List<int> built,  int correct,  Set<String> missed)?  initial,}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lesson,_that.index,_that.picked,_that.correct);case _:
+return initial(_that.loadStatus,_that.lesson,_that.questions,_that.index,_that.picked,_that.built,_that.correct,_that.missed);case _:
   return null;
 
 }
@@ -223,15 +229,41 @@ return initial(_that.loadStatus,_that.lesson,_that.index,_that.picked,_that.corr
 
 
 class _Initial extends QuizState {
-  const _Initial({this.loadStatus = const VarStatus(), this.lesson, this.index = 0, this.picked, this.correct = 0}): super._();
+  const _Initial({this.loadStatus = const VarStatus(), this.lesson, final  List<Exercise> questions = const [], this.index = 0, this.picked, final  List<int> built = const [], this.correct = 0, final  Set<String> missed = const {}}): _questions = questions,_built = built,_missed = missed,super._();
   
 
 @override@JsonKey() final  VarStatus loadStatus;
 @override final  LessonModel? lesson;
+ final  List<Exercise> _questions;
+@override@JsonKey() List<Exercise> get questions {
+  if (_questions is EqualUnmodifiableListView) return _questions;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_questions);
+}
+
 @override@JsonKey() final  int index;
-/// Option chosen for the current question; null until the user taps one.
+/// Option chosen for the current question; null until the user answers.
+/// For build questions: 0 = right, 1 = wrong.
 @override final  int? picked;
+/// Tile indexes placed so far (build questions).
+ final  List<int> _built;
+/// Tile indexes placed so far (build questions).
+@override@JsonKey() List<int> get built {
+  if (_built is EqualUnmodifiableListView) return _built;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_built);
+}
+
 @override@JsonKey() final  int correct;
+/// Words answered wrong; they go back into today's review.
+ final  Set<String> _missed;
+/// Words answered wrong; they go back into today's review.
+@override@JsonKey() Set<String> get missed {
+  if (_missed is EqualUnmodifiableSetView) return _missed;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableSetView(_missed);
+}
+
 
 /// Create a copy of QuizState
 /// with the given fields replaced by the non-null parameter values.
@@ -243,16 +275,16 @@ _$InitialCopyWith<_Initial> get copyWith => __$InitialCopyWithImpl<_Initial>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.index, index) || other.index == index)&&(identical(other.picked, picked) || other.picked == picked)&&(identical(other.correct, correct) || other.correct == correct));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&const DeepCollectionEquality().equals(other._questions, _questions)&&(identical(other.index, index) || other.index == index)&&(identical(other.picked, picked) || other.picked == picked)&&const DeepCollectionEquality().equals(other._built, _built)&&(identical(other.correct, correct) || other.correct == correct)&&const DeepCollectionEquality().equals(other._missed, _missed));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,lesson,index,picked,correct);
+int get hashCode => Object.hash(runtimeType,loadStatus,lesson,const DeepCollectionEquality().hash(_questions),index,picked,const DeepCollectionEquality().hash(_built),correct,const DeepCollectionEquality().hash(_missed));
 
 @override
 String toString() {
-  return 'QuizState.initial(loadStatus: $loadStatus, lesson: $lesson, index: $index, picked: $picked, correct: $correct)';
+  return 'QuizState.initial(loadStatus: $loadStatus, lesson: $lesson, questions: $questions, index: $index, picked: $picked, built: $built, correct: $correct, missed: $missed)';
 }
 
 
@@ -263,7 +295,7 @@ abstract mixin class _$InitialCopyWith<$Res> implements $QuizStateCopyWith<$Res>
   factory _$InitialCopyWith(_Initial value, $Res Function(_Initial) _then) = __$InitialCopyWithImpl;
 @override @useResult
 $Res call({
- VarStatus loadStatus, LessonModel? lesson, int index, int? picked, int correct
+ VarStatus loadStatus, LessonModel? lesson, List<Exercise> questions, int index, int? picked, List<int> built, int correct, Set<String> missed
 });
 
 
@@ -280,14 +312,17 @@ class __$InitialCopyWithImpl<$Res>
 
 /// Create a copy of QuizState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? index = null,Object? picked = freezed,Object? correct = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? questions = null,Object? index = null,Object? picked = freezed,Object? built = null,Object? correct = null,Object? missed = null,}) {
   return _then(_Initial(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
-as LessonModel?,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
+as LessonModel?,questions: null == questions ? _self._questions : questions // ignore: cast_nullable_to_non_nullable
+as List<Exercise>,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
 as int,picked: freezed == picked ? _self.picked : picked // ignore: cast_nullable_to_non_nullable
-as int?,correct: null == correct ? _self.correct : correct // ignore: cast_nullable_to_non_nullable
-as int,
+as int?,built: null == built ? _self._built : built // ignore: cast_nullable_to_non_nullable
+as List<int>,correct: null == correct ? _self.correct : correct // ignore: cast_nullable_to_non_nullable
+as int,missed: null == missed ? _self._missed : missed // ignore: cast_nullable_to_non_nullable
+as Set<String>,
   ));
 }
 

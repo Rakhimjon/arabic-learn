@@ -17,6 +17,10 @@ abstract class LessonModel with _$LessonModel {
     /// English topic, e.g. "This is…"
     required String topic,
     required String explanation,
+
+    /// Uzbek (Latin) topic and explanation; English is shown when missing.
+    String? topicUz,
+    String? explanationUz,
     @Default([]) List<WordModel> words,
     @Default([]) List<ExampleModel> examples,
     @Default([]) List<QuizQuestionModel> quiz,
@@ -27,6 +31,11 @@ abstract class LessonModel with _$LessonModel {
 
   /// Number inside its course: 201 -> 1, 1003 -> 3.
   int get number => id % 100;
+
+  String topicIn(String lang) => lang == 'uz' ? topicUz ?? topic : topic;
+
+  String explanationIn(String lang) =>
+      lang == 'uz' ? explanationUz ?? explanation : explanation;
 }
 
 @freezed
@@ -34,10 +43,15 @@ abstract class WordModel with _$WordModel {
   const factory WordModel({
     required String arabic,
     required String english,
+    String? uzbek,
 
     /// Picture in assets/images/words, without ".svg"; null when none.
     String? image,
   }) = _WordModel;
+
+  const WordModel._();
+
+  String meaningIn(String lang) => lang == 'uz' ? uzbek ?? english : english;
 
   factory WordModel.fromJson(Map<String, dynamic> json) =>
       _$WordModelFromJson(json);
@@ -48,7 +62,12 @@ abstract class ExampleModel with _$ExampleModel {
   const factory ExampleModel({
     required String arabic,
     required String english,
+    String? uzbek,
   }) = _ExampleModel;
+
+  const ExampleModel._();
+
+  String meaningIn(String lang) => lang == 'uz' ? uzbek ?? english : english;
 
   factory ExampleModel.fromJson(Map<String, dynamic> json) =>
       _$ExampleModelFromJson(json);
@@ -61,6 +80,11 @@ abstract class QuizQuestionModel with _$QuizQuestionModel {
     String? arabic,
     required List<String> options,
     required int answerIndex,
+
+    /// Uzbek question and options. In Uzbek the question is asked only when
+    /// questionUz is set; options fall back to [options] (often Arabic).
+    String? questionUz,
+    List<String>? optionsUz,
   }) = _QuizQuestionModel;
 
   factory QuizQuestionModel.fromJson(Map<String, dynamic> json) =>

@@ -1,0 +1,88 @@
+//
+//  quiz_exercises_test.dart
+//  arabic_learn
+//
+//  Created by Rakhim Abdullayev on 18.12.2026.
+//
+//  Practice exercises made from a lesson: language, answers and sentence tiles.
+//
+
+import 'dart:math';
+
+import 'package:arabic_learn/application/quiz/quiz_cubit.dart';
+import 'package:arabic_learn/domain/models/content/lesson_model.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  const lesson = LessonModel(
+    id: 1,
+    title: 'هٰذَا',
+    topic: 'This is',
+    explanation: '',
+    words: [
+      WordModel(arabic: 'بَيْتٌ', english: 'a house', uzbek: 'uy'),
+      WordModel(arabic: 'بَابٌ', english: 'a door', uzbek: 'eshik'),
+      WordModel(arabic: 'قَلَمٌ', english: 'a pen', uzbek: 'ruchka'),
+      WordModel(arabic: 'كِتَابٌ', english: 'a book'),
+    ],
+    examples: [
+      ExampleModel(
+        arabic: 'هٰذَا بَيْتٌ كَبِيرٌ',
+        english: 'This is a big house.',
+      ),
+    ],
+    quiz: [
+      QuizQuestionModel(
+        question: 'English only',
+        options: ['a', 'b'],
+        answerIndex: 0,
+      ),
+      QuizQuestionModel(
+        question: 'Both',
+        questionUz: 'Ikkalasi',
+        options: ['a', 'b'],
+        answerIndex: 1,
+      ),
+    ],
+  );
+
+  test('word exercises point at the right answer, in Uzbek', () {
+    final list = buildExercises(lesson, 'uz', Random(1));
+    final words = list.where((e) => e.kind != .question && e.kind != .build);
+    expect(words, hasLength(4));
+    for (final e in words) {
+      final word = lesson.words.firstWhere((w) => w.arabic == e.arabic);
+      expect(e.answer, e.kind == .meaning ? word.meaningIn('uz') : word.arabic);
+    }
+    expect(words.firstWhere((e) => e.arabic == 'كِتَابٌ').prompt, 'a book');
+  });
+
+  test('grammar questions without Uzbek are skipped in Uzbek only', () {
+    List<String> prompts(String lang) => [
+      for (final e in buildExercises(lesson, lang, Random(1)))
+        if (e.kind == .question) e.prompt,
+    ];
+    expect(prompts('uz'), ['Ikkalasi']);
+    expect(prompts('en'), ['English only', 'Both']);
+  });
+
+  test('sentence tiles are the words of the sentence, shuffled', () {
+    for (var seed = 0; seed < 20; seed++) {
+      final build = buildExercises(lesson, 'en', Random(seed)).last;
+      expect(build.kind, ExerciseKind.build);
+      expect([...build.tiles]..sort(), [...build.arabic!.split(' ')]..sort());
+      expect(build.tiles.join(' '), isNot(build.arabic));
+    }
+  });
+
+  test('grammar question options are shuffled with the answer kept', () {
+    for (var seed = 0; seed < 10; seed++) {
+      final q = buildExercises(
+        lesson,
+        'uz',
+        Random(seed),
+      ).firstWhere((e) => e.kind == .question);
+      expect(q.answer, 'b');
+    }
+  });
+}

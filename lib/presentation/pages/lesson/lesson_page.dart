@@ -36,25 +36,16 @@ class LessonPage extends StatelessWidget {
               SliverList.list(
                 children: [
                   _Header(lesson: lesson),
-                  _Practice(state: state),
-                  CupertinoListSection.insetGrouped(
-                    header: SectionHeader(Words.newWords.str),
-                    children: [
-                      for (final w in lesson.words)
-                        PhraseTile(
-                          arabic: w.arabic,
-                          meaning: w.english,
-                          image: w.image,
-                        ),
-                    ],
-                  ),
-                  CupertinoListSection.insetGrouped(
-                    header: SectionHeader(Words.examples.str),
-                    children: [
-                      for (final e in lesson.examples)
-                        PhraseTile(arabic: e.arabic, meaning: e.english),
-                    ],
-                  ),
+                  _Steps(step: state.step),
+                  ...switch (state.step) {
+                    0 => [_WordsStep(lesson: lesson)],
+                    1 => [_ExplanationStep(lesson: lesson)],
+                    2 => [_ExamplesStep(lesson: lesson)],
+                    _ => [_Practice(state: state)],
+                  },
+                  if (state.step < LessonCubit.steps - 1)
+                    _NextButton(step: state.step),
+                  const SizedBox(height: 24),
                 ],
               ),
           ],
@@ -64,7 +55,127 @@ class LessonPage extends StatelessWidget {
   );
 }
 
-/// Big Arabic title, topic and the explanation.
+/// Words, explanation, examples, practice: one step at a time, so a lesson
+/// is short screens instead of one long page. The step is remembered.
+class _Steps extends StatelessWidget {
+  final int step;
+
+  const _Steps({required this.step});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const .fromLTRB(16, 4, 16, 0),
+    child: CupertinoSlidingSegmentedControl<int>(
+      groupValue: step,
+      onValueChanged: (v) => _go(context, v!),
+      children: {
+        for (final (i, key) in [
+          Words.newWords,
+          Words.explanation,
+          Words.examples,
+          Words.practice,
+        ].indexed)
+          i: Padding(
+            padding: const .symmetric(vertical: 6),
+            child: Text(
+              key.str,
+              maxLines: 1,
+              overflow: .ellipsis,
+              style: const TextStyle(fontSize: 13),
+            ),
+          ),
+      },
+    ),
+  );
+}
+
+/// Opens [step] and scrolls back to the top of the lesson.
+void _go(BuildContext context, int step) {
+  context.read<LessonCubit>().setStep(step);
+  final position = Scrollable.maybeOf(context)?.position;
+  if (position != null && position.pixels > 0) position.jumpTo(0);
+}
+
+class _NextButton extends StatelessWidget {
+  final int step;
+
+  const _NextButton({required this.step});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const .fromLTRB(20, 8, 20, 0),
+    child: CupertinoButton.filled(
+      onPressed: () => _go(context, step + 1),
+      child: Text(
+        step == LessonCubit.steps - 2 ? Words.finishLesson.str : Words.next.str,
+      ),
+    ),
+  );
+}
+
+class _WordsStep extends StatelessWidget {
+  final LessonModel lesson;
+
+  const _WordsStep({required this.lesson});
+
+  @override
+  Widget build(BuildContext context) {
+    final lang = context.locale.languageCode;
+    return CupertinoListSection.insetGrouped(
+      header: SectionHeader(Words.newWords.str),
+      children: [
+        for (final w in lesson.words)
+          PhraseTile(
+            arabic: w.arabic,
+            meaning: w.meaningIn(lang),
+            image: w.image,
+          ),
+      ],
+    );
+  }
+}
+
+class _ExplanationStep extends StatelessWidget {
+  final LessonModel lesson;
+
+  const _ExplanationStep({required this.lesson});
+
+  @override
+  Widget build(BuildContext context) => CupertinoListSection.insetGrouped(
+    header: SectionHeader(Words.explanation.str),
+    children: [
+      Padding(
+        padding: const .fromLTRB(20, 14, 20, 16),
+        // Explanation mixes Latin and Arabic: Flutter's bidi algorithm
+        // keeps each Arabic run right to left inside the paragraph.
+        child: Text(
+          lesson.explanationIn(context.locale.languageCode),
+          style: context.textStyles.body.copyWith(height: 1.5),
+        ),
+      ),
+    ],
+  );
+}
+
+class _ExamplesStep extends StatelessWidget {
+  final LessonModel lesson;
+
+  const _ExamplesStep({required this.lesson});
+
+  @override
+  Widget build(BuildContext context) {
+    final lang = context.locale.languageCode;
+    return CupertinoListSection.insetGrouped(
+      header: SectionHeader(Words.examples.str),
+      children: [
+        for (final e in lesson.examples)
+          PhraseTile(arabic: e.arabic, meaning: e.meaningIn(lang)),
+      ],
+    );
+  }
+}
+
+/// Big Arabic title and the topic.
 class _Header extends StatelessWidget {
   final LessonModel lesson;
 
@@ -74,7 +185,7 @@ class _Header extends StatelessWidget {
   Widget build(BuildContext context) => CupertinoListSection.insetGrouped(
     children: [
       Padding(
-        padding: const .fromLTRB(20, 16, 20, 20),
+        padding: const .fromLTRB(20, 12, 20, 14),
         child: Column(
           crossAxisAlignment: .stretch,
           children: [
@@ -87,14 +198,10 @@ class _Header extends StatelessWidget {
               ),
             ),
             Text(
-              lesson.topic,
+              lesson.topicIn(context.locale.languageCode),
               textAlign: .center,
               style: context.textStyles.headline,
             ),
-            const SizedBox(height: 12),
-            // Explanation mixes English and Arabic: Flutter's bidi algorithm
-            // keeps each Arabic run right to left inside the paragraph.
-            Text(lesson.explanation, style: context.textStyles.body),
           ],
         ),
       ),
@@ -123,7 +230,7 @@ class _Practice extends StatelessWidget {
             trailing: const CupertinoListTileChevron(),
             onTap: () => launchUrl(video.watchUrl),
           ),
-        if (lesson.quiz.isNotEmpty)
+        if (lesson.quiz.isNotEmpty || lesson.words.length >= 2)
           CupertinoListTile(
             leading: const Icon(CupertinoIcons.checkmark_seal_fill),
             title: Text(Words.startQuiz.str),

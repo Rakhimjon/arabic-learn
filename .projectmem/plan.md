@@ -18,12 +18,18 @@ Decided 2026-12-16: never host Madinah book PDFs, scans or text. Books page link
 official free pages; lesson content is our own, in the books' order.
 - [ ] 1. Remote content: static JSON + SVG on Cloudflare Pages (custom subdomain), app loads it and falls back to bundled assets. Check: app works offline; changing JSON on server changes the app.
 - [ ] 2. Word pictures (9 done: Madinah 1 lesson 1): flat SVG illustrations (one style, 128x128, soft circle background) for concrete nouns, shown in PhraseTile. Check: Madinah 1 lesson 1 shows 9 pictures on iOS, Android, web.
-- [ ] 3. Full lessons: longer explanation, Uzbek + English meanings, more examples for every Madinah 1–3 lesson. Check: each lesson has uz text.
+- [ ] 3. Full lessons: longer explanation, Uzbek + English meanings, more examples for every Madinah 1–3 lesson. Check: each lesson has uz text. Done: Madinah 1 (uz + gaps vs Book1.pdf), Bayna 1A (32 lessons, uz). Left: Madinah 2–3 uz, Bayna 1B (needs PDF).
 - [x] 4. Practice: quiz screen from `quiz` in lesson JSON, best score saved, next lesson opens at 80%.
 - [x] Bottom tab bar (Darslar, Takrorlash, Sozlamalar) and flashcards with Leitner boxes, ported from the iOS app.
 - [ ] 5. Books page: links from books.json open in the browser.
 
 ## Next
+- [x] Lesson steps (words, explanation, examples, practice) with saved step.
+- [x] Practice: listen, pick, build-the-sentence; missed words back to review.
+- [x] Continue card, day streak, due count on the first tab.
+- [ ] Match pairs and harakah exercises.
+- [ ] Pictures for Madinah 1 lessons 2–23 and Bayna nouns.
+- [ ] Polish: bigger Arabic text option, VoiceOver labels, dark mode contrast check.
 _Queued, but not started._
 - [x] Videos: show the YouTube lesson from `assets/content/videos.json` on the lesson page (matched by `lessonID`).
 - [ ] Books: a page listing `assets/content/books.json` with links to open them.

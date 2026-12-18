@@ -57,4 +57,29 @@ void main() {
     final json = WordCard.fromJson(up.toJson());
     expect((json.box, json.due, json.arabic), (up.box, up.due, up.arabic));
   });
+
+  test('streak counts days in a row, ending today or yesterday', () {
+    final now = DateTime(2026, 3, 2, 9);
+    const key = Progress.dayKey;
+    expect(Progress.streak([], now), 0);
+    // Across a month end: Feb 28, Mar 1, Mar 2.
+    expect(
+      Progress.streak([
+        key(DateTime(2026, 2, 28)),
+        key(DateTime(2026, 3, 1)),
+        key(now),
+      ], now),
+      3,
+    );
+    // Nothing today yet: yesterday's streak still counts.
+    expect(
+      Progress.streak([
+        key(DateTime(2026, 2, 28)),
+        key(DateTime(2026, 3, 1)),
+      ], now),
+      2,
+    );
+    // A gap ends it.
+    expect(Progress.streak([key(DateTime(2026, 2, 27)), key(now)], now), 1);
+  });
 }
