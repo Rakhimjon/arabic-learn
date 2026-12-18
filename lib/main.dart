@@ -20,9 +20,11 @@ void main() {
   runZonedGuarded(
     () async {
       await setupConfigs();
-      // Sync is set up for web and Android; other platforms work offline.
+      // Sync is set up for web, Android and iOS; other platforms work offline.
       final firebase =
-          kIsWeb || defaultTargetPlatform == TargetPlatform.android;
+          kIsWeb ||
+          defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS;
       if (firebase) {
         await Firebase.initializeApp(
           options: DefaultFirebaseOptions.currentPlatform,

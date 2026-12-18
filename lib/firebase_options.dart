@@ -1,4 +1,4 @@
-// Firebase settings for project arabic-learning-be10c (web and Android),
+// Firebase settings for project arabic-learning-be10c (web, Android and iOS),
 // written by hand from the Firebase console in the same shape as
 // `flutterfire configure` output. These keys identify the app; access is
 // guarded by firestore.rules, not by keeping them secret.
@@ -12,8 +12,9 @@ class DefaultFirebaseOptions {
     if (kIsWeb) return web;
     return switch (defaultTargetPlatform) {
       TargetPlatform.android => android,
+      TargetPlatform.iOS => ios,
       _ => throw UnsupportedError(
-        'Firebase is set up for web and Android only.',
+        'Firebase is set up for web, Android and iOS only.',
       ),
     };
   }
@@ -34,5 +35,16 @@ class DefaultFirebaseOptions {
     messagingSenderId: '929398579537',
     projectId: 'arabic-learning-be10c',
     storageBucket: 'arabic-learning-be10c.firebasestorage.app',
+  );
+
+  static const ios = FirebaseOptions(
+    apiKey: 'AIzaSyB59G8YITXfpdZN6xt1JVckkBpzAemaRlM',
+    appId: '1:929398579537:ios:21aac41fed72c4e67af370',
+    messagingSenderId: '929398579537',
+    projectId: 'arabic-learning-be10c',
+    storageBucket: 'arabic-learning-be10c.firebasestorage.app',
+    iosClientId:
+        '929398579537-ievh56em7l556ovqm0je8e7h2miltvur.apps.googleusercontent.com',
+    iosBundleId: 'uz.arabiclearn.arabicLearn',
   );
 }

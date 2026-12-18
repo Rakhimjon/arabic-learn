@@ -14,6 +14,20 @@
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<!-- Google sign-in returns to the app through these schemes:
+	     reversed iOS client ID and Firebase encoded app ID. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.929398579537-ievh56em7l556ovqm0je8e7h2miltvur</string>
+				<string>app-1-929398579537-ios-21aac41fed72c4e67af370</string>
+			</array>
+		</dict>
+	</array>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Speaking practice listens while you say the Arabic word.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
