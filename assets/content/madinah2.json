@@ -611,7 +611,8 @@
       {
         "arabic": "سُوقٌ",
         "english": "a market",
-        "uzbek": "bozor"
+        "uzbek": "bozor",
+        "image": "market"
       },
       {
         "arabic": "لِأَنَّ",
@@ -968,7 +969,8 @@
       {
         "arabic": "طَالِبَةٌ",
         "english": "a female student",
-        "uzbek": "talaba qiz"
+        "uzbek": "talaba qiz",
+        "image": "female_student"
       },
       {
         "arabic": "جَوْعَانُ",
@@ -1161,7 +1163,8 @@
       {
         "arabic": "مَطْبَخٌ",
         "english": "a kitchen",
-        "uzbek": "oshxona"
+        "uzbek": "oshxona",
+        "image": "kitchen"
       },
       {
         "arabic": "مَكْتَبَةٌ",
@@ -1523,12 +1526,14 @@
       {
         "arabic": "سَيَّارَاتٌ",
         "english": "cars",
-        "uzbek": "mashinalar"
+        "uzbek": "mashinalar",
+        "image": "car"
       },
       {
         "arabic": "مُدَرِّسَاتٌ",
         "english": "female teachers",
-        "uzbek": "o'qituvchi ayollar"
+        "uzbek": "o'qituvchi ayollar",
+        "image": "female_teacher"
       },
       {
         "arabic": "رَأَيْتُكَ",
@@ -1553,7 +1558,8 @@
       {
         "arabic": "حَدِيقَةٌ",
         "english": "a garden",
-        "uzbek": "bog'"
+        "uzbek": "bog'",
+        "image": "garden"
       },
       {
         "arabic": "يَا عَبْدَ اللّٰهِ",
@@ -2853,17 +2859,20 @@
       {
         "arabic": "أَحْمَرُ / حَمْرَاءُ",
         "english": "red",
-        "uzbek": "qizil"
+        "uzbek": "qizil",
+        "image": "red"
       },
       {
         "arabic": "أَبْيَضُ / بَيْضَاءُ",
         "english": "white",
-        "uzbek": "oq"
+        "uzbek": "oq",
+        "image": "white"
       },
       {
         "arabic": "أَسْوَدُ / سَوْدَاءُ",
         "english": "black",
-        "uzbek": "qora"
+        "uzbek": "qora",
+        "image": "black"
       },
       {
         "arabic": "غَيْرُ",
@@ -3256,7 +3265,8 @@
       {
         "arabic": "قَمَرٌ",
         "english": "the moon",
-        "uzbek": "oy"
+        "uzbek": "oy",
+        "image": "moon"
       }
     ],
     "examples": [
@@ -3548,7 +3558,8 @@
       {
         "arabic": "كِتَابَانِ",
         "english": "two books (subject)",
-        "uzbek": "ikki kitob (ega)"
+        "uzbek": "ikki kitob (ega)",
+        "image": "book"
       },
       {
         "arabic": "كِتَابَيْنِ",

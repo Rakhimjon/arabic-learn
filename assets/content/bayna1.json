@@ -216,7 +216,8 @@
       {
         "arabic": "مُدَرِّسٌ",
         "english": "a teacher (m)",
-        "uzbek": "o'qituvchi (erkak)"
+        "uzbek": "o'qituvchi (erkak)",
+        "image": "teacher"
       },
       {
         "arabic": "مُهَنْدِسٌ",
@@ -231,7 +232,8 @@
       {
         "arabic": "طَالِبَةٌ",
         "english": "a student (f)",
-        "uzbek": "talaba qiz"
+        "uzbek": "talaba qiz",
+        "image": "female_student"
       }
     ],
     "examples": [
@@ -557,7 +559,8 @@
       {
         "arabic": "مُدَرِّسَةٌ",
         "english": "a teacher (f)",
-        "uzbek": "o'qituvchi (ayol)"
+        "uzbek": "o'qituvchi (ayol)",
+        "image": "female_teacher"
       }
     ],
     "examples": [
@@ -850,7 +853,8 @@
       {
         "arabic": "أُمٌّ",
         "english": "a mother",
-        "uzbek": "ona"
+        "uzbek": "ona",
+        "image": "mother"
       },
       {
         "arabic": "وَالِدٌ",
@@ -895,12 +899,14 @@
       {
         "arabic": "أَوْلَادٌ",
         "english": "children",
-        "uzbek": "bolalar"
+        "uzbek": "bolalar",
+        "image": "boy"
       },
       {
         "arabic": "طَالِبٌ",
         "english": "a student (m)",
-        "uzbek": "talaba"
+        "uzbek": "talaba",
+        "image": "student"
       }
     ],
     "examples": [
@@ -1037,17 +1043,20 @@
       {
         "arabic": "غُرْفَةٌ",
         "english": "a room",
-        "uzbek": "xona"
+        "uzbek": "xona",
+        "image": "room"
       },
       {
         "arabic": "حَمَّامٌ",
         "english": "a bathroom",
-        "uzbek": "hammom, yuvinish xonasi"
+        "uzbek": "hammom, yuvinish xonasi",
+        "image": "bathroom"
       },
       {
         "arabic": "مَسْجِدٌ",
         "english": "a mosque",
-        "uzbek": "masjid"
+        "uzbek": "masjid",
+        "image": "mosque"
       },
       {
         "arabic": "مُصَلًّى",
@@ -1057,7 +1066,8 @@
       {
         "arabic": "شَجَرَةٌ",
         "english": "a tree",
-        "uzbek": "daraxt"
+        "uzbek": "daraxt",
+        "image": "tree"
       },
       {
         "arabic": "نَظَّارَةٌ",
@@ -1531,27 +1541,32 @@
       {
         "arabic": "بَيْتٌ",
         "english": "a house",
-        "uzbek": "uy"
+        "uzbek": "uy",
+        "image": "house"
       },
       {
         "arabic": "بَابٌ",
         "english": "a door",
-        "uzbek": "eshik"
+        "uzbek": "eshik",
+        "image": "door"
       },
       {
         "arabic": "غُرْفَةُ نَوْمٍ",
         "english": "a bedroom",
-        "uzbek": "yotoqxona"
+        "uzbek": "yotoqxona",
+        "image": "room"
       },
       {
         "arabic": "غُرْفَةُ جُلُوسٍ",
         "english": "a living room",
-        "uzbek": "mehmonxona"
+        "uzbek": "mehmonxona",
+        "image": "room"
       },
       {
         "arabic": "مَطْبَخٌ",
         "english": "a kitchen",
-        "uzbek": "oshxona"
+        "uzbek": "oshxona",
+        "image": "kitchen"
       },
       {
         "arabic": "أَثَاثٌ",
@@ -1561,7 +1576,8 @@
       {
         "arabic": "سَرِيرٌ",
         "english": "a bed",
-        "uzbek": "karavot"
+        "uzbek": "karavot",
+        "image": "bed"
       },
       {
         "arabic": "أَرِيكَةٌ",
@@ -2055,7 +2071,8 @@
       {
         "arabic": "اَلسَّاعَةَ",
         "english": "at … o'clock",
-        "uzbek": "soat …da"
+        "uzbek": "soat …da",
+        "image": "watch"
       },
       {
         "arabic": "مُبَكِّرًا",
@@ -2080,7 +2097,8 @@
       {
         "arabic": "مَدْرَسَةٌ",
         "english": "a school",
-        "uzbek": "maktab"
+        "uzbek": "maktab",
+        "image": "school"
       },
       {
         "arabic": "صَبَاحٌ",
@@ -2429,7 +2447,8 @@
       {
         "arabic": "سَيَّارَةٌ",
         "english": "a car",
-        "uzbek": "mashina"
+        "uzbek": "mashina",
+        "image": "car"
       },
       {
         "arabic": "بِـ",
@@ -2595,7 +2614,8 @@
       {
         "arabic": "كِتَابٌ",
         "english": "a book",
-        "uzbek": "kitob"
+        "uzbek": "kitob",
+        "image": "book"
       },
       {
         "arabic": "كَبِيرٌ",
@@ -2909,7 +2929,8 @@
       {
         "arabic": "حَلِيبٌ",
         "english": "milk",
-        "uzbek": "sut"
+        "uzbek": "sut",
+        "image": "milk"
       },
       {
         "arabic": "شَايٌ",
@@ -3627,12 +3648,14 @@
       {
         "arabic": "الْمَسْجِدُ الْحَرَامُ",
         "english": "the Sacred Mosque",
-        "uzbek": "Masjidul Harom"
+        "uzbek": "Masjidul Harom",
+        "image": "mosque"
       },
       {
         "arabic": "الْمَسْجِدُ النَّبَوِيُّ",
         "english": "the Prophet's Mosque",
-        "uzbek": "Masjidi Nabaviy"
+        "uzbek": "Masjidi Nabaviy",
+        "image": "mosque"
       },
       {
         "arabic": "سَمِعَ / يَسْمَعُ",
@@ -4272,7 +4295,8 @@
       {
         "arabic": "مَدْرَسَةٌ",
         "english": "a school",
-        "uzbek": "maktab"
+        "uzbek": "maktab",
+        "image": "school"
       },
       {
         "arabic": "مُعَلِّمٌ",
@@ -4813,7 +4837,8 @@
       {
         "arabic": "طَبِيبٌ",
         "english": "a doctor",
-        "uzbek": "shifokor"
+        "uzbek": "shifokor",
+        "image": "doctor"
       },
       {
         "arabic": "عَمِلَ / يَعْمَلُ",
@@ -4828,7 +4853,8 @@
       {
         "arabic": "سَاعَةٌ",
         "english": "an hour; a clock",
-        "uzbek": "soat"
+        "uzbek": "soat",
+        "image": "watch"
       },
       {
         "arabic": "سَاعَاتٌ",
@@ -5165,7 +5191,8 @@
       {
         "arabic": "طُلَّابٌ",
         "english": "students",
-        "uzbek": "talabalar"
+        "uzbek": "talabalar",
+        "image": "student"
       },
       {
         "arabic": "مَرْحَلَةٌ مُتَوَسِّطَةٌ",
@@ -5301,27 +5328,32 @@
       {
         "arabic": "كَمِ السَّاعَةُ؟",
         "english": "what time is it?",
-        "uzbek": "soat necha?"
+        "uzbek": "soat necha?",
+        "image": "watch"
       },
       {
         "arabic": "السَّاعَةُ الْوَاحِدَةُ",
         "english": "one o'clock",
-        "uzbek": "soat bir"
+        "uzbek": "soat bir",
+        "image": "watch"
       },
       {
         "arabic": "السَّاعَةُ الثَّالِثَةُ",
         "english": "three o'clock",
-        "uzbek": "soat uch"
+        "uzbek": "soat uch",
+        "image": "watch"
       },
       {
         "arabic": "السَّاعَةُ الْحَادِيَةَ عَشْرَةَ",
         "english": "eleven o'clock",
-        "uzbek": "soat o'n bir"
+        "uzbek": "soat o'n bir",
+        "image": "watch"
       },
       {
         "arabic": "السَّاعَةُ الثَّانِيَةَ عَشْرَةَ",
         "english": "twelve o'clock",
-        "uzbek": "soat o'n ikki"
+        "uzbek": "soat o'n ikki",
+        "image": "watch"
       },
       {
         "arabic": "وَالرُّبْعُ",

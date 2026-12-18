@@ -548,7 +548,8 @@
       {
         "arabic": "مُدَرِّسٌ",
         "english": "a teacher",
-        "uzbek": "o'qituvchi"
+        "uzbek": "o'qituvchi",
+        "image": "teacher"
       },
       {
         "arabic": "مُسْلِمٌ",
@@ -858,7 +859,8 @@
       {
         "arabic": "مَطْبَخٌ",
         "english": "a kitchen",
-        "uzbek": "oshxona"
+        "uzbek": "oshxona",
+        "image": "kitchen"
       },
       {
         "arabic": "مَطْعَمٌ",
@@ -1000,7 +1002,8 @@
       {
         "arabic": "مِفْتَاحٌ",
         "english": "a key",
-        "uzbek": "kalit"
+        "uzbek": "kalit",
+        "image": "key"
       },
       {
         "arabic": "مِنْشَارٌ",
@@ -1670,7 +1673,8 @@
       {
         "arabic": "حَدِيقَةٌ",
         "english": "a garden",
-        "uzbek": "bog'"
+        "uzbek": "bog'",
+        "image": "garden"
       }
     ],
     "examples": [
@@ -2134,7 +2138,8 @@
       {
         "arabic": "طَبِيبٌ",
         "english": "a doctor",
-        "uzbek": "shifokor"
+        "uzbek": "shifokor",
+        "image": "doctor"
       },
       {
         "arabic": "مَرِضَ",
@@ -5255,17 +5260,20 @@
       {
         "arabic": "مَسَاجِدُ",
         "english": "mosques",
-        "uzbek": "masjidlar"
+        "uzbek": "masjidlar",
+        "image": "mosque"
       },
       {
         "arabic": "مَفَاتِيحُ",
         "english": "keys",
-        "uzbek": "kalitlar"
+        "uzbek": "kalitlar",
+        "image": "key"
       },
       {
         "arabic": "مَدَارِسُ",
         "english": "schools",
-        "uzbek": "maktablar"
+        "uzbek": "maktablar",
+        "image": "school"
       },
       {
         "arabic": "صَحْرَاءُ",
@@ -5275,7 +5283,8 @@
       {
         "arabic": "أَحْمَرُ",
         "english": "red",
-        "uzbek": "qizil"
+        "uzbek": "qizil",
+        "image": "red"
       },
       {
         "arabic": "غَضْبَانُ",

@@ -64,12 +64,14 @@
       {
         "arabic": "قَمِيصٌ",
         "english": "a shirt",
-        "uzbek": "ko'ylak"
+        "uzbek": "ko'ylak",
+        "image": "shirt"
       },
       {
         "arabic": "نَجْمٌ",
         "english": "a star",
-        "uzbek": "yulduz"
+        "uzbek": "yulduz",
+        "image": "star"
       }
     ],
     "examples": [
@@ -196,47 +198,56 @@
       {
         "arabic": "طَالِبٌ",
         "english": "a student",
-        "uzbek": "talaba"
+        "uzbek": "talaba",
+        "image": "student"
       },
       {
         "arabic": "مُدَرِّسٌ",
         "english": "a teacher",
-        "uzbek": "o'qituvchi"
+        "uzbek": "o'qituvchi",
+        "image": "teacher"
       },
       {
         "arabic": "طَبِيبٌ",
         "english": "a doctor",
-        "uzbek": "shifokor"
+        "uzbek": "shifokor",
+        "image": "doctor"
       },
       {
         "arabic": "تَاجِرٌ",
         "english": "a merchant",
-        "uzbek": "savdogar"
+        "uzbek": "savdogar",
+        "image": "merchant"
       },
       {
         "arabic": "وَلَدٌ",
         "english": "a boy",
-        "uzbek": "o'g'il bola"
+        "uzbek": "o'g'il bola",
+        "image": "boy"
       },
       {
         "arabic": "رَجُلٌ",
         "english": "a man",
-        "uzbek": "erkak"
+        "uzbek": "erkak",
+        "image": "man"
       },
       {
         "arabic": "كَلْبٌ",
         "english": "a dog",
-        "uzbek": "it"
+        "uzbek": "it",
+        "image": "dog"
       },
       {
         "arabic": "قِطٌّ",
         "english": "a cat",
-        "uzbek": "mushuk"
+        "uzbek": "mushuk",
+        "image": "cat"
       },
       {
         "arabic": "حِمَارٌ",
         "english": "a donkey",
-        "uzbek": "eshak"
+        "uzbek": "eshak",
+        "image": "donkey"
       }
     ],
     "examples": [
@@ -353,32 +364,38 @@
       {
         "arabic": "اَلْبَيْتُ",
         "english": "the house",
-        "uzbek": "uy (o'sha)"
+        "uzbek": "uy (o'sha)",
+        "image": "house"
       },
       {
         "arabic": "اَلْكِتَابُ",
         "english": "the book",
-        "uzbek": "kitob (o'sha)"
+        "uzbek": "kitob (o'sha)",
+        "image": "book"
       },
       {
         "arabic": "اَلْقَمَرُ",
         "english": "the moon (moon letter ق)",
-        "uzbek": "oy (qamariy harf ق)"
+        "uzbek": "oy (qamariy harf ق)",
+        "image": "moon"
       },
       {
         "arabic": "اَلشَّمْسُ",
         "english": "the sun (sun letter ش)",
-        "uzbek": "quyosh (shamsiy harf ش)"
+        "uzbek": "quyosh (shamsiy harf ش)",
+        "image": "sun"
       },
       {
         "arabic": "اَلنَّجْمُ",
         "english": "the star (sun letter ن)",
-        "uzbek": "yulduz (shamsiy harf ن)"
+        "uzbek": "yulduz (shamsiy harf ن)",
+        "image": "star"
       },
       {
         "arabic": "اَلرَّجُلُ",
         "english": "the man (sun letter ر)",
-        "uzbek": "erkak (shamsiy harf ر)"
+        "uzbek": "erkak (shamsiy harf ر)",
+        "image": "man"
       },
       {
         "arabic": "جَدِيدٌ",
@@ -543,27 +560,32 @@
       {
         "arabic": "اَلْفَصْلُ",
         "english": "the classroom",
-        "uzbek": "sinf"
+        "uzbek": "sinf",
+        "image": "classroom"
       },
       {
         "arabic": "اَلْمَطْبَخُ",
         "english": "the kitchen",
-        "uzbek": "oshxona"
+        "uzbek": "oshxona",
+        "image": "kitchen"
       },
       {
         "arabic": "اَلْحَمَّامُ",
         "english": "the bathroom",
-        "uzbek": "hammom"
+        "uzbek": "hammom",
+        "image": "bathroom"
       },
       {
         "arabic": "اَلْمُدِيرُ",
         "english": "the principal",
-        "uzbek": "direktor"
+        "uzbek": "direktor",
+        "image": "principal"
       },
       {
         "arabic": "اَلْكُرْسِيُّ",
         "english": "the chair",
-        "uzbek": "stul (o'sha)"
+        "uzbek": "stul (o'sha)",
+        "image": "chair"
       },
       {
         "arabic": "هِيَ",
@@ -573,7 +595,8 @@
       {
         "arabic": "اَلْغُرْفَةُ",
         "english": "the room",
-        "uzbek": "xona (o'sha)"
+        "uzbek": "xona (o'sha)",
+        "image": "room"
       }
     ],
     "examples": [
@@ -695,27 +718,32 @@
       {
         "arabic": "كِتَابُ بِلَالٍ",
         "english": "Bilal's book",
-        "uzbek": "Bilolning kitobi"
+        "uzbek": "Bilolning kitobi",
+        "image": "book"
       },
       {
         "arabic": "بَيْتُ الْمُدَرِّسِ",
         "english": "the teacher's house",
-        "uzbek": "o'qituvchining uyi"
+        "uzbek": "o'qituvchining uyi",
+        "image": "house"
       },
       {
         "arabic": "قَلَمُ الطَّالِبِ",
         "english": "the student's pen",
-        "uzbek": "talabaning qalami"
+        "uzbek": "talabaning qalami",
+        "image": "pen"
       },
       {
         "arabic": "بَابُ الْمَسْجِدِ",
         "english": "the door of the mosque",
-        "uzbek": "masjid eshigi"
+        "uzbek": "masjid eshigi",
+        "image": "door"
       },
       {
         "arabic": "مِفْتَاحُ الْبَيْتِ",
         "english": "the key of the house",
-        "uzbek": "uy kaliti"
+        "uzbek": "uy kaliti",
+        "image": "key"
       },
       {
         "arabic": "اِسْمٌ",
@@ -866,42 +894,50 @@
       {
         "arabic": "مَدْرَسَةٌ",
         "english": "a school",
-        "uzbek": "maktab"
+        "uzbek": "maktab",
+        "image": "school"
       },
       {
         "arabic": "سَيَّارَةٌ",
         "english": "a car",
-        "uzbek": "mashina"
+        "uzbek": "mashina",
+        "image": "car"
       },
       {
         "arabic": "سَاعَةٌ",
         "english": "a watch",
-        "uzbek": "soat"
+        "uzbek": "soat",
+        "image": "watch"
       },
       {
         "arabic": "نَافِذَةٌ",
         "english": "a window",
-        "uzbek": "deraza"
+        "uzbek": "deraza",
+        "image": "window"
       },
       {
         "arabic": "بِنْتٌ",
         "english": "a girl",
-        "uzbek": "qiz"
+        "uzbek": "qiz",
+        "image": "girl"
       },
       {
         "arabic": "أُمٌّ",
         "english": "a mother",
-        "uzbek": "ona"
+        "uzbek": "ona",
+        "image": "mother"
       },
       {
         "arabic": "طَالِبَةٌ",
         "english": "a (female) student",
-        "uzbek": "talaba qiz"
+        "uzbek": "talaba qiz",
+        "image": "female_student"
       },
       {
         "arabic": "مُدَرِّسَةٌ",
         "english": "a (female) teacher",
-        "uzbek": "o'qituvchi ayol"
+        "uzbek": "o'qituvchi ayol",
+        "image": "female_teacher"
       }
     ],
     "examples": [
@@ -1019,37 +1055,44 @@
       {
         "arabic": "شَجَرَةٌ",
         "english": "a tree",
-        "uzbek": "daraxt"
+        "uzbek": "daraxt",
+        "image": "tree"
       },
       {
         "arabic": "حَدِيقَةٌ",
         "english": "a garden",
-        "uzbek": "bog'"
+        "uzbek": "bog'",
+        "image": "garden"
       },
       {
         "arabic": "غُرْفَةٌ",
         "english": "a room",
-        "uzbek": "xona"
+        "uzbek": "xona",
+        "image": "room"
       },
       {
         "arabic": "طَاوِلَةٌ",
         "english": "a table",
-        "uzbek": "stol"
+        "uzbek": "stol",
+        "image": "table"
       },
       {
         "arabic": "بَقَرَةٌ",
         "english": "a cow",
-        "uzbek": "sigir"
+        "uzbek": "sigir",
+        "image": "cow"
       },
       {
         "arabic": "دَجَاجَةٌ",
         "english": "a hen",
-        "uzbek": "tovuq"
+        "uzbek": "tovuq",
+        "image": "hen"
       },
       {
         "arabic": "مُمَرِّضَةٌ",
         "english": "a nurse",
-        "uzbek": "hamshira"
+        "uzbek": "hamshira",
+        "image": "nurse"
       }
     ],
     "examples": [
@@ -1938,7 +1981,8 @@
       {
         "arabic": "اَلسُّوقُ",
         "english": "the market",
-        "uzbek": "bozor"
+        "uzbek": "bozor",
+        "image": "market"
       }
     ],
     "examples": [
@@ -2092,7 +2136,8 @@
       {
         "arabic": "مُدَرِّسُونَ",
         "english": "teachers",
-        "uzbek": "o'qituvchilar"
+        "uzbek": "o'qituvchilar",
+        "image": "teacher"
       },
       {
         "arabic": "مُسْلِمُونَ",
@@ -2102,17 +2147,20 @@
       {
         "arabic": "طُلَّابٌ",
         "english": "students",
-        "uzbek": "talabalar"
+        "uzbek": "talabalar",
+        "image": "student"
       },
       {
         "arabic": "رِجَالٌ",
         "english": "men",
-        "uzbek": "erkaklar"
+        "uzbek": "erkaklar",
+        "image": "man"
       },
       {
         "arabic": "أَوْلَادٌ",
         "english": "boys / children",
-        "uzbek": "o'g'il bolalar / bolalar"
+        "uzbek": "o'g'il bolalar / bolalar",
+        "image": "boy"
       },
       {
         "arabic": "ذَهَبُوا",
@@ -2275,17 +2323,20 @@
       {
         "arabic": "رِسَالَةٌ",
         "english": "a letter",
-        "uzbek": "xat"
+        "uzbek": "xat",
+        "image": "letter"
       },
       {
         "arabic": "تُفَّاحَةٌ",
         "english": "an apple",
-        "uzbek": "olma"
+        "uzbek": "olma",
+        "image": "apple"
       },
       {
         "arabic": "حَلِيبٌ",
         "english": "milk",
-        "uzbek": "sut"
+        "uzbek": "sut",
+        "image": "milk"
       }
     ],
     "examples": [
@@ -2625,32 +2676,38 @@
       {
         "arabic": "كُتُبٌ",
         "english": "books",
-        "uzbek": "kitoblar"
+        "uzbek": "kitoblar",
+        "image": "book"
       },
       {
         "arabic": "أَقْلَامٌ",
         "english": "pens",
-        "uzbek": "qalamlar"
+        "uzbek": "qalamlar",
+        "image": "pen"
       },
       {
         "arabic": "بُيُوتٌ",
         "english": "houses",
-        "uzbek": "uylar"
+        "uzbek": "uylar",
+        "image": "house"
       },
       {
         "arabic": "سَيَّارَاتٌ",
         "english": "cars",
-        "uzbek": "mashinalar"
+        "uzbek": "mashinalar",
+        "image": "car"
       },
       {
         "arabic": "أَبْوَابٌ",
         "english": "doors",
-        "uzbek": "eshiklar"
+        "uzbek": "eshiklar",
+        "image": "door"
       },
       {
         "arabic": "كِلَابٌ",
         "english": "dogs",
-        "uzbek": "itlar"
+        "uzbek": "itlar",
+        "image": "dog"
       },
       {
         "arabic": "دُرُوسٌ",
@@ -2660,7 +2717,8 @@
       {
         "arabic": "أَشْجَارٌ",
         "english": "trees",
-        "uzbek": "daraxtlar"
+        "uzbek": "daraxtlar",
+        "image": "tree"
       }
     ],
     "examples": [
@@ -2804,12 +2862,14 @@
       {
         "arabic": "طَالِبَاتٌ",
         "english": "female students",
-        "uzbek": "talaba qizlar"
+        "uzbek": "talaba qizlar",
+        "image": "female_student"
       },
       {
         "arabic": "مُدَرِّسَاتٌ",
         "english": "female teachers",
-        "uzbek": "o'qituvchi ayollar"
+        "uzbek": "o'qituvchi ayollar",
+        "image": "female_teacher"
       },
       {
         "arabic": "مُسْلِمَاتٌ",
@@ -2819,12 +2879,14 @@
       {
         "arabic": "مُمَرِّضَاتٌ",
         "english": "nurses (women)",
-        "uzbek": "hamshiralar"
+        "uzbek": "hamshiralar",
+        "image": "nurse"
       },
       {
         "arabic": "بَنَاتٌ",
         "english": "girls",
-        "uzbek": "qizlar"
+        "uzbek": "qizlar",
+        "image": "girl"
       },
       {
         "arabic": "أَخَوَاتٌ",
@@ -2962,27 +3024,32 @@
       {
         "arabic": "كِتَابَانِ",
         "english": "two books",
-        "uzbek": "ikkita kitob"
+        "uzbek": "ikkita kitob",
+        "image": "book"
       },
       {
         "arabic": "قَلَمَانِ",
         "english": "two pens",
-        "uzbek": "ikkita qalam"
+        "uzbek": "ikkita qalam",
+        "image": "pen"
       },
       {
         "arabic": "وَلَدَانِ",
         "english": "two boys",
-        "uzbek": "ikkita o'g'il bola"
+        "uzbek": "ikkita o'g'il bola",
+        "image": "boy"
       },
       {
         "arabic": "سَيَّارَتَانِ",
         "english": "two cars",
-        "uzbek": "ikkita mashina"
+        "uzbek": "ikkita mashina",
+        "image": "car"
       },
       {
         "arabic": "بِنْتَانِ",
         "english": "two girls",
-        "uzbek": "ikkita qiz"
+        "uzbek": "ikkita qiz",
+        "image": "girl"
       },
       {
         "arabic": "هٰذَانِ",
@@ -3309,32 +3376,38 @@
       {
         "arabic": "سَاعَةٌ وَاحِدَةٌ",
         "english": "one watch",
-        "uzbek": "bitta soat"
+        "uzbek": "bitta soat",
+        "image": "watch"
       },
       {
         "arabic": "بِنْتَانِ اثْنَتَانِ",
         "english": "two girls",
-        "uzbek": "ikkita qiz"
+        "uzbek": "ikkita qiz",
+        "image": "girl"
       },
       {
         "arabic": "ثَلَاثُ سَيَّارَاتٍ",
         "english": "three cars",
-        "uzbek": "uchta mashina"
+        "uzbek": "uchta mashina",
+        "image": "car"
       },
       {
         "arabic": "أَرْبَعُ غُرَفٍ",
         "english": "four rooms",
-        "uzbek": "to'rtta xona"
+        "uzbek": "to'rtta xona",
+        "image": "room"
       },
       {
         "arabic": "خَمْسُ مُدَرِّسَاتٍ",
         "english": "five (female) teachers",
-        "uzbek": "beshta o'qituvchi ayol"
+        "uzbek": "beshta o'qituvchi ayol",
+        "image": "female_teacher"
       },
       {
         "arabic": "سِتُّ طَالِبَاتٍ",
         "english": "six (female) students",
-        "uzbek": "oltita talaba qiz"
+        "uzbek": "oltita talaba qiz",
+        "image": "female_student"
       },
       {
         "arabic": "سَبْعُ شَجَرَاتٍ",
@@ -3354,7 +3427,8 @@
       {
         "arabic": "عَشْرُ بَنَاتٍ",
         "english": "ten girls",
-        "uzbek": "o'nta qiz"
+        "uzbek": "o'nta qiz",
+        "image": "girl"
       }
     ],
     "examples": [
@@ -3686,17 +3760,20 @@
       {
         "arabic": "أَحْمَرُ",
         "english": "red",
-        "uzbek": "qizil"
+        "uzbek": "qizil",
+        "image": "red"
       },
       {
         "arabic": "أَبْيَضُ",
         "english": "white",
-        "uzbek": "oq"
+        "uzbek": "oq",
+        "image": "white"
       },
       {
         "arabic": "أَسْوَدُ",
         "english": "black",
-        "uzbek": "qora"
+        "uzbek": "qora",
+        "image": "black"
       }
     ],
     "examples": [
@@ -3829,37 +3906,44 @@
       {
         "arabic": "مَسَاجِدُ",
         "english": "mosques",
-        "uzbek": "masjidlar"
+        "uzbek": "masjidlar",
+        "image": "mosque"
       },
       {
         "arabic": "مَدَارِسُ",
         "english": "schools",
-        "uzbek": "maktablar"
+        "uzbek": "maktablar",
+        "image": "school"
       },
       {
         "arabic": "مَكَاتِبُ",
         "english": "offices / desks",
-        "uzbek": "idoralar / partalar"
+        "uzbek": "idoralar / partalar",
+        "image": "desk"
       },
       {
         "arabic": "مَفَاتِيحُ",
         "english": "keys",
-        "uzbek": "kalitlar"
+        "uzbek": "kalitlar",
+        "image": "key"
       },
       {
         "arabic": "شَوَارِعُ",
         "english": "streets",
-        "uzbek": "ko'chalar"
+        "uzbek": "ko'chalar",
+        "image": "street"
       },
       {
         "arabic": "فَنَادِقُ",
         "english": "hotels",
-        "uzbek": "mehmonxonalar"
+        "uzbek": "mehmonxonalar",
+        "image": "hotel"
       },
       {
         "arabic": "نَوَافِذُ",
         "english": "windows",
-        "uzbek": "derazalar"
+        "uzbek": "derazalar",
+        "image": "window"
       },
       {
         "arabic": "كَثِيرٌ",
