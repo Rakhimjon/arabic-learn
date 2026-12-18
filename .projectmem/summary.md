@@ -20,8 +20,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Progress lives in Hive appBox: score_<lessonId> (best quiz %), step_<lessonId> (open lesson step), deck (map arabic -> WordCard with meaning + meaningUz, Leitner boxes 1-5, intervals 1/2/4/7/14 days), days (active day keys for the streak), last_lesson (Continue card). Next lesson opens at 80%. Word pictures are SVGs in assets/images/words named by the optional "image" field. [lib/infrastructure/services/cache/app_cache.dart]
 
 ## Notes
-- TTS lab lives in ~/tts-lab (uv venv, Python 3.12). Findings: facebook/mms-tts-ara has no harakat in its vocab (ignores tanween); Piper ar_JO-kareem reads harakat via espeak but uses pausal forms (بَيْتٌ -> bayt); ArTST (MBZUAI) is trained without diacritics, CC-BY-NC. XTTS-v2 needs CPML acceptance. [~/tts-lab]
-- gotcha: flutter_gemma web needs web/cache_api.js and web/opfs_helper.js (not shipped in the pub package; vendored from flutter_gemma@0.12.7 web/). The 2 GB Gemma 4 E2B web model fails in the Claude Chrome profile with QuotaExceededError in both Cache API and OPFS (streaming) modes, although the disk has 140 GB free. [web/index.html]
 - New feature: Add OPFS helper for large model storage and update dependencies [lib/infrastructure/services/tutor/tutor_service.dart]
 - New feature: Add OPFS helper for large model storage and update dependencies
 - New feature: Add OPFS helper for large model storage and update dependencies
@@ -30,6 +28,8 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - New feature: Add lesson steps, new exercises, Uzbek text and full Bayna Yadayk 1A [lib/application/courses/courses_cubit.dart]
 - Merge: Merge pull request #1 from Rakhimjon/feat/lesson-steps-bayna-uzbek
 - New feature: Add Uzbek and missing grammar points to Madinah 2 and 3 [assets/content/madinah2.json]
+- gotcha: after adding Firebase packages, a release web build showed a blank page (PlatformException channel-error firebase_core initializeCore: web plugin not registered). flutter clean + rebuild fixed it. Firebase is set up for web and Android only (lib/firebase_options.dart written by hand); iOS skips Firebase in main.dart. [lib/main.dart]
+- gotcha: after adding a web plugin (speech_to_text), flutter build web kept a stale .dart_tool/flutter_build/<hash>/web_plugin_registrant.dart without it (MissingPluginException on web). Delete that .dart_tool/flutter_build/<hash> dir and rebuild. [.dart_tool/flutter_build]
 
 ## Key files
 - `.env.dev.json`

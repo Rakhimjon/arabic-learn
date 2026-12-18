@@ -107,4 +107,19 @@ abstract class Words {
   static const String watchVideo = 'watch_video';
   static const String whatMeans = 'what_means';
   static const String yes = 'yes';
+  static const String sayAloud = 'say_aloud';
+  static const String tapToSpeak = 'tap_to_speak';
+  static const String listening = 'listening';
+  static const String youSaid = 'you_said';
+  static const String cantSpeak = 'cant_speak';
+  static const String micUnavailable = 'mic_unavailable';
+  static const String writeWord = 'write_word';
+  static const String onScreen = 'on_screen';
+  static const String inNotebook = 'in_notebook';
+  static const String traceHint = 'trace_hint';
+  static const String notebookHint = 'notebook_hint';
+  static const String compare = 'compare';
+  static const String clear = 'clear';
+  static const String wroteRight = 'wrote_right';
+  static const String wroteWrong = 'wrote_wrong';
 }

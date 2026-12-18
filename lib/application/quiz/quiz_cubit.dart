@@ -5,8 +5,8 @@
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
 //  Runs a lesson's practice: word exercises made from the lesson's words,
-//  its grammar questions, then sentences to build. Saves the best result
-//  and sends missed words back to review.
+//  its grammar questions, sentences to build, then one to say and one to
+//  write. Saves the best result and sends missed words back to review.
 //
 
 import 'dart:math';
@@ -83,6 +83,33 @@ class QuizCubit extends Cubit<QuizState> {
     );
   }
 
+  /// Speak and write: the recognizer or the learner says if it was right.
+  void mark(bool right) {
+    final q = state.question;
+    if (q == null || !q.kind.selfMarked || state.picked != null) return;
+    emit(
+      state.copyWith(
+        picked: right ? 0 : 1,
+        correct: state.correct + (right ? 1 : 0),
+        missed: right || q.kind != .write
+            ? state.missed
+            : {...state.missed, q.arabic!},
+      ),
+    );
+  }
+
+  /// "Can't speak now": drop the exercise instead of counting it wrong.
+  Future<void> skip() async {
+    if (state.picked != null || state.question == null) return;
+    emit(
+      state.copyWith(questions: [...state.questions]..removeAt(state.index)),
+    );
+    if (state.isFinished) {
+      await _cache.saveLessonScore(state.lesson!.id, state.percent);
+      await _cache.markMissed(state.missed);
+    }
+  }
+
   Future<void> next() async {
     if (state.picked == null) return;
     emit(state.copyWith(index: state.index + 1, picked: null, built: []));
@@ -102,7 +129,8 @@ class QuizCubit extends Cubit<QuizState> {
 }
 
 /// Up to 6 word exercises (meaning, Arabic, listen in turn), the lesson's
-/// grammar questions in the user's language, then up to 2 sentences to build.
+/// grammar questions in the user's language, up to 2 sentences to build,
+/// then one short sentence (or word) to say and one word to write.
 List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
   final words = [...lesson.words]..shuffle(random);
   final result = <Exercise>[];
@@ -168,5 +196,50 @@ List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
       ),
     );
   }
+  if (words.isEmpty) return result;
+  // Short sentences are easier to say in one breath; else a single word.
+  final say = [
+    for (final e in lesson.examples)
+      if (e.arabic.split(' ').length case final n when n >= 2 && n <= 5) e,
+  ];
+  if (say.isNotEmpty) {
+    final e = say[random.nextInt(say.length)];
+    result.add(
+      Exercise(kind: .speak, prompt: e.meaningIn(lang), arabic: e.arabic),
+    );
+  } else {
+    final w = words.last;
+    result.add(
+      Exercise(kind: .speak, prompt: w.meaningIn(lang), arabic: w.arabic),
+    );
+  }
+  final w = words.first;
+  result.add(
+    Exercise(kind: .write, prompt: w.meaningIn(lang), arabic: w.arabic),
+  );
   return result;
+}
+
+final _harakat = RegExp('[\u064B-\u065F\u0670\u0640]');
+final _notLetter = RegExp('[^\u0621-\u064A\\s]');
+
+/// Arabic without harakat, tatweel, punctuation and letter variants that
+/// speech recognizers write differently (أ إ آ ٱ, ة, ى).
+String plainArabic(String text) => text
+    .replaceAll(_harakat, '')
+    .replaceAll(RegExp('[أإآٱ]'), 'ا')
+    .replaceAll('ة', 'ه')
+    .replaceAll('ى', 'ي')
+    .replaceAll(_notLetter, ' ')
+    .trim()
+    .split(RegExp(r'\s+'))
+    .join(' ');
+
+/// Share of the target's words heard, 0 to 1. Recognizers drop harakat,
+/// so only the letters are compared.
+double speechMatch(String target, String heard) {
+  final want = plainArabic(target).split(' ');
+  final got = plainArabic(heard).split(' ').toSet();
+  if (want.first.isEmpty) return 0;
+  return want.where(got.contains).length / want.length;
 }

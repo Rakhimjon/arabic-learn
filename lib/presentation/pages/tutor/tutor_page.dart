@@ -15,6 +15,7 @@ import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart';
 import 'package:arabic_learn/presentation/widgets/ios_page.dart';
+import 'package:arabic_learn/presentation/widgets/listen_button.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' show SelectableText;
@@ -276,6 +277,9 @@ class _ChatState extends State<_Chat> {
       s.isAnswering && (s.messages.lastOrNull?.isUser ?? false);
 }
 
+/// Arabic words with the spaces between them, harakat included.
+final _arabicRuns = RegExp(r'[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*');
+
 final _arabicFont = GoogleFonts.notoNaskhArabic().fontFamily!;
 
 class _Bubble extends StatelessWidget {
@@ -287,6 +291,11 @@ class _Bubble extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.appColors;
     final user = message.isUser;
+    // The Arabic voice reads only the Arabic parts of a mixed answer.
+    final arabic = _arabicRuns
+        .allMatches(message.text)
+        .map((m) => m[0])
+        .join('، ');
     return Align(
       alignment: user
           ? AlignmentDirectional.centerEnd
@@ -303,13 +312,21 @@ class _Bubble extends StatelessWidget {
           color: user ? c.primary : c.surface,
           borderRadius: .circular(18),
         ),
-        child: SelectableText(
-          message.text.trim(),
-          style: context.textStyles.body.copyWith(
-            color: user ? c.onPrimary : c.textPrimary,
-            height: 1.7,
-            fontFamilyFallback: [_arabicFont],
-          ),
+        child: Column(
+          crossAxisAlignment: .start,
+          mainAxisSize: .min,
+          children: [
+            SelectableText(
+              message.text.trim(),
+              style: context.textStyles.body.copyWith(
+                color: user ? c.onPrimary : c.textPrimary,
+                height: 1.7,
+                fontFamilyFallback: [_arabicFont],
+              ),
+            ),
+            if (!user && arabic.isNotEmpty)
+              ListenButton(arabic: arabic, size: 20),
+          ],
         ),
       ),
     );

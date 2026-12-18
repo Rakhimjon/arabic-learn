@@ -14,6 +14,10 @@
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Speaking practice listens while you say the Arabic word.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Speaking practice checks how you said the Arabic word.</string>
 	<key>CFBundleName</key>
 	<string>arabic_learn</string>
 	<key>CFBundlePackageType</key>

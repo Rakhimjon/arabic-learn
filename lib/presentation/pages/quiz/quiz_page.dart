@@ -5,7 +5,7 @@
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
 //  A lesson's practice, shown as a full screen sheet: one exercise at a
-//  time (pick, listen, build the sentence), then the result.
+//  time (pick, listen, build the sentence, say, write), then the result.
 //
 
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart';
@@ -22,6 +22,7 @@ import 'package:go_router/go_router.dart';
 import '../../widgets/arabic_text.dart';
 import '../../widgets/ios_page.dart';
 import '../../widgets/listen_button.dart';
+import 'widgets/speak_write.dart';
 
 final _arabic = RegExp(r'[؀-ۿ]');
 
@@ -104,9 +105,11 @@ class _Question extends StatelessWidget {
           .arabic => Words.howSay.tr(args: [q.prompt]),
           .listen => Words.listenPick.str,
           .build => Words.buildSentence.str,
+          .speak => Words.sayAloud.str,
+          .write => Words.writeWord.str,
           .question => q.prompt,
         }, style: context.textStyles.pageTitle.copyWith(fontSize: 22)),
-        if (q.kind == .build)
+        if (q.kind.selfMarked)
           Padding(
             padding: const .only(top: 6),
             child: Text(q.prompt, style: context.textStyles.secondary),
@@ -116,7 +119,10 @@ class _Question extends StatelessWidget {
             padding: const .symmetric(vertical: 16),
             child: Center(child: ListenButton(arabic: q.arabic!, size: 56)),
           )
-        else if (q.arabic != null && q.kind != .arabic && q.kind != .build)
+        else if (q.arabic != null &&
+            q.kind != .arabic &&
+            q.kind != .build &&
+            q.kind != .write)
           Padding(
             padding: const .symmetric(vertical: 16),
             child: Row(
@@ -130,6 +136,10 @@ class _Question extends StatelessWidget {
         const SizedBox(height: 8),
         if (q.kind == .build)
           _Builder(state: state)
+        else if (q.kind == .speak)
+          Speaker(key: ValueKey(state.index), exercise: q, done: picked != null)
+        else if (q.kind == .write)
+          Writer(key: ValueKey(state.index), exercise: q, done: picked != null)
         else
           for (var i = 0; i < q.options.length; i++)
             _Option(

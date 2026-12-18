@@ -15,6 +15,15 @@ enum ExerciseKind {
 
   /// Put the words of a sentence in order.
   build,
+
+  /// Say the Arabic aloud; speech recognition checks it.
+  speak,
+
+  /// Write the Arabic on screen or in a notebook, then check yourself.
+  write;
+
+  /// Answered right or wrong as a whole, not by picking an option.
+  bool get selfMarked => this == build || this == speak || this == write;
 }
 
 class Exercise {
@@ -40,7 +49,7 @@ class Exercise {
     this.tiles = const [],
   });
 
-  String get answer => kind == .build ? arabic! : options[answerIndex];
+  String get answer => kind.selfMarked ? arabic! : options[answerIndex];
 }
 
 @freezed
@@ -54,7 +63,7 @@ abstract class QuizState with _$QuizState {
     @Default(0) int index,
 
     /// Option chosen for the current question; null until the user answers.
-    /// For build questions: 0 = right, 1 = wrong.
+    /// For build, speak and write: 0 = right, 1 = wrong.
     int? picked,
 
     /// Tile indexes placed so far (build questions).
@@ -72,7 +81,7 @@ abstract class QuizState with _$QuizState {
 
   bool get isRight =>
       picked != null &&
-      (question!.kind == .build
+      (question!.kind.selfMarked
           ? picked == 0
           : picked == question!.answerIndex);
 

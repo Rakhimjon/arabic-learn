@@ -48,7 +48,7 @@ void main() {
 
   test('word exercises point at the right answer, in Uzbek', () {
     final list = buildExercises(lesson, 'uz', Random(1));
-    final words = list.where((e) => e.kind != .question && e.kind != .build);
+    final words = list.where((e) => !e.kind.selfMarked && e.kind != .question);
     expect(words, hasLength(4));
     for (final e in words) {
       final word = lesson.words.firstWhere((w) => w.arabic == e.arabic);
@@ -68,7 +68,11 @@ void main() {
 
   test('sentence tiles are the words of the sentence, shuffled', () {
     for (var seed = 0; seed < 20; seed++) {
-      final build = buildExercises(lesson, 'en', Random(seed)).last;
+      final build = buildExercises(
+        lesson,
+        'en',
+        Random(seed),
+      ).lastWhere((e) => e.kind == .build);
       expect(build.kind, ExerciseKind.build);
       expect([...build.tiles]..sort(), [...build.arabic!.split(' ')]..sort());
       expect(build.tiles.join(' '), isNot(build.arabic));
@@ -84,5 +88,20 @@ void main() {
       ).firstWhere((e) => e.kind == .question);
       expect(q.answer, 'b');
     }
+  });
+
+  test('ends with one exercise to say and one word to write', () {
+    final list = buildExercises(lesson, 'uz', Random(3));
+    expect(list[list.length - 2].kind, ExerciseKind.speak);
+    expect(list.last.kind, ExerciseKind.write);
+    expect(lesson.words.map((w) => w.arabic), contains(list.last.arabic));
+  });
+
+  test('speech match ignores harakat and letter variants', () {
+    expect(speechMatch('هٰذَا بَيْتٌ كَبِيرٌ', 'هذا بيت كبير'), 1);
+    expect(speechMatch('مَدْرَسَةٌ', 'مدرسه.'), 1);
+    expect(speechMatch('أَنَا', 'انا'), 1);
+    expect(speechMatch('هٰذَا بَيْتٌ كَبِيرٌ', 'هذا بيت'), closeTo(0.67, 0.01));
+    expect(speechMatch('بَيْتٌ', ''), 0);
   });
 }
