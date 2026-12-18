@@ -11,13 +11,14 @@ import 'package:arabic_learn/application/device_info/device_info_cubit.dart';
 import 'package:arabic_learn/application/theme/theme_cubit.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
-import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
+import 'package:arabic_learn/infrastructure/services/sync/sync_service.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' show ThemeMode;
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../widgets/ios_page.dart';
+import 'widgets/sync_section.dart';
 import 'widgets/voice_section.dart';
 
 class SettingsPage extends StatelessWidget {
@@ -63,6 +64,7 @@ class SettingsPage extends StatelessWidget {
               ],
             ),
             const VoiceSection(),
+            const SyncSection(),
             CupertinoListSection.insetGrouped(
               header: SectionHeader(Words.progress.str),
               footer: SectionFooter(Words.progressFooter.str),
@@ -104,7 +106,7 @@ class SettingsPage extends StatelessWidget {
           isDestructiveAction: true,
           onPressed: () {
             Navigator.pop(context);
-            di<AppCache>().resetProgress();
+            di<SyncService>().resetProgress();
           },
           child: Text(Words.reset.str),
         ),

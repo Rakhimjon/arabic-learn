@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:arabic_learn/presentation/routes/app_router.dart';
 import 'package:easy_localization/easy_localization.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -12,12 +13,18 @@ import 'application/theme/theme_cubit.dart';
 import 'common/theme/themes.dart';
 import 'common/widgets/app.dart';
 import 'di.dart';
+import 'firebase_options.dart';
+import 'infrastructure/services/sync/sync_service.dart';
 
 void main() {
   runZonedGuarded(
     () async {
       await setupConfigs();
+      await Firebase.initializeApp(
+        options: DefaultFirebaseOptions.currentPlatform,
+      );
       await setupDI();
+      di<SyncService>().start();
 
       runApp(
         App(

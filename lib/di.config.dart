@@ -28,6 +28,8 @@ import 'package:arabic_learn/infrastructure/services/cache/cache_service.dart'
     as _i181;
 import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart'
     as _i826;
+import 'package:arabic_learn/infrastructure/services/sync/sync_service.dart'
+    as _i561;
 import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart'
     as _i117;
 import 'package:get_it/get_it.dart' as _i174;
@@ -65,6 +67,9 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.singleton<_i826.SpeechService>(
       () => _i826.SpeechService(gh<_i490.AppCache>()),
+    );
+    gh.singleton<_i561.SyncService>(
+      () => _i561.SyncService(gh<_i490.AppCache>()),
     );
     gh.factory<_i521.ReviewCubit>(
       () => _i521.ReviewCubit(gh<_i490.AppCache>()),

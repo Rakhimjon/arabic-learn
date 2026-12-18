@@ -1,6 +1,7 @@
 import 'package:hive_ce/hive.dart';
 
 import '../../../domain/models/progress/progress.dart';
+import '../../../domain/models/progress/progress_merge.dart';
 import '../../../domain/models/progress/word_card.dart';
 import 'package:injectable/injectable.dart';
 
@@ -107,7 +108,8 @@ class AppCache {
   Stream<void> get progressChanges => _box.watch().where(
     (e) =>
         const {'deck', 'days', 'last_lesson'}.contains(e.key) ||
-        '${e.key}'.startsWith('score_'),
+        '${e.key}'.startsWith('score_') ||
+        '${e.key}'.startsWith('step_'),
   );
 
   /// Deletes quiz scores and flashcards; theme and language stay.
@@ -119,6 +121,33 @@ class AppCache {
       (k) => '$k'.startsWith('score_') || '$k'.startsWith('step_'),
     ),
   ]);
+
+  /// All progress as plain JSON, for sync between devices.
+  ProgressJson exportProgress() => {
+    'scores': _byLesson('score_'),
+    'steps': _byLesson('step_'),
+    'deck': {for (final c in deck) c.arabic: c.toJson()},
+    'days': activeDays,
+    'last_lesson': lastLessonId,
+  };
+
+  /// Replaces local progress with [p] (already merged with this device's).
+  Future<void> importProgress(ProgressJson p) async {
+    await _box.putAll({
+      for (final e in (p['scores'] as Map? ?? const {}).entries)
+        'score_${e.key}': e.value,
+      for (final e in (p['steps'] as Map? ?? const {}).entries)
+        'step_${e.key}': e.value,
+      'deck': p['deck'] ?? const {},
+      'days': [...?(p['days'] as List?)?.cast<int>()],
+      if (p['last_lesson'] != null) 'last_lesson': p['last_lesson'],
+    });
+  }
+
+  Map<String, int> _byLesson(String prefix) => {
+    for (final k in _box.keys)
+      if ('$k'.startsWith(prefix)) '$k'.substring(prefix.length): _box.get(k),
+  };
 
   Future<void> _putDeck(Map<String, WordCard> cards) => _box.put('deck', {
     for (final e in cards.entries) e.key: e.value.toJson(),

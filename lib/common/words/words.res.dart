@@ -75,10 +75,15 @@ abstract class Words {
   static const String rightAnswerIs = 'right_answer_is';
   static const String seeScore = 'see_score';
   static const String settings = 'settings';
+  static const String signInApple = 'sign_in_apple';
+  static const String signInGoogle = 'sign_in_google';
+  static const String signOut = 'sign_out';
   static const String soon = 'soon';
   static const String speed = 'speed';
   static const String startQuiz = 'start_quiz';
   static const String streakDays = 'streak_days';
+  static const String sync = 'sync';
+  static const String syncFooter = 'sync_footer';
   static const String system = 'system';
   static const String tapToSee = 'tap_to_see';
   static const String testVoice = 'test_voice';

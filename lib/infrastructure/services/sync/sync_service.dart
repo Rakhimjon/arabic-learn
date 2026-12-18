@@ -1,0 +1,93 @@
+//
+//  sync_service.dart
+//  arabic_learn
+//
+//  Created by Rakhim Abdullayev on 18.12.2026.
+//
+//  Signs in with Google or Apple (Firebase Auth) and keeps progress the same
+//  on every device: one Firestore document per user, users/{uid}, merged
+//  with this device's progress both ways.
+//
+
+import 'dart:async';
+
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/foundation.dart';
+import 'package:injectable/injectable.dart';
+
+import '../../../domain/models/progress/progress_merge.dart';
+import '../cache/app_cache.dart';
+
+@Singleton()
+class SyncService {
+  final AppCache _cache;
+
+  SyncService(this._cache);
+
+  FirebaseAuth get _auth => FirebaseAuth.instance;
+
+  StreamSubscription<void>? _remote, _local;
+  Timer? _debounce;
+  ProgressJson? _lastRemote;
+
+  Stream<User?> get user => _auth.userChanges();
+
+  User? get currentUser => _auth.currentUser;
+
+  /// Call once at start: follows sign-in and sign-out.
+  void start() => _auth.authStateChanges().listen(_onUser);
+
+  Future<void> signInWithGoogle() => _signIn(GoogleAuthProvider());
+
+  Future<void> signInWithApple() =>
+      _signIn(AppleAuthProvider()..addScope('email'));
+
+  /// Progress stays on this device after sign-out.
+  Future<void> signOut() => _auth.signOut();
+
+  /// Deletes progress here and, when signed in, on every device; otherwise
+  /// the other devices would bring it straight back.
+  Future<void> resetProgress() async {
+    final user = currentUser;
+    _onUser(null);
+    if (user != null) await _doc(user).delete();
+    await _cache.resetProgress();
+    _onUser(user);
+  }
+
+  DocumentReference<Map<String, dynamic>> _doc(User user) =>
+      FirebaseFirestore.instance.collection('users').doc(user.uid);
+
+  Future<void> _signIn(AuthProvider provider) => kIsWeb
+      ? _auth.signInWithPopup(provider)
+      : _auth.signInWithProvider(provider);
+
+  void _onUser(User? user) {
+    _remote?.cancel();
+    _local?.cancel();
+    _debounce?.cancel();
+    _lastRemote = null;
+    if (user == null) return;
+    final doc = _doc(user);
+    // Another device saved: merge it in, and send back what only we have.
+    _remote = doc.snapshots().listen((snap) async {
+      final remote = snap.data() ?? const {};
+      _lastRemote = remote;
+      final local = _cache.exportProgress();
+      final merged = mergeProgress(local, remote);
+      if (!sameProgress(merged, local)) await _cache.importProgress(merged);
+      if (!sameProgress(merged, remote)) await doc.set(merged);
+    });
+    // This device learned something: save it after a short pause.
+    _local = _cache.progressChanges.listen((_) {
+      _debounce?.cancel();
+      _debounce = Timer(const Duration(seconds: 2), () async {
+        final remote = _lastRemote;
+        if (remote == null) return; // first snapshot not here yet
+        final merged = mergeProgress(_cache.exportProgress(), remote);
+        if (!sameProgress(merged, remote)) await doc.set(merged);
+      });
+    });
+  }
+}
