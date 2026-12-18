@@ -20,9 +20,9 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Progress lives in Hive appBox: score_<lessonId> (best quiz %), step_<lessonId> (open lesson step), deck (map arabic -> WordCard with meaning + meaningUz, Leitner boxes 1-5, intervals 1/2/4/7/14 days), days (active day keys for the streak), last_lesson (Continue card). Next lesson opens at 80%. Word pictures are SVGs in assets/images/words named by the optional "image" field. [lib/infrastructure/services/cache/app_cache.dart]
 - Practice ends with a speak exercise (speech_to_text, right when 80% of the target's words are heard; plainArabic drops harakat and letter variants; "Can't speak now" removes the exercise) and a write exercise (trace the faded word on a canvas, or write it in a notebook from memory, then self-check). Tutor answers have a listen button that reads only the Arabic parts. [lib/presentation/pages/quiz/widgets/speak_write.dart]
 - iOS plugins use Swift Package Manager for this project only (pubspec flutter.config.enable-swift-package-manager: true; global flutter config stays off). flutter_gemma, flutter_tts and large_file_handler have no SPM support and still come from CocoaPods. [pubspec.yaml]
+- Firebase sync and Google sign-in now run on web, Android and iOS. iOS app 1:929398579537:ios:21aac41fed72c4e67af370 (bundle uz.arabiclearn.arabicLearn) options live in lib/firebase_options.dart; Info.plist has the reversed client ID and encoded app ID URL schemes. No GoogleService-Info.plist. [lib/firebase_options.dart]
 
 ## Notes
-- New feature: Add OPFS helper for large model storage and update dependencies
 - New feature: Add OPFS helper for large model storage and update dependencies
 - Arabic TTS: Kokoro-82M and Qwen3-TTS have no Arabic (checked model cards 2026-12-17). Chatterbox Multilingual (MIT) supports ar and keeps harakat as tokens; it runs in ~/tts-lab/.venv-cb (needs setuptools<81 for perth's pkg_resources, device passed as a string 'mps'). It takes 15–55 s per line on an M1 Pro, so it is for offline pre-generation only. Output is in ~/tts-lab/compare_chatterbox.m4a. [~/tts-lab/run_chatterbox.py]
 - gotcha: book PDFs in ~/Downloads are scans (no text layer, >100MB so Read refuses). Render pages with PDFKit Swift tool (scratchpad tools/pdftext png). Bayna 1A: book page N = PDF page N+22, unit vocab index at PDF p257-258. res_generator 'continue' key breaks Words (reserved word).
@@ -32,6 +32,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - gotcha: after adding Firebase packages, a release web build showed a blank page (PlatformException channel-error firebase_core initializeCore: web plugin not registered). flutter clean + rebuild fixed it. Firebase is set up for web and Android only (lib/firebase_options.dart written by hand); iOS skips Firebase in main.dart. [lib/main.dart]
 - gotcha: after adding a web plugin (speech_to_text), flutter build web kept a stale .dart_tool/flutter_build/<hash>/web_plugin_registrant.dart without it (MissingPluginException on web). Delete that .dart_tool/flutter_build/<hash> dir and rebuild. [.dart_tool/flutter_build]
 - New feature: Add speaking and writing practice, read tutor answers aloud [lib/application/quiz/quiz_cubit.dart]
+- New feature: Add animations: step slide, answer pop and shake, card flip, confetti [lib/presentation/pages/lesson/lesson_page.dart]
 
 ## Key files
 - `.env.dev.json`
