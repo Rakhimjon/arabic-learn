@@ -11,6 +11,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../routes/routes_path.dart';
 import '../../widgets/ios_page.dart';
+import '../../widgets/motion.dart';
 import 'widgets/phrase_tile.dart';
 
 class LessonPage extends StatelessWidget {
@@ -37,12 +38,17 @@ class LessonPage extends StatelessWidget {
                 children: [
                   _Header(lesson: lesson),
                   _Steps(step: state.step),
-                  ...switch (state.step) {
-                    0 => [_WordsStep(lesson: lesson)],
-                    1 => [_ExplanationStep(lesson: lesson)],
-                    2 => [_ExamplesStep(lesson: lesson)],
-                    _ => [_Practice(state: state)],
-                  },
+                  SlideSwitcher(
+                    child: KeyedSubtree(
+                      key: ValueKey(state.step),
+                      child: switch (state.step) {
+                        0 => _WordsStep(lesson: lesson),
+                        1 => _ExplanationStep(lesson: lesson),
+                        2 => _ExamplesStep(lesson: lesson),
+                        _ => _Practice(state: state),
+                      },
+                    ),
+                  ),
                   if (state.step < LessonCubit.steps - 1)
                     _NextButton(step: state.step),
                   const SizedBox(height: 24),

@@ -22,6 +22,7 @@ import 'package:go_router/go_router.dart';
 import '../../widgets/arabic_text.dart';
 import '../../widgets/ios_page.dart';
 import '../../widgets/listen_button.dart';
+import '../../widgets/motion.dart';
 import 'widgets/speak_write.dart';
 
 final _arabic = RegExp(r'[؀-ۿ]');
@@ -54,11 +55,13 @@ class QuizPage extends StatelessWidget {
           SliverPadding(
             padding: const .all(20),
             sliver: SliverToBoxAdapter(
-              child: state.isFinished
-                  ? _Result(state: state)
-                  : state.question == null
-                  ? const SizedBox()
-                  : _Question(state: state),
+              child: SlideSwitcher(
+                child: state.isFinished
+                    ? _Result(key: const ValueKey('result'), state: state)
+                    : state.question == null
+                    ? const SizedBox()
+                    : _Question(key: ValueKey(state.index), state: state),
+              ),
             ),
           ),
         ],
@@ -70,7 +73,7 @@ class QuizPage extends StatelessWidget {
 class _Question extends StatelessWidget {
   final QuizState state;
 
-  const _Question({required this.state});
+  const _Question({super.key, required this.state});
 
   @override
   Widget build(BuildContext context) {
@@ -155,7 +158,12 @@ class _Question extends StatelessWidget {
             ),
         if (picked != null) ...[
           const SizedBox(height: 12),
-          _Feedback(correct: state.isRight, answer: q.answer),
+          Shake(
+            active: !state.isRight,
+            child: PopIn(
+              child: _Feedback(correct: state.isRight, answer: q.answer),
+            ),
+          ),
           const SizedBox(height: 20),
           CupertinoButton.filled(
             onPressed: cubit.next,
@@ -344,25 +352,28 @@ class _Feedback extends StatelessWidget {
 class _Result extends StatelessWidget {
   final QuizState state;
 
-  const _Result({required this.state});
+  const _Result({super.key, required this.state});
 
   @override
   Widget build(BuildContext context) {
     final stars = Progress.stars(state.percent);
     final passed = Progress.passed(state.percent);
-    return Column(
+    final result = Column(
       children: [
         const SizedBox(height: 32),
         Row(
           mainAxisAlignment: .center,
           children: [
             for (var i = 0; i < 3; i++)
-              Icon(
-                i < stars ? CupertinoIcons.star_fill : CupertinoIcons.star,
-                size: 52,
-                color: i < stars
-                    ? CupertinoColors.systemYellow
-                    : context.appColors.disabled,
+              PopIn(
+                delay: Duration(milliseconds: 150 + 180 * i),
+                child: Icon(
+                  i < stars ? CupertinoIcons.star_fill : CupertinoIcons.star,
+                  size: 52,
+                  color: i < stars
+                      ? CupertinoColors.systemYellow
+                      : context.appColors.disabled,
+                ),
               ),
           ],
         ),
@@ -402,5 +413,6 @@ class _Result extends StatelessWidget {
         ),
       ],
     );
+    return passed ? Confetti(child: result) : result;
   }
 }

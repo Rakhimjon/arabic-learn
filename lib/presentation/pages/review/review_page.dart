@@ -18,6 +18,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../widgets/ios_page.dart';
 import '../../widgets/listen_button.dart';
+import '../../widgets/motion.dart';
 import '../../widgets/word_picture.dart';
 
 class ReviewPage extends StatelessWidget {
@@ -65,43 +66,12 @@ class _CardScreen extends StatelessWidget {
           const SizedBox(height: 16),
           GestureDetector(
             onTap: cubit.flip,
-            child: Container(
-              width: double.infinity,
-              constraints: const BoxConstraints(minHeight: 300),
-              padding: const .all(24),
-              decoration: BoxDecoration(
-                color: context.appColors.surface,
-                borderRadius: .circular(18),
-              ),
-              child: AnimatedSwitcher(
-                duration: const Duration(milliseconds: 250),
-                child: Column(
-                  key: ValueKey(state.isFlipped),
-                  mainAxisAlignment: .center,
-                  children: [
-                    if (state.isFlipped && card.image != null)
-                      WordPicture(card.image!, size: 120),
-                    Directionality(
-                      textDirection: .rtl,
-                      child: Text(
-                        card.arabic,
-                        textAlign: .center,
-                        style: context.textStyles.arabic(size: 52),
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      state.isFlipped
-                          ? card.meaningIn(context.locale.languageCode)
-                          : Words.tapToSee.str,
-                      textAlign: .center,
-                      style: state.isFlipped
-                          ? context.textStyles.pageTitle
-                          : context.textStyles.secondary,
-                    ),
-                  ],
-                ),
-              ),
+            child: FlipCard(
+              // New card starts face up, so its answer never flashes by.
+              key: ValueKey(card.arabic),
+              flipped: state.isFlipped,
+              front: _face(context, card, back: false),
+              back: _face(context, card, back: true),
             ),
           ),
           const SizedBox(height: 8),
@@ -139,6 +109,42 @@ class _CardScreen extends StatelessWidget {
 }
 
 /// iOS large prominent button with a symbol.
+/// One side of the card: the word, then picture and meaning on the back.
+Widget _face(BuildContext context, WordCard card, {required bool back}) =>
+    Container(
+      width: double.infinity,
+      constraints: const BoxConstraints(minHeight: 300),
+      padding: const .all(24),
+      decoration: BoxDecoration(
+        color: context.appColors.surface,
+        borderRadius: .circular(18),
+      ),
+      child: Column(
+        mainAxisAlignment: .center,
+        children: [
+          if (back && card.image != null) WordPicture(card.image!, size: 120),
+          Directionality(
+            textDirection: .rtl,
+            child: Text(
+              card.arabic,
+              textAlign: .center,
+              style: context.textStyles.arabic(size: 52),
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            back
+                ? card.meaningIn(context.locale.languageCode)
+                : Words.tapToSee.str,
+            textAlign: .center,
+            style: back
+                ? context.textStyles.pageTitle
+                : context.textStyles.secondary,
+          ),
+        ],
+      ),
+    );
+
 class _AnswerButton extends StatelessWidget {
   final Color color;
   final IconData icon;
