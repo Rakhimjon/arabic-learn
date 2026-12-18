@@ -49,6 +49,10 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  config:
+    # iOS/macOS plugins come from Swift Package Manager; plugins without
+    # SPM support still fall back to CocoaPods.
+    enable-swift-package-manager: true
 
   assets:
     - assets/images/
