@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929398579537",
+    "project_id": "arabic-learning-be10c",
+    "storage_bucket": "arabic-learning-be10c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929398579537:android:97592cff48c566177af370",
+        "android_client_info": {
+          "package_name": "uz.arabiclearn.arabic_learn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1xzLg9Owp9K_gYcZLkrEat5qKlasAdr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

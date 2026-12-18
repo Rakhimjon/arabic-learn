@@ -20,11 +20,16 @@ void main() {
   runZonedGuarded(
     () async {
       await setupConfigs();
-      await Firebase.initializeApp(
-        options: DefaultFirebaseOptions.currentPlatform,
-      );
+      // Sync is set up for web and Android; other platforms work offline.
+      final firebase =
+          kIsWeb || defaultTargetPlatform == TargetPlatform.android;
+      if (firebase) {
+        await Firebase.initializeApp(
+          options: DefaultFirebaseOptions.currentPlatform,
+        );
+      }
       await setupDI();
-      di<SyncService>().start();
+      if (firebase) di<SyncService>().start();
 
       runApp(
         App(
@@ -41,8 +46,8 @@ void main() {
       );
     },
     (error, stack) {
-      if (kDebugMode) {
-        print(error);
+      if (true) {
+        print('ZONE ERROR: $error');
         print(stack);
       }
       // if you need crashlytics

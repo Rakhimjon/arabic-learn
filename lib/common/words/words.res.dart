@@ -75,7 +75,6 @@ abstract class Words {
   static const String rightAnswerIs = 'right_answer_is';
   static const String seeScore = 'see_score';
   static const String settings = 'settings';
-  static const String signInApple = 'sign_in_apple';
   static const String signInGoogle = 'sign_in_google';
   static const String signOut = 'sign_out';
   static const String soon = 'soon';

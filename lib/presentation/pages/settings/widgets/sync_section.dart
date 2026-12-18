@@ -4,7 +4,7 @@
 //
 //  Created by Rakhim Abdullayev on 18.12.2026.
 //
-//  Sign in with Google or Apple so progress is the same on every device.
+//  Sign in with Google so progress is the same on every device.
 //
 
 import 'package:arabic_learn/common/words/words.dart';
@@ -12,22 +12,16 @@ import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/infrastructure/services/sync/sync_service.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/foundation.dart';
 
 import '../../../widgets/ios_page.dart';
 
 class SyncSection extends StatelessWidget {
   const SyncSection({super.key});
 
-  /// Apple sign-in needs an Apple device or the web.
-  static bool get _apple =>
-      kIsWeb ||
-      defaultTargetPlatform == TargetPlatform.iOS ||
-      defaultTargetPlatform == TargetPlatform.macOS;
-
   @override
   Widget build(BuildContext context) {
     final sync = di<SyncService>();
+    if (!sync.isEnabled) return const SizedBox.shrink();
     return StreamBuilder<User?>(
       stream: sync.user,
       initialData: sync.currentUser,
@@ -43,12 +37,6 @@ class SyncSection extends StatelessWidget {
                     title: Words.signInGoogle.str,
                     onTap: sync.signInWithGoogle,
                   ),
-                  if (_apple)
-                    _SignInTile(
-                      icon: CupertinoIcons.person_crop_circle_fill,
-                      title: Words.signInApple.str,
-                      onTap: sync.signInWithApple,
-                    ),
                 ]
               : [
                   CupertinoListTile(

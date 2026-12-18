@@ -4,7 +4,7 @@
 //
 //  Created by Rakhim Abdullayev on 18.12.2026.
 //
-//  Signs in with Google or Apple (Firebase Auth) and keeps progress the same
+//  Signs in with Google (Firebase Auth) and keeps progress the same
 //  on every device: one Firestore document per user, users/{uid}, merged
 //  with this device's progress both ways.
 //
@@ -13,6 +13,7 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:injectable/injectable.dart';
 
@@ -27,6 +28,9 @@ class SyncService {
 
   FirebaseAuth get _auth => FirebaseAuth.instance;
 
+  /// False on platforms without Firebase set up (see main.dart).
+  bool get isEnabled => Firebase.apps.isNotEmpty;
+
   StreamSubscription<void>? _remote, _local;
   Timer? _debounce;
   ProgressJson? _lastRemote;
@@ -40,15 +44,13 @@ class SyncService {
 
   Future<void> signInWithGoogle() => _signIn(GoogleAuthProvider());
 
-  Future<void> signInWithApple() =>
-      _signIn(AppleAuthProvider()..addScope('email'));
-
   /// Progress stays on this device after sign-out.
   Future<void> signOut() => _auth.signOut();
 
   /// Deletes progress here and, when signed in, on every device; otherwise
   /// the other devices would bring it straight back.
   Future<void> resetProgress() async {
+    if (!isEnabled) return _cache.resetProgress();
     final user = currentUser;
     _onUser(null);
     if (user != null) await _doc(user).delete();
