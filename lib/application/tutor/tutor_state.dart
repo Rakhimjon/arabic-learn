@@ -16,5 +16,11 @@ abstract class TutorState with _$TutorState {
     @Default(0) int progress,
     @Default([]) List<TutorMessage> messages,
     @Default(false) bool isAnswering,
+
+    /// Talks only in simple Arabic and reads answers aloud.
+    @Default(false) bool arabicOnly,
+
+    /// The last opened lesson, which the tutor practises.
+    LessonModel? lesson,
   }) = _TutorState;
 }

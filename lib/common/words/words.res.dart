@@ -107,6 +107,7 @@ abstract class Words {
   static const String traceHint = 'trace_hint';
   static const String tryAgain = 'try_again';
   static const String tutor = 'tutor';
+  static const String tutorArabicOnly = 'tutor_arabic_only';
   static const String tutorDownload = 'tutor_download';
   static const String tutorDownloadDesc = 'tutor_download_desc';
   static const String tutorDownloading = 'tutor_downloading';
@@ -115,6 +116,9 @@ abstract class Words {
   static const String tutorHint = 'tutor_hint';
   static const String tutorIntro = 'tutor_intro';
   static const String tutorLoading = 'tutor_loading';
+  static const String tutorMyLanguage = 'tutor_my_language';
+  static const String tutorPractice = 'tutor_practice';
+  static const String tutorSpeak = 'tutor_speak';
   static const String uz = 'uz';
   static const String version = 'version';
   static const String video = 'video';

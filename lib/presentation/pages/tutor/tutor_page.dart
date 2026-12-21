@@ -5,6 +5,7 @@
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
 //  Tutor tab: one-time model download, then an iMessage-style chat.
+//  Type or speak; practise the last lesson; Arabic-only mode talks back.
 //
 
 import 'dart:math';
@@ -21,6 +22,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' show SelectableText;
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:speech_to_text/speech_to_text.dart';
 
 class TutorPage extends StatelessWidget {
   const TutorPage({super.key});
@@ -182,9 +184,13 @@ class _Chat extends StatefulWidget {
 
 class _ChatState extends State<_Chat> {
   final _input = TextEditingController();
+  final _stt = SpeechToText();
+  bool? _sttReady;
+  var _listening = false;
 
   @override
   void dispose() {
+    _stt.cancel();
     _input.dispose();
     super.dispose();
   }
@@ -194,26 +200,102 @@ class _ChatState extends State<_Chat> {
     _input.clear();
   }
 
+  /// Mic: Arabic in Arabic-only mode, else the app language. The words
+  /// heard fill the field and are sent when the speaker stops.
+  Future<void> _toggleMic() async {
+    if (_listening) return _stt.stop();
+    try {
+      _sttReady ??= await _stt.initialize(
+        onStatus: (s) {
+          if (s == 'done' || s == 'notListening') {
+            if (mounted) setState(() => _listening = false);
+          }
+        },
+        onError: (_) {
+          if (mounted) setState(() => _listening = false);
+        },
+      );
+    } catch (_) {
+      _sttReady = false;
+    }
+    if (_sttReady != true || !mounted) return;
+    final want = widget.state.arabicOnly ? 'ar' : context.locale.languageCode;
+    final locales = await _stt.locales();
+    final locale = locales
+        .where((l) => l.localeId.toLowerCase().startsWith(want))
+        .firstOrNull
+        ?.localeId;
+    setState(() => _listening = true);
+    await _stt.listen(
+      listenOptions: SpeechListenOptions(localeId: locale),
+      onResult: (r) {
+        _input.text = r.recognizedWords;
+        if (r.finalResult && r.recognizedWords.trim().isNotEmpty) _send();
+      },
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final state = widget.state;
     final c = context.appColors;
     // Newest at the bottom: the list is reversed.
     final messages = state.messages.reversed.toList();
+    final cubit = context.read<TutorCubit>();
+    final lesson = state.lesson;
     return Column(
       children: [
+        Padding(
+          padding: const .fromLTRB(16, 8, 16, 0),
+          child: SizedBox(
+            width: double.infinity,
+            child: CupertinoSlidingSegmentedControl<bool>(
+              groupValue: state.arabicOnly,
+              onValueChanged: (v) => cubit.setArabicOnly(v ?? false),
+              children: {
+                false: Text(Words.tutorMyLanguage.str),
+                true: Text(Words.tutorArabicOnly.str),
+              },
+            ),
+          ),
+        ),
         Expanded(
           child: messages.isEmpty
               ? Center(
-                  child: Padding(
+                  child: SingleChildScrollView(
                     padding: const .all(32),
-                    child: Text(
-                      '${Words.tutorIntro.str}\n\n${Words.tutorExamples.str}',
-                      textAlign: .center,
-                      style: context.textStyles.secondary.copyWith(
-                        height: 1.8,
-                        fontFamilyFallback: [_arabicFont],
-                      ),
+                    child: Column(
+                      children: [
+                        Text(
+                          '${Words.tutorIntro.str}\n\n${Words.tutorExamples.str}',
+                          textAlign: .center,
+                          style: context.textStyles.secondary.copyWith(
+                            height: 1.8,
+                            fontFamilyFallback: [_arabicFont],
+                          ),
+                        ),
+                        if (lesson != null) ...[
+                          const SizedBox(height: 24),
+                          CupertinoButton.tinted(
+                            onPressed: state.isAnswering
+                                ? null
+                                : () => cubit.ask(
+                                    state.arabicOnly
+                                        ? 'هَيَّا نَتَدَرَّبْ عَلَى دَرْسِ «${lesson.title}»!'
+                                        : Words.tutorPractice.tr(
+                                            args: [lesson.title],
+                                          ),
+                                  ),
+                            child: Text(
+                              Words.tutorPractice.tr(args: [lesson.title]),
+                              textAlign: .center,
+                              style: TextStyle(
+                                fontFamilyFallback: [_arabicFont],
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
                     ),
                   ),
                 )
@@ -236,6 +318,22 @@ class _ChatState extends State<_Chat> {
           child: Row(
             crossAxisAlignment: .end,
             children: [
+              Semantics(
+                label: Words.tutorSpeak.str,
+                button: true,
+                child: CupertinoButton(
+                  padding: const .only(right: 6, bottom: 2),
+                  minimumSize: const Size(36, 36),
+                  onPressed: state.isAnswering ? null : _toggleMic,
+                  child: Icon(
+                    _listening
+                        ? CupertinoIcons.mic_circle_fill
+                        : CupertinoIcons.mic,
+                    size: 30,
+                    color: _listening ? c.error : c.primary,
+                  ),
+                ),
+              ),
               Expanded(
                 child: CupertinoTextField(
                   controller: _input,

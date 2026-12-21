@@ -49,9 +49,6 @@ extension GetItInjectableX on _i174.GetIt {
     }, preResolve: true);
     gh.lazySingleton<_i117.TutorService>(() => _i117.TutorService());
     gh.singleton<_i369.ContentFacade>(() => _i685.ContentRepository());
-    gh.factory<_i945.TutorCubit>(
-      () => _i945.TutorCubit(gh<_i117.TutorService>()),
-    );
     gh.factory<_i490.AppCache>(() => _i490.AppCache(gh<_i181.CacheService>()));
     gh.factory<_i543.CoursesCubit>(
       () => _i543.CoursesCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
@@ -75,6 +72,14 @@ extension GetItInjectableX on _i174.GetIt {
       () => _i521.ReviewCubit(gh<_i490.AppCache>()),
     );
     gh.factory<_i113.ThemeCubit>(() => _i113.ThemeCubit(gh<_i490.AppCache>()));
+    gh.factory<_i945.TutorCubit>(
+      () => _i945.TutorCubit(
+        gh<_i117.TutorService>(),
+        gh<_i369.ContentFacade>(),
+        gh<_i490.AppCache>(),
+        gh<_i826.SpeechService>(),
+      ),
+    );
     return this;
   }
 }

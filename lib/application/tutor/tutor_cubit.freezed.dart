@@ -14,7 +14,9 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$TutorState {
 
- TutorStage get stage; int get progress; List<TutorMessage> get messages; bool get isAnswering;
+ TutorStage get stage; int get progress; List<TutorMessage> get messages; bool get isAnswering;/// Talks only in simple Arabic and reads answers aloud.
+ bool get arabicOnly;/// The last opened lesson, which the tutor practises.
+ LessonModel? get lesson;
 /// Create a copy of TutorState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -25,16 +27,16 @@ $TutorStateCopyWith<TutorState> get copyWith => _$TutorStateCopyWithImpl<TutorSt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TutorState&&(identical(other.stage, stage) || other.stage == stage)&&(identical(other.progress, progress) || other.progress == progress)&&const DeepCollectionEquality().equals(other.messages, messages)&&(identical(other.isAnswering, isAnswering) || other.isAnswering == isAnswering));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TutorState&&(identical(other.stage, stage) || other.stage == stage)&&(identical(other.progress, progress) || other.progress == progress)&&const DeepCollectionEquality().equals(other.messages, messages)&&(identical(other.isAnswering, isAnswering) || other.isAnswering == isAnswering)&&(identical(other.arabicOnly, arabicOnly) || other.arabicOnly == arabicOnly)&&(identical(other.lesson, lesson) || other.lesson == lesson));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,stage,progress,const DeepCollectionEquality().hash(messages),isAnswering);
+int get hashCode => Object.hash(runtimeType,stage,progress,const DeepCollectionEquality().hash(messages),isAnswering,arabicOnly,lesson);
 
 @override
 String toString() {
-  return 'TutorState(stage: $stage, progress: $progress, messages: $messages, isAnswering: $isAnswering)';
+  return 'TutorState(stage: $stage, progress: $progress, messages: $messages, isAnswering: $isAnswering, arabicOnly: $arabicOnly, lesson: $lesson)';
 }
 
 
@@ -45,11 +47,11 @@ abstract mixin class $TutorStateCopyWith<$Res>  {
   factory $TutorStateCopyWith(TutorState value, $Res Function(TutorState) _then) = _$TutorStateCopyWithImpl;
 @useResult
 $Res call({
- TutorStage stage, int progress, List<TutorMessage> messages, bool isAnswering
+ TutorStage stage, int progress, List<TutorMessage> messages, bool isAnswering, bool arabicOnly, LessonModel? lesson
 });
 
 
-
+$LessonModelCopyWith<$Res>? get lesson;
 
 }
 /// @nodoc
@@ -62,16 +64,30 @@ class _$TutorStateCopyWithImpl<$Res>
 
 /// Create a copy of TutorState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? stage = null,Object? progress = null,Object? messages = null,Object? isAnswering = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? stage = null,Object? progress = null,Object? messages = null,Object? isAnswering = null,Object? arabicOnly = null,Object? lesson = freezed,}) {
   return _then(_self.copyWith(
 stage: null == stage ? _self.stage : stage // ignore: cast_nullable_to_non_nullable
 as TutorStage,progress: null == progress ? _self.progress : progress // ignore: cast_nullable_to_non_nullable
 as int,messages: null == messages ? _self.messages : messages // ignore: cast_nullable_to_non_nullable
 as List<TutorMessage>,isAnswering: null == isAnswering ? _self.isAnswering : isAnswering // ignore: cast_nullable_to_non_nullable
-as bool,
+as bool,arabicOnly: null == arabicOnly ? _self.arabicOnly : arabicOnly // ignore: cast_nullable_to_non_nullable
+as bool,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
+as LessonModel?,
   ));
 }
+/// Create a copy of TutorState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LessonModelCopyWith<$Res>? get lesson {
+    if (_self.lesson == null) {
+    return null;
+  }
 
+  return $LessonModelCopyWith<$Res>(_self.lesson!, (value) {
+    return _then(_self.copyWith(lesson: value));
+  });
+}
 }
 
 
@@ -153,10 +169,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( TutorStage stage,  int progress,  List<TutorMessage> messages,  bool isAnswering)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( TutorStage stage,  int progress,  List<TutorMessage> messages,  bool isAnswering,  bool arabicOnly,  LessonModel? lesson)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _TutorState() when $default != null:
-return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering);case _:
+return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering,_that.arabicOnly,_that.lesson);case _:
   return orElse();
 
 }
@@ -174,10 +190,10 @@ return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering);cas
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( TutorStage stage,  int progress,  List<TutorMessage> messages,  bool isAnswering)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( TutorStage stage,  int progress,  List<TutorMessage> messages,  bool isAnswering,  bool arabicOnly,  LessonModel? lesson)  $default,) {final _that = this;
 switch (_that) {
 case _TutorState():
-return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering);case _:
+return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering,_that.arabicOnly,_that.lesson);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -194,10 +210,10 @@ return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering);cas
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( TutorStage stage,  int progress,  List<TutorMessage> messages,  bool isAnswering)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( TutorStage stage,  int progress,  List<TutorMessage> messages,  bool isAnswering,  bool arabicOnly,  LessonModel? lesson)?  $default,) {final _that = this;
 switch (_that) {
 case _TutorState() when $default != null:
-return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering);case _:
+return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering,_that.arabicOnly,_that.lesson);case _:
   return null;
 
 }
@@ -209,7 +225,7 @@ return $default(_that.stage,_that.progress,_that.messages,_that.isAnswering);cas
 
 
 class _TutorState implements TutorState {
-  const _TutorState({this.stage = TutorStage.checking, this.progress = 0, final  List<TutorMessage> messages = const [], this.isAnswering = false}): _messages = messages;
+  const _TutorState({this.stage = TutorStage.checking, this.progress = 0, final  List<TutorMessage> messages = const [], this.isAnswering = false, this.arabicOnly = false, this.lesson}): _messages = messages;
   
 
 @override@JsonKey() final  TutorStage stage;
@@ -222,6 +238,10 @@ class _TutorState implements TutorState {
 }
 
 @override@JsonKey() final  bool isAnswering;
+/// Talks only in simple Arabic and reads answers aloud.
+@override@JsonKey() final  bool arabicOnly;
+/// The last opened lesson, which the tutor practises.
+@override final  LessonModel? lesson;
 
 /// Create a copy of TutorState
 /// with the given fields replaced by the non-null parameter values.
@@ -233,16 +253,16 @@ _$TutorStateCopyWith<_TutorState> get copyWith => __$TutorStateCopyWithImpl<_Tut
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TutorState&&(identical(other.stage, stage) || other.stage == stage)&&(identical(other.progress, progress) || other.progress == progress)&&const DeepCollectionEquality().equals(other._messages, _messages)&&(identical(other.isAnswering, isAnswering) || other.isAnswering == isAnswering));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TutorState&&(identical(other.stage, stage) || other.stage == stage)&&(identical(other.progress, progress) || other.progress == progress)&&const DeepCollectionEquality().equals(other._messages, _messages)&&(identical(other.isAnswering, isAnswering) || other.isAnswering == isAnswering)&&(identical(other.arabicOnly, arabicOnly) || other.arabicOnly == arabicOnly)&&(identical(other.lesson, lesson) || other.lesson == lesson));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,stage,progress,const DeepCollectionEquality().hash(_messages),isAnswering);
+int get hashCode => Object.hash(runtimeType,stage,progress,const DeepCollectionEquality().hash(_messages),isAnswering,arabicOnly,lesson);
 
 @override
 String toString() {
-  return 'TutorState(stage: $stage, progress: $progress, messages: $messages, isAnswering: $isAnswering)';
+  return 'TutorState(stage: $stage, progress: $progress, messages: $messages, isAnswering: $isAnswering, arabicOnly: $arabicOnly, lesson: $lesson)';
 }
 
 
@@ -253,11 +273,11 @@ abstract mixin class _$TutorStateCopyWith<$Res> implements $TutorStateCopyWith<$
   factory _$TutorStateCopyWith(_TutorState value, $Res Function(_TutorState) _then) = __$TutorStateCopyWithImpl;
 @override @useResult
 $Res call({
- TutorStage stage, int progress, List<TutorMessage> messages, bool isAnswering
+ TutorStage stage, int progress, List<TutorMessage> messages, bool isAnswering, bool arabicOnly, LessonModel? lesson
 });
 
 
-
+@override $LessonModelCopyWith<$Res>? get lesson;
 
 }
 /// @nodoc
@@ -270,17 +290,31 @@ class __$TutorStateCopyWithImpl<$Res>
 
 /// Create a copy of TutorState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? stage = null,Object? progress = null,Object? messages = null,Object? isAnswering = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? stage = null,Object? progress = null,Object? messages = null,Object? isAnswering = null,Object? arabicOnly = null,Object? lesson = freezed,}) {
   return _then(_TutorState(
 stage: null == stage ? _self.stage : stage // ignore: cast_nullable_to_non_nullable
 as TutorStage,progress: null == progress ? _self.progress : progress // ignore: cast_nullable_to_non_nullable
 as int,messages: null == messages ? _self._messages : messages // ignore: cast_nullable_to_non_nullable
 as List<TutorMessage>,isAnswering: null == isAnswering ? _self.isAnswering : isAnswering // ignore: cast_nullable_to_non_nullable
-as bool,
+as bool,arabicOnly: null == arabicOnly ? _self.arabicOnly : arabicOnly // ignore: cast_nullable_to_non_nullable
+as bool,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
+as LessonModel?,
   ));
 }
 
+/// Create a copy of TutorState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LessonModelCopyWith<$Res>? get lesson {
+    if (_self.lesson == null) {
+    return null;
+  }
 
+  return $LessonModelCopyWith<$Res>(_self.lesson!, (value) {
+    return _then(_self.copyWith(lesson: value));
+  });
+}
 }
 
 // dart format on
