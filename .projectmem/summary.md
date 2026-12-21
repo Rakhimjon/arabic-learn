@@ -1,6 +1,6 @@
 # projectmem - arabic_learn
 
-_Last updated: 2026-12-18_
+_Last updated: 2026-12-21_
 
 ## Project purpose
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
@@ -21,18 +21,21 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Practice ends with a speak exercise (speech_to_text, right when 80% of the target's words are heard; plainArabic drops harakat and letter variants; "Can't speak now" removes the exercise) and a write exercise (trace the faded word on a canvas, or write it in a notebook from memory, then self-check). Tutor answers have a listen button that reads only the Arabic parts. [lib/presentation/pages/quiz/widgets/speak_write.dart]
 - iOS plugins use Swift Package Manager for this project only (pubspec flutter.config.enable-swift-package-manager: true; global flutter config stays off). flutter_gemma, flutter_tts and large_file_handler have no SPM support and still come from CocoaPods. [pubspec.yaml]
 - Firebase sync and Google sign-in now run on web, Android and iOS. iOS app 1:929398579537:ios:21aac41fed72c4e67af370 (bundle uz.arabiclearn.arabicLearn) options live in lib/firebase_options.dart; Info.plist has the reversed client ID and encoded app ID URL schemes. No GoogleService-Info.plist. [lib/firebase_options.dart]
+- Madinah 1 is rebuilt to follow the book lesson by lesson: every word and grammar point from the English KEY (audit in scratchpad book1/audit.json: 432 words, 124 grammar points; old app had 85 words in the right lesson). Lesson ids 1-23 stay the same. Explanations, examples and quizzes are our own writing; no book sentences, dialogues or exercises are copied. [assets/content/madinah1.json]
+- Listening practice (route /lessons/:id/listen) reuses QuizPage/QuizCubit with listening=true: Arabic-only exercises (picture, look, listen, build by ear, speak), auto-play audio, Arabic instructions and feedback. It does not save the lesson score or unlock lessons; missed words still go to review. [lib/application/quiz/quiz_cubit.dart]
+- Madinah 2-3 content was compared with the book scans (rendered with PDFKit, read by 8 read-only agents): 1308 missing words and grammar paragraphs for 62 lessons were added in our own words; no book sentences copied. Tutor now gets the last lesson's title/words in its system prompt, has an Arabic-only mode (answers read aloud) and a mic (speech_to_text). [assets/content/madinah2.json]
 
 ## Notes
-- New feature: Add OPFS helper for large model storage and update dependencies
-- Arabic TTS: Kokoro-82M and Qwen3-TTS have no Arabic (checked model cards 2026-12-17). Chatterbox Multilingual (MIT) supports ar and keeps harakat as tokens; it runs in ~/tts-lab/.venv-cb (needs setuptools<81 for perth's pkg_resources, device passed as a string 'mps'). It takes 15–55 s per line on an M1 Pro, so it is for offline pre-generation only. Output is in ~/tts-lab/compare_chatterbox.m4a. [~/tts-lab/run_chatterbox.py]
-- gotcha: book PDFs in ~/Downloads are scans (no text layer, >100MB so Read refuses). Render pages with PDFKit Swift tool (scratchpad tools/pdftext png). Bayna 1A: book page N = PDF page N+22, unit vocab index at PDF p257-258. res_generator 'continue' key breaks Words (reserved word).
-- New feature: Add lesson steps, new exercises, Uzbek text and full Bayna Yadayk 1A [lib/application/courses/courses_cubit.dart]
-- Merge: Merge pull request #1 from Rakhimjon/feat/lesson-steps-bayna-uzbek
-- New feature: Add Uzbek and missing grammar points to Madinah 2 and 3 [assets/content/madinah2.json]
-- gotcha: after adding Firebase packages, a release web build showed a blank page (PlatformException channel-error firebase_core initializeCore: web plugin not registered). flutter clean + rebuild fixed it. Firebase is set up for web and Android only (lib/firebase_options.dart written by hand); iOS skips Firebase in main.dart. [lib/main.dart]
-- gotcha: after adding a web plugin (speech_to_text), flutter build web kept a stale .dart_tool/flutter_build/<hash>/web_plugin_registrant.dart without it (MissingPluginException on web). Delete that .dart_tool/flutter_build/<hash> dir and rebuild. [.dart_tool/flutter_build]
-- New feature: Add speaking and writing practice, read tutor answers aloud [lib/application/quiz/quiz_cubit.dart]
 - New feature: Add animations: step slide, answer pop and shake, card flip, confetti [lib/presentation/pages/lesson/lesson_page.dart]
+- New feature: Add Firebase configuration for iOS and enable Google sign-in [ios/GoogleService-Info.plist]
+- New feature: Add Speak tab: say the last lesson's words and sentences [lib/common/words/words.res.dart]
+- New feature: Add 41 word pictures and link them in all courses; animate pictures [lib/presentation/widgets/word_picture.dart]
+- New feature: Add Arabic-only listening practice and 30 word pictures [lib/application/quiz/quiz_cubit.dart]
+- gotcha: WordPicture has its own GestureDetector (bounce on tap); inside a tappable button wrap it in IgnorePointer or it swallows the tap. Madinah Book2/3A/3B PDFs are image scans (no text layer, over 100MB), so content cannot be extracted without OCR. [lib/presentation/widgets/word_picture.dart]
+- New feature: Add zone map for agents and a test guarding all lesson content [test/content_files_test.dart]
+- New feature: Add 120 word pictures and link 401 more words [assets/content/bayna1.json]
+- New feature: Add 1308 words from Madinah Books 2 and 3, lesson by lesson [assets/content/madinah2.json]
+- New feature: Add grammar from Madinah Books 2 and 3 to 62 lessons [assets/content/madinah2.json]
 
 ## Key files
 - `.env.dev.json`
