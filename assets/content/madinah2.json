@@ -46,7 +46,8 @@
       {
         "arabic": "مَرِيضٌ",
         "english": "sick",
-        "uzbek": "kasal"
+        "uzbek": "kasal",
+        "image": "sick"
       },
       {
         "arabic": "مُجْتَهِدٌ",
@@ -225,22 +226,26 @@
       {
         "arabic": "جَدِيدٌ",
         "english": "new",
-        "uzbek": "yangi"
+        "uzbek": "yangi",
+        "image": "new"
       },
       {
         "arabic": "قَدِيمٌ",
         "english": "old",
-        "uzbek": "eski"
+        "uzbek": "eski",
+        "image": "old"
       },
       {
         "arabic": "بَعِيدٌ",
         "english": "far",
-        "uzbek": "uzoq"
+        "uzbek": "uzoq",
+        "image": "far"
       },
       {
         "arabic": "قَرِيبٌ",
         "english": "near",
-        "uzbek": "yaqin"
+        "uzbek": "yaqin",
+        "image": "near"
       }
     ],
     "examples": [
@@ -368,12 +373,14 @@
       {
         "arabic": "أَكْبَرُ",
         "english": "bigger, biggest",
-        "uzbek": "kattaroq, eng katta"
+        "uzbek": "kattaroq, eng katta",
+        "image": "big"
       },
       {
         "arabic": "أَصْغَرُ",
         "english": "smaller, younger",
-        "uzbek": "kichikroq, yoshroq"
+        "uzbek": "kichikroq, yoshroq",
+        "image": "small"
       },
       {
         "arabic": "أَجْمَلُ",
@@ -383,7 +390,8 @@
       {
         "arabic": "أَطْوَلُ",
         "english": "taller, longer",
-        "uzbek": "uzunroq, bo'yliroq"
+        "uzbek": "uzunroq, bo'yliroq",
+        "image": "tall"
       },
       {
         "arabic": "أَحْسَنُ",
@@ -393,7 +401,8 @@
       {
         "arabic": "أَقْرَبُ",
         "english": "nearer",
-        "uzbek": "yaqinroq"
+        "uzbek": "yaqinroq",
+        "image": "near"
       },
       {
         "arabic": "لٰكِنَّ",
@@ -572,7 +581,8 @@
       {
         "arabic": "ذَهَبَ",
         "english": "he went",
-        "uzbek": "u bordi"
+        "uzbek": "u bordi",
+        "image": "went"
       },
       {
         "arabic": "خَرَجَ",
@@ -587,17 +597,20 @@
       {
         "arabic": "دَخَلَ",
         "english": "he entered",
-        "uzbek": "u kirdi"
+        "uzbek": "u kirdi",
+        "image": "entered"
       },
       {
         "arabic": "جَلَسَ",
         "english": "he sat",
-        "uzbek": "u o'tirdi"
+        "uzbek": "u o'tirdi",
+        "image": "sat"
       },
       {
         "arabic": "كَتَبَ",
         "english": "he wrote",
-        "uzbek": "u yozdi"
+        "uzbek": "u yozdi",
+        "image": "wrote"
       },
       {
         "arabic": "مَا",
@@ -756,27 +769,32 @@
       {
         "arabic": "فَتَحَ",
         "english": "he opened",
-        "uzbek": "u ochdi"
+        "uzbek": "u ochdi",
+        "image": "opened"
       },
       {
         "arabic": "أَكَلَ",
         "english": "he ate",
-        "uzbek": "u yedi"
+        "uzbek": "u yedi",
+        "image": "ate"
       },
       {
         "arabic": "شَرِبَ",
         "english": "he drank",
-        "uzbek": "u ichdi"
+        "uzbek": "u ichdi",
+        "image": "drank"
       },
       {
         "arabic": "قَرَأَ",
         "english": "he read",
-        "uzbek": "u o'qidi"
+        "uzbek": "u o'qidi",
+        "image": "read"
       },
       {
         "arabic": "غَسَلَ",
         "english": "he washed",
-        "uzbek": "u yuvdi"
+        "uzbek": "u yuvdi",
+        "image": "washed"
       },
       {
         "arabic": "سَأَلَ",
@@ -786,7 +804,8 @@
       {
         "arabic": "رَأَى",
         "english": "he saw",
-        "uzbek": "u ko'rdi"
+        "uzbek": "u ko'rdi",
+        "image": "saw"
       },
       {
         "arabic": "خُبْزٌ",
@@ -932,7 +951,8 @@
       {
         "arabic": "ذَهَبْتِ",
         "english": "you went (to a woman)",
-        "uzbek": "bording (ayolga)"
+        "uzbek": "bording (ayolga)",
+        "image": "went"
       },
       {
         "arabic": "أَيُّ",
@@ -979,7 +999,8 @@
       {
         "arabic": "جَوْعَانُ",
         "english": "hungry (man)",
-        "uzbek": "och (erkak)"
+        "uzbek": "och (erkak)",
+        "image": "hungry"
       },
       {
         "arabic": "جَوْعَى",
@@ -1132,17 +1153,20 @@
       {
         "arabic": "ذَهَبْتُمْ",
         "english": "you went (to men)",
-        "uzbek": "bordingiz (erkaklarga)"
+        "uzbek": "bordingiz (erkaklarga)",
+        "image": "went"
       },
       {
         "arabic": "ذَهَبْتُنَّ",
         "english": "you went (to women)",
-        "uzbek": "bordingiz (ayollarga)"
+        "uzbek": "bordingiz (ayollarga)",
+        "image": "went"
       },
       {
         "arabic": "ذَهَبْنَا",
         "english": "we went",
-        "uzbek": "bordik"
+        "uzbek": "bordik",
+        "image": "went"
       },
       {
         "arabic": "كَانَ",
@@ -1162,7 +1186,8 @@
       {
         "arabic": "أَذَانٌ",
         "english": "the call to prayer",
-        "uzbek": "azon"
+        "uzbek": "azon",
+        "image": "muadhdhin"
       },
       {
         "arabic": "مَطْبَخٌ",
@@ -1194,7 +1219,8 @@
       {
         "arabic": "رَأَيْتُمُوهُ",
         "english": "you (all) saw him",
-        "uzbek": "siz uni ko'rdingiz"
+        "uzbek": "siz uni ko'rdingiz",
+        "image": "saw"
       }
     ],
     "examples": [
@@ -1338,52 +1364,62 @@
       {
         "arabic": "هُوَ كَتَبَ",
         "english": "he wrote",
-        "uzbek": "u yozdi"
+        "uzbek": "u yozdi",
+        "image": "wrote"
       },
       {
         "arabic": "هِيَ كَتَبَتْ",
         "english": "she wrote",
-        "uzbek": "u (ayol) yozdi"
+        "uzbek": "u (ayol) yozdi",
+        "image": "wrote"
       },
       {
         "arabic": "هُمْ كَتَبُوا",
         "english": "they (men) wrote",
-        "uzbek": "ular (erkaklar) yozdi"
+        "uzbek": "ular (erkaklar) yozdi",
+        "image": "wrote"
       },
       {
         "arabic": "هُنَّ كَتَبْنَ",
         "english": "they (women) wrote",
-        "uzbek": "ular (ayollar) yozdi"
+        "uzbek": "ular (ayollar) yozdi",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتَ كَتَبْتَ",
         "english": "you wrote (to a man)",
-        "uzbek": "sen yozding (erkakka)"
+        "uzbek": "sen yozding (erkakka)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتِ كَتَبْتِ",
         "english": "you wrote (to a woman)",
-        "uzbek": "sen yozding (ayolga)"
+        "uzbek": "sen yozding (ayolga)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتُمْ كَتَبْتُمْ",
         "english": "you wrote (to men)",
-        "uzbek": "sizlar yozdingiz (erkaklarga)"
+        "uzbek": "sizlar yozdingiz (erkaklarga)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتُنَّ كَتَبْتُنَّ",
         "english": "you wrote (to women)",
-        "uzbek": "sizlar yozdingiz (ayollarga)"
+        "uzbek": "sizlar yozdingiz (ayollarga)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنَا كَتَبْتُ",
         "english": "I wrote",
-        "uzbek": "men yozdim"
+        "uzbek": "men yozdim",
+        "image": "wrote"
       },
       {
         "arabic": "نَحْنُ كَتَبْنَا",
         "english": "we wrote",
-        "uzbek": "biz yozdik"
+        "uzbek": "biz yozdik",
+        "image": "wrote"
       },
       {
         "arabic": "ضَمِيرٌ مُسْتَتِرٌ",
@@ -1543,17 +1579,20 @@
       {
         "arabic": "رَأَيْتُكَ",
         "english": "I saw you (a man)",
-        "uzbek": "seni ko'rdim (erkak)"
+        "uzbek": "seni ko'rdim (erkak)",
+        "image": "saw"
       },
       {
         "arabic": "رَأَيْتُكِ",
         "english": "I saw you (a woman)",
-        "uzbek": "seni ko'rdim (ayol)"
+        "uzbek": "seni ko'rdim (ayol)",
+        "image": "saw"
       },
       {
         "arabic": "رَأَيْتُهُ",
         "english": "I saw him",
-        "uzbek": "uni ko'rdim"
+        "uzbek": "uni ko'rdim",
+        "image": "saw"
       },
       {
         "arabic": "سَمَاءٌ",
@@ -1733,27 +1772,32 @@
       {
         "arabic": "يَذْهَبُ",
         "english": "he goes",
-        "uzbek": "u boradi"
+        "uzbek": "u boradi",
+        "image": "went"
       },
       {
         "arabic": "يَكْتُبُ",
         "english": "he writes",
-        "uzbek": "u yozadi"
+        "uzbek": "u yozadi",
+        "image": "wrote"
       },
       {
         "arabic": "يَجْلِسُ",
         "english": "he sits",
-        "uzbek": "u o'tiradi"
+        "uzbek": "u o'tiradi",
+        "image": "sat"
       },
       {
         "arabic": "يَفْتَحُ",
         "english": "he opens",
-        "uzbek": "u ochadi"
+        "uzbek": "u ochadi",
+        "image": "opened"
       },
       {
         "arabic": "يَشْرَبُ",
         "english": "he drinks",
-        "uzbek": "u ichadi"
+        "uzbek": "u ichadi",
+        "image": "drank"
       },
       {
         "arabic": "يَسْمَعُ",
@@ -1901,27 +1945,32 @@
       {
         "arabic": "يَذْهَبُونَ",
         "english": "they (men) go",
-        "uzbek": "ular (erkaklar) boradi"
+        "uzbek": "ular (erkaklar) boradi",
+        "image": "went"
       },
       {
         "arabic": "يَذْهَبْنَ",
         "english": "they (women) go",
-        "uzbek": "ular (ayollar) boradi"
+        "uzbek": "ular (ayollar) boradi",
+        "image": "went"
       },
       {
         "arabic": "تَذْهَبُ",
         "english": "she goes / you go",
-        "uzbek": "u (ayol) boradi / sen borasan"
+        "uzbek": "u (ayol) boradi / sen borasan",
+        "image": "went"
       },
       {
         "arabic": "تَذْهَبُونَ",
         "english": "you (all) go",
-        "uzbek": "sizlar borasiz"
+        "uzbek": "sizlar borasiz",
+        "image": "went"
       },
       {
         "arabic": "أَذْهَبُ",
         "english": "I go",
-        "uzbek": "men boraman"
+        "uzbek": "men boraman",
+        "image": "went"
       },
       {
         "arabic": "سَوْفَ",
@@ -1941,12 +1990,14 @@
       {
         "arabic": "كِتَابَةٌ",
         "english": "writing",
-        "uzbek": "yozish"
+        "uzbek": "yozish",
+        "image": "wrote"
       },
       {
         "arabic": "دُخُولٌ",
         "english": "entering",
-        "uzbek": "kirish"
+        "uzbek": "kirish",
+        "image": "entered"
       },
       {
         "arabic": "أَمَّا … فَـ",
@@ -1956,7 +2007,8 @@
       {
         "arabic": "أَخٌ لِي",
         "english": "a brother of mine",
-        "uzbek": "mening bir akam"
+        "uzbek": "mening bir akam",
+        "image": "brother"
       }
     ],
     "examples": [
@@ -2100,17 +2152,20 @@
       {
         "arabic": "تَذْهَبِينَ",
         "english": "you go (to a woman)",
-        "uzbek": "borasan (ayolga)"
+        "uzbek": "borasan (ayolga)",
+        "image": "went"
       },
       {
         "arabic": "تَذْهَبْنَ",
         "english": "you go (to women)",
-        "uzbek": "borasizlar (ayollarga)"
+        "uzbek": "borasizlar (ayollarga)",
+        "image": "went"
       },
       {
         "arabic": "نَذْهَبُ",
         "english": "we go",
-        "uzbek": "biz boramiz"
+        "uzbek": "biz boramiz",
+        "image": "went"
       },
       {
         "arabic": "صَبَاحًا",
@@ -2298,52 +2353,62 @@
       {
         "arabic": "هُوَ يَكْتُبُ",
         "english": "he writes",
-        "uzbek": "u yozadi"
+        "uzbek": "u yozadi",
+        "image": "wrote"
       },
       {
         "arabic": "هِيَ تَكْتُبُ",
         "english": "she writes",
-        "uzbek": "u (ayol) yozadi"
+        "uzbek": "u (ayol) yozadi",
+        "image": "wrote"
       },
       {
         "arabic": "هُمْ يَكْتُبُونَ",
         "english": "they (men) write",
-        "uzbek": "ular (erkaklar) yozadi"
+        "uzbek": "ular (erkaklar) yozadi",
+        "image": "wrote"
       },
       {
         "arabic": "هُنَّ يَكْتُبْنَ",
         "english": "they (women) write",
-        "uzbek": "ular (ayollar) yozadi"
+        "uzbek": "ular (ayollar) yozadi",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتَ تَكْتُبُ",
         "english": "you write (to a man)",
-        "uzbek": "sen yozasan (erkakka)"
+        "uzbek": "sen yozasan (erkakka)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتِ تَكْتُبِينَ",
         "english": "you write (to a woman)",
-        "uzbek": "sen yozasan (ayolga)"
+        "uzbek": "sen yozasan (ayolga)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتُمْ تَكْتُبُونَ",
         "english": "you write (to men)",
-        "uzbek": "sizlar yozasiz (erkaklarga)"
+        "uzbek": "sizlar yozasiz (erkaklarga)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنْتُنَّ تَكْتُبْنَ",
         "english": "you write (to women)",
-        "uzbek": "sizlar yozasiz (ayollarga)"
+        "uzbek": "sizlar yozasiz (ayollarga)",
+        "image": "wrote"
       },
       {
         "arabic": "أَنَا أَكْتُبُ",
         "english": "I write",
-        "uzbek": "men yozaman"
+        "uzbek": "men yozaman",
+        "image": "wrote"
       },
       {
         "arabic": "نَحْنُ نَكْتُبُ",
         "english": "we write",
-        "uzbek": "biz yozamiz"
+        "uzbek": "biz yozamiz",
+        "image": "wrote"
       }
     ],
     "examples": [
@@ -2477,22 +2542,26 @@
       {
         "arabic": "اُكْتُبْ",
         "english": "write!",
-        "uzbek": "yoz!"
+        "uzbek": "yoz!",
+        "image": "wrote"
       },
       {
         "arabic": "اِجْلِسْ",
         "english": "sit!",
-        "uzbek": "o'tir!"
+        "uzbek": "o'tir!",
+        "image": "sat"
       },
       {
         "arabic": "اِفْتَحْ",
         "english": "open!",
-        "uzbek": "och!"
+        "uzbek": "och!",
+        "image": "opened"
       },
       {
         "arabic": "اُدْخُلْ",
         "english": "come in!",
-        "uzbek": "kir!"
+        "uzbek": "kir!",
+        "image": "entered"
       },
       {
         "arabic": "اِسْمَعْ",
@@ -2502,17 +2571,20 @@
       {
         "arabic": "اِقْرَأْ",
         "english": "read!",
-        "uzbek": "o'qi!"
+        "uzbek": "o'qi!",
+        "image": "read"
       },
       {
         "arabic": "اُكْتُبِي",
         "english": "write! (to a woman)",
-        "uzbek": "yoz! (ayolga)"
+        "uzbek": "yoz! (ayolga)",
+        "image": "wrote"
       },
       {
         "arabic": "اُكْتُبُوا",
         "english": "write! (to a group)",
-        "uzbek": "yozinglar! (guruhga)"
+        "uzbek": "yozinglar! (guruhga)",
+        "image": "wrote"
       },
       {
         "arabic": "لِأَنَّ",
@@ -2670,12 +2742,14 @@
       {
         "arabic": "سَقَطَ",
         "english": "he fell",
-        "uzbek": "u yiqildi"
+        "uzbek": "u yiqildi",
+        "image": "fell"
       },
       {
         "arabic": "ضَحِكَ",
         "english": "he laughed",
-        "uzbek": "u kuldi"
+        "uzbek": "u kuldi",
+        "image": "laughing"
       },
       {
         "arabic": "طِفْلٌ",
@@ -3067,7 +3141,8 @@
       {
         "arabic": "أَرَى",
         "english": "I see",
-        "uzbek": "ko'raman"
+        "uzbek": "ko'raman",
+        "image": "saw"
       },
       {
         "arabic": "اَلرَّبِيعُ",
@@ -3241,17 +3316,20 @@
       {
         "arabic": "أَنْ تَذْهَبِي",
         "english": "that you go (to a woman)",
-        "uzbek": "borishing (ayolga)"
+        "uzbek": "borishing (ayolga)",
+        "image": "went"
       },
       {
         "arabic": "أَنْ تَذْهَبُوا",
         "english": "that you go (to a group)",
-        "uzbek": "borishingiz (guruhga)"
+        "uzbek": "borishingiz (guruhga)",
+        "image": "went"
       },
       {
         "arabic": "أَنْ يَذْهَبُوا",
         "english": "that they go",
-        "uzbek": "ularning borishi"
+        "uzbek": "ularning borishi",
+        "image": "went"
       },
       {
         "arabic": "كَـ",
@@ -3588,12 +3666,14 @@
       {
         "arabic": "اِثْنَانِ",
         "english": "two (masculine)",
-        "uzbek": "ikki (muzakkar)"
+        "uzbek": "ikki (muzakkar)",
+        "image": "number_2"
       },
       {
         "arabic": "اِثْنَتَانِ",
         "english": "two (feminine)",
-        "uzbek": "ikki (muannas)"
+        "uzbek": "ikki (muannas)",
+        "image": "number_2"
       },
       {
         "arabic": "أَحَدُهُمَا",
@@ -3613,7 +3693,8 @@
       {
         "arabic": "صَدِيقٌ",
         "english": "a friend",
-        "uzbek": "do'st"
+        "uzbek": "do'st",
+        "image": "friends"
       }
     ],
     "examples": [
@@ -3965,7 +4046,8 @@
       {
         "arabic": "حَارٌّ",
         "english": "hot",
-        "uzbek": "issiq"
+        "uzbek": "issiq",
+        "image": "hot"
       },
       {
         "arabic": "مَرْفُوعٌ",
@@ -4292,42 +4374,50 @@
       {
         "arabic": "ثَلَاثَةٌ",
         "english": "three",
-        "uzbek": "uch"
+        "uzbek": "uch",
+        "image": "number_3"
       },
       {
         "arabic": "أَرْبَعَةٌ",
         "english": "four",
-        "uzbek": "to'rt"
+        "uzbek": "to'rt",
+        "image": "number_4"
       },
       {
         "arabic": "خَمْسَةٌ",
         "english": "five",
-        "uzbek": "besh"
+        "uzbek": "besh",
+        "image": "number_5"
       },
       {
         "arabic": "سِتَّةٌ",
         "english": "six",
-        "uzbek": "olti"
+        "uzbek": "olti",
+        "image": "number_6"
       },
       {
         "arabic": "سَبْعَةٌ",
         "english": "seven",
-        "uzbek": "yetti"
+        "uzbek": "yetti",
+        "image": "number_7"
       },
       {
         "arabic": "ثَمَانِيَةٌ",
         "english": "eight",
-        "uzbek": "sakkiz"
+        "uzbek": "sakkiz",
+        "image": "number_8"
       },
       {
         "arabic": "تِسْعَةٌ",
         "english": "nine",
-        "uzbek": "to'qqiz"
+        "uzbek": "to'qqiz",
+        "image": "number_9"
       },
       {
         "arabic": "عَشَرَةٌ",
         "english": "ten",
-        "uzbek": "o'n"
+        "uzbek": "o'n",
+        "image": "number_10"
       },
       {
         "arabic": "مِئَةٌ",
@@ -4475,22 +4565,26 @@
       {
         "arabic": "أَبُو",
         "english": "father of (subject)",
-        "uzbek": "...ning otasi (ega)"
+        "uzbek": "...ning otasi (ega)",
+        "image": "father"
       },
       {
         "arabic": "أَبَا",
         "english": "father of (object)",
-        "uzbek": "...ning otasi (to'ldiruvchi)"
+        "uzbek": "...ning otasi (to'ldiruvchi)",
+        "image": "father"
       },
       {
         "arabic": "أَبِي",
         "english": "father of (after a preposition)",
-        "uzbek": "...ning otasi (ko'makchidan keyin)"
+        "uzbek": "...ning otasi (ko'makchidan keyin)",
+        "image": "father"
       },
       {
         "arabic": "أَخُو",
         "english": "brother of",
-        "uzbek": "...ning akasi"
+        "uzbek": "...ning akasi",
+        "image": "brother"
       },
       {
         "arabic": "ذُو",
@@ -4500,7 +4594,8 @@
       {
         "arabic": "بَارِدٌ",
         "english": "cold",
-        "uzbek": "sovuq"
+        "uzbek": "sovuq",
+        "image": "cold"
       },
       {
         "arabic": "مَشْغُولٌ",
@@ -4510,7 +4605,8 @@
       {
         "arabic": "نَائِمٌ",
         "english": "sleeping",
-        "uzbek": "uxlayotgan"
+        "uzbek": "uxlayotgan",
+        "image": "sleeping"
       }
     ],
     "examples": [
@@ -4648,7 +4744,8 @@
       {
         "arabic": "وَقَفَ يَقِفُ",
         "english": "to stand, stop",
-        "uzbek": "turmoq, to'xtamoq"
+        "uzbek": "turmoq, to'xtamoq",
+        "image": "standing"
       },
       {
         "arabic": "وَضَعَ يَضَعُ",
@@ -4700,7 +4797,8 @@
       {
         "arabic": "ذَهَابٌ",
         "english": "going",
-        "uzbek": "borish"
+        "uzbek": "borish",
+        "image": "went"
       }
     ],
     "examples": [
@@ -4854,7 +4952,8 @@
       {
         "arabic": "نَامَ يَنَامُ",
         "english": "to sleep",
-        "uzbek": "uxlamoq"
+        "uzbek": "uxlamoq",
+        "image": "sleeping"
       },
       {
         "arabic": "زَارَ يَزُورُ",
@@ -4869,7 +4968,8 @@
       {
         "arabic": "نِمْتُ",
         "english": "I slept",
-        "uzbek": "uxladim"
+        "uzbek": "uxladim",
+        "image": "sleeping"
       },
       {
         "arabic": "بِعْتُ",
@@ -5022,12 +5122,14 @@
       {
         "arabic": "رَأَى يَرَى",
         "english": "to see",
-        "uzbek": "ko'rmoq"
+        "uzbek": "ko'rmoq",
+        "image": "saw"
       },
       {
         "arabic": "بَكَى يَبْكِي",
         "english": "to cry",
-        "uzbek": "yig'lamoq"
+        "uzbek": "yig'lamoq",
+        "image": "crying"
       },
       {
         "arabic": "اِمْشِ",
@@ -5384,37 +5486,44 @@
       {
         "arabic": "ذَهَبَا",
         "english": "they two went (men)",
-        "uzbek": "ikkisi bordi (erkaklar)"
+        "uzbek": "ikkisi bordi (erkaklar)",
+        "image": "went"
       },
       {
         "arabic": "ذَهَبَتَا",
         "english": "they two went (women)",
-        "uzbek": "ikkisi bordi (ayollar)"
+        "uzbek": "ikkisi bordi (ayollar)",
+        "image": "went"
       },
       {
         "arabic": "ذَهَبْتُمَا",
         "english": "you two went",
-        "uzbek": "ikkingiz bordingiz"
+        "uzbek": "ikkingiz bordingiz",
+        "image": "went"
       },
       {
         "arabic": "يَذْهَبَانِ",
         "english": "they two go (men)",
-        "uzbek": "ikkisi boradi (erkaklar)"
+        "uzbek": "ikkisi boradi (erkaklar)",
+        "image": "went"
       },
       {
         "arabic": "تَذْهَبَانِ",
         "english": "you two go / they two go (women)",
-        "uzbek": "ikkingiz borasiz / ikkisi boradi (ayollar)"
+        "uzbek": "ikkingiz borasiz / ikkisi boradi (ayollar)",
+        "image": "went"
       },
       {
         "arabic": "اِذْهَبَا",
         "english": "go! (to two people)",
-        "uzbek": "boringlar! (ikki kishiga)"
+        "uzbek": "boringlar! (ikki kishiga)",
+        "image": "went"
       },
       {
         "arabic": "رَأَيْتُهُمَا",
         "english": "I saw them both",
-        "uzbek": "ikkisini ko'rdim"
+        "uzbek": "ikkisini ko'rdim",
+        "image": "saw"
       },
       {
         "arabic": "كِتَابُكُمَا",
@@ -5553,47 +5662,56 @@
       {
         "arabic": "كَبِيرٌ",
         "english": "big",
-        "uzbek": "katta"
+        "uzbek": "katta",
+        "image": "big"
       },
       {
         "arabic": "كِبَارٌ",
         "english": "big (plural, people)",
-        "uzbek": "katta (ko'plik, odamlar)"
+        "uzbek": "katta (ko'plik, odamlar)",
+        "image": "big"
       },
       {
         "arabic": "صَغِيرٌ",
         "english": "small",
-        "uzbek": "kichik"
+        "uzbek": "kichik",
+        "image": "small"
       },
       {
         "arabic": "صِغَارٌ",
         "english": "small (plural, people)",
-        "uzbek": "kichik (ko'plik, odamlar)"
+        "uzbek": "kichik (ko'plik, odamlar)",
+        "image": "small"
       },
       {
         "arabic": "جَدِيدٌ",
         "english": "new",
-        "uzbek": "yangi"
+        "uzbek": "yangi",
+        "image": "new"
       },
       {
         "arabic": "قَدِيمٌ",
         "english": "old",
-        "uzbek": "eski"
+        "uzbek": "eski",
+        "image": "old"
       },
       {
         "arabic": "طَوِيلٌ",
         "english": "tall, long",
-        "uzbek": "uzun, baland bo'yli"
+        "uzbek": "uzun, baland bo'yli",
+        "image": "tall"
       },
       {
         "arabic": "قَصِيرٌ",
         "english": "short",
-        "uzbek": "qisqa, past bo'yli"
+        "uzbek": "qisqa, past bo'yli",
+        "image": "short"
       },
       {
         "arabic": "نَظِيفٌ",
         "english": "clean",
-        "uzbek": "toza"
+        "uzbek": "toza",
+        "image": "clean"
       }
     ],
     "examples": [

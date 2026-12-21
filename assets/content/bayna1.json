@@ -201,17 +201,20 @@
       {
         "arabic": "أَخٌ",
         "english": "a brother",
-        "uzbek": "aka, uka"
+        "uzbek": "aka, uka",
+        "image": "brother"
       },
       {
         "arabic": "أُخْتٌ",
         "english": "a sister",
-        "uzbek": "opa, singil"
+        "uzbek": "opa, singil",
+        "image": "sister"
       },
       {
         "arabic": "صَدِيقٌ",
         "english": "a friend (m)",
-        "uzbek": "do'st (erkak)"
+        "uzbek": "do'st (erkak)",
+        "image": "friends"
       },
       {
         "arabic": "مُدَرِّسٌ",
@@ -515,27 +518,32 @@
       {
         "arabic": "وَاحِدٌ",
         "english": "one",
-        "uzbek": "bir"
+        "uzbek": "bir",
+        "image": "number_1"
       },
       {
         "arabic": "اِثْنَانِ",
         "english": "two",
-        "uzbek": "ikki"
+        "uzbek": "ikki",
+        "image": "number_2"
       },
       {
         "arabic": "ثَلَاثَةٌ",
         "english": "three",
-        "uzbek": "uch"
+        "uzbek": "uch",
+        "image": "number_3"
       },
       {
         "arabic": "أَرْبَعَةٌ",
         "english": "four",
-        "uzbek": "to'rt"
+        "uzbek": "to'rt",
+        "image": "number_4"
       },
       {
         "arabic": "خَمْسَةٌ",
         "english": "five",
-        "uzbek": "besh"
+        "uzbek": "besh",
+        "image": "number_5"
       },
       {
         "arabic": "اِسْمُكَ",
@@ -550,7 +558,8 @@
       {
         "arabic": "صَدِيقِي",
         "english": "my friend",
-        "uzbek": "mening do'stim"
+        "uzbek": "mening do'stim",
+        "image": "friends"
       },
       {
         "arabic": "وَ",
@@ -677,7 +686,8 @@
       {
         "arabic": "أُسْرَةٌ",
         "english": "a family",
-        "uzbek": "oila"
+        "uzbek": "oila",
+        "image": "family"
       },
       {
         "arabic": "صُورَةٌ",
@@ -692,7 +702,8 @@
       {
         "arabic": "أَبِي",
         "english": "my father",
-        "uzbek": "otam"
+        "uzbek": "otam",
+        "image": "father"
       },
       {
         "arabic": "أُمِّي",
@@ -703,12 +714,14 @@
       {
         "arabic": "أَخِي",
         "english": "my brother",
-        "uzbek": "akam, ukam"
+        "uzbek": "akam, ukam",
+        "image": "brother"
       },
       {
         "arabic": "جَدِّي",
         "english": "my grandfather",
-        "uzbek": "bobom"
+        "uzbek": "bobom",
+        "image": "old_man"
       },
       {
         "arabic": "جَدَّتِي",
@@ -850,7 +863,8 @@
       {
         "arabic": "أَبٌ",
         "english": "a father",
-        "uzbek": "ota"
+        "uzbek": "ota",
+        "image": "father"
       },
       {
         "arabic": "أُمٌّ",
@@ -861,7 +875,8 @@
       {
         "arabic": "وَالِدٌ",
         "english": "a father (parent)",
-        "uzbek": "ota (valid)"
+        "uzbek": "ota (valid)",
+        "image": "father"
       },
       {
         "arabic": "وَالِدَةٌ",
@@ -882,7 +897,8 @@
       {
         "arabic": "جَدٌّ",
         "english": "a grandfather",
-        "uzbek": "bobo"
+        "uzbek": "bobo",
+        "image": "old_man"
       },
       {
         "arabic": "جَدَّةٌ",
@@ -1036,7 +1052,8 @@
       {
         "arabic": "فِي",
         "english": "in, at",
-        "uzbek": "-da, ichida"
+        "uzbek": "-da, ichida",
+        "image": "in"
       },
       {
         "arabic": "إِلَى",
@@ -1196,32 +1213,38 @@
       {
         "arabic": "سِتَّةٌ",
         "english": "six",
-        "uzbek": "olti"
+        "uzbek": "olti",
+        "image": "number_6"
       },
       {
         "arabic": "سَبْعَةٌ",
         "english": "seven",
-        "uzbek": "yetti"
+        "uzbek": "yetti",
+        "image": "number_7"
       },
       {
         "arabic": "ثَمَانِيَةٌ",
         "english": "eight",
-        "uzbek": "sakkiz"
+        "uzbek": "sakkiz",
+        "image": "number_8"
       },
       {
         "arabic": "تِسْعَةٌ",
         "english": "nine",
-        "uzbek": "to'qqiz"
+        "uzbek": "to'qqiz",
+        "image": "number_9"
       },
       {
         "arabic": "عَشَرَةٌ",
         "english": "ten",
-        "uzbek": "o'n"
+        "uzbek": "o'n",
+        "image": "number_10"
       },
       {
         "arabic": "اَلْأَذَانُ",
         "english": "the call to prayer",
-        "uzbek": "azon"
+        "uzbek": "azon",
+        "image": "muadhdhin"
       },
       {
         "arabic": "اَللّٰهُ أَكْبَرُ",
@@ -1236,12 +1259,14 @@
       {
         "arabic": "يُصَلِّي",
         "english": "he prays",
-        "uzbek": "namoz o'qiydi"
+        "uzbek": "namoz o'qiydi",
+        "image": "prayer"
       },
       {
         "arabic": "يَقْرَأُ",
         "english": "he reads",
-        "uzbek": "o'qiydi"
+        "uzbek": "o'qiydi",
+        "image": "read"
       },
       {
         "arabic": "اَلْقُرْآنُ",
@@ -1749,7 +1774,8 @@
       {
         "arabic": "يَدْخُلُ",
         "english": "he enters",
-        "uzbek": "kiradi"
+        "uzbek": "kiradi",
+        "image": "entered"
       },
       {
         "arabic": "حَيٌّ",
@@ -1924,22 +1950,26 @@
       {
         "arabic": "يَوْمٌ",
         "english": "a day",
-        "uzbek": "kun"
+        "uzbek": "kun",
+        "image": "day"
       },
       {
         "arabic": "أُسْبُوعٌ",
         "english": "a week",
-        "uzbek": "hafta"
+        "uzbek": "hafta",
+        "image": "calendar"
       },
       {
         "arabic": "جَامِعَةٌ",
         "english": "a university",
-        "uzbek": "universitet"
+        "uzbek": "universitet",
+        "image": "university"
       },
       {
         "arabic": "مَطَارٌ",
         "english": "an airport",
-        "uzbek": "aeroport"
+        "uzbek": "aeroport",
+        "image": "airport"
       }
     ],
     "examples": [
@@ -2087,17 +2117,20 @@
       {
         "arabic": "تَذْهَبُ",
         "english": "you go",
-        "uzbek": "borasan"
+        "uzbek": "borasan",
+        "image": "went"
       },
       {
         "arabic": "أَذْهَبُ",
         "english": "I go",
-        "uzbek": "boraman"
+        "uzbek": "boraman",
+        "image": "went"
       },
       {
         "arabic": "حَافِلَةٌ",
         "english": "a bus",
-        "uzbek": "avtobus"
+        "uzbek": "avtobus",
+        "image": "bus"
       },
       {
         "arabic": "مَدْرَسَةٌ",
@@ -2240,12 +2273,14 @@
       {
         "arabic": "يَذْهَبُ",
         "english": "he goes",
-        "uzbek": "boradi"
+        "uzbek": "boradi",
+        "image": "went"
       },
       {
         "arabic": "يَنَامُ",
         "english": "he sleeps",
-        "uzbek": "uxlaydi"
+        "uzbek": "uxlaydi",
+        "image": "sleeping"
       },
       {
         "arabic": "يُشَاهِدُ",
@@ -2255,17 +2290,20 @@
       {
         "arabic": "يَغْسِلُ",
         "english": "he washes",
-        "uzbek": "yuvadi"
+        "uzbek": "yuvadi",
+        "image": "washed"
       },
       {
         "arabic": "يَكْنُسُ",
         "english": "he sweeps",
-        "uzbek": "supuradi"
+        "uzbek": "supuradi",
+        "image": "broom"
       },
       {
         "arabic": "يَكْوِي",
         "english": "he irons",
-        "uzbek": "dazmollaydi"
+        "uzbek": "dazmollaydi",
+        "image": "iron"
       },
       {
         "arabic": "يَفْعَلُ",
@@ -2422,7 +2460,8 @@
       {
         "arabic": "سَأَذْهَبُ",
         "english": "I will go",
-        "uzbek": "boraman (kelasida)"
+        "uzbek": "boraman (kelasida)",
+        "image": "went"
       },
       {
         "arabic": "لَا أَنَامُ",
@@ -2599,7 +2638,8 @@
       {
         "arabic": "دَرْسٌ",
         "english": "a lesson",
-        "uzbek": "dars"
+        "uzbek": "dars",
+        "image": "classroom"
       },
       {
         "arabic": "يَوْمُ عَمَلٍ",
@@ -2614,7 +2654,8 @@
       {
         "arabic": "اَلصَّلَاةُ",
         "english": "the prayer",
-        "uzbek": "namoz"
+        "uzbek": "namoz",
+        "image": "prayer"
       },
       {
         "arabic": "كِتَابٌ",
@@ -2625,7 +2666,8 @@
       {
         "arabic": "كَبِيرٌ",
         "english": "big",
-        "uzbek": "katta"
+        "uzbek": "katta",
+        "image": "big"
       }
     ],
     "examples": [
@@ -2747,7 +2789,8 @@
       {
         "arabic": "جَوْعَانُ",
         "english": "hungry",
-        "uzbek": "och"
+        "uzbek": "och",
+        "image": "hungry"
       },
       {
         "arabic": "مَطْعَمٌ",
@@ -2763,12 +2806,14 @@
       {
         "arabic": "أَكَلَ / يَأْكُلُ",
         "english": "to eat",
-        "uzbek": "yemoq"
+        "uzbek": "yemoq",
+        "image": "ate"
       },
       {
         "arabic": "شَرِبَ / يَشْرَبُ",
         "english": "to drink",
-        "uzbek": "ichmoq"
+        "uzbek": "ichmoq",
+        "image": "drank"
       },
       {
         "arabic": "أَرُزٌّ",
@@ -2778,7 +2823,8 @@
       {
         "arabic": "دَجَاجٌ",
         "english": "chicken",
-        "uzbek": "tovuq go'shti"
+        "uzbek": "tovuq go'shti",
+        "image": "hen"
       },
       {
         "arabic": "سَمَكٌ",
@@ -2943,17 +2989,20 @@
       {
         "arabic": "شَايٌ",
         "english": "tea",
-        "uzbek": "choy"
+        "uzbek": "choy",
+        "image": "tea"
       },
       {
         "arabic": "قَهْوَةٌ",
         "english": "coffee",
-        "uzbek": "qahva"
+        "uzbek": "qahva",
+        "image": "coffee"
       },
       {
         "arabic": "فَاكِهَةٌ",
         "english": "fruit",
-        "uzbek": "meva"
+        "uzbek": "meva",
+        "image": "fruit"
       },
       {
         "arabic": "عِنَبٌ",
@@ -3115,12 +3164,14 @@
       {
         "arabic": "تَشْرَبِينَ",
         "english": "you drink (to a woman)",
-        "uzbek": "ichasiz (ayolga)"
+        "uzbek": "ichasiz (ayolga)",
+        "image": "drank"
       },
       {
         "arabic": "تَأْكُلِينَ",
         "english": "you eat (to a woman)",
-        "uzbek": "yeysiz (ayolga)"
+        "uzbek": "yeysiz (ayolga)",
+        "image": "ate"
       },
       {
         "arabic": "كَثِيرٌ",
@@ -3455,12 +3506,14 @@
       {
         "arabic": "ذَاهِبٌ",
         "english": "going",
-        "uzbek": "boryapman, ketyapman"
+        "uzbek": "boryapman, ketyapman",
+        "image": "went"
       },
       {
         "arabic": "صَلَاةٌ",
         "english": "a prayer",
-        "uzbek": "namoz"
+        "uzbek": "namoz",
+        "image": "prayer"
       },
       {
         "arabic": "الظُّهْرُ",
@@ -3470,12 +3523,14 @@
       {
         "arabic": "قَرِيبٌ",
         "english": "near",
-        "uzbek": "yaqin"
+        "uzbek": "yaqin",
+        "image": "near"
       },
       {
         "arabic": "بَعِيدٌ",
         "english": "far",
-        "uzbek": "uzoq"
+        "uzbek": "uzoq",
+        "image": "far"
       },
       {
         "arabic": "بِجَانِبِ",
@@ -3622,7 +3677,8 @@
       {
         "arabic": "صَلَوَاتٌ",
         "english": "prayers",
-        "uzbek": "namozlar"
+        "uzbek": "namozlar",
+        "image": "prayer"
       },
       {
         "arabic": "الْفَجْرُ",
@@ -3674,12 +3730,14 @@
       {
         "arabic": "لَيْلٌ",
         "english": "night",
-        "uzbek": "tun, kecha"
+        "uzbek": "tun, kecha",
+        "image": "night"
       },
       {
         "arabic": "مُنَبِّهٌ",
         "english": "an alarm clock",
-        "uzbek": "budilnik"
+        "uzbek": "budilnik",
+        "image": "clock"
       }
     ],
     "examples": [
@@ -3835,7 +3893,8 @@
       {
         "arabic": "مَرِيضٌ",
         "english": "ill",
-        "uzbek": "kasal"
+        "uzbek": "kasal",
+        "image": "sick"
       },
       {
         "arabic": "كَسْلَانُ",
@@ -4006,7 +4065,8 @@
       {
         "arabic": "طَائِرَةٌ",
         "english": "an airplane",
-        "uzbek": "samolyot"
+        "uzbek": "samolyot",
+        "image": "airplane"
       },
       {
         "arabic": "عَمِلَ / يَعْمَلُ",
@@ -4162,12 +4222,14 @@
       {
         "arabic": "اِخْتِبَارَاتٌ",
         "english": "exams",
-        "uzbek": "imtihonlar"
+        "uzbek": "imtihonlar",
+        "image": "exam"
       },
       {
         "arabic": "شَهْرٌ",
         "english": "a month",
-        "uzbek": "oy"
+        "uzbek": "oy",
+        "image": "calendar"
       },
       {
         "arabic": "عُطْلَةٌ",
@@ -4177,7 +4239,8 @@
       {
         "arabic": "طَوِيلَةٌ",
         "english": "long (f.)",
-        "uzbek": "uzun (muannas)"
+        "uzbek": "uzun (muannas)",
+        "image": "tall"
       }
     ],
     "examples": [
@@ -4322,7 +4385,8 @@
       {
         "arabic": "لَوْحَةٌ",
         "english": "a board",
-        "uzbek": "doska"
+        "uzbek": "doska",
+        "image": "blackboard"
       },
       {
         "arabic": "حَاسُوبٌ",
@@ -4358,7 +4422,8 @@
       {
         "arabic": "كُلِّيَّةٌ",
         "english": "a college, faculty",
-        "uzbek": "fakultet, kollej"
+        "uzbek": "fakultet, kollej",
+        "image": "university"
       },
       {
         "arabic": "ثَقَافَةٌ إِسْلَامِيَّةٌ",
@@ -4479,7 +4544,8 @@
       {
         "arabic": "اُكْتُبْ",
         "english": "write! (to a man)",
-        "uzbek": "yoz! (erkakka)"
+        "uzbek": "yoz! (erkakka)",
+        "image": "wrote"
       },
       {
         "arabic": "اُدْرُسْ",
@@ -4509,12 +4575,14 @@
       {
         "arabic": "قَرِيبٌ مِنْ",
         "english": "near to",
-        "uzbek": "…ga yaqin"
+        "uzbek": "…ga yaqin",
+        "image": "near"
       },
       {
         "arabic": "بَعِيدٌ عَنْ",
         "english": "far from",
-        "uzbek": "…dan uzoq"
+        "uzbek": "…dan uzoq",
+        "image": "far"
       },
       {
         "arabic": "فِي أَيِّ …؟",
@@ -4529,7 +4597,8 @@
       {
         "arabic": "كَتَبْتُ",
         "english": "I wrote",
-        "uzbek": "yozdim"
+        "uzbek": "yozdim",
+        "image": "wrote"
       },
       {
         "arabic": "نَظَرَ / يَنْظُرُ",
@@ -4872,7 +4941,8 @@
       {
         "arabic": "سَاعَاتٌ",
         "english": "hours",
-        "uzbek": "soatlar"
+        "uzbek": "soatlar",
+        "image": "clock"
       },
       {
         "arabic": "دَرَّسَ / يُدَرِّسُ",
@@ -5062,7 +5132,8 @@
       {
         "arabic": "كُلِّيَّةُ الطِّبِّ",
         "english": "the faculty of medicine",
-        "uzbek": "tibbiyot fakulteti"
+        "uzbek": "tibbiyot fakulteti",
+        "image": "university"
       }
     ],
     "examples": [
@@ -5219,12 +5290,14 @@
       {
         "arabic": "كُلِّيَّةُ التَّمْرِيضِ",
         "english": "the faculty of nursing",
-        "uzbek": "hamshiralik fakulteti"
+        "uzbek": "hamshiralik fakulteti",
+        "image": "university"
       },
       {
         "arabic": "كُلِّيَّةُ الْهَنْدَسَةِ",
         "english": "the faculty of engineering",
-        "uzbek": "muhandislik fakulteti"
+        "uzbek": "muhandislik fakulteti",
+        "image": "university"
       }
     ],
     "examples": [

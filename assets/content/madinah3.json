@@ -188,17 +188,20 @@
       {
         "arabic": "يَضْحَكُ",
         "english": "he laughs",
-        "uzbek": "u kuladi"
+        "uzbek": "u kuladi",
+        "image": "laughing"
       },
       {
         "arabic": "يَبْكِي",
         "english": "he cries",
-        "uzbek": "u yig'laydi"
+        "uzbek": "u yig'laydi",
+        "image": "crying"
       },
       {
         "arabic": "مَرِيضٌ",
         "english": "sick",
-        "uzbek": "kasal"
+        "uzbek": "kasal",
+        "image": "sick"
       },
       {
         "arabic": "غَائِبٌ",
@@ -208,7 +211,8 @@
       {
         "arabic": "نَائِمٌ",
         "english": "sleeping",
-        "uzbek": "uxlayotgan"
+        "uzbek": "uxlayotgan",
+        "image": "sleeping"
       },
       {
         "arabic": "طَالِعَةٌ",
@@ -356,12 +360,14 @@
       {
         "arabic": "كُتِبَ",
         "english": "it was written",
-        "uzbek": "yozildi"
+        "uzbek": "yozildi",
+        "image": "wrote"
       },
       {
         "arabic": "فُتِحَ",
         "english": "it was opened",
-        "uzbek": "ochildi"
+        "uzbek": "ochildi",
+        "image": "opened"
       },
       {
         "arabic": "سُرِقَ",
@@ -371,7 +377,8 @@
       {
         "arabic": "يُقْرَأُ",
         "english": "it is read",
-        "uzbek": "o'qiladi"
+        "uzbek": "o'qiladi",
+        "image": "read"
       },
       {
         "arabic": "نَائِبُ الْفَاعِلِ",
@@ -538,12 +545,14 @@
       {
         "arabic": "جَالِسٌ",
         "english": "sitting",
-        "uzbek": "o'tirgan"
+        "uzbek": "o'tirgan",
+        "image": "sitting"
       },
       {
         "arabic": "ذَاهِبٌ",
         "english": "going",
-        "uzbek": "ketayotgan"
+        "uzbek": "ketayotgan",
+        "image": "went"
       },
       {
         "arabic": "مُدَرِّسٌ",
@@ -679,7 +688,8 @@
       {
         "arabic": "مَفْتُوحٌ",
         "english": "open, opened",
-        "uzbek": "ochiq, ochilgan"
+        "uzbek": "ochiq, ochilgan",
+        "image": "opened"
       },
       {
         "arabic": "مُغْلَقٌ",
@@ -1527,7 +1537,8 @@
       {
         "arabic": "يَسْقُطُ",
         "english": "he falls",
-        "uzbek": "u yiqiladi"
+        "uzbek": "u yiqiladi",
+        "image": "fell"
       }
     ],
     "examples": [
@@ -1670,12 +1681,14 @@
       {
         "arabic": "حَارٌّ",
         "english": "hot",
-        "uzbek": "issiq"
+        "uzbek": "issiq",
+        "image": "hot"
       },
       {
         "arabic": "بَارِدٌ",
         "english": "cold",
-        "uzbek": "sovuq"
+        "uzbek": "sovuq",
+        "image": "cold"
       },
       {
         "arabic": "جَمِيلٌ",
@@ -1685,7 +1698,8 @@
       {
         "arabic": "ضَيْفٌ",
         "english": "a guest",
-        "uzbek": "mehmon"
+        "uzbek": "mehmon",
+        "image": "guest"
       },
       {
         "arabic": "حَدِيقَةٌ",
@@ -1818,12 +1832,14 @@
       {
         "arabic": "أَمَامَ",
         "english": "in front of",
-        "uzbek": "oldida"
+        "uzbek": "oldida",
+        "image": "in_front"
       },
       {
         "arabic": "خَلْفَ",
         "english": "behind",
-        "uzbek": "orqasida"
+        "uzbek": "orqasida",
+        "image": "behind"
       },
       {
         "arabic": "قَبْلَ",
@@ -1843,7 +1859,8 @@
       {
         "arabic": "لَيْلًا",
         "english": "at night",
-        "uzbek": "kechasi"
+        "uzbek": "kechasi",
+        "image": "night"
       },
       {
         "arabic": "لَوْ",
@@ -2135,22 +2152,26 @@
       {
         "arabic": "جَاعَ",
         "english": "he got hungry",
-        "uzbek": "u och qoldi"
+        "uzbek": "u och qoldi",
+        "image": "hungry"
       },
       {
         "arabic": "عَطِشَ",
         "english": "he got thirsty",
-        "uzbek": "u chanqadi"
+        "uzbek": "u chanqadi",
+        "image": "thirsty"
       },
       {
         "arabic": "كُلْ",
         "english": "eat!",
-        "uzbek": "ye!"
+        "uzbek": "ye!",
+        "image": "ate"
       },
       {
         "arabic": "اِشْرَبْ",
         "english": "drink!",
-        "uzbek": "ich!"
+        "uzbek": "ich!",
+        "image": "drank"
       },
       {
         "arabic": "طَبِيبٌ",
@@ -2161,7 +2182,8 @@
       {
         "arabic": "مَرِضَ",
         "english": "he got sick",
-        "uzbek": "u kasal bo'ldi"
+        "uzbek": "u kasal bo'ldi",
+        "image": "sick"
       },
       {
         "arabic": "مَكِّيٌّ",
@@ -3739,27 +3761,32 @@
       {
         "arabic": "اِحْمَرَّ",
         "english": "it became red",
-        "uzbek": "u qizardi"
+        "uzbek": "u qizardi",
+        "image": "red"
       },
       {
         "arabic": "اِصْفَرَّ",
         "english": "it became yellow",
-        "uzbek": "u sarg'aydi"
+        "uzbek": "u sarg'aydi",
+        "image": "yellow"
       },
       {
         "arabic": "اِخْضَرَّ",
         "english": "it became green",
-        "uzbek": "u yashil bo'ldi"
+        "uzbek": "u yashil bo'ldi",
+        "image": "green"
       },
       {
         "arabic": "اِبْيَضَّ",
         "english": "it became white",
-        "uzbek": "u oqardi"
+        "uzbek": "u oqardi",
+        "image": "white"
       },
       {
         "arabic": "اِسْوَدَّ",
         "english": "it became black",
-        "uzbek": "u qoraydi"
+        "uzbek": "u qoraydi",
+        "image": "black"
       },
       {
         "arabic": "اِعْوَجَّ",
@@ -3769,7 +3796,8 @@
       {
         "arabic": "رَأَى",
         "english": "he saw / he thought",
-        "uzbek": "u ko'rdi / u deb bildi"
+        "uzbek": "u ko'rdi / u deb bildi",
+        "image": "saw"
       },
       {
         "arabic": "الْهِلَالُ",
@@ -4360,7 +4388,8 @@
       {
         "arabic": "نَوْمٌ",
         "english": "sleep",
-        "uzbek": "uyqu"
+        "uzbek": "uyqu",
+        "image": "sleeping"
       },
       {
         "arabic": "عَمِيقٌ",
@@ -4370,7 +4399,8 @@
       {
         "arabic": "جُلُوسٌ",
         "english": "sitting",
-        "uzbek": "o'tirish"
+        "uzbek": "o'tirish",
+        "image": "sitting"
       },
       {
         "arabic": "شُكْرٌ",
@@ -4380,12 +4410,14 @@
       {
         "arabic": "قِرَاءَةٌ",
         "english": "reading, one reading",
-        "uzbek": "o'qish, bir marta o'qish"
+        "uzbek": "o'qish, bir marta o'qish",
+        "image": "read"
       },
       {
         "arabic": "سَرِيعٌ",
         "english": "fast",
-        "uzbek": "tez"
+        "uzbek": "tez",
+        "image": "fast"
       },
       {
         "arabic": "مُؤَدَّبٌ",
@@ -4818,7 +4850,8 @@
       {
         "arabic": "ضَاحِكًا",
         "english": "laughing",
-        "uzbek": "kulib"
+        "uzbek": "kulib",
+        "image": "laughing"
       },
       {
         "arabic": "رَاكِبًا",
@@ -4833,12 +4866,14 @@
       {
         "arabic": "غَاضِبًا",
         "english": "angry",
-        "uzbek": "jahl bilan"
+        "uzbek": "jahl bilan",
+        "image": "angry"
       },
       {
         "arabic": "مَسْرُورًا",
         "english": "happy",
-        "uzbek": "xursand holda"
+        "uzbek": "xursand holda",
+        "image": "happy"
       },
       {
         "arabic": "كَيْفَ",
@@ -4989,12 +5024,14 @@
       {
         "arabic": "وَاحِدٌ",
         "english": "one",
-        "uzbek": "bitta"
+        "uzbek": "bitta",
+        "image": "number_1"
       },
       {
         "arabic": "دِرْهَمٌ",
         "english": "a dirham (coin)",
-        "uzbek": "dirham (tanga)"
+        "uzbek": "dirham (tanga)",
+        "image": "coin"
       },
       {
         "arabic": "أَلَا",
@@ -5312,12 +5349,14 @@
       {
         "arabic": "غَضْبَانُ",
         "english": "angry",
-        "uzbek": "jahldor"
+        "uzbek": "jahldor",
+        "image": "angry"
       },
       {
         "arabic": "أَكْبَرُ",
         "english": "bigger",
-        "uzbek": "kattaroq"
+        "uzbek": "kattaroq",
+        "image": "big"
       }
     ],
     "examples": [
