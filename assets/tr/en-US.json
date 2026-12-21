@@ -41,6 +41,8 @@
   "listen": "Listen",
   "listen_pick": "Listen and pick what you hear",
   "listening": "Listening…",
+  "listening_practice": "Listening in Arabic",
+  "listening_practice_desc": "Arabic only, no translation",
   "locked": "Pass the previous lesson quiz first.",
   "match_percent": "{}% right",
   "mic_unavailable": "Speech recognition is not available here. Allow the microphone in Settings, or skip.",

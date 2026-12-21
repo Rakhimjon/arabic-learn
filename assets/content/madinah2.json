@@ -40,7 +40,8 @@
       {
         "arabic": "مُهَنْدِسٌ",
         "english": "an engineer",
-        "uzbek": "muhandis"
+        "uzbek": "muhandis",
+        "image": "engineer"
       },
       {
         "arabic": "مَرِيضٌ",
@@ -790,12 +791,14 @@
       {
         "arabic": "خُبْزٌ",
         "english": "bread",
-        "uzbek": "non"
+        "uzbek": "non",
+        "image": "bread"
       },
       {
         "arabic": "مَاءٌ",
         "english": "water",
-        "uzbek": "suv"
+        "uzbek": "suv",
+        "image": "water"
       }
     ],
     "examples": [
@@ -964,7 +967,8 @@
       {
         "arabic": "مَجَلَّةٌ",
         "english": "a magazine",
-        "uzbek": "jurnal"
+        "uzbek": "jurnal",
+        "image": "magazine"
       },
       {
         "arabic": "طَالِبَةٌ",
@@ -1169,7 +1173,8 @@
       {
         "arabic": "مَكْتَبَةٌ",
         "english": "a library",
-        "uzbek": "kutubxona"
+        "uzbek": "kutubxona",
+        "image": "library"
       },
       {
         "arabic": "نِصْفٌ",
@@ -1553,7 +1558,8 @@
       {
         "arabic": "سَمَاءٌ",
         "english": "sky",
-        "uzbek": "osmon"
+        "uzbek": "osmon",
+        "image": "sky"
       },
       {
         "arabic": "حَدِيقَةٌ",
@@ -2674,7 +2680,8 @@
       {
         "arabic": "طِفْلٌ",
         "english": "a child",
-        "uzbek": "bola, go'dak"
+        "uzbek": "bola, go'dak",
+        "image": "child"
       }
     ],
     "examples": [
@@ -3065,22 +3072,26 @@
       {
         "arabic": "اَلرَّبِيعُ",
         "english": "spring",
-        "uzbek": "bahor"
+        "uzbek": "bahor",
+        "image": "spring"
       },
       {
         "arabic": "اَلصَّيْفُ",
         "english": "summer",
-        "uzbek": "yoz"
+        "uzbek": "yoz",
+        "image": "summer"
       },
       {
         "arabic": "اَلْخَرِيفُ",
         "english": "autumn",
-        "uzbek": "kuz"
+        "uzbek": "kuz",
+        "image": "autumn"
       },
       {
         "arabic": "اَلشِّتَاءُ",
         "english": "winter",
-        "uzbek": "qish"
+        "uzbek": "qish",
+        "image": "winter"
       }
     ],
     "examples": [
@@ -3255,7 +3266,8 @@
       {
         "arabic": "عَسَلٌ",
         "english": "honey",
-        "uzbek": "asal"
+        "uzbek": "asal",
+        "image": "honey"
       },
       {
         "arabic": "حُلْوٌ",
@@ -3564,12 +3576,14 @@
       {
         "arabic": "كِتَابَيْنِ",
         "english": "two books (object, after a preposition)",
-        "uzbek": "ikki kitob (to'ldiruvchi, ko'makchidan keyin)"
+        "uzbek": "ikki kitob (to'ldiruvchi, ko'makchidan keyin)",
+        "image": "book"
       },
       {
         "arabic": "بِنْتَيْنِ",
         "english": "two girls (object)",
-        "uzbek": "ikki qiz (to'ldiruvchi)"
+        "uzbek": "ikki qiz (to'ldiruvchi)",
+        "image": "girl"
       },
       {
         "arabic": "اِثْنَانِ",
@@ -4120,7 +4134,8 @@
       {
         "arabic": "مُهَنْدِسُونَ",
         "english": "engineers",
-        "uzbek": "muhandislar"
+        "uzbek": "muhandislar",
+        "image": "engineer"
       },
       {
         "arabic": "عِشْرُونَ",
@@ -4663,12 +4678,14 @@
       {
         "arabic": "كُتَيِّبٌ",
         "english": "a booklet",
-        "uzbek": "kitobcha"
+        "uzbek": "kitobcha",
+        "image": "book"
       },
       {
         "arabic": "وُلَيْدٌ",
         "english": "a little boy",
-        "uzbek": "bolakay"
+        "uzbek": "bolakay",
+        "image": "boy"
       },
       {
         "arabic": "أَشَدُّ",
@@ -5402,7 +5419,8 @@
       {
         "arabic": "كِتَابُكُمَا",
         "english": "your book (you two)",
-        "uzbek": "ikkingizning kitobingiz"
+        "uzbek": "ikkingizning kitobingiz",
+        "image": "book"
       }
     ],
     "examples": [

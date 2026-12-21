@@ -41,6 +41,8 @@
   "listen": "Tinglash",
   "listen_pick": "Tinglang va eshitganingizni tanlang",
   "listening": "Tinglayapman…",
+  "listening_practice": "Arabcha tinglash",
+  "listening_practice_desc": "Faqat arabcha, tarjimasiz",
   "locked": "Avval oldingi darsning testidan o'ting.",
   "match_percent": "{}% to'g'ri",
   "mic_unavailable": "Bu yerda nutqni aniqlash ishlamayapti. Sozlamalarda mikrofonga ruxsat bering yoki o'tkazib yuboring.",

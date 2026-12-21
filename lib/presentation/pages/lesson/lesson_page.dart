@@ -246,6 +246,14 @@ class _Practice extends StatelessWidget {
             trailing: const CupertinoListTileChevron(),
             onTap: () => context.push(RoutesPath.quizOf(lesson.id)),
           ),
+        if (lesson.words.length >= 2)
+          CupertinoListTile(
+            leading: const Icon(CupertinoIcons.ear),
+            title: Text(Words.listeningPractice.str),
+            subtitle: Text(Words.listeningPracticeDesc.str),
+            trailing: const CupertinoListTileChevron(),
+            onTap: () => context.push(RoutesPath.listenOf(lesson.id)),
+          ),
       ],
     );
   }

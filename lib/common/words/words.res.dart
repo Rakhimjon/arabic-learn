@@ -51,7 +51,10 @@ abstract class Words {
   static const String listen = 'listen';
   static const String listenPick = 'listen_pick';
   static const String listening = 'listening';
+  static const String listeningPractice = 'listening_practice';
+  static const String listeningPracticeDesc = 'listening_practice_desc';
   static const String locked = 'locked';
+  static const String matchPercent = 'match_percent';
   static const String micUnavailable = 'mic_unavailable';
   static const String missedToReview = 'missed_to_review';
   static const String newChat = 'new_chat';
@@ -67,6 +70,7 @@ abstract class Words {
   static const String onScreen = 'on_screen';
   static const String passed = 'passed';
   static const String practice = 'practice';
+  static const String previous = 'previous';
   static const String progress = 'progress';
   static const String progressFooter = 'progress_footer';
   static const String qualityBasic = 'quality_basic';
@@ -87,6 +91,9 @@ abstract class Words {
   static const String signInGoogle = 'sign_in_google';
   static const String signOut = 'sign_out';
   static const String soon = 'soon';
+  static const String speak = 'speak';
+  static const String speakFromLesson = 'speak_from_lesson';
+  static const String speakOtherLesson = 'speak_other_lesson';
   static const String speed = 'speed';
   static const String startQuiz = 'start_quiz';
   static const String streakDays = 'streak_days';
@@ -122,9 +129,4 @@ abstract class Words {
   static const String wroteWrong = 'wrote_wrong';
   static const String yes = 'yes';
   static const String youSaid = 'you_said';
-  static const String speak = 'speak';
-  static const String speakFromLesson = 'speak_from_lesson';
-  static const String speakOtherLesson = 'speak_other_lesson';
-  static const String matchPercent = 'match_percent';
-  static const String previous = 'previous';
 }

@@ -104,4 +104,48 @@ void main() {
     expect(speechMatch('هٰذَا بَيْتٌ كَبِيرٌ', 'هذا بيت'), closeTo(0.67, 0.01));
     expect(speechMatch('بَيْتٌ', ''), 0);
   });
+
+  test('listening is Arabic only, with pictures and the right answers', () {
+    final pictured = lesson.copyWith(
+      words: [
+        const WordModel(arabic: 'بَيْتٌ', english: 'a house', image: 'house'),
+        const WordModel(arabic: 'بَابٌ', english: 'a door', image: 'door'),
+        const WordModel(arabic: 'بُيُوتٌ', english: 'houses', image: 'house'),
+        const WordModel(arabic: 'قَلَمٌ', english: 'a pen'),
+      ],
+      examples: [
+        const ExampleModel(arabic: 'هٰذَا بَيْتٌ كَبِيرٌ', english: ''),
+        const ExampleModel(arabic: 'ذٰلِكَ بَابٌ', english: ''),
+      ],
+    );
+    for (var seed = 0; seed < 30; seed++) {
+      final all = buildListening(pictured, [
+        'cat',
+        'sun',
+        'tree',
+      ], Random(seed));
+      final kinds = all.map((e) => e.kind).toSet();
+      expect(kinds, containsAll([ExerciseKind.picture, ExerciseKind.look]));
+      expect(kinds, isNot(contains(ExerciseKind.meaning)));
+      expect(all.last.kind, ExerciseKind.speak);
+      for (final e in all) {
+        if (e.kind == .picture) {
+          // One right picture, no duplicates: houses and house share one.
+          expect(e.options.toSet().length, e.options.length);
+          expect(e.answer, e.arabic);
+        } else if (e.kind == .look) {
+          expect(e.answer, e.arabic);
+          // No other word with the same picture among the options.
+          final same = {
+            'house': ['بَيْتٌ', 'بُيُوتٌ'],
+            'door': ['بَابٌ'],
+          };
+          expect(e.options.where(same[e.prompt]!.contains).length, 1);
+        } else if (!e.kind.selfMarked) {
+          expect(e.options, contains(e.answer));
+        }
+      }
+    }
+    expect(buildListening(lesson.copyWith(words: []), [], Random(1)), isEmpty);
+  });
 }

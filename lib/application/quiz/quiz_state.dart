@@ -10,6 +10,12 @@ enum ExerciseKind {
   /// Only the sound, pick the Arabic.
   listen,
 
+  /// Only the sound, pick the picture (options are picture names).
+  picture,
+
+  /// A picture (prompt is its name), pick the Arabic word.
+  look,
+
   /// Grammar question from the lesson JSON.
   question,
 
@@ -49,7 +55,8 @@ class Exercise {
     this.tiles = const [],
   });
 
-  String get answer => kind.selfMarked ? arabic! : options[answerIndex];
+  String get answer =>
+      kind.selfMarked || kind == .picture ? arabic! : options[answerIndex];
 }
 
 @freezed
@@ -59,6 +66,9 @@ abstract class QuizState with _$QuizState {
   const factory QuizState.initial({
     @Default(VarStatus()) VarStatus loadStatus,
     LessonModel? lesson,
+
+    /// Arabic-only listening practice instead of the lesson quiz.
+    @Default(false) bool listening,
     @Default([]) List<Exercise> questions,
     @Default(0) int index,
 

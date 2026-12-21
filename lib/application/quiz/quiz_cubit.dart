@@ -7,11 +7,13 @@
 //  Runs a lesson's practice: word exercises made from the lesson's words,
 //  its grammar questions, sentences to build, then one to say and one to
 //  write. Saves the best result and sends missed words back to review.
+//  Listening mode is Arabic only: hear and pick, no translation.
 //
 
 import 'dart:math';
 
 import 'package:bloc/bloc.dart';
+import 'package:flutter/services.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:injectable/injectable.dart';
 
@@ -31,8 +33,12 @@ class QuizCubit extends Cubit<QuizState> {
 
   QuizCubit(this._content, this._cache) : super(const .initial());
 
-  Future<void> load(int lessonId, String lang) async {
+  /// All word picture names, for wrong picture options in listening mode.
+  var _pictures = const <String>[];
+
+  Future<void> load(int lessonId, String lang, {bool listening = false}) async {
     emit(state.copyWith(loadStatus: .loading()));
+    if (listening && _pictures.isEmpty) _pictures = await _pictureNames();
     final result = await _content.lesson(lessonId);
     result.fold(
       (e) => emit(state.copyWith(loadStatus: .fail(e))),
@@ -40,10 +46,26 @@ class QuizCubit extends Cubit<QuizState> {
         QuizState.initial(
           loadStatus: .success(),
           lesson: value,
-          questions: buildExercises(value, lang, _random),
+          listening: listening,
+          questions: _build(value, lang, listening),
         ),
       ),
     );
+  }
+
+  List<Exercise> _build(LessonModel lesson, String lang, bool listening) =>
+      listening
+      ? buildListening(lesson, _pictures, _random)
+      : buildExercises(lesson, lang, _random);
+
+  static Future<List<String>> _pictureNames() async {
+    const folder = 'assets/images/words/';
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    return [
+      for (final a in manifest.listAssets())
+        if (a.startsWith(folder) && a.endsWith('.svg'))
+          a.substring(folder.length, a.length - 4),
+    ];
   }
 
   void answer(int option) {
@@ -104,26 +126,29 @@ class QuizCubit extends Cubit<QuizState> {
     emit(
       state.copyWith(questions: [...state.questions]..removeAt(state.index)),
     );
-    if (state.isFinished) {
-      await _cache.saveLessonScore(state.lesson!.id, state.percent);
-      await _cache.markMissed(state.missed);
-    }
+    if (state.isFinished) await _finish();
   }
 
   Future<void> next() async {
     if (state.picked == null) return;
     emit(state.copyWith(index: state.index + 1, picked: null, built: []));
-    if (state.isFinished) {
+    if (state.isFinished) await _finish();
+  }
+
+  /// Listening does not count as the lesson's quiz: it opens no lesson.
+  Future<void> _finish() async {
+    if (!state.listening) {
       await _cache.saveLessonScore(state.lesson!.id, state.percent);
-      await _cache.markMissed(state.missed);
     }
+    await _cache.markMissed(state.missed);
   }
 
   void restart(String lang) => emit(
     QuizState.initial(
       loadStatus: .success(),
       lesson: state.lesson,
-      questions: buildExercises(state.lesson!, lang, _random),
+      listening: state.listening,
+      questions: _build(state.lesson!, lang, state.listening),
     ),
   );
 }
@@ -181,18 +206,12 @@ List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
       if (e.arabic.split(' ').length case final n when n >= 3 && n <= 7) e,
   ]..shuffle(random);
   for (final e in sentences.take(2)) {
-    final tiles = e.arabic.split(' ');
-    // Shuffle until the order changes, so the answer is never given away.
-    final shuffled = [...tiles];
-    for (var i = 0; i < 5 && shuffled.join(' ') == e.arabic; i++) {
-      shuffled.shuffle(random);
-    }
     result.add(
       Exercise(
         kind: .build,
         prompt: e.meaningIn(lang),
         arabic: e.arabic,
-        tiles: shuffled,
+        tiles: _shuffledTiles(e.arabic, random),
       ),
     );
   }
@@ -216,6 +235,115 @@ List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
   final w = words.first;
   result.add(
     Exercise(kind: .write, prompt: w.meaningIn(lang), arabic: w.arabic),
+  );
+  return result;
+}
+
+/// Words of [sentence], shuffled until the order changes, so the answer is
+/// never given away.
+List<String> _shuffledTiles(String sentence, Random random) {
+  final tiles = sentence.split(' ');
+  for (var i = 0; i < 5 && tiles.join(' ') == sentence; i++) {
+    tiles.shuffle(random);
+  }
+  return tiles;
+}
+
+/// Arabic-only listening, no meanings: hear a word and pick its picture,
+/// see a picture and pick its word, hear a word or sentence and pick it,
+/// put a heard sentence in order, then say one after the voice.
+List<Exercise> buildListening(
+  LessonModel lesson,
+  List<String> pictures,
+  Random random,
+) {
+  final result = <Exercise>[];
+  if (lesson.words.length < 2) return result;
+  final pictured = [
+    for (final w in lesson.words)
+      if (w.image != null) w,
+  ]..shuffle(random);
+  for (var i = 0; i < min(4, pictured.length); i++) {
+    final word = pictured[i];
+    final image = word.image!;
+    if (i.isEven) {
+      // The lesson's own pictures first, then any others.
+      final near = [for (final w in pictured) w.image!]..shuffle(random);
+      final far = [...pictures]..shuffle(random);
+      final wrong = {...near, ...far}..remove(image);
+      final choices = [image, ...wrong.take(3)]..shuffle(random);
+      if (choices.length < 2) continue;
+      result.add(
+        Exercise(
+          kind: .picture,
+          arabic: word.arabic,
+          options: choices,
+          answerIndex: choices.indexOf(image),
+        ),
+      );
+    } else {
+      // Words with the same picture would make two right answers.
+      final others = [...lesson.words.where((w) => w.image != image)]
+        ..shuffle(random);
+      if (others.isEmpty) continue;
+      final choices = [word, ...others.take(3)]..shuffle(random);
+      result.add(
+        Exercise(
+          kind: .look,
+          prompt: image,
+          arabic: word.arabic,
+          options: [for (final c in choices) c.arabic],
+          answerIndex: choices.indexOf(word),
+        ),
+      );
+    }
+  }
+  Exercise listen(String arabic, List<String> all) {
+    final others = [...all.where((a) => a != arabic)]..shuffle(random);
+    final choices = [arabic, ...others.take(3)]..shuffle(random);
+    return Exercise(
+      kind: .listen,
+      arabic: arabic,
+      options: choices,
+      answerIndex: choices.indexOf(arabic),
+    );
+  }
+
+  final words = [for (final w in lesson.words) w.arabic];
+  final plain = [
+    for (final w in lesson.words)
+      if (w.image == null) w.arabic,
+  ]..shuffle(random);
+  for (final a in plain.take(max(2, 6 - result.length))) {
+    result.add(listen(a, words));
+  }
+  final sentences = [for (final e in lesson.examples) e.arabic];
+  if (sentences.length >= 2) {
+    for (final s in ([...sentences]..shuffle(random)).take(2)) {
+      result.add(listen(s, sentences));
+    }
+  }
+  final build = [
+    for (final s in sentences)
+      if (s.split(' ').length case final n when n >= 3 && n <= 7) s,
+  ];
+  if (build.isNotEmpty) {
+    final s = build[random.nextInt(build.length)];
+    result.add(
+      Exercise(kind: .build, arabic: s, tiles: _shuffledTiles(s, random)),
+    );
+  }
+  final say = [
+    for (final s in sentences)
+      if (s.split(' ').length case final n when n >= 2 && n <= 5) s,
+  ];
+  result.add(
+    Exercise(
+      kind: .speak,
+      arabic: say.isEmpty
+          ? words[random.nextInt(words.length)]
+          : say[random.nextInt(say.length)],
+    ),
   );
   return result;
 }

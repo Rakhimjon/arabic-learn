@@ -222,7 +222,8 @@
       {
         "arabic": "مُهَنْدِسٌ",
         "english": "an engineer",
-        "uzbek": "muhandis"
+        "uzbek": "muhandis",
+        "image": "engineer"
       },
       {
         "arabic": "طَبِيبَةٌ",
@@ -696,7 +697,8 @@
       {
         "arabic": "أُمِّي",
         "english": "my mother",
-        "uzbek": "onam"
+        "uzbek": "onam",
+        "image": "mother"
       },
       {
         "arabic": "أَخِي",
@@ -864,7 +866,8 @@
       {
         "arabic": "وَالِدَةٌ",
         "english": "a mother (parent)",
-        "uzbek": "ona (volida)"
+        "uzbek": "ona (volida)",
+        "image": "mother"
       },
       {
         "arabic": "اِبْنٌ",
@@ -1082,7 +1085,8 @@
       {
         "arabic": "مُعَلِّمَةٌ",
         "english": "a teacher (f)",
-        "uzbek": "muallima, o'qituvchi ayol"
+        "uzbek": "muallima, o'qituvchi ayol",
+        "image": "female_teacher"
       }
     ],
     "examples": [
@@ -1587,7 +1591,8 @@
       {
         "arabic": "ثَلَّاجَةٌ",
         "english": "a fridge",
-        "uzbek": "muzlatgich"
+        "uzbek": "muzlatgich",
+        "image": "fridge"
       },
       {
         "arabic": "فُرْنٌ",
@@ -2747,7 +2752,8 @@
       {
         "arabic": "مَطْعَمٌ",
         "english": "a restaurant",
-        "uzbek": "restoran, oshxona"
+        "uzbek": "restoran, oshxona",
+        "image": "restaurant"
       },
       {
         "arabic": "طَعَامٌ",
@@ -2782,7 +2788,8 @@
       {
         "arabic": "مَاءٌ",
         "english": "water",
-        "uzbek": "suv"
+        "uzbek": "suv",
+        "image": "water"
       },
       {
         "arabic": "فَضَّلَ / يُفَضِّلُ",
@@ -2914,7 +2921,8 @@
       {
         "arabic": "خُبْزٌ",
         "english": "bread",
-        "uzbek": "non"
+        "uzbek": "non",
+        "image": "bread"
       },
       {
         "arabic": "لَحْمٌ",
@@ -2965,7 +2973,8 @@
       {
         "arabic": "مَائِدَةٌ",
         "english": "a dining table",
-        "uzbek": "dasturxon, ovqat stoli"
+        "uzbek": "dasturxon, ovqat stoli",
+        "image": "table"
       },
       {
         "arabic": "وَجْبَةٌ",
@@ -4301,12 +4310,14 @@
       {
         "arabic": "مُعَلِّمٌ",
         "english": "a teacher",
-        "uzbek": "o'qituvchi"
+        "uzbek": "o'qituvchi",
+        "image": "teacher"
       },
       {
         "arabic": "صَفٌّ",
         "english": "a class, classroom",
-        "uzbek": "sinf"
+        "uzbek": "sinf",
+        "image": "classroom"
       },
       {
         "arabic": "لَوْحَةٌ",
@@ -4326,7 +4337,8 @@
       {
         "arabic": "مَكْتَبَةٌ",
         "english": "a library",
-        "uzbek": "kutubxona"
+        "uzbek": "kutubxona",
+        "image": "library"
       },
       {
         "arabic": "حِصَّةٌ / حِصَصٌ",
@@ -4848,7 +4860,8 @@
       {
         "arabic": "مُسْتَشْفًى",
         "english": "a hospital",
-        "uzbek": "kasalxona"
+        "uzbek": "kasalxona",
+        "image": "hospital"
       },
       {
         "arabic": "سَاعَةٌ",
@@ -4869,12 +4882,14 @@
       {
         "arabic": "طِفْلٌ",
         "english": "a child",
-        "uzbek": "bola"
+        "uzbek": "bola",
+        "image": "child"
       },
       {
         "arabic": "أَطْفَالٌ",
         "english": "children",
-        "uzbek": "bolalar"
+        "uzbek": "bolalar",
+        "image": "child"
       },
       {
         "arabic": "مَرْحَلَةٌ اِبْتِدَائِيَّةٌ",
@@ -4995,7 +5010,8 @@
       {
         "arabic": "مُمَرِّضٌ",
         "english": "a nurse",
-        "uzbek": "hamshira"
+        "uzbek": "hamshira",
+        "image": "nurse"
       },
       {
         "arabic": "صَيْدَلِيٌّ",
@@ -5010,7 +5026,8 @@
       {
         "arabic": "مُهَنْدِسٌ",
         "english": "an engineer",
-        "uzbek": "muhandis"
+        "uzbek": "muhandis",
+        "image": "engineer"
       },
       {
         "arabic": "شَرِكَةٌ",

@@ -305,7 +305,8 @@
       {
         "arabic": "لَبَنٌ",
         "english": "milk",
-        "uzbek": "sut"
+        "uzbek": "sut",
+        "image": "milk"
       }
     ],
     "examples": [
@@ -532,12 +533,14 @@
       {
         "arabic": "الْمَاءُ",
         "english": "the water",
-        "uzbek": "suv"
+        "uzbek": "suv",
+        "image": "water"
       },
       {
         "arabic": "التُّفَّاحُ",
         "english": "the apples",
-        "uzbek": "olma"
+        "uzbek": "olma",
+        "image": "apple"
       },
       {
         "arabic": "جَمِيلٌ",
@@ -710,7 +713,8 @@
       {
         "arabic": "الْمِرْحَاضُ",
         "english": "the toilet",
-        "uzbek": "hojatxona"
+        "uzbek": "hojatxona",
+        "image": "bathroom"
       },
       {
         "arabic": "عَلَى",
@@ -731,7 +735,8 @@
       {
         "arabic": "السَّمَاءُ",
         "english": "the sky",
-        "uzbek": "osmon"
+        "uzbek": "osmon",
+        "image": "sky"
       },
       {
         "arabic": "فِي",
@@ -1075,7 +1080,8 @@
       {
         "arabic": "أُسْتَاذٌ",
         "english": "a teacher, a professor",
-        "uzbek": "ustoz"
+        "uzbek": "ustoz",
+        "image": "teacher"
       }
     ],
     "examples": [
@@ -1247,12 +1253,14 @@
       {
         "arabic": "مِلْعَقَةٌ",
         "english": "a spoon",
-        "uzbek": "qoshiq"
+        "uzbek": "qoshiq",
+        "image": "spoon"
       },
       {
         "arabic": "فَلَّاحٌ",
         "english": "a farmer",
-        "uzbek": "dehqon"
+        "uzbek": "dehqon",
+        "image": "farmer"
       },
       {
         "arabic": "أُمٌّ",
@@ -1268,7 +1276,8 @@
       {
         "arabic": "ثَلَّاجَةٌ",
         "english": "a fridge",
-        "uzbek": "muzlatgich"
+        "uzbek": "muzlatgich",
+        "image": "fridge"
       },
       {
         "arabic": "شَايٌ",
@@ -1308,12 +1317,14 @@
       {
         "arabic": "عَيْنٌ",
         "english": "an eye",
-        "uzbek": "ko'z"
+        "uzbek": "ko'z",
+        "image": "eye"
       },
       {
         "arabic": "يَدٌ",
         "english": "a hand",
-        "uzbek": "qo'l"
+        "uzbek": "qo'l",
+        "image": "hand"
       },
       {
         "arabic": "رِجْلٌ",
@@ -1739,7 +1750,8 @@
       {
         "arabic": "مُسْتَشْفًى",
         "english": "a hospital",
-        "uzbek": "kasalxona"
+        "uzbek": "kasalxona",
+        "image": "hospital"
       },
       {
         "arabic": "الْعِرَاقُ",
@@ -1769,7 +1781,8 @@
       {
         "arabic": "مُهَنْدِسٌ",
         "english": "an engineer",
-        "uzbek": "muhandis"
+        "uzbek": "muhandis",
+        "image": "engineer"
       },
       {
         "arabic": "رَئِيسٌ",
@@ -2029,7 +2042,8 @@
       {
         "arabic": "مَكْتَبَةٌ",
         "english": "a library",
-        "uzbek": "kutubxona"
+        "uzbek": "kutubxona",
+        "image": "library"
       },
       {
         "arabic": "مَدْرَسَةٌ ثَانَوِيَّةٌ",
@@ -2247,7 +2261,8 @@
       {
         "arabic": "فَتًى",
         "english": "a young man",
-        "uzbek": "yigit"
+        "uzbek": "yigit",
+        "image": "man"
       },
       {
         "arabic": "زَوْجٌ",
@@ -2262,27 +2277,32 @@
       {
         "arabic": "طِفْلٌ",
         "english": "a child",
-        "uzbek": "go'dak, bola"
+        "uzbek": "go'dak, bola",
+        "image": "child"
       },
       {
         "arabic": "كِتَابُكَ",
         "english": "your book (m.)",
-        "uzbek": "sening kitobing"
+        "uzbek": "sening kitobing",
+        "image": "book"
       },
       {
         "arabic": "كِتَابُهُ",
         "english": "his book",
-        "uzbek": "uning kitobi"
+        "uzbek": "uning kitobi",
+        "image": "book"
       },
       {
         "arabic": "كِتَابُهَا",
         "english": "her book",
-        "uzbek": "uning (ayolning) kitobi"
+        "uzbek": "uning (ayolning) kitobi",
+        "image": "book"
       },
       {
         "arabic": "كِتَابِي",
         "english": "my book",
-        "uzbek": "mening kitobim"
+        "uzbek": "mening kitobim",
+        "image": "book"
       },
       {
         "arabic": "أَبٌ",
@@ -2695,7 +2715,8 @@
       {
         "arabic": "مُسْتَشْفَى الْوِلَادَةِ",
         "english": "the maternity hospital",
-        "uzbek": "tug'ruqxona"
+        "uzbek": "tug'ruqxona",
+        "image": "hospital"
       },
       {
         "arabic": "فَتَاةٌ",
@@ -2735,7 +2756,8 @@
       {
         "arabic": "أُمَّهَاتٌ",
         "english": "mothers",
-        "uzbek": "onalar"
+        "uzbek": "onalar",
+        "image": "mother"
       },
       {
         "arabic": "آبَاءٌ",
@@ -2941,7 +2963,8 @@
       {
         "arabic": "فَتًى",
         "english": "a young man (pl. فِتْيَةٌ)",
-        "uzbek": "yigit"
+        "uzbek": "yigit",
+        "image": "man"
       },
       {
         "arabic": "اِسْمٌ",
@@ -3008,7 +3031,8 @@
       {
         "arabic": "مَطْعَمٌ",
         "english": "a restaurant, a dining hall",
-        "uzbek": "oshxona"
+        "uzbek": "oshxona",
+        "image": "restaurant"
       },
       {
         "arabic": "زَمِيلٌ",
@@ -3043,7 +3067,8 @@
       {
         "arabic": "مُسْتَشْفَى الْوِلَادَةِ",
         "english": "a maternity hospital",
-        "uzbek": "tug'ruqxona"
+        "uzbek": "tug'ruqxona",
+        "image": "hospital"
       },
       {
         "arabic": "زَوْجٌ",
@@ -3330,7 +3355,8 @@
       {
         "arabic": "طِفْلَةٌ",
         "english": "a little girl",
-        "uzbek": "qizaloq"
+        "uzbek": "qizaloq",
+        "image": "girl"
       },
       {
         "arabic": "دُسْتُورٌ",
@@ -3461,12 +3487,14 @@
       {
         "arabic": "بَيْتُنَا",
         "english": "our house",
-        "uzbek": "bizning uyimiz"
+        "uzbek": "bizning uyimiz",
+        "image": "house"
       },
       {
         "arabic": "بَيْتُكُمْ",
         "english": "your (pl.) house",
-        "uzbek": "sizlarning uyingiz"
+        "uzbek": "sizlarning uyingiz",
+        "image": "house"
       },
       {
         "arabic": "أَيٌّ",
@@ -3820,7 +3848,8 @@
       {
         "arabic": "نَهْرٌ",
         "english": "a river",
-        "uzbek": "daryo"
+        "uzbek": "daryo",
+        "image": "river"
       },
       {
         "arabic": "فُنْدُقٌ",
@@ -4008,7 +4037,8 @@
       {
         "arabic": "حَمِيرٌ",
         "english": "donkeys (also حُمُرٌ)",
-        "uzbek": "eshaklar"
+        "uzbek": "eshaklar",
+        "image": "donkey"
       }
     ],
     "examples": [
@@ -4178,7 +4208,8 @@
       {
         "arabic": "مِسْطَرَةٌ",
         "english": "a ruler",
-        "uzbek": "chizg'ich"
+        "uzbek": "chizg'ich",
+        "image": "ruler"
       },
       {
         "arabic": "مَتْجَرٌ",
@@ -4194,7 +4225,8 @@
       {
         "arabic": "يَدَانِ",
         "english": "two hands",
-        "uzbek": "ikki qo'l"
+        "uzbek": "ikki qo'l",
+        "image": "hand"
       },
       {
         "arabic": "كِتَابَانِ",
@@ -4693,7 +4725,8 @@
       {
         "arabic": "مَجَلَّةٌ",
         "english": "a magazine",
-        "uzbek": "jurnal"
+        "uzbek": "jurnal",
+        "image": "magazine"
       },
       {
         "arabic": "دُرُوسٌ",

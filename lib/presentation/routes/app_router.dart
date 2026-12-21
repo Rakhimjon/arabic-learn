@@ -53,6 +53,17 @@ final router = GoRouter(
                     child: QuizPage(lessonId: _lessonId(state)),
                   ),
                 ),
+                GoRoute(
+                  path: 'listen',
+                  parentNavigatorKey: rootNavigatorKey,
+                  pageBuilder: (_, state) => CupertinoPage(
+                    fullscreenDialog: true,
+                    child: QuizPage(
+                      lessonId: _lessonId(state),
+                      listening: true,
+                    ),
+                  ),
+                ),
               ],
             ),
           ],
