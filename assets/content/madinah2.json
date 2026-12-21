@@ -63,6 +63,97 @@
         "arabic": "أَلْفٌ",
         "english": "a thousand",
         "uzbek": "ming"
+      },
+      {
+        "arabic": "ذَكِيٌّ",
+        "english": "clever, intelligent (pl. أَذْكِيَاءُ)",
+        "uzbek": "aqlli, zehnli"
+      },
+      {
+        "arabic": "غَبِيٌّ",
+        "english": "stupid, dull (pl. أَغْبِيَاءُ)",
+        "uzbek": "ahmoq, zehni past"
+      },
+      {
+        "arabic": "خُلُقٌ",
+        "english": "character, manners (pl. أَخْلَاقٌ)",
+        "uzbek": "xulq, odob"
+      },
+      {
+        "arabic": "غَالٍ",
+        "english": "expensive (fem. غَالِيَةٌ)",
+        "uzbek": "qimmat"
+      },
+      {
+        "arabic": "رَخِيصٌ",
+        "english": "cheap",
+        "uzbek": "arzon"
+      },
+      {
+        "arabic": "تَاجِرٌ",
+        "english": "merchant (pl. تُجَّارٌ)",
+        "uzbek": "savdogar",
+        "image": "merchant"
+      },
+      {
+        "arabic": "مُتَزَوِّجٌ",
+        "english": "married",
+        "uzbek": "uylangan, turmush qurgan"
+      },
+      {
+        "arabic": "عَرَبٌ",
+        "english": "Arabs (pl. أَعْرَابٌ = Bedouins)",
+        "uzbek": "arablar"
+      },
+      {
+        "arabic": "يَهُودِيٌّ",
+        "english": "Jew (pl. يَهُودٌ)",
+        "uzbek": "yahudiy"
+      },
+      {
+        "arabic": "مُعْجَمٌ",
+        "english": "dictionary (pl. مَعَاجِمُ)",
+        "uzbek": "lug'at"
+      },
+      {
+        "arabic": "دُولَارٌ",
+        "english": "dollar (pl. دُولَارَاتٌ)",
+        "uzbek": "dollar"
+      },
+      {
+        "arabic": "رُوبِيَّةٌ",
+        "english": "rupee (pl. رُوبِيَّاتٌ)",
+        "uzbek": "rupiya"
+      },
+      {
+        "arabic": "صَفْحَةٌ",
+        "english": "page (pl. صَفَحَاتٌ)",
+        "uzbek": "sahifa, bet"
+      },
+      {
+        "arabic": "نَاجِحٌ",
+        "english": "successful, passing (pl. نَاجِحُونَ)",
+        "uzbek": "muvaffaqiyatli, imtihondan o'tgan"
+      },
+      {
+        "arabic": "كُمٌّ",
+        "english": "sleeve (pl. أَكْمَامٌ)",
+        "uzbek": "yeng"
+      },
+      {
+        "arabic": "زَمِيلٌ",
+        "english": "classmate, colleague",
+        "uzbek": "sinfdosh, hamkasb"
+      },
+      {
+        "arabic": "فَقَطْ",
+        "english": "only",
+        "uzbek": "faqat"
+      },
+      {
+        "arabic": "عَزَبٌ",
+        "english": "unmarried",
+        "uzbek": "bo'ydoq"
       }
     ],
     "examples": [
@@ -246,6 +337,79 @@
         "english": "near",
         "uzbek": "yaqin",
         "image": "near"
+      },
+      {
+        "arabic": "مَسْرُورٌ",
+        "english": "glad, happy",
+        "uzbek": "xursand, mamnun"
+      },
+      {
+        "arabic": "لِقَاءٌ",
+        "english": "meeting",
+        "uzbek": "uchrashuv"
+      },
+      {
+        "arabic": "فَقِيرٌ",
+        "english": "poor",
+        "uzbek": "kambag'al",
+        "image": "poor"
+      },
+      {
+        "arabic": "اِبْنٌ",
+        "english": "son (pl. أَبْنَاءٌ)",
+        "uzbek": "o'g'il"
+      },
+      {
+        "arabic": "بَعْضٌ",
+        "english": "some, part of",
+        "uzbek": "ba'zi, bir qismi"
+      },
+      {
+        "arabic": "جَيِّدٌ",
+        "english": "good",
+        "uzbek": "yaxshi"
+      },
+      {
+        "arabic": "جَيْبٌ",
+        "english": "pocket (pl. جُيُوبٌ)",
+        "uzbek": "cho'ntak",
+        "image": "pocket"
+      },
+      {
+        "arabic": "نَهْرٌ",
+        "english": "river (pl. أَنْهَارٌ)",
+        "uzbek": "daryo",
+        "image": "river"
+      },
+      {
+        "arabic": "بَرْقِيَّةٌ",
+        "english": "telegram (pl. بَرْقِيَّاتٌ)",
+        "uzbek": "telegramma"
+      },
+      {
+        "arabic": "مَصْرِفٌ",
+        "english": "bank (pl. مَصَارِفُ)",
+        "uzbek": "bank"
+      },
+      {
+        "arabic": "مَكْتَبُ الْبَرِيدِ",
+        "english": "post office",
+        "uzbek": "pochta bo'limi"
+      },
+      {
+        "arabic": "مُغْلَقٌ",
+        "english": "closed",
+        "uzbek": "yopiq"
+      },
+      {
+        "arabic": "مَدْرَسَةٌ اِبْتِدَائِيَّةٌ",
+        "english": "primary school",
+        "uzbek": "boshlang'ich maktab"
+      },
+      {
+        "arabic": "مُتَوَسِّطَةٌ",
+        "english": "middle (school)",
+        "uzbek": "o'rta (maktab)"
       }
     ],
     "examples": [
@@ -433,6 +597,99 @@
         "arabic": "أَيُّهُمَا",
         "english": "which of the two",
         "uzbek": "ikkisidan qaysi biri"
+      },
+      {
+        "arabic": "مَهْجَعٌ",
+        "english": "dormitory (pl. مَهَاجِعُ)",
+        "uzbek": "yotoqxona"
+      },
+      {
+        "arabic": "كَوْكَبٌ",
+        "english": "star, planet (pl. كَوَاكِبُ)",
+        "uzbek": "yulduz, sayyora",
+        "image": "star"
+      },
+      {
+        "arabic": "وَاسِعٌ",
+        "english": "wide, spacious",
+        "uzbek": "keng"
+      },
+      {
+        "arabic": "فَرِيقٌ",
+        "english": "team (pl. فِرَقٌ)",
+        "uzbek": "jamoa"
+      },
+      {
+        "arabic": "شَقِيقٌ",
+        "english": "full brother (pl. أَشِقَّاءُ)",
+        "uzbek": "tug'ishgan aka-uka"
+      },
+      {
+        "arabic": "ثَمَنٌ",
+        "english": "price",
+        "uzbek": "narx"
+      },
+      {
+        "arabic": "عَالَمٌ",
+        "english": "world",
+        "uzbek": "dunyo, olam"
+      },
+      {
+        "arabic": "شَهْرٌ",
+        "english": "month (pl. شُهُورٌ، أَشْهُرٌ)",
+        "uzbek": "oy"
+      },
+      {
+        "arabic": "شَهِيرٌ",
+        "english": "famous",
+        "uzbek": "mashhur"
+      },
+      {
+        "arabic": "لَاعِبٌ",
+        "english": "player (pl. لَاعِبُونَ)",
+        "uzbek": "o'yinchi"
+      },
+      {
+        "arabic": "فِي الْمَنَامِ",
+        "english": "in a dream",
+        "uzbek": "tushda"
+      },
+      {
+        "arabic": "فُنْدُقٌ",
+        "english": "hotel (pl. فَنَادِقُ)",
+        "uzbek": "mehmonxona",
+        "image": "hotel"
+      },
+      {
+        "arabic": "نَافِذَةٌ",
+        "english": "window (pl. نَوَافِذُ)",
+        "uzbek": "deraza",
+        "image": "window"
+      },
+      {
+        "arabic": "خَطٌّ",
+        "english": "handwriting",
+        "uzbek": "xat, yozuv"
+      },
+      {
+        "arabic": "قَوِيٌّ",
+        "english": "strong",
+        "uzbek": "kuchli"
+      },
+      {
+        "arabic": "كَسْلَانُ (ج كُسَالَى)",
+        "english": "lazy",
+        "uzbek": "dangasa"
+      },
+      {
+        "arabic": "سِنٌّ (ج أَسْنَانٌ)",
+        "english": "tooth; age",
+        "uzbek": "tish; yosh"
+      },
+      {
+        "arabic": "أَقْدَمُ",
+        "english": "older, oldest",
+        "uzbek": "eskiroq, eng qadimgi"
       }
     ],
     "examples": [
@@ -637,6 +894,55 @@
         "arabic": "نَعَمْ",
         "english": "yes",
         "uzbek": "ha"
+      },
+      {
+        "arabic": "خَالٌ",
+        "english": "maternal uncle (fem. خَالَةٌ = maternal aunt)",
+        "uzbek": "tog'a (xola)"
+      },
+      {
+        "arabic": "حِصَّةٌ",
+        "english": "class period (pl. حِصَصٌ)",
+        "uzbek": "dars soati"
+      },
+      {
+        "arabic": "لَا بَأْسَ",
+        "english": "no problem, never mind",
+        "uzbek": "hechqisi yo'q"
+      },
+      {
+        "arabic": "مَلْعَبٌ",
+        "english": "playground, stadium",
+        "uzbek": "o'yingoh, stadion"
+      },
+      {
+        "arabic": "مَطَارٌ",
+        "english": "airport",
+        "uzbek": "aeroport",
+        "image": "airport"
+      },
+      {
+        "arabic": "مُسْتَشْفًى",
+        "english": "hospital",
+        "uzbek": "kasalxona",
+        "image": "hospital"
+      },
+      {
+        "arabic": "طَبِيبٌ",
+        "english": "doctor (pl. أَطِبَّاءُ)",
+        "uzbek": "shifokor",
+        "image": "doctor"
+      },
+      {
+        "arabic": "لِمَاذَا",
+        "english": "why?",
+        "uzbek": "nega?"
+      },
+      {
+        "arabic": "شَايٌ",
+        "english": "tea",
+        "uzbek": "choy",
+        "image": "tea"
       }
     ],
     "examples": [
@@ -818,6 +1124,96 @@
         "english": "water",
         "uzbek": "suv",
         "image": "water"
+      },
+      {
+        "arabic": "كَسَرَ",
+        "english": "to break",
+        "uzbek": "sindirmoq"
+      },
+      {
+        "arabic": "فَهِمَ",
+        "english": "to understand",
+        "uzbek": "tushunmoq"
+      },
+      {
+        "arabic": "ضَرَبَ",
+        "english": "to hit, strike",
+        "uzbek": "urmoq"
+      },
+      {
+        "arabic": "قَتَلَ",
+        "english": "to kill",
+        "uzbek": "o'ldirmoq"
+      },
+      {
+        "arabic": "جَوَابٌ",
+        "english": "answer (pl. أَجْوِبَةٌ)",
+        "uzbek": "javob"
+      },
+      {
+        "arabic": "سُؤَالٌ",
+        "english": "question (pl. أَسْئِلَةٌ)",
+        "uzbek": "savol",
+        "image": "question"
+      },
+      {
+        "arabic": "عِنَبٌ",
+        "english": "grapes",
+        "uzbek": "uzum"
+      },
+      {
+        "arabic": "مَوْزٌ",
+        "english": "bananas",
+        "uzbek": "banan"
+      },
+      {
+        "arabic": "تِينٌ",
+        "english": "figs",
+        "uzbek": "anjir"
+      },
+      {
+        "arabic": "بَقَّالٌ",
+        "english": "grocer",
+        "uzbek": "baqqol"
+      },
+      {
+        "arabic": "عَصًا",
+        "english": "stick, staff",
+        "uzbek": "tayoq, hassa"
+      },
+      {
+        "arabic": "حَيَّةٌ",
+        "english": "snake (pl. حَيَّاتٌ)",
+        "uzbek": "ilon"
+      },
+      {
+        "arabic": "حَجَرٌ",
+        "english": "stone",
+        "uzbek": "tosh",
+        "image": "stone"
+      },
+      {
+        "arabic": "سَبُّورَةٌ",
+        "english": "blackboard",
+        "uzbek": "doska",
+        "image": "blackboard"
+      },
+      {
+        "arabic": "دُكَّانٌ",
+        "english": "shop (pl. دَكَاكِينُ)",
+        "uzbek": "do'kon",
+        "image": "shop"
+      },
+      {
+        "arabic": "مِنْدِيلٌ",
+        "english": "handkerchief (pl. مَنَادِيلُ)",
+        "uzbek": "ro'mol, dastro'mol",
+        "image": "handkerchief"
+      },
+      {
+        "arabic": "فَجْرٌ",
+        "english": "dawn",
+        "uzbek": "tong"
       }
     ],
     "examples": [
@@ -1016,6 +1412,110 @@
         "arabic": "سَأَلَنِي",
         "english": "he asked me",
         "uzbek": "u mendan so'radi"
+      },
+      {
+        "arabic": "جَاءَ",
+        "english": "to come",
+        "uzbek": "kelmoq"
+      },
+      {
+        "arabic": "كَوَى",
+        "english": "to iron (clothes)",
+        "uzbek": "dazmollamoq",
+        "image": "iron"
+      },
+      {
+        "arabic": "لَا أَدْرِي",
+        "english": "I don't know",
+        "uzbek": "bilmayman"
+      },
+      {
+        "arabic": "خَادِمٌ",
+        "english": "servant (fem. خَادِمَةٌ)",
+        "uzbek": "xizmatkor"
+      },
+      {
+        "arabic": "رَاكِبٌ",
+        "english": "passenger (pl. رُكَّابٌ)",
+        "uzbek": "yo'lovchi"
+      },
+      {
+        "arabic": "شَقَّةٌ",
+        "english": "flat, apartment (pl. شُقَقٌ)",
+        "uzbek": "kvartira"
+      },
+      {
+        "arabic": "عِمَارَةٌ",
+        "english": "building (pl. عَمَائِرُ)",
+        "uzbek": "bino"
+      },
+      {
+        "arabic": "كَلِمَةٌ",
+        "english": "word (pl. كَلِمَاتٌ)",
+        "uzbek": "so'z"
+      },
+      {
+        "arabic": "سُورَةٌ",
+        "english": "sura (pl. سُوَرٌ)",
+        "uzbek": "sura"
+      },
+      {
+        "arabic": "آيَةٌ",
+        "english": "verse of the Quran",
+        "uzbek": "oyat"
+      },
+      {
+        "arabic": "قِطْعَةٌ",
+        "english": "piece",
+        "uzbek": "bo'lak"
+      },
+      {
+        "arabic": "حَافِلَةٌ",
+        "english": "bus",
+        "uzbek": "avtobus",
+        "image": "bus"
+      },
+      {
+        "arabic": "دَقِيقَةٌ",
+        "english": "minute (pl. دَقَائِقُ)",
+        "uzbek": "daqiqa"
+      },
+      {
+        "arabic": "عَطْشَانُ",
+        "english": "thirsty (fem. عَطْشَى, pl. عِطَاشٌ)",
+        "uzbek": "chanqagan",
+        "image": "thirsty"
+      },
+      {
+        "arabic": "شَبْعَانُ",
+        "english": "full, not hungry (fem. شَبْعَى)",
+        "uzbek": "to'q"
+      },
+      {
+        "arabic": "غَضْبَانُ",
+        "english": "angry (fem. غَضْبَى)",
+        "uzbek": "jahldor, g'azablangan",
+        "image": "angry"
+      },
+      {
+        "arabic": "فَرِحَ يَفْرَحُ بِـ",
+        "english": "to be pleased with",
+        "uzbek": "xursand bo'lmoq"
+      },
+      {
+        "arabic": "مَا شَاءَ اللّٰهُ",
+        "english": "what Allah wills (expressing admiration)",
+        "uzbek": "mashaalloh"
+      },
+      {
+        "arabic": "زَادَكَ اللّٰهُ عِلْمًا",
+        "english": "may Allah increase your knowledge",
+        "uzbek": "Alloh ilmingizni ziyoda qilsin"
+      },
+      {
+        "arabic": "يَا بُنَيَّ",
+        "english": "O my little son!",
+        "uzbek": "ey o'g'ilcham"
       }
     ],
     "examples": [
@@ -1221,6 +1721,113 @@
         "english": "you (all) saw him",
         "uzbek": "siz uni ko'rdingiz",
         "image": "saw"
+      },
+      {
+        "arabic": "لَعِبَ",
+        "english": "to play",
+        "uzbek": "o'ynamoq"
+      },
+      {
+        "arabic": "كُرَةُ الْقَدَمِ",
+        "english": "football",
+        "uzbek": "futbol"
+      },
+      {
+        "arabic": "كُرَةُ السَّلَّةِ",
+        "english": "basketball",
+        "uzbek": "basketbol"
+      },
+      {
+        "arabic": "صَحِيفَةٌ",
+        "english": "newspaper (pl. صُحُفٌ)",
+        "uzbek": "gazeta"
+      },
+      {
+        "arabic": "إِذَاعَةٌ",
+        "english": "radio station (pl. إِذَاعَاتٌ)",
+        "uzbek": "radio"
+      },
+      {
+        "arabic": "أَخَذَ يَأْخُذُ",
+        "english": "to take",
+        "uzbek": "olmoq"
+      },
+      {
+        "arabic": "بَحَثَ عَنْ",
+        "english": "to look for",
+        "uzbek": "qidirmoq"
+      },
+      {
+        "arabic": "اَلْبَارِحَةَ",
+        "english": "last night, yesterday",
+        "uzbek": "kecha kechqurun"
+      },
+      {
+        "arabic": "غِلَافٌ",
+        "english": "cover (of a book)",
+        "uzbek": "muqova"
+      },
+      {
+        "arabic": "مِكْنَسَةٌ",
+        "english": "broom (pl. مَكَانِسُ)",
+        "uzbek": "supurgi",
+        "image": "broom"
+      },
+      {
+        "arabic": "سُلَّمٌ",
+        "english": "ladder, stairs (pl. سَلَالِمُ)",
+        "uzbek": "narvon, zina"
+      },
+      {
+        "arabic": "نَظَّارَةٌ",
+        "english": "glasses (pl. نَظَّارَاتٌ)",
+        "uzbek": "ko'zoynak"
+      },
+      {
+        "arabic": "صُورَةٌ",
+        "english": "picture (pl. صُوَرٌ)",
+        "uzbek": "rasm"
+      },
+      {
+        "arabic": "صَابُونٌ",
+        "english": "soap",
+        "uzbek": "sovun"
+      },
+      {
+        "arabic": "عَصِيرٌ",
+        "english": "juice",
+        "uzbek": "sharbat"
+      },
+      {
+        "arabic": "بُرْتُقَالٌ",
+        "english": "oranges",
+        "uzbek": "apelsin"
+      },
+      {
+        "arabic": "ثَلَّاجَةٌ",
+        "english": "fridge",
+        "uzbek": "muzlatgich",
+        "image": "fridge"
+      },
+      {
+        "arabic": "مَنَارَةٌ (ج مَنَائِرُ)",
+        "english": "minaret",
+        "uzbek": "minora"
+      },
+      {
+        "arabic": "لِحْيَةٌ (ج لِحًى)",
+        "english": "beard",
+        "uzbek": "soqol"
+      },
+      {
+        "arabic": "عَالٍ (عَالِيَةٌ)",
+        "english": "high; loud",
+        "uzbek": "baland"
+      },
+      {
+        "arabic": "بَحَثَ يَبْحَثُ عَنْ",
+        "english": "to look for",
+        "uzbek": "qidirmoq"
       }
     ],
     "examples": [
@@ -1635,6 +2242,123 @@
         "arabic": "اَلَّذِينَ",
         "english": "who (men, plural)",
         "uzbek": "...gan (erkaklar, ko'plik)"
+      },
+      {
+        "arabic": "حَضَرَ يَحْضُرُ",
+        "english": "to attend, be present",
+        "uzbek": "qatnashmoq, hozir bo'lmoq"
+      },
+      {
+        "arabic": "عَادَ",
+        "english": "to return",
+        "uzbek": "qaytmoq"
+      },
+      {
+        "arabic": "رَفَعَ يَرْفَعُ",
+        "english": "to raise, lift",
+        "uzbek": "ko'tarmoq"
+      },
+      {
+        "arabic": "قَامَ",
+        "english": "to stand up",
+        "uzbek": "turmoq"
+      },
+      {
+        "arabic": "قَائِمَةٌ",
+        "english": "list (pl. قَوَائِمُ)",
+        "uzbek": "ro'yxat"
+      },
+      {
+        "arabic": "جَدٌّ",
+        "english": "grandfather",
+        "uzbek": "bobo"
+      },
+      {
+        "arabic": "عَاصِمَةٌ",
+        "english": "capital city",
+        "uzbek": "poytaxt"
+      },
+      {
+        "arabic": "نَجْمٌ",
+        "english": "star (pl. نُجُومٌ)",
+        "uzbek": "yulduz",
+        "image": "star"
+      },
+      {
+        "arabic": "أَرْضٌ",
+        "english": "earth, land",
+        "uzbek": "yer"
+      },
+      {
+        "arabic": "بَحْرٌ",
+        "english": "sea (pl. بِحَارٌ)",
+        "uzbek": "dengiz",
+        "image": "sea"
+      },
+      {
+        "arabic": "إِنْسَانٌ",
+        "english": "human being",
+        "uzbek": "inson"
+      },
+      {
+        "arabic": "طِينٌ",
+        "english": "clay",
+        "uzbek": "loy"
+      },
+      {
+        "arabic": "نَارٌ",
+        "english": "fire",
+        "uzbek": "olov"
+      },
+      {
+        "arabic": "مَعْنًى",
+        "english": "meaning",
+        "uzbek": "ma'no"
+      },
+      {
+        "arabic": "عَلَاقَةٌ",
+        "english": "connection (pl. عَلَاقَاتٌ)",
+        "uzbek": "aloqa"
+      },
+      {
+        "arabic": "جَرَسٌ",
+        "english": "bell (pl. أَجْرَاسٌ)",
+        "uzbek": "qo'ng'iroq"
+      },
+      {
+        "arabic": "أَحْسَنْتَ",
+        "english": "well done!",
+        "uzbek": "barakalla!"
+      },
+      {
+        "arabic": "رَنَّ يَرِنُّ",
+        "english": "to ring (bell)",
+        "uzbek": "jiringlamoq"
+      },
+      {
+        "arabic": "حَدِيدٌ",
+        "english": "iron (metal)",
+        "uzbek": "temir"
+      },
+      {
+        "arabic": "مُخْتَلِطٌ",
+        "english": "mixed",
+        "uzbek": "aralash"
+      },
+      {
+        "arabic": "لَحْظَةٌ",
+        "english": "moment",
+        "uzbek": "lahza"
+      },
+      {
+        "arabic": "عِدَّةُ",
+        "english": "several, a number of",
+        "uzbek": "bir nechta"
+      },
+      {
+        "arabic": "هٰكَذَا",
+        "english": "like this",
+        "uzbek": "shunday"
       }
     ],
     "examples": [
@@ -1818,6 +2542,96 @@
         "arabic": "وَاحِدٌ وَعِشْرُونَ",
         "english": "twenty-one",
         "uzbek": "yigirma bir"
+      },
+      {
+        "arabic": "دَائِمًا",
+        "english": "always",
+        "uzbek": "doim"
+      },
+      {
+        "arabic": "أَحْيَانًا",
+        "english": "sometimes",
+        "uzbek": "ba'zan"
+      },
+      {
+        "arabic": "مَرَّةً أُخْرَى",
+        "english": "once more, again",
+        "uzbek": "yana bir marta"
+      },
+      {
+        "arabic": "عَمِلَ يَعْمَلُ",
+        "english": "to work, do",
+        "uzbek": "ishlamoq"
+      },
+      {
+        "arabic": "عَامِلٌ",
+        "english": "worker (pl. عُمَّالٌ)",
+        "uzbek": "ishchi"
+      },
+      {
+        "arabic": "مَصْنَعٌ",
+        "english": "factory",
+        "uzbek": "zavod"
+      },
+      {
+        "arabic": "طُولٌ",
+        "english": "length",
+        "uzbek": "uzunlik"
+      },
+      {
+        "arabic": "عَرْضٌ",
+        "english": "width",
+        "uzbek": "kenglik"
+      },
+      {
+        "arabic": "مَسَافَةٌ",
+        "english": "distance",
+        "uzbek": "masofa"
+      },
+      {
+        "arabic": "مِتْرٌ",
+        "english": "metre (pl. أَمْتَارٌ)",
+        "uzbek": "metr"
+      },
+      {
+        "arabic": "رَكِبَ يَرْكَبُ",
+        "english": "to ride",
+        "uzbek": "minmoq"
+      },
+      {
+        "arabic": "رَكَعَ يَرْكَعُ",
+        "english": "to bow (in prayer)",
+        "uzbek": "ruku qilmoq"
+      },
+      {
+        "arabic": "سَجَدَ يَسْجُدُ",
+        "english": "to prostrate",
+        "uzbek": "sajda qilmoq"
+      },
+      {
+        "arabic": "نَزَلَ يَنْزِلُ",
+        "english": "to get off, go down",
+        "uzbek": "tushmoq"
+      },
+      {
+        "arabic": "مُبَكِّرًا",
+        "english": "early",
+        "uzbek": "erta"
+      },
+      {
+        "arabic": "مُتَأَخِّرًا",
+        "english": "late",
+        "uzbek": "kech"
+      },
+      {
+        "arabic": "مَكْتَبٌ",
+        "english": "office; desk",
+        "uzbek": "idora; stol"
+      },
+      {
+        "arabic": "كِيلُومِتْرٌ",
+        "english": "kilometre",
+        "uzbek": "kilometr"
       }
     ],
     "examples": [
@@ -2009,6 +2823,93 @@
         "english": "a brother of mine",
         "uzbek": "mening bir akam",
         "image": "brother"
+      },
+      {
+        "arabic": "دَرَسَ يَدْرُسُ",
+        "english": "to study (maṣdar دِرَاسَةٌ)",
+        "uzbek": "o'qimoq, tahsil olmoq"
+      },
+      {
+        "arabic": "سَكَنَ يَسْكُنُ",
+        "english": "to live, reside",
+        "uzbek": "yashamoq"
+      },
+      {
+        "arabic": "عَرَفَ يَعْرِفُ",
+        "english": "to know (maṣdar مَعْرِفَةٌ)",
+        "uzbek": "bilmoq, tanimoq"
+      },
+      {
+        "arabic": "شَكَرَ يَشْكُرُ",
+        "english": "to thank",
+        "uzbek": "rahmat aytmoq"
+      },
+      {
+        "arabic": "صَعِدَ يَصْعَدُ",
+        "english": "to go up, climb",
+        "uzbek": "ko'tarilmoq, chiqmoq"
+      },
+      {
+        "arabic": "مَاتَ يَمُوتُ",
+        "english": "to die",
+        "uzbek": "o'lmoq"
+      },
+      {
+        "arabic": "كُلِّيَّةٌ",
+        "english": "faculty, college",
+        "uzbek": "fakultet"
+      },
+      {
+        "arabic": "عُنْوَانٌ",
+        "english": "address (pl. عَنَاوِينُ)",
+        "uzbek": "manzil"
+      },
+      {
+        "arabic": "بِطَاقَةٌ",
+        "english": "card (pl. بِطَاقَاتٌ)",
+        "uzbek": "karta, kartochka"
+      },
+      {
+        "arabic": "مَحَطَّةٌ",
+        "english": "station, stop",
+        "uzbek": "bekat"
+      },
+      {
+        "arabic": "ثَوْبٌ",
+        "english": "garment (pl. ثِيَابٌ)",
+        "uzbek": "kiyim"
+      },
+      {
+        "arabic": "رِسَالَةٌ",
+        "english": "letter (pl. رَسَائِلُ)",
+        "uzbek": "xat",
+        "image": "letter"
+      },
+      {
+        "arabic": "صَيْدَلِيَّةٌ",
+        "english": "pharmacy",
+        "uzbek": "dorixona"
+      },
+      {
+        "arabic": "مُسْتَوْصَفٌ",
+        "english": "clinic",
+        "uzbek": "poliklinika",
+        "image": "clinic"
+      },
+      {
+        "arabic": "حَلَّاقٌ",
+        "english": "barber",
+        "uzbek": "sartarosh"
+      },
+      {
+        "arabic": "أَرُزٌّ",
+        "english": "rice",
+        "uzbek": "guruch"
+      },
+      {
+        "arabic": "فِي أَمَانِ اللّٰهِ",
+        "english": "goodbye (in God's care)",
+        "uzbek": "Xayr, Allohning panohida"
       }
     ],
     "examples": [
@@ -2216,6 +3117,71 @@
         "arabic": "أَنَّ",
         "english": "that",
         "uzbek": "...ki, ekanini"
+      },
+      {
+        "arabic": "دَوَاءٌ",
+        "english": "medicine (pl. أَدْوِيَةٌ)",
+        "uzbek": "dori"
+      },
+      {
+        "arabic": "وَاجِبٌ",
+        "english": "homework, duty (pl. وَاجِبَاتٌ)",
+        "uzbek": "uy vazifasi, burch"
+      },
+      {
+        "arabic": "تِلْمِيذٌ",
+        "english": "pupil (pl. تَلَامِيذُ)",
+        "uzbek": "o'quvchi"
+      },
+      {
+        "arabic": "جَارٌ",
+        "english": "neighbour (pl. جِيرَانٌ)",
+        "uzbek": "qo'shni"
+      },
+      {
+        "arabic": "رَقْمٌ",
+        "english": "number (pl. أَرْقَامٌ)",
+        "uzbek": "raqam"
+      },
+      {
+        "arabic": "هَاتِفٌ",
+        "english": "telephone (pl. هَوَاتِفُ)",
+        "uzbek": "telefon"
+      },
+      {
+        "arabic": "وَقْتٌ",
+        "english": "time (pl. أَوْقَاتٌ)",
+        "uzbek": "vaqt"
+      },
+      {
+        "arabic": "شَهِدَ يَشْهَدُ",
+        "english": "to witness, testify",
+        "uzbek": "guvohlik bermoq"
+      },
+      {
+        "arabic": "وَزِيرٌ",
+        "english": "minister (وَزِيرُ الْخَارِجِيَّةِ = foreign minister)",
+        "uzbek": "vazir"
+      },
+      {
+        "arabic": "ضَعِيفٌ",
+        "english": "weak",
+        "uzbek": "zaif"
+      },
+      {
+        "arabic": "لُغَةٌ",
+        "english": "language (pl. لُغَاتٌ)",
+        "uzbek": "til"
+      },
+      {
+        "arabic": "وَزِيرُ الْخَارِجِيَّةِ",
+        "english": "foreign minister",
+        "uzbek": "tashqi ishlar vaziri"
+      },
+      {
+        "arabic": "وَاجِبَاتٌ",
+        "english": "homework",
+        "uzbek": "uy vazifasi"
       }
     ],
     "examples": [
@@ -2409,6 +3375,21 @@
         "english": "we write",
         "uzbek": "biz yozamiz",
         "image": "wrote"
+      },
+      {
+        "arabic": "سَيَّارَةُ الْأُجْرَةِ",
+        "english": "taxi",
+        "uzbek": "taksi"
+      },
+      {
+        "arabic": "صَفٌّ",
+        "english": "row, line; class (pl. صُفُوفٌ)",
+        "uzbek": "qator; sinf"
+      },
+      {
+        "arabic": "أَخِيرٌ",
+        "english": "last",
+        "uzbek": "oxirgi"
       }
     ],
     "examples": [
@@ -2590,6 +3571,134 @@
         "arabic": "لِأَنَّ",
         "english": "because",
         "uzbek": "chunki"
+      },
+      {
+        "arabic": "نَظَرَ يَنْظُرُ",
+        "english": "to look",
+        "uzbek": "qaramoq"
+      },
+      {
+        "arabic": "سَكَتَ يَسْكُتُ",
+        "english": "to be silent",
+        "uzbek": "jim bo'lmoq"
+      },
+      {
+        "arabic": "كَنَسَ يَكْنُسُ",
+        "english": "to sweep",
+        "uzbek": "supurmoq"
+      },
+      {
+        "arabic": "طَبَخَ يَطْبُخُ",
+        "english": "to cook",
+        "uzbek": "pishirmoq"
+      },
+      {
+        "arabic": "قَطَعَ يَقْطَعُ",
+        "english": "to cut",
+        "uzbek": "kesmoq"
+      },
+      {
+        "arabic": "جَمَعَ يَجْمَعُ",
+        "english": "to collect, gather",
+        "uzbek": "yig'moq"
+      },
+      {
+        "arabic": "مَنَعَ يَمْنَعُ",
+        "english": "to forbid, prevent",
+        "uzbek": "man qilmoq"
+      },
+      {
+        "arabic": "عَبَدَ يَعْبُدُ",
+        "english": "to worship",
+        "uzbek": "ibodat qilmoq"
+      },
+      {
+        "arabic": "عَقْرَبٌ",
+        "english": "scorpion (pl. عَقَارِبُ)",
+        "uzbek": "chayon"
+      },
+      {
+        "arabic": "حِذَاءٌ",
+        "english": "shoe (pl. أَحْذِيَةٌ)",
+        "uzbek": "oyoq kiyim"
+      },
+      {
+        "arabic": "كُوبٌ",
+        "english": "cup, glass (pl. أَكْوَابٌ)",
+        "uzbek": "stakan",
+        "image": "cup"
+      },
+      {
+        "arabic": "يَدٌ",
+        "english": "hand (pl. أَيْدٍ)",
+        "uzbek": "qo'l",
+        "image": "hand"
+      },
+      {
+        "arabic": "صَوْتٌ",
+        "english": "voice, sound (pl. أَصْوَاتٌ)",
+        "uzbek": "ovoz"
+      },
+      {
+        "arabic": "نَعْسَانُ",
+        "english": "sleepy (fem. نَعْسَى)",
+        "uzbek": "uyqusiragan"
+      },
+      {
+        "arabic": "مُظْلِمٌ",
+        "english": "dark",
+        "uzbek": "qorong'i"
+      },
+      {
+        "arabic": "غَرِيبٌ",
+        "english": "stranger (pl. غُرَبَاءُ)",
+        "uzbek": "begona, musofir"
+      },
+      {
+        "arabic": "حَمَّامٌ",
+        "english": "bathroom",
+        "uzbek": "hammom",
+        "image": "bathroom"
+      },
+      {
+        "arabic": "حَلَقَ يَحْلِقُ",
+        "english": "to shave",
+        "uzbek": "soqol olmoq"
+      },
+      {
+        "arabic": "عَلِمَ يَعْلَمُ",
+        "english": "to know",
+        "uzbek": "bilmoq"
+      },
+      {
+        "arabic": "اَلْجَنَّةُ",
+        "english": "paradise",
+        "uzbek": "jannat"
+      },
+      {
+        "arabic": "زَوْجٌ",
+        "english": "spouse, husband",
+        "uzbek": "er, turmush o'rtoq"
+      },
+      {
+        "arabic": "قُوَّةٌ",
+        "english": "strength",
+        "uzbek": "kuch"
+      },
+      {
+        "arabic": "بِقُوَّةٍ",
+        "english": "strongly, hard",
+        "uzbek": "qattiq, kuch bilan"
+      },
+      {
+        "arabic": "وَرَقَةٌ",
+        "english": "sheet of paper",
+        "uzbek": "qog'oz varag'i"
+      },
+      {
+        "arabic": "مِذْيَاعٌ",
+        "english": "radio",
+        "uzbek": "radio"
       }
     ],
     "examples": [
@@ -2756,6 +3865,42 @@
         "english": "a child",
         "uzbek": "bola, go'dak",
         "image": "child"
+      },
+      {
+        "arabic": "مَقْعَدٌ",
+        "english": "seat (pl. مَقَاعِدُ)",
+        "uzbek": "o'rindiq"
+      },
+      {
+        "arabic": "غَائِبٌ",
+        "english": "absent",
+        "uzbek": "yo'q, qatnashmagan"
+      },
+      {
+        "arabic": "خَلْفَ",
+        "english": "behind",
+        "uzbek": "orqasida",
+        "image": "behind"
+      },
+      {
+        "arabic": "فِي أَثْنَاءِ",
+        "english": "during",
+        "uzbek": "davomida"
+      },
+      {
+        "arabic": "اِنْقَلَبَ يَنْقَلِبُ",
+        "english": "to overturn",
+        "uzbek": "ag'darilmoq"
+      },
+      {
+        "arabic": "يَا أَبَتِ",
+        "english": "O my father",
+        "uzbek": "ey otajon"
+      },
+      {
+        "arabic": "طَرِيقٌ",
+        "english": "road, way",
+        "uzbek": "yo'l"
       }
     ],
     "examples": [
@@ -2959,6 +4104,96 @@
         "arabic": "غَيْرُ",
         "english": "other than, not",
         "uzbek": "...dan boshqa, ...emas"
+      },
+      {
+        "arabic": "غَابَ يَغِيبُ",
+        "english": "to be absent",
+        "uzbek": "yo'q bo'lmoq"
+      },
+      {
+        "arabic": "مُسَطَّرٌ",
+        "english": "lined (paper)",
+        "uzbek": "chiziqli"
+      },
+      {
+        "arabic": "مِسْطَرَةٌ",
+        "english": "ruler (pl. مَسَاطِرُ)",
+        "uzbek": "chizg'ich",
+        "image": "ruler"
+      },
+      {
+        "arabic": "مِلَفٌّ",
+        "english": "file, folder",
+        "uzbek": "papka"
+      },
+      {
+        "arabic": "مُصْحَفٌ",
+        "english": "copy of the Quran (pl. مَصَاحِفُ)",
+        "uzbek": "Qur'on nusxasi"
+      },
+      {
+        "arabic": "قُمَاشٌ",
+        "english": "cloth (pl. أَقْمِشَةٌ)",
+        "uzbek": "mato"
+      },
+      {
+        "arabic": "نَمُوذَجٌ",
+        "english": "sample (pl. نَمَاذِجُ)",
+        "uzbek": "namuna"
+      },
+      {
+        "arabic": "حَلْوَى",
+        "english": "sweets (pl. حَلَاوَى)",
+        "uzbek": "shirinlik"
+      },
+      {
+        "arabic": "ضَيِّقٌ",
+        "english": "narrow",
+        "uzbek": "tor"
+      },
+      {
+        "arabic": "أَزْرَقُ",
+        "english": "blue (fem. زَرْقَاءُ)",
+        "uzbek": "ko'k",
+        "image": "blue"
+      },
+      {
+        "arabic": "أَصْفَرُ",
+        "english": "yellow (fem. صَفْرَاءُ)",
+        "uzbek": "sariq",
+        "image": "yellow"
+      },
+      {
+        "arabic": "أَخْضَرُ",
+        "english": "green (fem. خَضْرَاءُ)",
+        "uzbek": "yashil",
+        "image": "green"
+      },
+      {
+        "arabic": "أَسْمَرُ",
+        "english": "brown, dark-skinned (fem. سَمْرَاءُ)",
+        "uzbek": "qora-tor, bug'doyrang"
+      },
+      {
+        "arabic": "شَجَرَةٌ",
+        "english": "tree",
+        "uzbek": "daraxt",
+        "image": "tree"
+      },
+      {
+        "arabic": "طَبَاشِيرُ",
+        "english": "chalk",
+        "uzbek": "bo'r"
+      },
+      {
+        "arabic": "زَهْرَةٌ",
+        "english": "flower",
+        "uzbek": "gul"
+      },
+      {
+        "arabic": "بَلَدِيَّةٌ",
+        "english": "municipality",
+        "uzbek": "shahar hokimligi"
       }
     ],
     "examples": [
@@ -3167,6 +4402,107 @@
         "english": "winter",
         "uzbek": "qish",
         "image": "winter"
+      },
+      {
+        "arabic": "عُطْلَةٌ",
+        "english": "holiday, vacation",
+        "uzbek": "ta'til"
+      },
+      {
+        "arabic": "بِلَادٌ",
+        "english": "country, homeland",
+        "uzbek": "mamlakat, vatan"
+      },
+      {
+        "arabic": "أَهْلٌ",
+        "english": "family, people",
+        "uzbek": "oila, ahl",
+        "image": "family"
+      },
+      {
+        "arabic": "اَلْعَامُ الْمُقْبِلُ",
+        "english": "next year",
+        "uzbek": "kelgusi yil"
+      },
+      {
+        "arabic": "شَرِيعَةٌ",
+        "english": "Islamic law",
+        "uzbek": "shariat"
+      },
+      {
+        "arabic": "عِلَاجٌ",
+        "english": "medical treatment",
+        "uzbek": "davolanish"
+      },
+      {
+        "arabic": "سَمَحَ يَسْمَحُ",
+        "english": "to allow",
+        "uzbek": "ruxsat bermoq"
+      },
+      {
+        "arabic": "أَرْجُو",
+        "english": "I hope, I request",
+        "uzbek": "umid qilaman, iltimos qilaman"
+      },
+      {
+        "arabic": "بَقِيَ يَبْقَى",
+        "english": "to remain",
+        "uzbek": "qolmoq"
+      },
+      {
+        "arabic": "بَدَأَ يَبْدَأُ",
+        "english": "to begin",
+        "uzbek": "boshlanmoq"
+      },
+      {
+        "arabic": "بَصَقَ يَبْصُقُ",
+        "english": "to spit",
+        "uzbek": "tupurmoq"
+      },
+      {
+        "arabic": "ذُبَابٌ",
+        "english": "flies",
+        "uzbek": "pashsha"
+      },
+      {
+        "arabic": "ضَوْضَاءُ",
+        "english": "noise",
+        "uzbek": "shovqin"
+      },
+      {
+        "arabic": "إِعْلَانٌ",
+        "english": "announcement",
+        "uzbek": "e'lon"
+      },
+      {
+        "arabic": "ظَرْفٌ",
+        "english": "envelope (pl. ظُرُوفٌ)",
+        "uzbek": "konvert"
+      },
+      {
+        "arabic": "عَشَاءٌ",
+        "english": "dinner",
+        "uzbek": "kechki ovqat"
+      },
+      {
+        "arabic": "هُدُوءٌ",
+        "english": "calm (بِهُدُوءٍ = quietly)",
+        "uzbek": "sokinlik"
+      },
+      {
+        "arabic": "رَجَا يَرْجُو",
+        "english": "to request, hope",
+        "uzbek": "so'ramoq, umid qilmoq"
+      },
+      {
+        "arabic": "هَوَاءٌ",
+        "english": "air",
+        "uzbek": "havo"
+      },
+      {
+        "arabic": "بِهُدُوءٍ",
+        "english": "calmly, quietly",
+        "uzbek": "sokin, jimgina"
       }
     ],
     "examples": [
@@ -3357,6 +4693,66 @@
         "english": "the moon",
         "uzbek": "oy",
         "image": "moon"
+      },
+      {
+        "arabic": "جَارَةٌ",
+        "english": "female neighbour",
+        "uzbek": "qo'shni ayol"
+      },
+      {
+        "arabic": "عَادَةٌ",
+        "english": "habit, custom (كَعَادَتِهِ = as usual)",
+        "uzbek": "odat"
+      },
+      {
+        "arabic": "مُتْحَفٌ",
+        "english": "museum",
+        "uzbek": "muzey"
+      },
+      {
+        "arabic": "عِيَادَةٌ",
+        "english": "visiting a sick person",
+        "uzbek": "bemor ziyorati"
+      },
+      {
+        "arabic": "عُلْبَةٌ",
+        "english": "box, tin",
+        "uzbek": "quti"
+      },
+      {
+        "arabic": "مَلَابِسُ",
+        "english": "clothes",
+        "uzbek": "kiyimlar"
+      },
+      {
+        "arabic": "حَدِيقَةُ الْحَيَوَانَاتِ",
+        "english": "zoo",
+        "uzbek": "hayvonot bog'i"
+      },
+      {
+        "arabic": "هَيَّا بِنَا",
+        "english": "let's go",
+        "uzbek": "qani ketdik"
+      },
+      {
+        "arabic": "سَيِّدٌ",
+        "english": "sir, master (pl. سَادَةٌ)",
+        "uzbek": "janob"
+      },
+      {
+        "arabic": "مُخْتَلِفٌ",
+        "english": "different, various",
+        "uzbek": "turli, har xil"
+      },
+      {
+        "arabic": "هَيَّا",
+        "english": "come on!",
+        "uzbek": "qani, yuring!"
+      },
+      {
+        "arabic": "آمِينَ",
+        "english": "amen (accept my prayer)",
+        "uzbek": "omin"
       }
     ],
     "examples": [
@@ -3515,6 +4911,87 @@
         "arabic": "رَجَعَ يَرْجِعُ",
         "english": "to come back",
         "uzbek": "qaytmoq"
+      },
+      {
+        "arabic": "آسِفٌ",
+        "english": "sorry",
+        "uzbek": "kechirasiz, afsusdaman"
+      },
+      {
+        "arabic": "سِفَارَةٌ",
+        "english": "embassy",
+        "uzbek": "elchixona"
+      },
+      {
+        "arabic": "عَامٌ (ج أَعْوَامٌ)",
+        "english": "year",
+        "uzbek": "yil",
+        "image": "year"
+      },
+      {
+        "arabic": "هِنْدِيٌّ (ج هُنُودٌ)",
+        "english": "Indian",
+        "uzbek": "hindistonlik"
+      },
+      {
+        "arabic": "مَوْجُودٌ",
+        "english": "available, existing",
+        "uzbek": "mavjud"
+      },
+      {
+        "arabic": "مُتْعَبٌ",
+        "english": "tired",
+        "uzbek": "charchagan"
+      },
+      {
+        "arabic": "حَرِيرٌ",
+        "english": "silk",
+        "uzbek": "ipak"
+      },
+      {
+        "arabic": "خَمْرٌ (ج خُمُورٌ)",
+        "english": "wine, alcohol",
+        "uzbek": "sharob, may"
+      },
+      {
+        "arabic": "اَلدُّنْيَا",
+        "english": "this world",
+        "uzbek": "dunyo"
+      },
+      {
+        "arabic": "اَلْآخِرَةُ",
+        "english": "the Hereafter",
+        "uzbek": "oxirat"
+      },
+      {
+        "arabic": "مُسْتَقْبَلٌ",
+        "english": "future",
+        "uzbek": "kelajak"
+      },
+      {
+        "arabic": "بَدْءٌ",
+        "english": "beginning",
+        "uzbek": "boshlanish"
+      },
+      {
+        "arabic": "عُمْرَةٌ",
+        "english": "umrah",
+        "uzbek": "umra"
+      },
+      {
+        "arabic": "اِعْتَمَرَ يَعْتَمِرُ",
+        "english": "to perform umrah",
+        "uzbek": "umra qilmoq"
+      },
+      {
+        "arabic": "لَبِسَ يَلْبَسُ",
+        "english": "to put on, wear",
+        "uzbek": "kiymoq"
+      },
+      {
+        "arabic": "صَبَرَ يَصْبِرُ",
+        "english": "to be patient",
+        "uzbek": "sabr qilmoq"
       }
     ],
     "examples": [
@@ -3695,6 +5172,71 @@
         "english": "a friend",
         "uzbek": "do'st",
         "image": "friends"
+      },
+      {
+        "arabic": "مُشْطٌ (ج أَمْشَاطٌ)",
+        "english": "comb",
+        "uzbek": "taroq"
+      },
+      {
+        "arabic": "مِخَدَّةٌ (ج مَخَادُّ)",
+        "english": "pillow",
+        "uzbek": "yostiq"
+      },
+      {
+        "arabic": "زِرٌّ (ج أَزْرَارٌ)",
+        "english": "button",
+        "uzbek": "tugma"
+      },
+      {
+        "arabic": "مِرْآةٌ (ج مَرَايَا)",
+        "english": "mirror",
+        "uzbek": "oyna, ko'zgu"
+      },
+      {
+        "arabic": "لِصٌّ (ج لُصُوصٌ)",
+        "english": "thief",
+        "uzbek": "o'g'ri"
+      },
+      {
+        "arabic": "جُنَيْهٌ (ج جُنَيْهَاتٌ)",
+        "english": "pound (money)",
+        "uzbek": "funt"
+      },
+      {
+        "arabic": "مُفِيدٌ",
+        "english": "useful",
+        "uzbek": "foydali"
+      },
+      {
+        "arabic": "اَلسِّيرَةُ",
+        "english": "the Prophet's biography",
+        "uzbek": "siyrat"
+      },
+      {
+        "arabic": "اَلتَّفْسِيرُ",
+        "english": "Qur'an commentary",
+        "uzbek": "tafsir"
+      },
+      {
+        "arabic": "ذَبَحَ يَذْبَحُ",
+        "english": "to slaughter",
+        "uzbek": "so'ymoq"
+      },
+      {
+        "arabic": "شَرَحَ يَشْرَحُ",
+        "english": "to explain",
+        "uzbek": "tushuntirmoq"
+      },
+      {
+        "arabic": "ذُو وَجْهَيْنِ",
+        "english": "two-faced person",
+        "uzbek": "ikki yuzlamachi"
+      },
+      {
+        "arabic": "يَوْمَانِ / يَوْمَيْنِ",
+        "english": "two days",
+        "uzbek": "ikki kun"
       }
     ],
     "examples": [
@@ -3873,6 +5415,66 @@
         "arabic": "اَللَّاتِي",
         "english": "who (women, plural)",
         "uzbek": "...gan (ayollar)"
+      },
+      {
+        "arabic": "اِسْتِقْبَالٌ",
+        "english": "reception, welcoming",
+        "uzbek": "kutib olish"
+      },
+      {
+        "arabic": "رَئِيسٌ (ج رُؤَسَاءُ)",
+        "english": "head, president",
+        "uzbek": "rais, boshliq"
+      },
+      {
+        "arabic": "فَرْقٌ (ج فُرُوقٌ)",
+        "english": "difference",
+        "uzbek": "farq"
+      },
+      {
+        "arabic": "مِثَالٌ (ج أَمْثِلَةٌ)",
+        "english": "example",
+        "uzbek": "misol"
+      },
+      {
+        "arabic": "قِسْمٌ (ج أَقْسَامٌ)",
+        "english": "part, kind",
+        "uzbek": "qism, tur"
+      },
+      {
+        "arabic": "مَهْلًا",
+        "english": "wait, slowly!",
+        "uzbek": "shoshmang"
+      },
+      {
+        "arabic": "اَلضَّمَّةُ",
+        "english": "the damma vowel (u)",
+        "uzbek": "zamma"
+      },
+      {
+        "arabic": "اَلْفَتْحَةُ",
+        "english": "the fatha vowel (a)",
+        "uzbek": "fatha"
+      },
+      {
+        "arabic": "اَلْكَسْرَةُ",
+        "english": "the kasra vowel (i)",
+        "uzbek": "kasra"
+      },
+      {
+        "arabic": "اِسْتَرِحْ",
+        "english": "rest! (pl. اِسْتَرِيحُوا)",
+        "uzbek": "dam oling"
+      },
+      {
+        "arabic": "أَتَى يَأْتِي",
+        "english": "to come",
+        "uzbek": "kelmoq"
+      },
+      {
+        "arabic": "مَمْنُوعٌ",
+        "english": "forbidden",
+        "uzbek": "man etilgan"
       }
     ],
     "examples": [
@@ -4248,6 +5850,79 @@
         "arabic": "تِسْعُونَ",
         "english": "ninety",
         "uzbek": "to'qson"
+      },
+      {
+        "arabic": "اِجْتِمَاعٌ",
+        "english": "meeting",
+        "uzbek": "majlis, yig'ilish"
+      },
+      {
+        "arabic": "قِصَّةٌ (ج قِصَصٌ)",
+        "english": "story",
+        "uzbek": "hikoya, qissa"
+      },
+      {
+        "arabic": "نَبِيٌّ (ج نَبِيُّونَ، أَنْبِيَاءُ)",
+        "english": "prophet",
+        "uzbek": "payg'ambar"
+      },
+      {
+        "arabic": "ثَانِيَةٌ (ج ثَوَانٍ)",
+        "english": "second (of time)",
+        "uzbek": "soniya"
+      },
+      {
+        "arabic": "أُسْرَةٌ (ج أُسَرٌ)",
+        "english": "family",
+        "uzbek": "oila",
+        "image": "family"
+      },
+      {
+        "arabic": "جَائِزَةٌ (ج جَوَائِزُ)",
+        "english": "prize",
+        "uzbek": "mukofot"
+      },
+      {
+        "arabic": "قَاعَةٌ (ج قَاعَاتٌ)",
+        "english": "hall",
+        "uzbek": "zal"
+      },
+      {
+        "arabic": "نَجَحَ يَنْجَحُ",
+        "english": "to succeed, pass",
+        "uzbek": "muvaffaq bo'lmoq"
+      },
+      {
+        "arabic": "رَسَبَ يَرْسُبُ",
+        "english": "to fail (exam)",
+        "uzbek": "yiqilmoq (imtihondan)"
+      },
+      {
+        "arabic": "كَافِرٌ",
+        "english": "unbeliever",
+        "uzbek": "kofir"
+      },
+      {
+        "arabic": "مُؤْمِنٌ",
+        "english": "believer",
+        "uzbek": "mo'min"
+      },
+      {
+        "arabic": "عُقُودٌ",
+        "english": "the tens (20, 30 … 90)",
+        "uzbek": "o'nliklar"
+      },
+      {
+        "arabic": "فَلَّاحٌ",
+        "english": "farmer",
+        "uzbek": "dehqon",
+        "image": "farmer"
+      },
+      {
+        "arabic": "حَقْلٌ",
+        "english": "field (pl. حُقُولٌ)",
+        "uzbek": "dala",
+        "image": "field"
       }
     ],
     "examples": [
@@ -4428,6 +6103,61 @@
         "arabic": "أَلْفٌ",
         "english": "a thousand",
         "uzbek": "ming"
+      },
+      {
+        "arabic": "مِائَتَانِ",
+        "english": "two hundred",
+        "uzbek": "ikki yuz"
+      },
+      {
+        "arabic": "ثَلَاثُمِائَةٍ",
+        "english": "three hundred",
+        "uzbek": "uch yuz"
+      },
+      {
+        "arabic": "أَلْفَانِ",
+        "english": "two thousand",
+        "uzbek": "ikki ming"
+      },
+      {
+        "arabic": "آلَافٌ",
+        "english": "thousands (pl. of أَلْف)",
+        "uzbek": "minglar"
+      },
+      {
+        "arabic": "عَدَدٌ (ج أَعْدَادٌ)",
+        "english": "number",
+        "uzbek": "son"
+      },
+      {
+        "arabic": "مَعْدُودٌ",
+        "english": "counted noun",
+        "uzbek": "sanaluvchi"
+      },
+      {
+        "arabic": "مِئَتَانِ",
+        "english": "two hundred",
+        "uzbek": "ikki yuz"
+      },
+      {
+        "arabic": "ثَلَاثُمِئَةٍ",
+        "english": "three hundred",
+        "uzbek": "uch yuz"
+      },
+      {
+        "arabic": "مُرَتَّبٌ",
+        "english": "salary",
+        "uzbek": "maosh"
+      },
+      {
+        "arabic": "أُجْرَةٌ",
+        "english": "wage, fee",
+        "uzbek": "haq, ish haqi"
+      },
+      {
+        "arabic": "اِثْنَا عَشَرَ / اِثْنَتَا عَشْرَةَ",
+        "english": "twelve",
+        "uzbek": "o'n ikki"
       }
     ],
     "examples": [
@@ -4607,6 +6337,61 @@
         "english": "sleeping",
         "uzbek": "uxlayotgan",
         "image": "sleeping"
+      },
+      {
+        "arabic": "سَفِيرٌ (ج سُفَرَاءُ)",
+        "english": "ambassador",
+        "uzbek": "elchi"
+      },
+      {
+        "arabic": "مُفَتِّشٌ (ج مُفَتِّشُونَ)",
+        "english": "inspector",
+        "uzbek": "nazoratchi"
+      },
+      {
+        "arabic": "شُرْطِيٌّ (ج شُرْطَةٌ)",
+        "english": "policeman",
+        "uzbek": "politsiyachi"
+      },
+      {
+        "arabic": "عَمِيدٌ (ج عُمَدَاءُ)",
+        "english": "dean",
+        "uzbek": "dekan"
+      },
+      {
+        "arabic": "مُتَقَاعِدٌ",
+        "english": "retired",
+        "uzbek": "nafaqadagi"
+      },
+      {
+        "arabic": "مَرْضَى",
+        "english": "sick people (pl. of مَرِيض)",
+        "uzbek": "bemorlar"
+      },
+      {
+        "arabic": "مَشْهُورٌ",
+        "english": "famous",
+        "uzbek": "mashhur"
+      },
+      {
+        "arabic": "مَفْتُوحٌ",
+        "english": "open",
+        "uzbek": "ochiq"
+      },
+      {
+        "arabic": "جَمِيعُ أَنْحَاءِ الْعَالَمِ",
+        "english": "all over the world",
+        "uzbek": "butun dunyo bo'ylab"
+      },
+      {
+        "arabic": "أَسِيرٌ",
+        "english": "prisoner (pl. أَسْرَى)",
+        "uzbek": "asir"
+      },
+      {
+        "arabic": "جَرِيحٌ",
+        "english": "wounded (pl. جَرْحَى)",
+        "uzbek": "yarador"
       }
     ],
     "examples": [
@@ -4799,6 +6584,111 @@
         "english": "going",
         "uzbek": "borish",
         "image": "went"
+      },
+      {
+        "arabic": "أَجْنَبِيٌّ",
+        "english": "foreign",
+        "uzbek": "xorijiy"
+      },
+      {
+        "arabic": "مِحْفَظَةٌ",
+        "english": "wallet",
+        "uzbek": "hamyon"
+      },
+      {
+        "arabic": "نَقْدٌ (ج نُقُودٌ)",
+        "english": "money",
+        "uzbek": "pul"
+      },
+      {
+        "arabic": "خَطَأٌ (ج أَخْطَاءٌ)",
+        "english": "mistake",
+        "uzbek": "xato"
+      },
+      {
+        "arabic": "تَذْكِرَةٌ (ج تَذَاكِرُ)",
+        "english": "ticket",
+        "uzbek": "chipta"
+      },
+      {
+        "arabic": "إِيَابٌ",
+        "english": "return (journey back)",
+        "uzbek": "qaytish"
+      },
+      {
+        "arabic": "قُرْصٌ (ج أَقْرَاصٌ)",
+        "english": "tablet, pill",
+        "uzbek": "tabletka"
+      },
+      {
+        "arabic": "أُنْثَى (ج إِنَاثٌ)",
+        "english": "female",
+        "uzbek": "urg'ochi, ayol"
+      },
+      {
+        "arabic": "ذَكَرٌ (ج ذُكُورٌ)",
+        "english": "male",
+        "uzbek": "erkak"
+      },
+      {
+        "arabic": "كِيلُوغْرَامٌ",
+        "english": "kilogram",
+        "uzbek": "kilogramm"
+      },
+      {
+        "arabic": "بِانْتِظَامٍ",
+        "english": "regularly",
+        "uzbek": "muntazam"
+      },
+      {
+        "arabic": "وَزَنَ يَزِنُ",
+        "english": "to weigh",
+        "uzbek": "tortmoq"
+      },
+      {
+        "arabic": "وَهَبَ يَهَبُ",
+        "english": "to give, grant",
+        "uzbek": "hadya qilmoq"
+      },
+      {
+        "arabic": "بَلَعَ يَبْلَعُ",
+        "english": "to swallow",
+        "uzbek": "yutmoq"
+      },
+      {
+        "arabic": "عَرَجَ يَعْرُجُ",
+        "english": "to go up, ascend",
+        "uzbek": "ko'tarilmoq"
+      },
+      {
+        "arabic": "ذَهَابًا وَإِيَابًا",
+        "english": "there and back (return trip)",
+        "uzbek": "borish-qaytish"
+      },
+      {
+        "arabic": "وَلَجَ يَلِجُ",
+        "english": "to enter",
+        "uzbek": "kirmoq"
+      },
+      {
+        "arabic": "شَدِيدٌ",
+        "english": "severe, strong",
+        "uzbek": "qattiq, kuchli"
+      },
+      {
+        "arabic": "حَبِيبٌ",
+        "english": "dear, beloved",
+        "uzbek": "aziz, sevimli"
+      },
+      {
+        "arabic": "نَجَاحٌ",
+        "english": "success",
+        "uzbek": "muvaffaqiyat"
+      },
+      {
+        "arabic": "أَقَلُّ",
+        "english": "less, fewer",
+        "uzbek": "kamroq"
       }
     ],
     "examples": [
@@ -4980,6 +6870,122 @@
         "arabic": "قُلْ",
         "english": "say!",
         "uzbek": "ayt!"
+      },
+      {
+        "arabic": "صَامَ يَصُومُ",
+        "english": "to fast",
+        "uzbek": "ro'za tutmoq"
+      },
+      {
+        "arabic": "خَافَ يَخَافُ",
+        "english": "to fear",
+        "uzbek": "qo'rqmoq"
+      },
+      {
+        "arabic": "عَاشَ يَعِيشُ",
+        "english": "to live",
+        "uzbek": "yashamoq"
+      },
+      {
+        "arabic": "طَافَ يَطُوفُ",
+        "english": "to go round (the Kaaba)",
+        "uzbek": "tavof qilmoq"
+      },
+      {
+        "arabic": "ذَاقَ يَذُوقُ",
+        "english": "to taste",
+        "uzbek": "tatib ko'rmoq"
+      },
+      {
+        "arabic": "تَابَ يَتُوبُ",
+        "english": "to repent",
+        "uzbek": "tavba qilmoq"
+      },
+      {
+        "arabic": "سَارَ يَسِيرُ",
+        "english": "to travel, move",
+        "uzbek": "yurmoq"
+      },
+      {
+        "arabic": "صُدَاعٌ",
+        "english": "headache",
+        "uzbek": "bosh og'rig'i"
+      },
+      {
+        "arabic": "كَامِلٌ",
+        "english": "complete",
+        "uzbek": "to'liq"
+      },
+      {
+        "arabic": "بَيْضَةٌ (ج بَيْضٌ)",
+        "english": "egg",
+        "uzbek": "tuxum",
+        "image": "egg"
+      },
+      {
+        "arabic": "مِلْحٌ",
+        "english": "salt",
+        "uzbek": "tuz"
+      },
+      {
+        "arabic": "زَيْتٌ",
+        "english": "oil",
+        "uzbek": "yog'"
+      },
+      {
+        "arabic": "جُبْنٌ",
+        "english": "cheese",
+        "uzbek": "pishloq"
+      },
+      {
+        "arabic": "دَارَ يَدُورُ",
+        "english": "to turn, revolve",
+        "uzbek": "aylanmoq"
+      },
+      {
+        "arabic": "غَلَبَ يَغْلِبُ",
+        "english": "to overcome",
+        "uzbek": "g'olib bo'lmoq"
+      },
+      {
+        "arabic": "مُنْتَصَفُ اللَّيْلِ",
+        "english": "midnight",
+        "uzbek": "yarim tun"
+      },
+      {
+        "arabic": "عَدَسٌ",
+        "english": "lentils",
+        "uzbek": "yasmiq"
+      },
+      {
+        "arabic": "جُبْنَةٌ",
+        "english": "cheese",
+        "uzbek": "pishloq"
+      },
+      {
+        "arabic": "دَقِيقٌ",
+        "english": "flour",
+        "uzbek": "un"
+      },
+      {
+        "arabic": "غَابَةٌ",
+        "english": "forest",
+        "uzbek": "o'rmon"
+      },
+      {
+        "arabic": "غَدَاءٌ",
+        "english": "lunch",
+        "uzbek": "tushlik"
+      },
+      {
+        "arabic": "قِطَارٌ",
+        "english": "train (pl. قُطُرٌ)",
+        "uzbek": "poyezd"
+      },
+      {
+        "arabic": "شَفَاكَ اللَّهُ",
+        "english": "may Allah heal you",
+        "uzbek": "Alloh shifo bersin"
       }
     ],
     "examples": [
@@ -5150,6 +7156,129 @@
         "arabic": "أَرِنِي",
         "english": "show me",
         "uzbek": "menga ko'rsat"
+      },
+      {
+        "arabic": "جَرَى يَجْرِي",
+        "english": "to run",
+        "uzbek": "yugurmoq"
+      },
+      {
+        "arabic": "رَمَى يَرْمِي",
+        "english": "to throw",
+        "uzbek": "otmoq"
+      },
+      {
+        "arabic": "بَنَى يَبْنِي",
+        "english": "to build",
+        "uzbek": "qurmoq"
+      },
+      {
+        "arabic": "شَكَا يَشْكُو",
+        "english": "to complain",
+        "uzbek": "shikoyat qilmoq"
+      },
+      {
+        "arabic": "تَلَا يَتْلُو",
+        "english": "to recite",
+        "uzbek": "tilovat qilmoq"
+      },
+      {
+        "arabic": "مَحَا يَمْحُو",
+        "english": "to erase",
+        "uzbek": "o'chirmoq"
+      },
+      {
+        "arabic": "عَفَا يَعْفُو",
+        "english": "to pardon",
+        "uzbek": "kechirmoq"
+      },
+      {
+        "arabic": "خَشِيَ يَخْشَى",
+        "english": "to fear",
+        "uzbek": "qo'rqmoq"
+      },
+      {
+        "arabic": "طَوَى يَطْوِي",
+        "english": "to fold",
+        "uzbek": "buklamoq"
+      },
+      {
+        "arabic": "وَقَعَ يَقَعُ",
+        "english": "to fall",
+        "uzbek": "yiqilmoq"
+      },
+      {
+        "arabic": "تَبِعَ يَتْبَعُ",
+        "english": "to follow",
+        "uzbek": "ergashmoq"
+      },
+      {
+        "arabic": "هَدَى يَهْدِي",
+        "english": "to guide",
+        "uzbek": "hidoyat qilmoq"
+      },
+      {
+        "arabic": "قُمَامَةٌ",
+        "english": "rubbish",
+        "uzbek": "axlat"
+      },
+      {
+        "arabic": "تُرَابٌ",
+        "english": "dust, soil",
+        "uzbek": "tuproq"
+      },
+      {
+        "arabic": "سَقَى يَسْقِي",
+        "english": "to give water",
+        "uzbek": "sug'ormoq"
+      },
+      {
+        "arabic": "نَهَارٌ",
+        "english": "daytime",
+        "uzbek": "kunduz"
+      },
+      {
+        "arabic": "يَمِينٌ",
+        "english": "right (side, hand)",
+        "uzbek": "o'ng"
+      },
+      {
+        "arabic": "يَسَارٌ",
+        "english": "left (side, hand)",
+        "uzbek": "chap"
+      },
+      {
+        "arabic": "إِلٰهٌ",
+        "english": "god",
+        "uzbek": "iloh"
+      },
+      {
+        "arabic": "قَوْمٌ",
+        "english": "people, nation",
+        "uzbek": "qavm, xalq",
+        "image": "people"
+      },
+      {
+        "arabic": "لَيْلٌ",
+        "english": "night",
+        "uzbek": "tun",
+        "image": "night"
+      },
+      {
+        "arabic": "مُمَزَّقٌ",
+        "english": "torn",
+        "uzbek": "yirtilgan"
+      },
+      {
+        "arabic": "هَدِيَّةٌ",
+        "english": "gift",
+        "uzbek": "sovg'a",
+        "image": "gift"
+      },
+      {
+        "arabic": "تَحْقِيقٌ",
+        "english": "investigation",
+        "uzbek": "tergov"
       }
     ],
     "examples": [
@@ -5315,7 +7444,7 @@
         "uzbek": "hech qachon (o'tgan zamon bilan)"
       },
       {
-        "arabic": "لَا، شُكْرًا",
+        "arabic": "لَا، وَشُكْرًا",
         "english": "no, thank you",
         "uzbek": "yo'q, rahmat"
       },
@@ -5333,6 +7462,111 @@
         "arabic": "لَمْ يَرُدَّ",
         "english": "he did not answer",
         "uzbek": "javob bermadi"
+      },
+      {
+        "arabic": "حَجَّ يَحُجُّ",
+        "english": "to perform hajj",
+        "uzbek": "haj qilmoq"
+      },
+      {
+        "arabic": "شَمَّ يَشَمُّ",
+        "english": "to smell",
+        "uzbek": "hidlamoq"
+      },
+      {
+        "arabic": "مَرَّ يَمُرُّ",
+        "english": "to pass by",
+        "uzbek": "o'tmoq"
+      },
+      {
+        "arabic": "جَرَّ يَجُرُّ",
+        "english": "to pull, drag",
+        "uzbek": "tortmoq"
+      },
+      {
+        "arabic": "صَبَّ يَصُبُّ",
+        "english": "to pour",
+        "uzbek": "quymoq"
+      },
+      {
+        "arabic": "سَبَّ يَسُبُّ",
+        "english": "to insult",
+        "uzbek": "so'kmoq"
+      },
+      {
+        "arabic": "مَسَّ يَمَسُّ",
+        "english": "to touch",
+        "uzbek": "tegmoq"
+      },
+      {
+        "arabic": "سَدَّ يَسُدُّ",
+        "english": "to block",
+        "uzbek": "to'smoq"
+      },
+      {
+        "arabic": "دَفَعَ يَدْفَعُ",
+        "english": "to push; to pay",
+        "uzbek": "itarmoq; to'lamoq"
+      },
+      {
+        "arabic": "حَزِنَ يَحْزَنُ",
+        "english": "to be sad",
+        "uzbek": "xafa bo'lmoq"
+      },
+      {
+        "arabic": "مَرِضَ يَمْرَضُ",
+        "english": "to fall ill",
+        "uzbek": "kasal bo'lmoq"
+      },
+      {
+        "arabic": "رَائِحَةٌ",
+        "english": "smell",
+        "uzbek": "hid"
+      },
+      {
+        "arabic": "كَرِيهٌ",
+        "english": "unpleasant",
+        "uzbek": "yoqimsiz"
+      },
+      {
+        "arabic": "نُسْخَةٌ (ج نُسَخٌ)",
+        "english": "copy",
+        "uzbek": "nusxa"
+      },
+      {
+        "arabic": "غَافِلٌ",
+        "english": "heedless",
+        "uzbek": "g'ofil"
+      },
+      {
+        "arabic": "كَفٌّ",
+        "english": "palm (pl. أَكُفٌّ)",
+        "uzbek": "kaft"
+      },
+      {
+        "arabic": "لَيِّنٌ",
+        "english": "soft",
+        "uzbek": "yumshoq"
+      },
+      {
+        "arabic": "مَرَّةٌ",
+        "english": "once, one time (pl. مِرَارٌ)",
+        "uzbek": "bir marta"
+      },
+      {
+        "arabic": "طَيِّبٌ",
+        "english": "good",
+        "uzbek": "yaxshi"
+      },
+      {
+        "arabic": "مَزِيدٌ",
+        "english": "more",
+        "uzbek": "ko'proq"
+      },
+      {
+        "arabic": "عِنْدَمَا",
+        "english": "when (with present)",
+        "uzbek": "qachonki"
       }
     ],
     "examples": [
@@ -5530,6 +7764,91 @@
         "english": "your book (you two)",
         "uzbek": "ikkingizning kitobingiz",
         "image": "book"
+      },
+      {
+        "arabic": "فَتًى (ج فِتْيَانٌ)",
+        "english": "young man",
+        "uzbek": "yigit"
+      },
+      {
+        "arabic": "تَوْأَمٌ",
+        "english": "twin",
+        "uzbek": "egizak"
+      },
+      {
+        "arabic": "شَبَهٌ",
+        "english": "resemblance",
+        "uzbek": "o'xshashlik"
+      },
+      {
+        "arabic": "مَعْهَدٌ",
+        "english": "institute",
+        "uzbek": "institut"
+      },
+      {
+        "arabic": "دِرَاسَةٌ",
+        "english": "study",
+        "uzbek": "o'qish"
+      },
+      {
+        "arabic": "كُلِّيَّةُ الشَّرِيعَةِ",
+        "english": "faculty of Islamic law",
+        "uzbek": "shariat fakulteti"
+      },
+      {
+        "arabic": "خُطُوطٌ جَوِّيَّةٌ",
+        "english": "airline",
+        "uzbek": "aviakompaniya"
+      },
+      {
+        "arabic": "مُرَاقِبٌ",
+        "english": "supervisor",
+        "uzbek": "nazoratchi"
+      },
+      {
+        "arabic": "اِنْتِهَاءٌ",
+        "english": "end",
+        "uzbek": "tugash"
+      },
+      {
+        "arabic": "مُقَرَّرٌ",
+        "english": "prescribed (textbook)",
+        "uzbek": "belgilangan"
+      },
+      {
+        "arabic": "مُصَلًّى",
+        "english": "prayer place",
+        "uzbek": "namozgoh"
+      },
+      {
+        "arabic": "وَفَّقَكَ اللّٰهُ",
+        "english": "may Allah grant you success",
+        "uzbek": "Alloh muvaffaq qilsin"
+      },
+      {
+        "arabic": "مَكْتَبُ الْخُطُوطِ الْجَوِّيَّةِ",
+        "english": "airline office",
+        "uzbek": "aviakompaniya idorasi"
+      },
+      {
+        "arabic": "تَوْأَمَانِ",
+        "english": "twins",
+        "uzbek": "egizaklar"
+      },
+      {
+        "arabic": "كُتُبٌ مُقَرَّرَةٌ",
+        "english": "set textbooks",
+        "uzbek": "darsliklar"
+      },
+      {
+        "arabic": "صِغَرٌ",
+        "english": "childhood",
+        "uzbek": "bolalik"
+      },
+      {
+        "arabic": "أُخْرَيَانِ",
+        "english": "two other (fem. dual of أُخْرَى)",
+        "uzbek": "boshqa ikkita"
       }
     ],
     "examples": [
@@ -5712,6 +8031,51 @@
         "english": "clean",
         "uzbek": "toza",
         "image": "clean"
+      },
+      {
+        "arabic": "وَسِيطٌ",
+        "english": "intermediate",
+        "uzbek": "o'rta"
+      },
+      {
+        "arabic": "دَلَّ يَدُلُّ عَلَى",
+        "english": "to guide to, show",
+        "uzbek": "ko'rsatmoq"
+      },
+      {
+        "arabic": "اِنْتَهَى يَنْتَهِي",
+        "english": "to end",
+        "uzbek": "tugamoq"
+      },
+      {
+        "arabic": "جُزْءٌ (ج أَجْزَاءٌ)",
+        "english": "part, volume",
+        "uzbek": "qism, juz"
+      },
+      {
+        "arabic": "يَابَانِيٌّ",
+        "english": "Japanese",
+        "uzbek": "yaponiyalik"
+      },
+      {
+        "arabic": "غَالِيَةٌ",
+        "english": "expensive (f.)",
+        "uzbek": "qimmat"
+      },
+      {
+        "arabic": "دَلَّ يَدُلُّ",
+        "english": "to show, guide",
+        "uzbek": "yo'l ko'rsatmoq"
+      },
+      {
+        "arabic": "حَيٌّ",
+        "english": "district (pl. أَحْيَاءٌ)",
+        "uzbek": "mahalla"
+      },
+      {
+        "arabic": "سَهْلٌ",
+        "english": "easy",
+        "uzbek": "oson"
       }
     ],
     "examples": [
