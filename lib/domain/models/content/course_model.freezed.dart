@@ -15,8 +15,10 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$CourseModel {
 
- String get id; String get title; String get arabicTitle; String get subtitle;/// Lesson file name in assets/content, without ".json".
- String get file;
+ String get id; String get title; String get arabicTitle; String get subtitle; String? get subtitleUz;/// Lesson file name in assets/content, without ".json".
+ String get file;/// Lesson ids run from [firstId] without gaps, so progress can be counted
+/// without downloading the lesson files.
+ int get firstId; int get lessonCount;
 /// Create a copy of CourseModel
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -29,16 +31,16 @@ $CourseModelCopyWith<CourseModel> get copyWith => _$CourseModelCopyWithImpl<Cour
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CourseModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.arabicTitle, arabicTitle) || other.arabicTitle == arabicTitle)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&(identical(other.file, file) || other.file == file));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CourseModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.arabicTitle, arabicTitle) || other.arabicTitle == arabicTitle)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&(identical(other.subtitleUz, subtitleUz) || other.subtitleUz == subtitleUz)&&(identical(other.file, file) || other.file == file)&&(identical(other.firstId, firstId) || other.firstId == firstId)&&(identical(other.lessonCount, lessonCount) || other.lessonCount == lessonCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,arabicTitle,subtitle,file);
+int get hashCode => Object.hash(runtimeType,id,title,arabicTitle,subtitle,subtitleUz,file,firstId,lessonCount);
 
 @override
 String toString() {
-  return 'CourseModel(id: $id, title: $title, arabicTitle: $arabicTitle, subtitle: $subtitle, file: $file)';
+  return 'CourseModel(id: $id, title: $title, arabicTitle: $arabicTitle, subtitle: $subtitle, subtitleUz: $subtitleUz, file: $file, firstId: $firstId, lessonCount: $lessonCount)';
 }
 
 
@@ -49,7 +51,7 @@ abstract mixin class $CourseModelCopyWith<$Res>  {
   factory $CourseModelCopyWith(CourseModel value, $Res Function(CourseModel) _then) = _$CourseModelCopyWithImpl;
 @useResult
 $Res call({
- String id, String title, String arabicTitle, String subtitle, String file
+ String id, String title, String arabicTitle, String subtitle, String? subtitleUz, String file, int firstId, int lessonCount
 });
 
 
@@ -66,14 +68,17 @@ class _$CourseModelCopyWithImpl<$Res>
 
 /// Create a copy of CourseModel
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? arabicTitle = null,Object? subtitle = null,Object? file = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? arabicTitle = null,Object? subtitle = null,Object? subtitleUz = freezed,Object? file = null,Object? firstId = null,Object? lessonCount = null,}) {
   return _then(_self.copyWith(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as String,arabicTitle: null == arabicTitle ? _self.arabicTitle : arabicTitle // ignore: cast_nullable_to_non_nullable
 as String,subtitle: null == subtitle ? _self.subtitle : subtitle // ignore: cast_nullable_to_non_nullable
-as String,file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
-as String,
+as String,subtitleUz: freezed == subtitleUz ? _self.subtitleUz : subtitleUz // ignore: cast_nullable_to_non_nullable
+as String?,file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
+as String,firstId: null == firstId ? _self.firstId : firstId // ignore: cast_nullable_to_non_nullable
+as int,lessonCount: null == lessonCount ? _self.lessonCount : lessonCount // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 
@@ -158,10 +163,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String title,  String arabicTitle,  String subtitle,  String file)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String title,  String arabicTitle,  String subtitle,  String? subtitleUz,  String file,  int firstId,  int lessonCount)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _CourseModel() when $default != null:
-return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.file);case _:
+return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.subtitleUz,_that.file,_that.firstId,_that.lessonCount);case _:
   return orElse();
 
 }
@@ -179,10 +184,10 @@ return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.file
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String title,  String arabicTitle,  String subtitle,  String file)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String title,  String arabicTitle,  String subtitle,  String? subtitleUz,  String file,  int firstId,  int lessonCount)  $default,) {final _that = this;
 switch (_that) {
 case _CourseModel():
-return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.file);case _:
+return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.subtitleUz,_that.file,_that.firstId,_that.lessonCount);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -199,10 +204,10 @@ return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.file
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String title,  String arabicTitle,  String subtitle,  String file)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String title,  String arabicTitle,  String subtitle,  String? subtitleUz,  String file,  int firstId,  int lessonCount)?  $default,) {final _that = this;
 switch (_that) {
 case _CourseModel() when $default != null:
-return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.file);case _:
+return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.subtitleUz,_that.file,_that.firstId,_that.lessonCount);case _:
   return null;
 
 }
@@ -213,16 +218,21 @@ return $default(_that.id,_that.title,_that.arabicTitle,_that.subtitle,_that.file
 /// @nodoc
 @JsonSerializable()
 
-class _CourseModel implements CourseModel {
-  const _CourseModel({required this.id, required this.title, required this.arabicTitle, required this.subtitle, required this.file});
+class _CourseModel extends CourseModel {
+  const _CourseModel({required this.id, required this.title, required this.arabicTitle, required this.subtitle, this.subtitleUz, required this.file, required this.firstId, required this.lessonCount}): super._();
   factory _CourseModel.fromJson(Map<String, dynamic> json) => _$CourseModelFromJson(json);
 
 @override final  String id;
 @override final  String title;
 @override final  String arabicTitle;
 @override final  String subtitle;
+@override final  String? subtitleUz;
 /// Lesson file name in assets/content, without ".json".
 @override final  String file;
+/// Lesson ids run from [firstId] without gaps, so progress can be counted
+/// without downloading the lesson files.
+@override final  int firstId;
+@override final  int lessonCount;
 
 /// Create a copy of CourseModel
 /// with the given fields replaced by the non-null parameter values.
@@ -237,16 +247,16 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CourseModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.arabicTitle, arabicTitle) || other.arabicTitle == arabicTitle)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&(identical(other.file, file) || other.file == file));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CourseModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.arabicTitle, arabicTitle) || other.arabicTitle == arabicTitle)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&(identical(other.subtitleUz, subtitleUz) || other.subtitleUz == subtitleUz)&&(identical(other.file, file) || other.file == file)&&(identical(other.firstId, firstId) || other.firstId == firstId)&&(identical(other.lessonCount, lessonCount) || other.lessonCount == lessonCount));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,arabicTitle,subtitle,file);
+int get hashCode => Object.hash(runtimeType,id,title,arabicTitle,subtitle,subtitleUz,file,firstId,lessonCount);
 
 @override
 String toString() {
-  return 'CourseModel(id: $id, title: $title, arabicTitle: $arabicTitle, subtitle: $subtitle, file: $file)';
+  return 'CourseModel(id: $id, title: $title, arabicTitle: $arabicTitle, subtitle: $subtitle, subtitleUz: $subtitleUz, file: $file, firstId: $firstId, lessonCount: $lessonCount)';
 }
 
 
@@ -257,7 +267,7 @@ abstract mixin class _$CourseModelCopyWith<$Res> implements $CourseModelCopyWith
   factory _$CourseModelCopyWith(_CourseModel value, $Res Function(_CourseModel) _then) = __$CourseModelCopyWithImpl;
 @override @useResult
 $Res call({
- String id, String title, String arabicTitle, String subtitle, String file
+ String id, String title, String arabicTitle, String subtitle, String? subtitleUz, String file, int firstId, int lessonCount
 });
 
 
@@ -274,14 +284,17 @@ class __$CourseModelCopyWithImpl<$Res>
 
 /// Create a copy of CourseModel
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? arabicTitle = null,Object? subtitle = null,Object? file = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? arabicTitle = null,Object? subtitle = null,Object? subtitleUz = freezed,Object? file = null,Object? firstId = null,Object? lessonCount = null,}) {
   return _then(_CourseModel(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as String,arabicTitle: null == arabicTitle ? _self.arabicTitle : arabicTitle // ignore: cast_nullable_to_non_nullable
 as String,subtitle: null == subtitle ? _self.subtitle : subtitle // ignore: cast_nullable_to_non_nullable
-as String,file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
-as String,
+as String,subtitleUz: freezed == subtitleUz ? _self.subtitleUz : subtitleUz // ignore: cast_nullable_to_non_nullable
+as String?,file: null == file ? _self.file : file // ignore: cast_nullable_to_non_nullable
+as String,firstId: null == firstId ? _self.firstId : firstId // ignore: cast_nullable_to_non_nullable
+as int,lessonCount: null == lessonCount ? _self.lessonCount : lessonCount // ignore: cast_nullable_to_non_nullable
+as int,
   ));
 }
 

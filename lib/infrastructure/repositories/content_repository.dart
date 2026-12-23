@@ -13,7 +13,7 @@ import '../../domain/models/content/minute_model.dart';
 import '../../domain/models/content/video_model.dart';
 
 /// Lessons bundled with the app (copied from the iOS app's Resources).
-/// Each file is read once and kept in memory: ~400 KB in total.
+/// Each file is read when first needed and then kept in memory.
 @Singleton(as: ContentFacade)
 class ContentRepository implements ContentFacade {
   static const _dir = 'assets/content';
@@ -22,6 +22,7 @@ class ContentRepository implements ContentFacade {
   List<CourseModel>? _courses;
   List<VideoModel>? _videos;
   List<MinuteModel>? _minutes;
+  List<BookPagesModel>? _bookPages;
   final _lessons = <String, List<LessonModel>>{};
 
   ContentRepository() : _bundle = rootBundle;
@@ -51,11 +52,11 @@ class ContentRepository implements ContentFacade {
   @override
   Future<Either<dynamic, LessonModel>> lesson(int lessonId) async {
     try {
+      // Only the lesson's own course: on the web each file is a download.
       for (final course in await _loadCourses()) {
-        final found = (await _loadLessons(
-          course,
-        )).where((l) => l.id == lessonId);
-        if (found.isNotEmpty) return right(found.first);
+        if (!course.hasLesson(lessonId)) continue;
+        final lessons = await _loadLessons(course);
+        return right(lessons.firstWhere((l) => l.id == lessonId));
       }
       return left('Lesson $lessonId not found');
     } catch (e) {
@@ -76,7 +77,9 @@ class ContentRepository implements ContentFacade {
   @override
   Future<Either<dynamic, BookPagesModel?>> bookPages(int lessonId) async {
     try {
-      final all = (await _readList('book_pages')).map(BookPagesModel.fromJson);
+      final all = _bookPages ??= (await _readList(
+        'book_pages',
+      )).map(BookPagesModel.fromJson).toList();
       return right(all.where((p) => p.lessonId == lessonId).firstOrNull);
     } catch (e) {
       return left(e);

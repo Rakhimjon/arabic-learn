@@ -20,6 +20,7 @@ const _courseColors = [
   CupertinoColors.systemIndigo,
   CupertinoColors.systemPink,
   CupertinoColors.systemTeal,
+  CupertinoColors.systemPurple,
 ];
 
 class CoursesPage extends StatelessWidget {

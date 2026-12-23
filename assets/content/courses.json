@@ -4,27 +4,69 @@
     "title": "Madinah Book 1",
     "arabicTitle": "دُرُوسُ اللُّغَةِ الْعَرَبِيَّةِ ١",
     "subtitle": "Grammar step by step, in the order of the Madinah books",
-    "file": "madinah1"
+    "file": "madinah1",
+    "subtitleUz": "Grammatika bosqichma-bosqich, Madina kitoblari tartibida",
+    "firstId": 1,
+    "lessonCount": 23
   },
   {
     "id": "madinah2",
     "title": "Madinah Book 2",
     "arabicTitle": "دُرُوسُ اللُّغَةِ الْعَرَبِيَّةِ ٢",
     "subtitle": "Verbs, plurals and numbers, in the order of the Madinah books",
-    "file": "madinah2"
+    "file": "madinah2",
+    "subtitleUz": "Fe'llar, ko'plik va sonlar, Madina kitoblari tartibida",
+    "firstId": 201,
+    "lessonCount": 31
   },
   {
     "id": "madinah3",
     "title": "Madinah Book 3",
     "arabicTitle": "دُرُوسُ اللُّغَةِ الْعَرَبِيَّةِ ٣",
     "subtitle": "Verb forms and advanced grammar, in the order of the Madinah books",
-    "file": "madinah3"
+    "file": "madinah3",
+    "subtitleUz": "Fe'l boblari va chuqur grammatika, Madina kitoblari tartibida",
+    "firstId": 301,
+    "lessonCount": 34
   },
   {
     "id": "bayna1",
     "title": "Bayna Yadayk 1",
     "arabicTitle": "اَلْعَرَبِيَّةُ بَيْنَ يَدَيْكَ ١",
     "subtitle": "Everyday conversation, in the order of Arabic at Your Hands",
-    "file": "bayna1"
+    "file": "bayna1",
+    "subtitleUz": "Kundalik suhbat, Al-Arabiyya Bayna Yadayk tartibida",
+    "firstId": 1001,
+    "lessonCount": 64
+  },
+  {
+    "id": "bayna2",
+    "title": "Bayna Yadayk 2",
+    "arabicTitle": "اَلْعَرَبِيَّةُ بَيْنَ يَدَيْكَ ٢",
+    "subtitle": "Longer talks: health, city, study, work",
+    "file": "bayna2",
+    "subtitleUz": "Kengroq suhbatlar: sog'liq, shahar, o'qish, ish",
+    "firstId": 2001,
+    "lessonCount": 64
+  },
+  {
+    "id": "bayna3",
+    "title": "Bayna Yadayk 3",
+    "arabicTitle": "اَلْعَرَبِيَّةُ بَيْنَ يَدَيْكَ ٣",
+    "subtitle": "Reading texts and full grammar",
+    "file": "bayna3",
+    "subtitleUz": "O'qish matnlari va to'liq grammatika",
+    "firstId": 3001,
+    "lessonCount": 48
+  },
+  {
+    "id": "bayna4",
+    "title": "Bayna Yadayk 4",
+    "arabicTitle": "اَلْعَرَبِيَّةُ بَيْنَ يَدَيْكَ ٤",
+    "subtitle": "Advanced reading and grammar",
+    "file": "bayna4",
+    "subtitleUz": "Yuqori daraja: matnlar va chuqur grammatika",
+    "firstId": 4001,
+    "lessonCount": 48
   }
 ]

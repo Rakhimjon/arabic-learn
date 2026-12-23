@@ -67,8 +67,8 @@ class SpeechService {
 
   final AppCache _cache;
   final _tts = FlutterTts();
-  bool _ready = false;
-  bool _waitedForVoices = false;
+  var _ready = false;
+  var _waitedForVoices = false;
   List<ArabicVoice>? _voices;
 
   SpeechService(this._cache);

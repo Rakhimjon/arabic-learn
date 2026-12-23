@@ -32,6 +32,12 @@ void main() {
           LessonModel.fromJson(j as Map<String, dynamic>),
       ];
       expect(lessons, isNotEmpty);
+      // The app counts progress and finds a lesson's file from these two.
+      final first = course['firstId'] as int;
+      expect(
+        [for (final l in lessons) l.id],
+        [for (var i = 0; i < (course['lessonCount'] as int); i++) first + i],
+      );
       final problems = <String>[];
       for (final l in lessons) {
         if (!ids.add(l.id)) problems.add('${l.id}: duplicate id');

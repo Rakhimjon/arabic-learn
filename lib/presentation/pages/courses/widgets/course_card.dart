@@ -80,7 +80,10 @@ class CourseCard extends StatelessWidget {
                 style: context.textStyles.arabic(size: 24),
               ),
             ),
-            Text(course.subtitle, style: context.textStyles.secondary),
+            Text(
+              course.subtitleIn(context.locale.languageCode),
+              style: context.textStyles.secondary,
+            ),
             const SizedBox(height: 14),
             ClipRRect(
               borderRadius: .circular(3),

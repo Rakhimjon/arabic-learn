@@ -25,13 +25,7 @@ void main() {
           kIsWeb ||
           defaultTargetPlatform == TargetPlatform.android ||
           defaultTargetPlatform == TargetPlatform.iOS;
-      if (firebase) {
-        await Firebase.initializeApp(
-          options: DefaultFirebaseOptions.currentPlatform,
-        );
-      }
       await setupDI();
-      if (firebase) di<SyncService>().start();
 
       runApp(
         App(
@@ -46,6 +40,15 @@ void main() {
           ),
         ),
       );
+      // After runApp: lessons work without Firebase, so a slow or blocked
+      // network must not delay the first screen.
+      if (firebase) {
+        await di<SyncService>().connect(
+          () => Firebase.initializeApp(
+            options: DefaultFirebaseOptions.currentPlatform,
+          ),
+        );
+      }
     },
     (error, stack) {
       if (kDebugMode) {

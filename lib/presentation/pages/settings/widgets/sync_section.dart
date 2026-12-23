@@ -21,7 +21,14 @@ class SyncSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final sync = di<SyncService>();
-    if (!sync.isEnabled) return const SizedBox.shrink();
+    return ValueListenableBuilder(
+      valueListenable: sync.enabled,
+      builder: (_, enabled, _) =>
+          enabled ? _account(sync) : const SizedBox.shrink(),
+    );
+  }
+
+  Widget _account(SyncService sync) {
     return StreamBuilder<User?>(
       stream: sync.user,
       initialData: sync.currentUser,

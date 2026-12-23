@@ -20,9 +20,6 @@ class CoursesCubit extends Cubit<CoursesState> {
   final AppCache _cache;
   late final StreamSubscription<void> _sub;
 
-  /// Lessons by course, to count passed lessons without reloading files.
-  final _lessons = <String, List<LessonModel>>{};
-
   CoursesCubit(this._content, this._cache) : super(const .initial()) {
     _sub = _cache.progressChanges.listen((_) => _refresh());
   }
@@ -36,33 +33,34 @@ class CoursesCubit extends Cubit<CoursesState> {
   Future<void> load() async {
     emit(state.copyWith(loadStatus: .loading()));
     final result = await _content.courses();
+    if (isClosed) return;
     await result.fold((e) async => emit(state.copyWith(loadStatus: .fail(e))), (
       courses,
     ) async {
-      for (final c in courses) {
-        final lessons = await _content.lessons(c.id);
-        _lessons[c.id] = lessons.fold((_) => const [], (l) => l);
-      }
       emit(
         state.copyWith(
-          loadStatus: .success(),
           courses: courses,
-          total: {for (final e in _lessons.entries) e.key: e.value.length},
+          total: {for (final c in courses) c.id: c.lessonCount},
         ),
       );
-      _refresh();
+      await _refresh();
+      if (!isClosed) emit(state.copyWith(loadStatus: .success()));
     });
   }
 
-  void _refresh() {
+  Future<void> _refresh() async {
+    final (id, course) = _next();
+    final lesson = id == null
+        ? null
+        : (await _content.lesson(id)).fold((_) => null, (l) => l);
+    if (isClosed) return;
     final now = DateTime.now();
-    final (lesson, course) = _next();
     emit(
       state.copyWith(
         passed: {
-          for (final e in _lessons.entries)
-            e.key: e.value
-                .where((l) => Progress.passed(_cache.lessonScore(l.id)))
+          for (final c in state.courses)
+            c.id: c.lessonIds
+                .where((id) => Progress.passed(_cache.lessonScore(id)))
                 .length,
         },
         next: lesson,
@@ -75,20 +73,15 @@ class CoursesCubit extends Cubit<CoursesState> {
 
   /// The last opened lesson until it is passed, then the one after it.
   /// A new user gets the first lesson of the first course.
-  (LessonModel?, CourseModel?) _next() {
+  (int?, CourseModel?) _next() {
     if (state.courses.isEmpty) return (null, null);
     final last = _cache.lastLessonId;
     for (final course in state.courses) {
-      final lessons = _lessons[course.id] ?? const [];
-      final i = lessons.indexWhere((l) => l.id == last);
-      if (i < 0) continue;
-      if (!Progress.passed(_cache.lessonScore(last!))) {
-        return (lessons[i], course);
-      }
-      return i + 1 < lessons.length ? (lessons[i + 1], course) : (null, null);
+      if (last == null || !course.hasLesson(last)) continue;
+      if (!Progress.passed(_cache.lessonScore(last))) return (last, course);
+      return course.hasLesson(last + 1) ? (last + 1, course) : (null, null);
     }
     final first = state.courses.first;
-    final lessons = _lessons[first.id] ?? const [];
-    return lessons.isEmpty ? (null, null) : (lessons.first, first);
+    return (first.firstId, first);
   }
 }

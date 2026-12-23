@@ -13,7 +13,6 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:injectable/injectable.dart';
 
@@ -28,8 +27,11 @@ class SyncService {
 
   FirebaseAuth get _auth => FirebaseAuth.instance;
 
-  /// False on platforms without Firebase set up (see main.dart).
-  bool get isEnabled => Firebase.apps.isNotEmpty;
+  /// True once Firebase has started; stays false on platforms without it
+  /// (see main.dart) and when it could not be loaded.
+  ValueListenable<bool> get enabled => _enabled;
+  final _enabled = ValueNotifier(false);
+  Future<void>? _connecting;
 
   StreamSubscription<void>? _remote, _local;
   Timer? _debounce;
@@ -39,8 +41,21 @@ class SyncService {
 
   User? get currentUser => _auth.currentUser;
 
-  /// Call once at start: follows sign-in and sign-out.
-  void start() => _auth.authStateChanges().listen(_onUser);
+  /// Call once at start: starts Firebase with [init], then follows sign-in
+  /// and sign-out.
+  Future<void> connect(Future<void> Function() init) =>
+      _connecting = _connect(init);
+
+  Future<void> _connect(Future<void> Function() init) async {
+    try {
+      await init();
+    } catch (e) {
+      debugPrint('Sync is off, Firebase did not start: $e');
+      return;
+    }
+    _auth.authStateChanges().listen(_onUser);
+    _enabled.value = true;
+  }
 
   Future<void> signInWithGoogle() => _signIn(GoogleAuthProvider());
 
@@ -50,7 +65,13 @@ class SyncService {
   /// Deletes progress here and, when signed in, on every device; otherwise
   /// the other devices would bring it straight back.
   Future<void> resetProgress() async {
-    if (!isEnabled) return _cache.resetProgress();
+    if (!_enabled.value) {
+      // Clear this device now; the account's copy as soon as we can reach it.
+      await _cache.resetProgress();
+      await _connecting;
+      if (!_enabled.value) return;
+      await _auth.authStateChanges().first;
+    }
     final user = currentUser;
     _onUser(null);
     if (user != null) await _doc(user).delete();
