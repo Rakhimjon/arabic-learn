@@ -31,8 +31,13 @@ class ListenButton extends StatelessWidget {
       await speech.speak(arabic, slower: slower);
       return;
     }
-    if (!context.mounted) return;
-    await showCupertinoDialog<void>(
+    if (context.mounted) await showNoArabicVoice(context);
+  }
+}
+
+/// Tells the user how to get an Arabic voice when the device has none.
+Future<void> showNoArabicVoice(BuildContext context) =>
+    showCupertinoDialog<void>(
       context: context,
       builder: (context) => CupertinoAlertDialog(
         content: Text(Words.noArabicVoice.str),
@@ -44,5 +49,3 @@ class ListenButton extends StatelessWidget {
         ],
       ),
     );
-  }
-}

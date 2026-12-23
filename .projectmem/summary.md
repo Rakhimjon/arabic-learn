@@ -9,8 +9,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - [DONE] #0001 Lesson explanation: an Arabic word ending a sentence and an Arabic word starting the next one swap places on screen (bidi), 102 of 152 lessons [lib/presentation/pages/lesson/lesson_page.dart] -> Insert a left to right mark after Latin punctuation that follows Arabic in the explanation text; checked on screen in lesson 1055 [lib/presentation/pages/lesson/lesson_page.dart] (fixed)
 
 ## Decisions
-- ...1 earlier decision not shown (`pjm search`, or `search_events(query)` via MCP)
-- Refactor: Refactor app to adopt iOS design principles [lib/application/courses/courses_cubit.dart]
+- ...2 earlier decisions not shown (`pjm search`, or `search_events(query)` via MCP)
 - UI is Cupertino on every platform: IosPage (large or inline nav bar), CupertinoListSection.insetGrouped with SectionHeader/SectionFooter, iOS system colors in colors.dart/dark_colors.dart, Cupertino page transitions for all platforms, quiz as fullscreen CupertinoPage sheet. [lib/presentation/widgets/ios_page.dart]
 - Arabic TTS picks the saved voice, else the best quality one (iOS premium/enhanced, Android very high/high, web Google/Natural); iOS audio category is playback so the silent switch does not mute it; default speed 0.85, long press on listen plays at 0.7x. [lib/infrastructure/services/speech/speech_service.dart]
 - Responsive web layout: at width >= 1024 (context.isDesktop) MainPage shows a 240px left sidebar (Material ListTile: hover, click cursor, keyboard focus) instead of CupertinoTabBar. IosPage centres content in a 720px column (IosPage.maxContentWidth) through SliverPadding, so bars and backgrounds fill the full window; the global 720px box in main.dart is gone. Landscape or wide windows get the inline nav bar instead of the large title. [lib/presentation/pages/main/main_page.dart]
@@ -25,6 +24,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Madinah 2-3 content was compared with the book scans (rendered with PDFKit, read by 8 read-only agents): 1308 missing words and grammar paragraphs for 62 lessons were added in our own words; no book sentences copied. Tutor now gets the last lesson's title/words in its system prompt, has an Arabic-only mode (answers read aloud) and a mic (speech_to_text). [assets/content/madinah2.json]
 - Words have an optional Arabic `plural` field shown under the word in every language; do not write "(pl. X)" inside the English meaning any more, because Uzbek users never saw it. [lib/domain/models/content/lesson_model.dart]
 - Owner decided on 2026-12-23 to bundle the scanned Madinah book pages (text, key, answers) in the app for personal use; the owner states the author permits downloading and using them. Lessons link to their pages through assets/content/book_pages.json. [assets/books/]
+- One-minute Arabic listening (after ELLLO's One Minute English): 20 own texts in assets/content/minutes.json, ids 9001+ so best scores reuse the score_ keys. Opened from the courses page, not a sixth tab. Device TTS sentence by sentence with a 1 s pause; about 67 words lasts about 60 s at speed 0.85. [lib/presentation/pages/minutes/minute_page.dart]
 
 ## Notes
 - New feature: Add Firebase configuration for iOS and enable Google sign-in [ios/GoogleService-Info.plist]

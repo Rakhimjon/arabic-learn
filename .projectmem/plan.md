@@ -34,6 +34,7 @@ assets/books (46 MB) and open from each lesson ("Kitob sahifalari": text, key, a
 - [x] Lesson steps (words, explanation, examples, practice) with saved step.
 - [x] Practice: listen, pick, build-the-sentence; missed words back to review.
 - [x] Continue card, day streak, due count on the first tab.
+- [x] One-minute Arabic: 20 listening texts in 3 levels with text, translation and questions (assets/content/minutes.json).
 - [ ] Match pairs and harakah exercises.
 - [ ] Pictures for Madinah 1 lessons 2–23 and Bayna nouns.
 - [ ] Polish: bigger Arabic text option, VoiceOver labels, dark mode contrast check.

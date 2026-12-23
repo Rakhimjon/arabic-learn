@@ -1,0 +1,2352 @@
+[
+  {
+    "id": 9001,
+    "level": 1,
+    "title": "مَنْ أَنَا؟",
+    "topic": "Who am I?",
+    "topicUz": "Men kimman?",
+    "lines": [
+      {
+        "arabic": "السَّلَامُ عَلَيْكُمْ. اِسْمِي عُمَرُ.",
+        "english": "Peace be upon you. My name is Umar.",
+        "uzbek": "Assalomu alaykum. Ismim Umar."
+      },
+      {
+        "arabic": "أَنَا مِنْ طَشْقَنْدَ، وَعُمْرِي عِشْرُونَ سَنَةً.",
+        "english": "I am from Tashkent, and I am twenty years old.",
+        "uzbek": "Men Toshkentdanman, yigirma yoshdaman."
+      },
+      {
+        "arabic": "أَنَا طَالِبٌ فِي الْجَامِعَةِ.",
+        "english": "I am a student at the university.",
+        "uzbek": "Universitetda o'qiyman."
+      },
+      {
+        "arabic": "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ وَالتَّارِيخَ.",
+        "english": "I study Arabic and history.",
+        "uzbek": "Arab tili va tarixni o'rganaman."
+      },
+      {
+        "arabic": "أَسْكُنُ مَعَ أُسْرَتِي فِي بَيْتٍ كَبِيرٍ.",
+        "english": "I live with my family in a big house.",
+        "uzbek": "Oilam bilan katta uyda yashayman."
+      },
+      {
+        "arabic": "لِي أَخٌ وَاحِدٌ وَأُخْتَانِ.",
+        "english": "I have one brother and two sisters.",
+        "uzbek": "Bitta ukam va ikkita singlim bor."
+      },
+      {
+        "arabic": "أَبِي طَبِيبٌ وَأُمِّي مُدَرِّسَةٌ.",
+        "english": "My father is a doctor and my mother is a teacher.",
+        "uzbek": "Otam shifokor, onam o'qituvchi."
+      },
+      {
+        "arabic": "أُحِبُّ الْقِرَاءَةَ وَكُرَةَ الْقَدَمِ.",
+        "english": "I love reading and football.",
+        "uzbek": "Kitob o'qish va futbolni yaxshi ko'raman."
+      },
+      {
+        "arabic": "أَخِي صَغِيرٌ، وَهُوَ فِي الْمَدْرَسَةِ.",
+        "english": "My brother is little, and he is at school.",
+        "uzbek": "Ukam kichkina, u maktabda o'qiydi."
+      },
+      {
+        "arabic": "جَامِعَتِي بَعِيدَةٌ، فَأَذْهَبُ إِلَيْهَا بِالْمِتْرُو.",
+        "english": "My university is far, so I go there by metro.",
+        "uzbek": "Universitetim uzoq, shuning uchun metroda boraman."
+      },
+      {
+        "arabic": "لِي أَصْدِقَاءُ كَثِيرُونَ هُنَاكَ.",
+        "english": "I have many friends there.",
+        "uzbek": "U yerda do'stlarim ko'p."
+      },
+      {
+        "arabic": "وَأُحِبُّ أَنْ أَتَكَلَّمَ بِالْعَرَبِيَّةِ كُلَّ يَوْمٍ.",
+        "english": "And I love to speak Arabic every day.",
+        "uzbek": "Har kuni arabcha gapirishni yaxshi ko'raman."
+      },
+      {
+        "arabic": "وَأَنْتَ، مَا اسْمُكَ؟ وَمِنْ أَيْنَ أَنْتَ؟",
+        "english": "And you, what is your name? And where are you from?",
+        "uzbek": "Sizning ismingiz nima? Qayerdansiz?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where is Umar from?",
+        "questionUz": "Umar qayerdan?",
+        "options": [
+          "Samarkand",
+          "Tashkent",
+          "Cairo"
+        ],
+        "optionsUz": [
+          "Samarqanddan",
+          "Toshkentdan",
+          "Qohiradan"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does his father do?",
+        "questionUz": "Otasining kasbi nima?",
+        "options": [
+          "He is a doctor",
+          "He is a teacher",
+          "He is an engineer"
+        ],
+        "optionsUz": [
+          "Shifokor",
+          "O'qituvchi",
+          "Muhandis"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How many sisters does he have?",
+        "questionUz": "Nechta singlisi bor?",
+        "options": [
+          "Two",
+          "One",
+          "Three"
+        ],
+        "optionsUz": [
+          "Ikkita",
+          "Bitta",
+          "Uchta"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9002,
+    "level": 1,
+    "title": "أُسْرَتِي",
+    "topic": "My family",
+    "topicUz": "Mening oilam",
+    "lines": [
+      {
+        "arabic": "هٰذِهِ صُورَةُ أُسْرَتِي.",
+        "english": "This is a picture of my family.",
+        "uzbek": "Bu oilamning surati."
+      },
+      {
+        "arabic": "هٰذَا جَدِّي، وَهٰذِهِ جَدَّتِي.",
+        "english": "This is my grandfather, and this is my grandmother.",
+        "uzbek": "Bu bobom, bu esa buvim."
+      },
+      {
+        "arabic": "جَدِّي عُمْرُهُ سَبْعُونَ سَنَةً.",
+        "english": "My grandfather is seventy years old.",
+        "uzbek": "Bobom yetmish yoshda."
+      },
+      {
+        "arabic": "هُوَ يَقْرَأُ الْقُرْآنَ كُلَّ صَبَاحٍ.",
+        "english": "He reads the Quran every morning.",
+        "uzbek": "U har kuni ertalab Qur'on o'qiydi."
+      },
+      {
+        "arabic": "وَهٰذَا أَبِي، هُوَ مُهَنْدِسٌ.",
+        "english": "And this is my father, he is an engineer.",
+        "uzbek": "Bu otam, u muhandis."
+      },
+      {
+        "arabic": "وَهٰذِهِ أُمِّي، هِيَ تَطْبُخُ طَعَامًا لَذِيذًا.",
+        "english": "And this is my mother, she cooks delicious food.",
+        "uzbek": "Bu onam, u mazali ovqat pishiradi."
+      },
+      {
+        "arabic": "وَهٰذَا أَخِي الصَّغِيرُ، اِسْمُهُ يُوسُفُ.",
+        "english": "And this is my little brother, his name is Yusuf.",
+        "uzbek": "Bu kichik ukam, ismi Yusuf."
+      },
+      {
+        "arabic": "يُوسُفُ يُحِبُّ الْقِطَّةَ الْبَيْضَاءَ.",
+        "english": "Yusuf loves the white cat.",
+        "uzbek": "Yusuf oq mushukni yaxshi ko'radi."
+      },
+      {
+        "arabic": "عُمْرُهُ خَمْسُ سَنَوَاتٍ فَقَطْ.",
+        "english": "He is only five years old.",
+        "uzbek": "U endigina besh yoshda."
+      },
+      {
+        "arabic": "وَهٰذِهِ أُخْتِي زَيْنَبُ، هِيَ طَالِبَةٌ فِي الْجَامِعَةِ.",
+        "english": "And this is my sister Zaynab, she is a university student.",
+        "uzbek": "Bu opam Zaynab, u universitet talabasi."
+      },
+      {
+        "arabic": "نَحْنُ نَسْكُنُ فِي بَيْتٍ وَاحِدٍ.",
+        "english": "We all live in one house.",
+        "uzbek": "Hammamiz bir uyda yashaymiz."
+      },
+      {
+        "arabic": "فِي يَوْمِ الْجُمُعَةِ نَأْكُلُ مَعًا وَنَضْحَكُ كَثِيرًا.",
+        "english": "On Friday we eat together and laugh a lot.",
+        "uzbek": "Juma kuni birga ovqatlanamiz va ko'p kulamiz."
+      },
+      {
+        "arabic": "أُحِبُّ أُسْرَتِي كَثِيرًا.",
+        "english": "I love my family very much.",
+        "uzbek": "Oilamni juda yaxshi ko'raman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How old is the grandfather?",
+        "questionUz": "Bobosi necha yoshda?",
+        "options": [
+          "Sixty",
+          "Eighty",
+          "Seventy"
+        ],
+        "optionsUz": [
+          "Oltmish",
+          "Sakson",
+          "Yetmish"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Who loves the cat?",
+        "questionUz": "Mushukni kim yaxshi ko'radi?",
+        "options": [
+          "The mother",
+          "Yusuf",
+          "The grandfather"
+        ],
+        "optionsUz": [
+          "Onasi",
+          "Yusuf",
+          "Bobosi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "When do they eat together?",
+        "questionUz": "Ular qachon birga ovqatlanadi?",
+        "options": [
+          "On Sunday",
+          "On Friday",
+          "Every morning"
+        ],
+        "optionsUz": [
+          "Yakshanba kuni",
+          "Juma kuni",
+          "Har kuni ertalab"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 9003,
+    "level": 1,
+    "title": "صَبَاحِي",
+    "topic": "My morning",
+    "topicUz": "Mening ertalabim",
+    "lines": [
+      {
+        "arabic": "أَسْتَيْقِظُ فِي السَّاعَةِ الْخَامِسَةِ صَبَاحًا.",
+        "english": "I wake up at five in the morning.",
+        "uzbek": "Ertalab soat beshda uyg'onaman."
+      },
+      {
+        "arabic": "أَتَوَضَّأُ وَأُصَلِّي الْفَجْرَ فِي الْمَسْجِدِ.",
+        "english": "I make wudu and pray Fajr in the mosque.",
+        "uzbek": "Tahorat olib, bomdodni masjidda o'qiyman."
+      },
+      {
+        "arabic": "الْمَسْجِدُ قَرِيبٌ مِنْ بَيْتِنَا.",
+        "english": "The mosque is near our house.",
+        "uzbek": "Masjid uyimizga yaqin."
+      },
+      {
+        "arabic": "ثُمَّ أَرْجِعُ إِلَى الْبَيْتِ وَأَقْرَأُ قَلِيلًا.",
+        "english": "Then I return home and read a little.",
+        "uzbek": "Keyin uyga qaytib, biroz kitob o'qiyman."
+      },
+      {
+        "arabic": "فِي السَّاعَةِ السَّابِعَةِ آكُلُ الْفَطُورَ.",
+        "english": "At seven o'clock I eat breakfast.",
+        "uzbek": "Soat yettida nonushta qilaman."
+      },
+      {
+        "arabic": "آكُلُ الْخُبْزَ وَالْبَيْضَ، وَأَشْرَبُ الشَّايَ.",
+        "english": "I eat bread and eggs, and I drink tea.",
+        "uzbek": "Non va tuxum yeyman, choy ichaman."
+      },
+      {
+        "arabic": "أُمِّي تَشْرَبُ الْقَهْوَةَ، وَأَنَا لَا أُحِبُّهَا.",
+        "english": "My mother drinks coffee, and I do not like it.",
+        "uzbek": "Onam qahva ichadi, men uni yoqtirmayman."
+      },
+      {
+        "arabic": "بَعْدَ ذٰلِكَ أَلْبَسُ مَلَابِسِي وَآخُذُ حَقِيبَتِي.",
+        "english": "After that I put on my clothes and take my bag.",
+        "uzbek": "Shundan keyin kiyinaman va sumkamni olaman."
+      },
+      {
+        "arabic": "أَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ فِي السَّاعَةِ الثَّامِنَةِ.",
+        "english": "I go to work by bus at eight o'clock.",
+        "uzbek": "Soat sakkizda ishga avtobusda boraman."
+      },
+      {
+        "arabic": "فِي الْحَافِلَةِ أَسْتَمِعُ إِلَى دَرْسٍ قَصِيرٍ.",
+        "english": "On the bus I listen to a short lesson.",
+        "uzbek": "Avtobusda qisqa dars tinglayman."
+      },
+      {
+        "arabic": "أَصِلُ إِلَى الْمَكْتَبِ فِي السَّاعَةِ التَّاسِعَةِ إِلَّا رُبْعًا.",
+        "english": "I arrive at the office at a quarter to nine.",
+        "uzbek": "Idoraga soat chorak kam to'qqizda yetib boraman."
+      },
+      {
+        "arabic": "أُسَلِّمُ عَلَى زُمَلَائِي، ثُمَّ أَبْدَأُ الْعَمَلَ.",
+        "english": "I greet my colleagues, then I begin work.",
+        "uzbek": "Hamkasblarim bilan salomlashib, ishni boshlayman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "When does the speaker wake up?",
+        "questionUz": "U soat nechada uyg'onadi?",
+        "options": [
+          "At five",
+          "At seven",
+          "At eight"
+        ],
+        "optionsUz": [
+          "Beshda",
+          "Yettida",
+          "Sakkizda"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does the speaker drink?",
+        "questionUz": "U nima ichadi?",
+        "options": [
+          "Coffee",
+          "Milk",
+          "Tea"
+        ],
+        "optionsUz": [
+          "Qahva",
+          "Sut",
+          "Choy"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How does the speaker go to work?",
+        "questionUz": "U ishga qanday boradi?",
+        "options": [
+          "By car",
+          "On foot",
+          "By bus"
+        ],
+        "optionsUz": [
+          "Mashinada",
+          "Piyoda",
+          "Avtobusda"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 9004,
+    "level": 1,
+    "title": "بَيْتُنَا",
+    "topic": "Our house",
+    "topicUz": "Bizning uyimiz",
+    "lines": [
+      {
+        "arabic": "نَحْنُ نَسْكُنُ فِي بَيْتٍ جَدِيدٍ.",
+        "english": "We live in a new house.",
+        "uzbek": "Biz yangi uyda yashaymiz."
+      },
+      {
+        "arabic": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ وَمَطْبَخٌ وَحَمَّامٌ.",
+        "english": "There are four rooms, a kitchen and a bathroom in the house.",
+        "uzbek": "Uyda to'rtta xona, oshxona va hammom bor."
+      },
+      {
+        "arabic": "غُرْفَةُ الْجُلُوسِ وَاسِعَةٌ وَجَمِيلَةٌ.",
+        "english": "The living room is spacious and beautiful.",
+        "uzbek": "Mehmonxona keng va chiroyli."
+      },
+      {
+        "arabic": "فِيهَا سَجَّادَةٌ حَمْرَاءُ وَسَاعَةٌ كَبِيرَةٌ عَلَى الْجِدَارِ.",
+        "english": "In it there is a red carpet and a big clock on the wall.",
+        "uzbek": "Unda qizil gilam va devorda katta soat bor."
+      },
+      {
+        "arabic": "غُرْفَتِي صَغِيرَةٌ وَلٰكِنَّهَا هَادِئَةٌ.",
+        "english": "My room is small, but it is quiet.",
+        "uzbek": "Mening xonam kichik, lekin tinch."
+      },
+      {
+        "arabic": "فِي غُرْفَتِي سَرِيرٌ وَمَكْتَبٌ وَكُتُبٌ كَثِيرَةٌ.",
+        "english": "In my room there are a bed, a desk and many books.",
+        "uzbek": "Xonamda karavot, yozuv stoli va ko'p kitoblar bor."
+      },
+      {
+        "arabic": "أَدْرُسُ هُنَاكَ كُلَّ مَسَاءٍ.",
+        "english": "I study there every evening.",
+        "uzbek": "Har kuni kechqurun o'sha yerda dars qilaman."
+      },
+      {
+        "arabic": "وَمِنَ النَّافِذَةِ أَرَى الْجِبَالَ.",
+        "english": "And from the window I see the mountains.",
+        "uzbek": "Derazadan tog'larni ko'raman."
+      },
+      {
+        "arabic": "الْمَطْبَخُ نَظِيفٌ، وَفِيهِ ثَلَّاجَةٌ جَدِيدَةٌ.",
+        "english": "The kitchen is clean, and there is a new fridge in it.",
+        "uzbek": "Oshxona toza, unda yangi muzlatkich bor."
+      },
+      {
+        "arabic": "أَمَامَ الْبَيْتِ حَدِيقَةٌ صَغِيرَةٌ.",
+        "english": "In front of the house there is a small garden.",
+        "uzbek": "Uy oldida kichik bog' bor."
+      },
+      {
+        "arabic": "فِي الْحَدِيقَةِ شَجَرَةُ تُفَّاحٍ وَوُرُودٌ.",
+        "english": "In the garden there is an apple tree and roses.",
+        "uzbek": "Bog'da olma daraxti va atirgullar bor."
+      },
+      {
+        "arabic": "فِي الْمَسَاءِ نَجْلِسُ هُنَاكَ وَنَشْرَبُ الشَّايَ.",
+        "english": "In the evening we sit there and drink tea.",
+        "uzbek": "Kechqurun o'sha yerda o'tirib choy ichamiz."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many rooms are in the house?",
+        "questionUz": "Uyda nechta xona bor?",
+        "options": [
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "optionsUz": [
+          "Uchta",
+          "To'rtta",
+          "Beshta"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the speaker's room like?",
+        "questionUz": "Uning xonasi qanday?",
+        "options": [
+          "Small and quiet",
+          "Big and beautiful",
+          "New and red"
+        ],
+        "optionsUz": [
+          "Kichik va tinch",
+          "Katta va chiroyli",
+          "Yangi va qizil"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which tree is in the garden?",
+        "questionUz": "Bog'da qaysi daraxt bor?",
+        "options": [
+          "An apple tree",
+          "A palm tree",
+          "An orange tree"
+        ],
+        "optionsUz": [
+          "Olma",
+          "Xurmo",
+          "Apelsin"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9005,
+    "level": 1,
+    "title": "طَعَامِي الْمُفَضَّلُ",
+    "topic": "My favourite food",
+    "topicUz": "Sevimli taomim",
+    "lines": [
+      {
+        "arabic": "مَاذَا تُحِبُّ أَنْ تَأْكُلَ؟",
+        "english": "What do you like to eat?",
+        "uzbek": "Nima yeyishni yaxshi ko'rasiz?"
+      },
+      {
+        "arabic": "أَنَا أُحِبُّ الْأُرْزَ مَعَ اللَّحْمِ.",
+        "english": "I love rice with meat.",
+        "uzbek": "Men go'shtli guruchni yaxshi ko'raman."
+      },
+      {
+        "arabic": "فِي بَلَدِي نَطْبُخُ الْأُرْزَ فِي قِدْرٍ كَبِيرٍ.",
+        "english": "In my country we cook rice in a big pot.",
+        "uzbek": "Yurtimda guruchni katta qozonda pishiramiz."
+      },
+      {
+        "arabic": "نَضَعُ فِيهِ اللَّحْمَ وَالْجَزَرَ وَالْبَصَلَ.",
+        "english": "We put meat, carrots and onions in it.",
+        "uzbek": "Unga go'sht, sabzi va piyoz solamiz."
+      },
+      {
+        "arabic": "أَبِي يَطْبُخُهُ يَوْمَ الْأَحَدِ.",
+        "english": "My father cooks it on Sunday.",
+        "uzbek": "Otam uni yakshanba kuni pishiradi."
+      },
+      {
+        "arabic": "نَأْكُلُ مَعَهُ السَّلَطَةَ وَالْخُبْزَ السَّاخِنَ.",
+        "english": "We eat salad and hot bread with it.",
+        "uzbek": "U bilan salat va issiq non yeymiz."
+      },
+      {
+        "arabic": "يَحْضُرُ أَعْمَامِي وَأَوْلَادُهُمْ أَيْضًا.",
+        "english": "My uncles and their children come too.",
+        "uzbek": "Amakilarim va ularning bolalari ham keladi."
+      },
+      {
+        "arabic": "نَجْلِسُ حَوْلَ مَائِدَةٍ كَبِيرَةٍ.",
+        "english": "We sit around a big table.",
+        "uzbek": "Katta dasturxon atrofida o'tiramiz."
+      },
+      {
+        "arabic": "قَبْلَ الطَّعَامِ نَغْسِلُ أَيْدِيَنَا وَنَقُولُ: بِسْمِ اللهِ.",
+        "english": "Before the meal we wash our hands and say: in the name of God.",
+        "uzbek": "Ovqatdan oldin qo'limizni yuvib, \"Bismillah\" deymiz."
+      },
+      {
+        "arabic": "لَا أُحِبُّ السَّمَكَ، وَلٰكِنَّ أُخْتِي تُحِبُّهُ.",
+        "english": "I do not like fish, but my sister loves it.",
+        "uzbek": "Men baliqni yoqtirmayman, lekin singlim yaxshi ko'radi."
+      },
+      {
+        "arabic": "بَعْدَ الطَّعَامِ نَأْكُلُ الْفَاكِهَةَ: الْعِنَبَ وَالتُّفَّاحَ.",
+        "english": "After the meal we eat fruit: grapes and apples.",
+        "uzbek": "Ovqatdan keyin meva yeymiz: uzum va olma."
+      },
+      {
+        "arabic": "ثُمَّ نَقُولُ: الْحَمْدُ لِلّٰهِ.",
+        "english": "Then we say: praise be to God.",
+        "uzbek": "Keyin \"Alhamdulillah\" deymiz."
+      },
+      {
+        "arabic": "وَأَنْتَ، مَا طَعَامُكَ الْمُفَضَّلُ؟",
+        "english": "And you, what is your favourite food?",
+        "uzbek": "Sizning sevimli taomingiz nima?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the favourite food?",
+        "questionUz": "Sevimli taomi nima?",
+        "options": [
+          "Fish",
+          "Bread with eggs",
+          "Rice with meat"
+        ],
+        "optionsUz": [
+          "Baliq",
+          "Tuxum va non",
+          "Go'shtli guruch"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Who cooks on Sunday?",
+        "questionUz": "Yakshanba kuni kim pishiradi?",
+        "options": [
+          "The mother",
+          "The father",
+          "The sister"
+        ],
+        "optionsUz": [
+          "Onasi",
+          "Otasi",
+          "Singlisi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What do they eat after the meal?",
+        "questionUz": "Ovqatdan keyin nima yeyishadi?",
+        "options": [
+          "Sweets",
+          "Fruit",
+          "Salad"
+        ],
+        "optionsUz": [
+          "Shirinlik",
+          "Meva",
+          "Salat"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 9006,
+    "level": 1,
+    "title": "فِي السُّوقِ",
+    "topic": "At the market",
+    "topicUz": "Bozorda",
+    "lines": [
+      {
+        "arabic": "الْيَوْمَ يَوْمُ السَّبْتِ، وَأَنَا فِي السُّوقِ مَعَ أُمِّي.",
+        "english": "Today is Saturday, and I am at the market with my mother.",
+        "uzbek": "Bugun shanba, men onam bilan bozordaman."
+      },
+      {
+        "arabic": "السُّوقُ كَبِيرٌ، وَفِيهِ نَاسٌ كَثِيرُونَ.",
+        "english": "The market is big, and there are many people in it.",
+        "uzbek": "Bozor katta, unda odam ko'p."
+      },
+      {
+        "arabic": "تُرِيدُ أُمِّي الْخُبْزَ وَالْحَلِيبَ وَالْبَيْضَ.",
+        "english": "My mother wants bread, milk and eggs.",
+        "uzbek": "Onamga non, sut va tuxum kerak."
+      },
+      {
+        "arabic": "هُنَا فَاكِهَةٌ جَمِيلَةٌ: بُرْتُقَالٌ وَمَوْزٌ وَبِطِّيخٌ.",
+        "english": "Here is nice fruit: oranges, bananas and watermelon.",
+        "uzbek": "Bu yerda chiroyli mevalar bor: apelsin, banan va tarvuz."
+      },
+      {
+        "arabic": "بِكَمِ الْبُرْتُقَالُ يَا عَمِّي؟",
+        "english": "How much are the oranges, uncle?",
+        "uzbek": "Apelsin necha pul, amaki?"
+      },
+      {
+        "arabic": "بِعَشَرَةِ رِيَالَاتٍ.",
+        "english": "Ten riyals.",
+        "uzbek": "O'n riyol."
+      },
+      {
+        "arabic": "هٰذَا غَالٍ! وَبِكَمِ الْمَوْزُ؟",
+        "english": "That is expensive! And how much are the bananas?",
+        "uzbek": "Qimmat ekan! Banan-chi, necha pul?"
+      },
+      {
+        "arabic": "الْمَوْزُ رَخِيصٌ، بِخَمْسَةِ رِيَالَاتٍ.",
+        "english": "The bananas are cheap, five riyals.",
+        "uzbek": "Banan arzon, besh riyol."
+      },
+      {
+        "arabic": "حَسَنًا، أُرِيدُ الْمَوْزَ مِنْ فَضْلِكَ.",
+        "english": "All right, I want the bananas, please.",
+        "uzbek": "Yaxshi, menga banan bering, iltimos."
+      },
+      {
+        "arabic": "تَفَضَّلِي. شُكْرًا، مَعَ السَّلَامَةِ.",
+        "english": "Here you are. Thank you, goodbye.",
+        "uzbek": "Marhamat. Rahmat, xayr."
+      },
+      {
+        "arabic": "ثُمَّ ذَهَبْنَا إِلَى الْخَبَّازِ وَاشْتَرَيْنَا خُبْزًا سَاخِنًا.",
+        "english": "Then we went to the baker and bought hot bread.",
+        "uzbek": "Keyin nonvoyga borib, issiq non oldik."
+      },
+      {
+        "arabic": "كَانَتِ الْحَقِيبَةُ ثَقِيلَةً، فَحَمَلْتُهَا أَنَا.",
+        "english": "The bag was heavy, so I carried it.",
+        "uzbek": "Sumka og'ir edi, uni men ko'tardim."
+      },
+      {
+        "arabic": "وَرَجَعْنَا إِلَى الْبَيْتِ قَبْلَ الظُّهْرِ.",
+        "english": "And we returned home before noon.",
+        "uzbek": "Tushgacha uyga qaytdik."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What day is it?",
+        "questionUz": "Bugun qaysi kun?",
+        "options": [
+          "Saturday",
+          "Friday",
+          "Sunday"
+        ],
+        "optionsUz": [
+          "Shanba",
+          "Juma",
+          "Yakshanba"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How much are the oranges?",
+        "questionUz": "Apelsin necha pul?",
+        "options": [
+          "Five riyals",
+          "Fifteen riyals",
+          "Ten riyals"
+        ],
+        "optionsUz": [
+          "Besh riyol",
+          "O'n besh riyol",
+          "O'n riyol"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What do they buy from the man?",
+        "questionUz": "Sotuvchidan nima olishadi?",
+        "options": [
+          "Oranges",
+          "Watermelon",
+          "Bananas"
+        ],
+        "optionsUz": [
+          "Apelsin",
+          "Tarvuz",
+          "Banan"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 9007,
+    "level": 1,
+    "title": "الْجَوُّ الْيَوْمَ",
+    "topic": "The weather today",
+    "topicUz": "Bugungi ob-havo",
+    "lines": [
+      {
+        "arabic": "كَيْفَ الْجَوُّ الْيَوْمَ؟",
+        "english": "How is the weather today?",
+        "uzbek": "Bugun havo qanday?"
+      },
+      {
+        "arabic": "الْجَوُّ بَارِدٌ، وَالسَّمَاءُ تُمْطِرُ.",
+        "english": "The weather is cold, and it is raining.",
+        "uzbek": "Havo sovuq, yomg'ir yog'yapti."
+      },
+      {
+        "arabic": "نَحْنُ فِي فَصْلِ الْخَرِيفِ.",
+        "english": "We are in autumn.",
+        "uzbek": "Hozir kuz fasli."
+      },
+      {
+        "arabic": "لَبِسْتُ مِعْطَفِي وَأَخَذْتُ الْمِظَلَّةَ.",
+        "english": "I put on my coat and took the umbrella.",
+        "uzbek": "Paltomni kiydim, soyabonni oldim."
+      },
+      {
+        "arabic": "الرِّيحُ قَوِيَّةٌ، وَالشَّوَارِعُ فَارِغَةٌ.",
+        "english": "The wind is strong, and the streets are empty.",
+        "uzbek": "Shamol kuchli, ko'chalar bo'm-bo'sh."
+      },
+      {
+        "arabic": "أَجْلِسُ فِي الْبَيْتِ وَأَشْرَبُ شَايًا سَاخِنًا.",
+        "english": "I sit at home and drink hot tea.",
+        "uzbek": "Uyda o'tirib issiq choy ichaman."
+      },
+      {
+        "arabic": "غَدًا سَيَكُونُ الْجَوُّ أَفْضَلَ، إِنْ شَاءَ اللهُ.",
+        "english": "Tomorrow the weather will be better, God willing.",
+        "uzbek": "Xudo xohlasa, ertaga havo yaxshiroq bo'ladi."
+      },
+      {
+        "arabic": "فِي الصَّيْفِ يَكُونُ الْجَوُّ حَارًّا جِدًّا فِي مَدِينَتِي.",
+        "english": "In summer the weather is very hot in my city.",
+        "uzbek": "Yozda shahrimda havo juda issiq bo'ladi."
+      },
+      {
+        "arabic": "نَذْهَبُ إِلَى النَّهْرِ وَنَسْبَحُ.",
+        "english": "We go to the river and swim.",
+        "uzbek": "Daryoga borib cho'milamiz."
+      },
+      {
+        "arabic": "وَفِي الشِّتَاءِ يَنْزِلُ الثَّلْجُ، وَيَلْعَبُ الْأَطْفَالُ فِي الشَّارِعِ.",
+        "english": "And in winter snow falls, and the children play in the street.",
+        "uzbek": "Qishda qor yog'adi, bolalar ko'chada o'ynaydi."
+      },
+      {
+        "arabic": "أَنَا أُحِبُّ فَصْلَ الرَّبِيعِ.",
+        "english": "I love spring.",
+        "uzbek": "Men bahor faslini yaxshi ko'raman."
+      },
+      {
+        "arabic": "فِي الرَّبِيعِ الْجَوُّ مُعْتَدِلٌ وَالْأَشْجَارُ خَضْرَاءُ.",
+        "english": "In spring the weather is mild and the trees are green.",
+        "uzbek": "Bahorda havo mo'tadil, daraxtlar yashil."
+      },
+      {
+        "arabic": "أَيَّ فَصْلٍ تُحِبُّ أَنْتَ؟",
+        "english": "Which season do you love?",
+        "uzbek": "Siz qaysi faslni yaxshi ko'rasiz?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the weather like today?",
+        "questionUz": "Bugun havo qanday?",
+        "options": [
+          "Hot",
+          "Cold and rainy",
+          "Snowy"
+        ],
+        "optionsUz": [
+          "Issiq",
+          "Sovuq va yomg'irli",
+          "Qorli"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What do they do in summer?",
+        "questionUz": "Yozda nima qilishadi?",
+        "options": [
+          "They swim in the river",
+          "They play in the snow",
+          "They stay at home"
+        ],
+        "optionsUz": [
+          "Daryoda cho'milishadi",
+          "Qorda o'ynashadi",
+          "Uyda o'tirishadi"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Which season does the speaker love?",
+        "questionUz": "U qaysi faslni yaxshi ko'radi?",
+        "options": [
+          "Spring",
+          "Autumn",
+          "Winter"
+        ],
+        "optionsUz": [
+          "Bahorni",
+          "Kuzni",
+          "Qishni"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9008,
+    "level": 1,
+    "title": "صَدِيقِي",
+    "topic": "My friend",
+    "topicUz": "Mening do'stim",
+    "lines": [
+      {
+        "arabic": "صَدِيقِي اسْمُهُ خَالِدٌ.",
+        "english": "My friend's name is Khalid.",
+        "uzbek": "Do'stimning ismi Xolid."
+      },
+      {
+        "arabic": "هُوَ مِنْ مِصْرَ، وَيَسْكُنُ قَرِيبًا مِنِّي.",
+        "english": "He is from Egypt, and he lives near me.",
+        "uzbek": "U Misrdan, menga yaqin joyda yashaydi."
+      },
+      {
+        "arabic": "خَالِدٌ طَوِيلٌ، وَشَعْرُهُ أَسْوَدُ.",
+        "english": "Khalid is tall, and his hair is black.",
+        "uzbek": "Xolidning bo'yi baland, sochi qora."
+      },
+      {
+        "arabic": "نَحْنُ فِي صَفٍّ وَاحِدٍ فِي الْمَدْرَسَةِ.",
+        "english": "We are in the same class at school.",
+        "uzbek": "Maktabda bir sinfda o'qiymiz."
+      },
+      {
+        "arabic": "هُوَ يُسَاعِدُنِي فِي اللُّغَةِ الْعَرَبِيَّةِ.",
+        "english": "He helps me with Arabic.",
+        "uzbek": "U menga arab tilidan yordam beradi."
+      },
+      {
+        "arabic": "وَأَنَا أُسَاعِدُهُ فِي الرِّيَاضِيَّاتِ.",
+        "english": "And I help him with mathematics.",
+        "uzbek": "Men esa unga matematikadan yordam beraman."
+      },
+      {
+        "arabic": "بَعْدَ الْمَدْرَسَةِ نَلْعَبُ كُرَةَ الْقَدَمِ.",
+        "english": "After school we play football.",
+        "uzbek": "Maktabdan keyin futbol o'ynaymiz."
+      },
+      {
+        "arabic": "أَحْيَانًا نَجْلِسُ فِي الْمَكْتَبَةِ وَنَقْرَأُ الْقِصَصَ.",
+        "english": "Sometimes we sit in the library and read stories.",
+        "uzbek": "Ba'zan kutubxonada o'tirib hikoyalar o'qiymiz."
+      },
+      {
+        "arabic": "فِي الْعُطْلَةِ يَزُورُنِي فِي الْبَيْتِ.",
+        "english": "In the holidays he visits me at home.",
+        "uzbek": "Ta'tilda uyimizga mehmonga keladi."
+      },
+      {
+        "arabic": "أُمِّي تُحِبُّهُ مِثْلَ ابْنِهَا.",
+        "english": "My mother loves him like her own son.",
+        "uzbek": "Onam uni o'z o'g'lidek yaxshi ko'radi."
+      },
+      {
+        "arabic": "وَأَنَا أُحِبُّ الطَّعَامَ الْمِصْرِيَّ فِي بَيْتِهِ.",
+        "english": "And I love the Egyptian food at his house.",
+        "uzbek": "Men esa ularnikidagi Misr taomlarini yaxshi ko'raman."
+      },
+      {
+        "arabic": "خَالِدٌ صَادِقٌ وَكَرِيمٌ، وَلَا يَكْذِبُ أَبَدًا.",
+        "english": "Khalid is truthful and generous, and he never lies.",
+        "uzbek": "Xolid rostgo'y va saxiy, hech qachon yolg'on gapirmaydi."
+      },
+      {
+        "arabic": "الصَّدِيقُ الصَّالِحُ نِعْمَةٌ مِنَ اللهِ.",
+        "english": "A good friend is a blessing from God.",
+        "uzbek": "Yaxshi do'st — Allohning ne'mati."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where is Khalid from?",
+        "questionUz": "Xolid qayerdan?",
+        "options": [
+          "Yemen",
+          "Syria",
+          "Egypt"
+        ],
+        "optionsUz": [
+          "Yamandan",
+          "Suriyadan",
+          "Misrdan"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does Khalid help with?",
+        "questionUz": "Xolid qaysi fandan yordam beradi?",
+        "options": [
+          "Mathematics",
+          "Arabic",
+          "History"
+        ],
+        "optionsUz": [
+          "Matematikadan",
+          "Arab tilidan",
+          "Tarixdan"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What do they do after school?",
+        "questionUz": "Maktabdan keyin nima qilishadi?",
+        "options": [
+          "Go to the market",
+          "Play football",
+          "Swim"
+        ],
+        "optionsUz": [
+          "Bozorga borishadi",
+          "Futbol o'ynashadi",
+          "Suzishadi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 9009,
+    "level": 2,
+    "title": "يَوْمُ الْجُمُعَةِ",
+    "topic": "Friday",
+    "topicUz": "Juma kuni",
+    "lines": [
+      {
+        "arabic": "يَوْمُ الْجُمُعَةِ يَوْمٌ خَاصٌّ عِنْدَنَا.",
+        "english": "Friday is a special day for us.",
+        "uzbek": "Juma biz uchun alohida kun."
+      },
+      {
+        "arabic": "لَا نَذْهَبُ إِلَى الْمَدْرَسَةِ وَلَا إِلَى الْعَمَلِ.",
+        "english": "We go neither to school nor to work.",
+        "uzbek": "Maktabga ham, ishga ham bormaymiz."
+      },
+      {
+        "arabic": "فِي الصَّبَاحِ أَغْتَسِلُ وَأَلْبَسُ ثَوْبًا نَظِيفًا.",
+        "english": "In the morning I wash and put on a clean robe.",
+        "uzbek": "Ertalab g'usl qilib, toza kiyim kiyaman."
+      },
+      {
+        "arabic": "ثُمَّ أَقْرَأُ سُورَةَ الْكَهْفِ مَعَ أَبِي.",
+        "english": "Then I read Surat al-Kahf with my father.",
+        "uzbek": "Keyin otam bilan Kahf surasini o'qiyman."
+      },
+      {
+        "arabic": "نَذْهَبُ إِلَى الْمَسْجِدِ مُبَكِّرِينَ وَنَجْلِسُ فِي الصَّفِّ الْأَوَّلِ.",
+        "english": "We go to the mosque early and sit in the first row.",
+        "uzbek": "Masjidga erta borib, birinchi safda o'tiramiz."
+      },
+      {
+        "arabic": "يَخْطُبُ الْإِمَامُ، وَالنَّاسُ يَسْتَمِعُونَ.",
+        "english": "The imam gives the sermon, and the people listen.",
+        "uzbek": "Imom xutba qiladi, odamlar tinglaydi."
+      },
+      {
+        "arabic": "بَعْدَ الصَّلَاةِ نَزُورُ بَيْتَ جَدِّي.",
+        "english": "After the prayer we visit my grandfather's house.",
+        "uzbek": "Namozdan keyin bobomning uyiga boramiz."
+      },
+      {
+        "arabic": "هُنَاكَ نَأْكُلُ الْغَدَاءَ مَعَ أَعْمَامِي وَأَوْلَادِهِمْ.",
+        "english": "There we eat lunch with my uncles and their children.",
+        "uzbek": "U yerda amakilarim va ularning bolalari bilan tushlik qilamiz."
+      },
+      {
+        "arabic": "وَيَحْكِي لَنَا جَدِّي قِصَّةً جَمِيلَةً.",
+        "english": "And my grandfather tells us a beautiful story.",
+        "uzbek": "Bobom bizga chiroyli hikoya aytib beradi."
+      },
+      {
+        "arabic": "فِي الْعَصْرِ يَلْعَبُ الْأَوْلَادُ فِي الْحَدِيقَةِ.",
+        "english": "In the afternoon the children play in the garden.",
+        "uzbek": "Asrdan keyin bolalar bog'da o'ynaydi."
+      },
+      {
+        "arabic": "وَيَشْرَبُ الْكِبَارُ الشَّايَ وَيَتَكَلَّمُونَ.",
+        "english": "And the grown-ups drink tea and talk.",
+        "uzbek": "Kattalar choy ichib suhbatlashadi."
+      },
+      {
+        "arabic": "نَرْجِعُ إِلَى بَيْتِنَا بَعْدَ صَلَاةِ الْمَغْرِبِ.",
+        "english": "We go back to our house after the Maghrib prayer.",
+        "uzbek": "Shom namozidan keyin uyimizga qaytamiz."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does the speaker read in the morning?",
+        "questionUz": "Ertalab nima o'qiydi?",
+        "options": [
+          "Surat al-Kahf",
+          "Surat Yasin",
+          "A story"
+        ],
+        "optionsUz": [
+          "Kahf surasini",
+          "Yosin surasini",
+          "Hikoya"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Where do they go after the prayer?",
+        "questionUz": "Namozdan keyin qayerga borishadi?",
+        "options": [
+          "The market",
+          "The school",
+          "The grandfather's house"
+        ],
+        "optionsUz": [
+          "Bozorga",
+          "Maktabga",
+          "Bobosining uyiga"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Who tells a story?",
+        "questionUz": "Hikoyani kim aytadi?",
+        "options": [
+          "The imam",
+          "The uncle",
+          "The grandfather"
+        ],
+        "optionsUz": [
+          "Imom",
+          "Amakisi",
+          "Bobosi"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 9010,
+    "level": 2,
+    "title": "فِي الْمَطْعَمِ",
+    "topic": "At the restaurant",
+    "topicUz": "Restoranda",
+    "lines": [
+      {
+        "arabic": "مَسَاءَ الْخَيْرِ، هَلْ عِنْدَكُمْ طَاوِلَةٌ لِشَخْصَيْنِ؟",
+        "english": "Good evening, do you have a table for two?",
+        "uzbek": "Xayrli kech, ikki kishilik stol bormi?"
+      },
+      {
+        "arabic": "نَعَمْ، تَفَضَّلَا، هٰذِهِ الطَّاوِلَةُ قُرْبَ النَّافِذَةِ.",
+        "english": "Yes, please, this table near the window.",
+        "uzbek": "Ha, marhamat, deraza yonidagi mana bu stol."
+      },
+      {
+        "arabic": "شُكْرًا. مَاذَا عِنْدَكُمُ الْيَوْمَ؟",
+        "english": "Thank you. What do you have today?",
+        "uzbek": "Rahmat. Bugun nimalar bor?"
+      },
+      {
+        "arabic": "عِنْدَنَا دَجَاجٌ مَشْوِيٌّ وَسَمَكٌ وَحَسَاءٌ.",
+        "english": "We have grilled chicken, fish and soup.",
+        "uzbek": "Gril tovuq, baliq va sho'rva bor."
+      },
+      {
+        "arabic": "أُرِيدُ الدَّجَاجَ مَعَ الْأُرْزِ، وَصَدِيقِي يُرِيدُ السَّمَكَ.",
+        "english": "I want the chicken with rice, and my friend wants the fish.",
+        "uzbek": "Menga guruch bilan tovuq, do'stimga baliq kerak."
+      },
+      {
+        "arabic": "وَمَاذَا تَشْرَبَانِ؟",
+        "english": "And what will you both drink?",
+        "uzbek": "Nima ichasizlar?"
+      },
+      {
+        "arabic": "عَصِيرَ الْبُرْتُقَالِ لِي، وَالْمَاءَ لِصَدِيقِي.",
+        "english": "Orange juice for me, and water for my friend.",
+        "uzbek": "Menga apelsin sharbati, do'stimga suv."
+      },
+      {
+        "arabic": "هَلْ تُرِيدَانِ السَّلَطَةَ أَيْضًا؟",
+        "english": "Do you both want salad too?",
+        "uzbek": "Salat ham olasizlarmi?"
+      },
+      {
+        "arabic": "نَعَمْ، سَلَطَةً وَاحِدَةً وَخُبْزًا، مِنْ فَضْلِكَ.",
+        "english": "Yes, one salad and bread, please.",
+        "uzbek": "Ha, bitta salat va non, iltimos."
+      },
+      {
+        "arabic": "حَسَنًا، اِنْتَظِرَا قَلِيلًا.",
+        "english": "All right, wait a little.",
+        "uzbek": "Yaxshi, ozgina kutib turinglar."
+      },
+      {
+        "arabic": "بَعْدَ رُبْعِ سَاعَةٍ جَاءَ الطَّعَامُ، وَكَانَ لَذِيذًا جِدًّا.",
+        "english": "After a quarter of an hour the food came, and it was very delicious.",
+        "uzbek": "O'n besh daqiqadan keyin ovqat keldi, juda mazali edi."
+      },
+      {
+        "arabic": "الْحِسَابَ مِنْ فَضْلِكَ!",
+        "english": "The bill, please!",
+        "uzbek": "Hisobni bering, iltimos!"
+      },
+      {
+        "arabic": "خَمْسُونَ رِيَالًا. بِالْعَافِيَةِ!",
+        "english": "Fifty riyals. Good health to you!",
+        "uzbek": "Ellik riyol. Osh bo'lsin!"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where is the table?",
+        "questionUz": "Stol qayerda?",
+        "options": [
+          "Near the door",
+          "Near the window",
+          "In the garden"
+        ],
+        "optionsUz": [
+          "Eshik yonida",
+          "Deraza yonida",
+          "Bog'da"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does the friend eat?",
+        "questionUz": "Do'sti nima yeydi?",
+        "options": [
+          "Fish",
+          "Chicken",
+          "Soup"
+        ],
+        "optionsUz": [
+          "Baliq",
+          "Tovuq",
+          "Sho'rva"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How much is the bill?",
+        "questionUz": "Hisob qancha bo'ldi?",
+        "options": [
+          "Fifty riyals",
+          "Fifteen riyals",
+          "Forty riyals"
+        ],
+        "optionsUz": [
+          "Ellik riyol",
+          "O'n besh riyol",
+          "Qirq riyol"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9011,
+    "level": 2,
+    "title": "عِنْدَ الطَّبِيبِ",
+    "topic": "At the doctor",
+    "topicUz": "Shifokor huzurida",
+    "lines": [
+      {
+        "arabic": "أَمْسِ شَعَرْتُ بِأَلَمٍ شَدِيدٍ فِي رَأْسِي.",
+        "english": "Yesterday I felt a severe pain in my head.",
+        "uzbek": "Kecha boshim qattiq og'ridi."
+      },
+      {
+        "arabic": "لَمْ أَنَمْ جَيِّدًا فِي اللَّيْلِ.",
+        "english": "I did not sleep well at night.",
+        "uzbek": "Kechasi yaxshi uxlamadim."
+      },
+      {
+        "arabic": "فِي الصَّبَاحِ ذَهَبْتُ إِلَى الْمُسْتَشْفَى مَعَ أَخِي.",
+        "english": "In the morning I went to the hospital with my brother.",
+        "uzbek": "Ertalab akam bilan kasalxonaga bordim."
+      },
+      {
+        "arabic": "اِنْتَظَرْنَا نِصْفَ سَاعَةٍ، ثُمَّ دَخَلْنَا عَلَى الطَّبِيبِ.",
+        "english": "We waited half an hour, then we went in to the doctor.",
+        "uzbek": "Yarim soat kutdik, keyin shifokor oldiga kirdik."
+      },
+      {
+        "arabic": "سَأَلَنِي الطَّبِيبُ: بِمَ تَشْعُرُ؟",
+        "english": "The doctor asked me: what do you feel?",
+        "uzbek": "Shifokor mendan: \"Nimani his qilyapsiz?\" deb so'radi."
+      },
+      {
+        "arabic": "قُلْتُ: عِنْدِي صُدَاعٌ وَزُكَامٌ.",
+        "english": "I said: I have a headache and a cold.",
+        "uzbek": "Men: \"Boshim og'riyapti va shamollaganman\", dedim."
+      },
+      {
+        "arabic": "فَحَصَنِي وَكَتَبَ لِي دَوَاءً.",
+        "english": "He examined me and wrote me a prescription.",
+        "uzbek": "U meni tekshirib, dori yozib berdi."
+      },
+      {
+        "arabic": "وَقَالَ: اِشْرَبْ مَاءً كَثِيرًا، وَنَمْ مُبَكِّرًا.",
+        "english": "And he said: drink a lot of water, and sleep early.",
+        "uzbek": "\"Ko'p suv iching, erta uxlang\", dedi."
+      },
+      {
+        "arabic": "ثُمَّ ذَهَبْنَا إِلَى الصَّيْدَلِيَّةِ وَاشْتَرَيْنَا الدَّوَاءَ.",
+        "english": "Then we went to the pharmacy and bought the medicine.",
+        "uzbek": "Keyin dorixonaga borib, dorini sotib oldik."
+      },
+      {
+        "arabic": "رَجَعْتُ إِلَى الْبَيْتِ وَنِمْتُ حَتَّى الْعَصْرِ.",
+        "english": "I went back home and slept until the afternoon.",
+        "uzbek": "Uyga qaytib, asrgacha uxladim."
+      },
+      {
+        "arabic": "وَطَبَخَتْ لِي أُمِّي حَسَاءً سَاخِنًا.",
+        "english": "And my mother cooked me hot soup.",
+        "uzbek": "Onam menga issiq sho'rva pishirib berdi."
+      },
+      {
+        "arabic": "الْيَوْمَ أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ.",
+        "english": "Today I am well, praise be to God.",
+        "uzbek": "Bugun yaxshiman, Allohga hamd bo'lsin."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What hurt yesterday?",
+        "questionUz": "Kecha nimasi og'ridi?",
+        "options": [
+          "The ear",
+          "The chest",
+          "The head"
+        ],
+        "optionsUz": [
+          "Qulog'i",
+          "Ko'kragi",
+          "Boshi"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How long did they wait?",
+        "questionUz": "Qancha kutishdi?",
+        "options": [
+          "One hour",
+          "Half an hour",
+          "A quarter of an hour"
+        ],
+        "optionsUz": [
+          "Bir soat",
+          "Yarim soat",
+          "O'n besh daqiqa"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What did the doctor advise?",
+        "questionUz": "Shifokor nimani maslahat berdi?",
+        "options": [
+          "Sport",
+          "Water and early sleep",
+          "Hot tea"
+        ],
+        "optionsUz": [
+          "Sport bilan shug'ullanish",
+          "Suv ichish va erta uxlash",
+          "Issiq choy ichish"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 9012,
+    "level": 2,
+    "title": "فِي الْمَطَارِ",
+    "topic": "At the airport",
+    "topicUz": "Aeroportda",
+    "lines": [
+      {
+        "arabic": "سَافَرْتُ إِلَى جُدَّةَ فِي الشَّهْرِ الْمَاضِي.",
+        "english": "I travelled to Jeddah last month.",
+        "uzbek": "O'tgan oy Jiddaga safar qildim."
+      },
+      {
+        "arabic": "وَصَلْتُ إِلَى الْمَطَارِ قَبْلَ الرِّحْلَةِ بِثَلَاثِ سَاعَاتٍ.",
+        "english": "I arrived at the airport three hours before the flight.",
+        "uzbek": "Aeroportga reysdan uch soat oldin yetib keldim."
+      },
+      {
+        "arabic": "قَالَ لِي الْمُوَظَّفُ: التَّذْكِرَةَ وَالْجَوَازَ مِنْ فَضْلِكَ.",
+        "english": "The clerk said to me: the ticket and the passport, please.",
+        "uzbek": "Xodim menga: \"Chipta va pasportni bering, iltimos\", dedi."
+      },
+      {
+        "arabic": "كَانَتْ حَقِيبَتِي ثَقِيلَةً، لِأَنَّ فِيهَا كُتُبًا وَهَدَايَا.",
+        "english": "My suitcase was heavy, because there were books and gifts in it.",
+        "uzbek": "Chamadonim og'ir edi, chunki ichida kitob va sovg'alar bor edi."
+      },
+      {
+        "arabic": "جَلَسْتُ فِي قَاعَةِ الِانْتِظَارِ وَشَرِبْتُ قَهْوَةً.",
+        "english": "I sat in the waiting hall and drank coffee.",
+        "uzbek": "Kutish zalida o'tirib qahva ichdim."
+      },
+      {
+        "arabic": "كَانَ بِجَانِبِي رَجُلٌ مِنْ مَالِيزِيَا.",
+        "english": "Next to me was a man from Malaysia.",
+        "uzbek": "Yonimda malayziyalik kishi bor edi."
+      },
+      {
+        "arabic": "هُوَ مُسَافِرٌ لِلْعُمْرَةِ مَعَ زَوْجَتِهِ.",
+        "english": "He was travelling for umrah with his wife.",
+        "uzbek": "U xotini bilan umraga ketayotgan ekan."
+      },
+      {
+        "arabic": "تَكَلَّمْنَا بِالْعَرَبِيَّةِ، وَكُنْتُ سَعِيدًا جِدًّا.",
+        "english": "We spoke in Arabic, and I was very happy.",
+        "uzbek": "Arabcha gaplashdik, juda xursand bo'ldim."
+      },
+      {
+        "arabic": "ثُمَّ غَادَرَتِ الطَّائِرَةُ فِي الْمَوْعِدِ.",
+        "english": "Then the plane left on time.",
+        "uzbek": "Keyin samolyot o'z vaqtida uchdi."
+      },
+      {
+        "arabic": "نَظَرْتُ مِنَ النَّافِذَةِ إِلَى السَّحَابِ وَالْبَحْرِ.",
+        "english": "I looked from the window at the clouds and the sea.",
+        "uzbek": "Derazadan bulutlar va dengizga qaradim."
+      },
+      {
+        "arabic": "وَبَعْدَ خَمْسِ سَاعَاتٍ وَصَلْنَا إِلَى جُدَّةَ.",
+        "english": "And after five hours we arrived in Jeddah.",
+        "uzbek": "Besh soatdan keyin Jiddaga yetib keldik."
+      },
+      {
+        "arabic": "كَانَ أَخِي يَنْتَظِرُنِي عِنْدَ الْبَابِ.",
+        "english": "My brother was waiting for me at the door.",
+        "uzbek": "Akam eshik oldida meni kutib turgan edi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How early did the speaker arrive?",
+        "questionUz": "Aeroportga qancha oldin keldi?",
+        "options": [
+          "Three hours",
+          "Two hours",
+          "One hour"
+        ],
+        "optionsUz": [
+          "Uch soat",
+          "Ikki soat",
+          "Bir soat"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Why was the suitcase heavy?",
+        "questionUz": "Chamadon nega og'ir edi?",
+        "options": [
+          "Clothes",
+          "Food",
+          "Books and gifts"
+        ],
+        "optionsUz": [
+          "Kiyimlar uchun",
+          "Ovqat uchun",
+          "Kitob va sovg'alar uchun"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Where was the man from?",
+        "questionUz": "Yonidagi kishi qayerdan edi?",
+        "options": [
+          "Indonesia",
+          "India",
+          "Malaysia"
+        ],
+        "optionsUz": [
+          "Indoneziyadan",
+          "Hindistondan",
+          "Malayziyadan"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 9013,
+    "level": 2,
+    "title": "هِوَايَتِي الْقِرَاءَةُ",
+    "topic": "My hobby is reading",
+    "topicUz": "Mashg'ulotim kitob o'qish",
+    "lines": [
+      {
+        "arabic": "لِكُلِّ إِنْسَانٍ هِوَايَةٌ، وَهِوَايَتِي الْقِرَاءَةُ.",
+        "english": "Everyone has a hobby, and my hobby is reading.",
+        "uzbek": "Har kimning mashg'uloti bor, meniki kitob o'qish."
+      },
+      {
+        "arabic": "بَدَأْتُ أَقْرَأُ وَأَنَا فِي السَّادِسَةِ مِنْ عُمْرِي.",
+        "english": "I began to read when I was six years old.",
+        "uzbek": "Olti yoshimda o'qishni boshlaganman."
+      },
+      {
+        "arabic": "كَانَ أَبِي يَشْتَرِي لِي كِتَابًا كُلَّ شَهْرٍ.",
+        "english": "My father used to buy me a book every month.",
+        "uzbek": "Otam har oy menga kitob olib berardi."
+      },
+      {
+        "arabic": "الْآنَ عِنْدِي مَكْتَبَةٌ فِيهَا مِئَةُ كِتَابٍ.",
+        "english": "Now I have a library with a hundred books in it.",
+        "uzbek": "Hozir yuzta kitobli kutubxonam bor."
+      },
+      {
+        "arabic": "أُحِبُّ كُتُبَ التَّارِيخِ وَالْقِصَصَ الْقَصِيرَةَ.",
+        "english": "I love history books and short stories.",
+        "uzbek": "Tarixiy kitoblar va qisqa hikoyalarni yaxshi ko'raman."
+      },
+      {
+        "arabic": "أَقْرَأُ سَاعَةً قَبْلَ النَّوْمِ كُلَّ لَيْلَةٍ.",
+        "english": "I read for an hour before sleeping every night.",
+        "uzbek": "Har kecha uxlashdan oldin bir soat o'qiyman."
+      },
+      {
+        "arabic": "حِينَ أَجِدُ كَلِمَةً جَدِيدَةً أَكْتُبُهَا فِي دَفْتَرِي.",
+        "english": "When I find a new word I write it in my notebook.",
+        "uzbek": "Yangi so'z topsam, daftarimga yozib qo'yaman."
+      },
+      {
+        "arabic": "وَفِي الصَّبَاحِ أَقْرَأُ الْكَلِمَاتِ مَرَّةً ثَانِيَةً.",
+        "english": "And in the morning I read the words a second time.",
+        "uzbek": "Ertalab so'zlarni yana bir marta o'qiyman."
+      },
+      {
+        "arabic": "فِي يَوْمِ السَّبْتِ أَذْهَبُ إِلَى مَكْتَبَةِ الْمَدِينَةِ.",
+        "english": "On Saturday I go to the city library.",
+        "uzbek": "Shanba kuni shahar kutubxonasiga boraman."
+      },
+      {
+        "arabic": "الْمَكَانُ هُنَاكَ هَادِئٌ، وَالْكُتُبُ كَثِيرَةٌ.",
+        "english": "The place there is quiet, and the books are many.",
+        "uzbek": "U yer tinch, kitoblar ko'p."
+      },
+      {
+        "arabic": "وَأَحْيَانًا أَقْرَأُ قِصَّةً لِأُخْتِي الصَّغِيرَةِ.",
+        "english": "And sometimes I read a story to my little sister.",
+        "uzbek": "Ba'zan singlimga hikoya o'qib beraman."
+      },
+      {
+        "arabic": "الْكِتَابُ صَدِيقٌ لَا يَتْعَبُ وَلَا يَغْضَبُ.",
+        "english": "A book is a friend that does not get tired or angry.",
+        "uzbek": "Kitob — charchamaydigan va jahli chiqmaydigan do'st."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many books are in the library?",
+        "questionUz": "Kutubxonasida nechta kitob bor?",
+        "options": [
+          "A thousand",
+          "A hundred",
+          "Sixty"
+        ],
+        "optionsUz": [
+          "Mingta",
+          "Yuzta",
+          "Oltmishta"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "When does the speaker read?",
+        "questionUz": "U qachon o'qiydi?",
+        "options": [
+          "Before sleeping",
+          "After lunch",
+          "In the bus"
+        ],
+        "optionsUz": [
+          "Uxlashdan oldin",
+          "Tushlikdan keyin",
+          "Avtobusda"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does the speaker do with new words?",
+        "questionUz": "Yangi so'zlarni nima qiladi?",
+        "options": [
+          "Writes them in a notebook",
+          "Asks the father",
+          "Looks in a dictionary"
+        ],
+        "optionsUz": [
+          "Daftarga yozadi",
+          "Otasidan so'raydi",
+          "Lug'atdan qidiradi"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9014,
+    "level": 2,
+    "title": "الْقَرْيَةُ وَالْمَدِينَةُ",
+    "topic": "The village and the city",
+    "topicUz": "Qishloq va shahar",
+    "lines": [
+      {
+        "arabic": "وُلِدْتُ فِي قَرْيَةٍ صَغِيرَةٍ بَيْنَ الْجِبَالِ.",
+        "english": "I was born in a small village between the mountains.",
+        "uzbek": "Tog'lar orasidagi kichik qishloqda tug'ilganman."
+      },
+      {
+        "arabic": "كَانَ جَدِّي فَلَّاحًا، وَكَانَ عِنْدَهُ بَقَرٌ وَدَجَاجٌ.",
+        "english": "My grandfather was a farmer, and he had cows and chickens.",
+        "uzbek": "Bobom dehqon edi, sigir va tovuqlari bor edi."
+      },
+      {
+        "arabic": "كُنَّا نَشْرَبُ الْحَلِيبَ الطَّازَجَ كُلَّ صَبَاحٍ.",
+        "english": "We used to drink fresh milk every morning.",
+        "uzbek": "Har kuni ertalab yangi sog'ilgan sut ichardik."
+      },
+      {
+        "arabic": "قَبْلَ خَمْسِ سَنَوَاتٍ انْتَقَلَتْ أُسْرَتِي إِلَى الْمَدِينَةِ.",
+        "english": "Five years ago my family moved to the city.",
+        "uzbek": "Besh yil oldin oilam shaharga ko'chdi."
+      },
+      {
+        "arabic": "فِي الْمَدِينَةِ جَامِعَاتٌ وَمُسْتَشْفَيَاتٌ وَأَسْوَاقٌ كَبِيرَةٌ.",
+        "english": "In the city there are universities, hospitals and big markets.",
+        "uzbek": "Shaharda universitetlar, kasalxonalar va katta bozorlar bor."
+      },
+      {
+        "arabic": "وَلٰكِنَّ الشَّوَارِعَ مُزْدَحِمَةٌ، وَالْهَوَاءَ لَيْسَ نَقِيًّا.",
+        "english": "But the streets are crowded, and the air is not clean.",
+        "uzbek": "Lekin ko'chalar tirband, havo toza emas."
+      },
+      {
+        "arabic": "فِي كُلِّ صَيْفٍ أَرْجِعُ إِلَى قَرْيَتِي.",
+        "english": "Every summer I go back to my village.",
+        "uzbek": "Har yozda qishlog'imga qaytaman."
+      },
+      {
+        "arabic": "أَمْشِي بَيْنَ الْأَشْجَارِ وَأَنَامُ تَحْتَ النُّجُومِ.",
+        "english": "I walk among the trees and sleep under the stars.",
+        "uzbek": "Daraxtlar orasida yuraman, yulduzlar ostida uxlayman."
+      },
+      {
+        "arabic": "الْهَوَاءُ هُنَاكَ نَقِيٌّ، وَالْمَاءُ بَارِدٌ.",
+        "english": "The air there is clean, and the water is cold.",
+        "uzbek": "U yerda havo toza, suv sovuq."
+      },
+      {
+        "arabic": "النَّاسُ يَعْرِفُ بَعْضُهُمْ بَعْضًا.",
+        "english": "The people know one another.",
+        "uzbek": "Odamlar bir-birini taniydi."
+      },
+      {
+        "arabic": "وَلَا أَسْمَعُ إِلَّا صَوْتَ الطُّيُورِ.",
+        "english": "And I hear only the sound of the birds.",
+        "uzbek": "Faqat qushlar ovozini eshitaman."
+      },
+      {
+        "arabic": "الْمَدِينَةُ لِلْعَمَلِ، وَالْقَرْيَةُ لِلرَّاحَةِ.",
+        "english": "The city is for work, and the village is for rest.",
+        "uzbek": "Shahar ish uchun, qishloq dam olish uchun."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What was the grandfather?",
+        "questionUz": "Bobosi kim edi?",
+        "options": [
+          "A doctor",
+          "A merchant",
+          "A farmer"
+        ],
+        "optionsUz": [
+          "Shifokor",
+          "Savdogar",
+          "Dehqon"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "When did the family move?",
+        "questionUz": "Oila qachon ko'chdi?",
+        "options": [
+          "Ten years ago",
+          "Five years ago",
+          "Last summer"
+        ],
+        "optionsUz": [
+          "O'n yil oldin",
+          "Besh yil oldin",
+          "O'tgan yozda"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "When does the speaker go back?",
+        "questionUz": "U qishloqqa qachon qaytadi?",
+        "options": [
+          "Every winter",
+          "Every summer",
+          "Every Friday"
+        ],
+        "optionsUz": [
+          "Har qishda",
+          "Har yozda",
+          "Har juma"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 9015,
+    "level": 2,
+    "title": "أَوَّلُ يَوْمٍ فِي رَمَضَانَ",
+    "topic": "The first day of Ramadan",
+    "topicUz": "Ramazonning birinchi kuni",
+    "lines": [
+      {
+        "arabic": "غَدًا أَوَّلُ يَوْمٍ فِي رَمَضَانَ، وَالنَّاسُ سُعَدَاءُ.",
+        "english": "Tomorrow is the first day of Ramadan, and people are happy.",
+        "uzbek": "Ertaga Ramazonning birinchi kuni, odamlar xursand."
+      },
+      {
+        "arabic": "رَأَيْنَا الْهِلَالَ مِنَ السَّطْحِ بَعْدَ الْمَغْرِبِ.",
+        "english": "We saw the crescent from the roof after Maghrib.",
+        "uzbek": "Shomdan keyin tomdan yangi oyni ko'rdik."
+      },
+      {
+        "arabic": "نَسْتَيْقِظُ قَبْلَ الْفَجْرِ وَنَأْكُلُ السَّحُورَ.",
+        "english": "We wake up before dawn and eat suhur.",
+        "uzbek": "Tongdan oldin uyg'onib saharlik qilamiz."
+      },
+      {
+        "arabic": "أُخْتِي الصَّغِيرَةُ تَصُومُ لِأَوَّلِ مَرَّةٍ.",
+        "english": "My little sister is fasting for the first time.",
+        "uzbek": "Singlim birinchi marta ro'za tutyapti."
+      },
+      {
+        "arabic": "فِي النَّهَارِ نَعْمَلُ وَنَدْرُسُ، وَنَقْرَأُ الْقُرْآنَ.",
+        "english": "During the day we work and study, and we read the Quran.",
+        "uzbek": "Kunduzi ishlaymiz, o'qiymiz va Qur'on tilovat qilamiz."
+      },
+      {
+        "arabic": "قَبْلَ الْمَغْرِبِ تَطْبُخُ أُمِّي الْحَسَاءَ.",
+        "english": "Before Maghrib my mother cooks the soup.",
+        "uzbek": "Shomdan oldin onam sho'rva pishiradi."
+      },
+      {
+        "arabic": "وَأَحْمِلُ أَنَا طَبَقًا إِلَى جَارِنَا.",
+        "english": "And I carry a plate to our neighbour.",
+        "uzbek": "Men esa qo'shnimizga bir lagan ovqat olib boraman."
+      },
+      {
+        "arabic": "حِينَ نَسْمَعُ الْأَذَانَ نَأْكُلُ التَّمْرَ وَنَشْرَبُ الْمَاءَ.",
+        "english": "When we hear the adhan we eat dates and drink water.",
+        "uzbek": "Azonni eshitganda xurmo yeb, suv ichamiz."
+      },
+      {
+        "arabic": "ثُمَّ نُصَلِّي التَّرَاوِيحَ فِي الْمَسْجِدِ.",
+        "english": "Then we pray Tarawih in the mosque.",
+        "uzbek": "Keyin masjidda tarovih o'qiymiz."
+      },
+      {
+        "arabic": "الْمَسْجِدُ مُمْتَلِئٌ بِالرِّجَالِ وَالنِّسَاءِ وَالْأَطْفَالِ.",
+        "english": "The mosque is full of men, women and children.",
+        "uzbek": "Masjid erkaklar, ayollar va bolalar bilan to'la."
+      },
+      {
+        "arabic": "نَرْجِعُ إِلَى الْبَيْتِ وَنَنَامُ مُبَكِّرِينَ.",
+        "english": "We return home and sleep early.",
+        "uzbek": "Uyga qaytib, erta uxlaymiz."
+      },
+      {
+        "arabic": "رَمَضَانُ شَهْرُ الْقُرْآنِ وَالصَّبْرِ وَالْكَرَمِ.",
+        "english": "Ramadan is the month of the Quran, patience and generosity.",
+        "uzbek": "Ramazon — Qur'on, sabr va saxiylik oyi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where did they see the crescent from?",
+        "questionUz": "Yangi oyni qayerdan ko'rishdi?",
+        "options": [
+          "The roof",
+          "The street",
+          "The mosque"
+        ],
+        "optionsUz": [
+          "Tomdan",
+          "Ko'chadan",
+          "Masjiddan"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Who is fasting for the first time?",
+        "questionUz": "Kim birinchi marta ro'za tutyapti?",
+        "options": [
+          "The brother",
+          "The neighbour",
+          "The little sister"
+        ],
+        "optionsUz": [
+          "Ukasi",
+          "Qo'shnisi",
+          "Singlisi"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What do they eat first?",
+        "questionUz": "Avval nima yeyishadi?",
+        "options": [
+          "Soup",
+          "Bread",
+          "Dates"
+        ],
+        "optionsUz": [
+          "Sho'rva",
+          "Non",
+          "Xurmo"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 9016,
+    "level": 3,
+    "title": "الرَّجُلُ وَالْحِمَارُ",
+    "topic": "The man, his son and the donkey",
+    "topicUz": "Ota, o'g'il va eshak",
+    "lines": [
+      {
+        "arabic": "سَافَرَ رَجُلٌ مَعَ ابْنِهِ وَحِمَارِهِ إِلَى السُّوقِ.",
+        "english": "A man travelled with his son and his donkey to the market.",
+        "uzbek": "Bir kishi o'g'li va eshagi bilan bozorga yo'l oldi."
+      },
+      {
+        "arabic": "كَانَ السُّوقُ بَعِيدًا، وَالطَّرِيقُ طَوِيلًا.",
+        "english": "The market was far, and the road was long.",
+        "uzbek": "Bozor uzoq, yo'l uzun edi."
+      },
+      {
+        "arabic": "وَكَانَ الْجَوُّ حَارًّا فِي ذٰلِكَ الْيَوْمِ.",
+        "english": "And the weather was hot on that day.",
+        "uzbek": "O'sha kuni havo issiq edi."
+      },
+      {
+        "arabic": "مَرُّوا بِقُرًى كَثِيرَةٍ، وَالنَّاسُ يَنْظُرُونَ إِلَيْهِمْ.",
+        "english": "They passed many villages, and the people looked at them.",
+        "uzbek": "Ko'p qishloqlardan o'tishdi, odamlar ularga qarab turardi."
+      },
+      {
+        "arabic": "رَكِبَ الرَّجُلُ الْحِمَارَ، وَمَشَى الِابْنُ.",
+        "english": "The man rode the donkey, and the son walked.",
+        "uzbek": "Ota eshakka mindi, o'g'li piyoda yurdi."
+      },
+      {
+        "arabic": "فَقَالَ النَّاسُ: هٰذَا أَبٌ لَا يَرْحَمُ ابْنَهُ!",
+        "english": "People said: this is a father who has no mercy on his son!",
+        "uzbek": "Odamlar: \"Bu ota o'g'liga rahm qilmaydi!\" dedi."
+      },
+      {
+        "arabic": "فَنَزَلَ الْأَبُ وَرَكِبَ الِابْنُ.",
+        "english": "So the father got down and the son rode.",
+        "uzbek": "Shunda ota tushdi, o'g'li mindi."
+      },
+      {
+        "arabic": "فَقَالُوا: هٰذَا ابْنٌ لَا يَحْتَرِمُ أَبَاهُ!",
+        "english": "They said: this is a son who does not respect his father!",
+        "uzbek": "Ular: \"Bu o'g'il otasini hurmat qilmaydi!\" deyishdi."
+      },
+      {
+        "arabic": "ثُمَّ رَكِبَا مَعًا، فَقَالُوا: مِسْكِينٌ هٰذَا الْحِمَارُ!",
+        "english": "Then they both rode, and people said: poor donkey!",
+        "uzbek": "Keyin ikkisi birga mindi, odamlar: \"Sho'rlik eshak!\" dedi."
+      },
+      {
+        "arabic": "فَنَزَلَا وَمَشَيَا، فَضَحِكَ النَّاسُ مِنْهُمَا.",
+        "english": "So they got down and walked, and the people laughed at them.",
+        "uzbek": "Ikkalasi tushib piyoda yurdi, odamlar ularning ustidan kuldi."
+      },
+      {
+        "arabic": "قَالَ الْأَبُ: يَا بُنَيَّ، رِضَا النَّاسِ غَايَةٌ لَا تُدْرَكُ.",
+        "english": "The father said: my son, pleasing everyone is a goal that is never reached.",
+        "uzbek": "Ota: \"O'g'lim, hammani rozi qilib bo'lmaydi\", dedi."
+      },
+      {
+        "arabic": "فَافْعَلْ مَا هُوَ صَحِيحٌ، وَلَا تَخَفْ مِنْ كَلَامِهِمْ.",
+        "english": "So do what is right, and do not fear their words.",
+        "uzbek": "\"To'g'ri ishni qil, ularning gapidan qo'rqma.\""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Who rode the donkey first?",
+        "questionUz": "Eshakka birinchi kim mindi?",
+        "options": [
+          "The son",
+          "The father",
+          "Both of them"
+        ],
+        "optionsUz": [
+          "O'g'il",
+          "Ota",
+          "Ikkalasi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What did people do when both walked?",
+        "questionUz": "Ikkalasi piyoda yurganda odamlar nima qildi?",
+        "options": [
+          "They laughed",
+          "They helped",
+          "They were silent"
+        ],
+        "optionsUz": [
+          "Kulishdi",
+          "Yordam berishdi",
+          "Jim turishdi"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the lesson?",
+        "questionUz": "Hikoyaning xulosasi nima?",
+        "options": [
+          "You cannot please everyone",
+          "Donkeys are weak",
+          "Do not go to markets"
+        ],
+        "optionsUz": [
+          "Hammani rozi qilib bo'lmaydi",
+          "Eshaklar zaif",
+          "Bozorga bormaslik kerak"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9017,
+    "level": 3,
+    "title": "الْأَسَدُ وَالْفَأْرُ",
+    "topic": "The lion and the mouse",
+    "topicUz": "Sher va sichqon",
+    "lines": [
+      {
+        "arabic": "كَانَ أَسَدٌ نَائِمًا تَحْتَ شَجَرَةٍ فِي الْغَابَةِ.",
+        "english": "A lion was sleeping under a tree in the forest.",
+        "uzbek": "O'rmonda bir sher daraxt tagida uxlab yotardi."
+      },
+      {
+        "arabic": "مَرَّ فَأْرٌ صَغِيرٌ عَلَى ظَهْرِهِ، فَاسْتَيْقَظَ الْأَسَدُ غَاضِبًا.",
+        "english": "A little mouse passed over its back, and the lion woke up angry.",
+        "uzbek": "Kichik sichqon uning ustidan o'tdi, sher jahl bilan uyg'ondi."
+      },
+      {
+        "arabic": "أَمْسَكَ الْأَسَدُ الْفَأْرَ وَأَرَادَ أَنْ يَأْكُلَهُ.",
+        "english": "The lion caught the mouse and wanted to eat it.",
+        "uzbek": "Sher sichqonni ushlab, yemoqchi bo'ldi."
+      },
+      {
+        "arabic": "قَالَ الْفَأْرُ: اُتْرُكْنِي، وَسَأُسَاعِدُكَ يَوْمًا مَا.",
+        "english": "The mouse said: let me go, and I will help you one day.",
+        "uzbek": "Sichqon: \"Meni qo'yib yubor, bir kun senga yordam beraman\", dedi."
+      },
+      {
+        "arabic": "ضَحِكَ الْأَسَدُ وَتَرَكَهُ.",
+        "english": "The lion laughed and let it go.",
+        "uzbek": "Sher kulib, uni qo'yib yubordi."
+      },
+      {
+        "arabic": "بَعْدَ أَيَّامٍ وَقَعَ الْأَسَدُ فِي شَبَكَةِ صَيَّادٍ.",
+        "english": "After some days the lion fell into a hunter's net.",
+        "uzbek": "Bir necha kundan keyin sher ovchining to'riga tushdi."
+      },
+      {
+        "arabic": "حَاوَلَ أَنْ يَخْرُجَ، وَلٰكِنَّ الْحِبَالَ كَانَتْ قَوِيَّةً.",
+        "english": "It tried to get out, but the ropes were strong.",
+        "uzbek": "Chiqishga urindi, lekin arqonlar mustahkam edi."
+      },
+      {
+        "arabic": "صَاحَ الْأَسَدُ بِصَوْتٍ عَالٍ.",
+        "english": "The lion cried out in a loud voice.",
+        "uzbek": "Sher baland ovozda qichqirdi."
+      },
+      {
+        "arabic": "خَافَتِ الْحَيَوَانَاتُ كُلُّهَا وَهَرَبَتْ.",
+        "english": "All the animals were afraid and ran away.",
+        "uzbek": "Hamma hayvonlar qo'rqib qochdi."
+      },
+      {
+        "arabic": "سَمِعَ الْفَأْرُ صَوْتَهُ فَجَاءَ مُسْرِعًا.",
+        "english": "The mouse heard its voice and came quickly.",
+        "uzbek": "Sichqon uning ovozini eshitib, tezda yetib keldi."
+      },
+      {
+        "arabic": "قَطَعَ الْحِبَالَ بِأَسْنَانِهِ، وَخَرَجَ الْأَسَدُ.",
+        "english": "It cut the ropes with its teeth, and the lion got out.",
+        "uzbek": "U arqonlarni tishi bilan kesdi, sher chiqdi."
+      },
+      {
+        "arabic": "قَالَ الْأَسَدُ: شُكْرًا لَكَ، لَا تَحْتَقِرْ أَحَدًا لِأَنَّهُ صَغِيرٌ.",
+        "english": "The lion said: thank you, do not look down on anyone because they are small.",
+        "uzbek": "Sher: \"Rahmat, hech kimni kichik deb kamsitma\", dedi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why did the lion wake up?",
+        "questionUz": "Sher nega uyg'ondi?",
+        "options": [
+          "It was hungry",
+          "It heard a hunter",
+          "The mouse walked on its back"
+        ],
+        "optionsUz": [
+          "Qorni ochdi",
+          "Ovchini eshitdi",
+          "Sichqon ustidan o'tdi"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Where did the lion fall?",
+        "questionUz": "Sher qayerga tushdi?",
+        "options": [
+          "Into a well",
+          "Into a net",
+          "Into the river"
+        ],
+        "optionsUz": [
+          "Quduqqa",
+          "To'rga",
+          "Daryoga"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How did the mouse help?",
+        "questionUz": "Sichqon qanday yordam berdi?",
+        "options": [
+          "It called the people",
+          "It cut the ropes",
+          "It brought food"
+        ],
+        "optionsUz": [
+          "Odamlarni chaqirdi",
+          "Arqonlarni kesdi",
+          "Ovqat olib keldi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 9018,
+    "level": 3,
+    "title": "نَصِيحَةُ الْمُعَلِّمِ",
+    "topic": "The teacher's advice",
+    "topicUz": "Ustozning maslahati",
+    "lines": [
+      {
+        "arabic": "سَأَلَ طَالِبٌ مُعَلِّمَهُ: كَيْفَ أَتَعَلَّمُ الْعَرَبِيَّةَ بِسُرْعَةٍ؟",
+        "english": "A student asked his teacher: how can I learn Arabic quickly?",
+        "uzbek": "Talaba ustozidan: \"Arab tilini qanday tez o'rganaman?\" deb so'radi."
+      },
+      {
+        "arabic": "أَخَذَ الْمُعَلِّمُ كُوبًا فَارِغًا وَوَضَعَهُ تَحْتَ الْمَاءِ.",
+        "english": "The teacher took an empty cup and put it under the water.",
+        "uzbek": "Ustoz bo'sh piyola olib, suv tagiga qo'ydi."
+      },
+      {
+        "arabic": "كَانَ الْمَاءُ يَنْزِلُ قَطْرَةً بَعْدَ قَطْرَةٍ.",
+        "english": "The water was falling drop after drop.",
+        "uzbek": "Suv tomchilab tushardi."
+      },
+      {
+        "arabic": "قَالَ الطَّالِبُ: هٰذَا بَطِيءٌ جِدًّا!",
+        "english": "The student said: this is very slow!",
+        "uzbek": "Talaba: \"Bu juda sekin-ku!\" dedi."
+      },
+      {
+        "arabic": "قَالَ الْمُعَلِّمُ: اِنْتَظِرْ وَانْظُرْ.",
+        "english": "The teacher said: wait and look.",
+        "uzbek": "Ustoz: \"Kut va qara\", dedi."
+      },
+      {
+        "arabic": "بَعْدَ سَاعَةٍ امْتَلَأَ الْكُوبُ.",
+        "english": "After an hour the cup was full.",
+        "uzbek": "Bir soatdan keyin piyola to'ldi."
+      },
+      {
+        "arabic": "قَالَ الْمُعَلِّمُ: هٰكَذَا اللُّغَةُ، خَمْسُ كَلِمَاتٍ كُلَّ يَوْمٍ.",
+        "english": "The teacher said: language is like this, five words every day.",
+        "uzbek": "Ustoz: \"Til ham shunday: har kuni besh so'z\", dedi."
+      },
+      {
+        "arabic": "بَعْدَ سَنَةٍ سَتَعْرِفُ أَكْثَرَ مِنْ أَلْفِ كَلِمَةٍ.",
+        "english": "After a year you will know more than a thousand words.",
+        "uzbek": "\"Bir yildan keyin mingdan ortiq so'z bilasan.\""
+      },
+      {
+        "arabic": "اِسْمَعْ قَلِيلًا، وَاقْرَأْ قَلِيلًا، وَتَكَلَّمْ قَلِيلًا.",
+        "english": "Listen a little, read a little, and speak a little.",
+        "uzbek": "Ozgina tingla, ozgina o'qi, ozgina gapir."
+      },
+      {
+        "arabic": "وَلَا تَخَفْ مِنَ الْخَطَأِ، فَالْخَطَأُ مُعَلِّمٌ أَيْضًا.",
+        "english": "And do not fear mistakes, for a mistake is also a teacher.",
+        "uzbek": "Xatodan qo'rqma, xato ham ustoz."
+      },
+      {
+        "arabic": "كَتَبَ الطَّالِبُ هٰذِهِ النَّصِيحَةَ فِي دَفْتَرِهِ.",
+        "english": "The student wrote this advice in his notebook.",
+        "uzbek": "Talaba bu maslahatni daftariga yozib qo'ydi."
+      },
+      {
+        "arabic": "خَيْرُ الْعَمَلِ مَا دَامَ، وَإِنْ كَانَ قَلِيلًا.",
+        "english": "The best work is what continues, even if it is little.",
+        "uzbek": "Eng yaxshi ish — oz bo'lsa ham davomli ish."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What did the teacher put under the water?",
+        "questionUz": "Ustoz suv tagiga nima qo'ydi?",
+        "options": [
+          "An empty cup",
+          "A book",
+          "His hand"
+        ],
+        "optionsUz": [
+          "Bo'sh piyola",
+          "Kitob",
+          "Qo'lini"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How many words a day does he advise?",
+        "questionUz": "Kuniga nechta so'z maslahat berdi?",
+        "options": [
+          "Ten",
+          "Fifty",
+          "Five"
+        ],
+        "optionsUz": [
+          "O'nta",
+          "Ellikta",
+          "Beshta"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the main idea?",
+        "questionUz": "Asosiy fikr nima?",
+        "options": [
+          "Study all night",
+          "Learn only in summer",
+          "A little every day"
+        ],
+        "optionsUz": [
+          "Tun bo'yi o'qish",
+          "Faqat yozda o'rganish",
+          "Oz bo'lsa ham har kuni"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 9019,
+    "level": 3,
+    "title": "رِحْلَةُ ابْنِ بَطُّوطَةَ",
+    "topic": "The journey of Ibn Battuta",
+    "topicUz": "Ibn Battuta safari",
+    "lines": [
+      {
+        "arabic": "اِبْنُ بَطُّوطَةَ رَحَّالَةٌ مَشْهُورٌ مِنَ الْمَغْرِبِ.",
+        "english": "Ibn Battuta is a famous traveller from Morocco.",
+        "uzbek": "Ibn Battuta — Marokashdan chiqqan mashhur sayyoh."
+      },
+      {
+        "arabic": "وُلِدَ فِي مَدِينَةِ طَنْجَةَ قَبْلَ سَبْعِمِئَةِ سَنَةٍ تَقْرِيبًا.",
+        "english": "He was born in the city of Tangier about seven hundred years ago.",
+        "uzbek": "U taxminan yetti yuz yil oldin Tanja shahrida tug'ilgan."
+      },
+      {
+        "arabic": "خَرَجَ مِنْ بَيْتِهِ شَابًّا لِيَحُجَّ إِلَى مَكَّةَ.",
+        "english": "He left his home as a young man to perform hajj in Makkah.",
+        "uzbek": "Yigitligida haj uchun Makkaga yo'l oldi."
+      },
+      {
+        "arabic": "وَلٰكِنَّهُ أَحَبَّ السَّفَرَ، فَلَمْ يَرْجِعْ بَعْدَ الْحَجِّ.",
+        "english": "But he loved travelling, so he did not return after the hajj.",
+        "uzbek": "Lekin sayohatni sevib qoldi va hajdan keyin qaytmadi."
+      },
+      {
+        "arabic": "زَارَ مِصْرَ وَالشَّامَ وَالْهِنْدَ وَالصِّينَ.",
+        "english": "He visited Egypt, Syria, India and China.",
+        "uzbek": "Misr, Shom, Hindiston va Xitoyda bo'ldi."
+      },
+      {
+        "arabic": "وَزَارَ أَيْضًا بُخَارَى وَسَمَرْقَنْدَ.",
+        "english": "And he also visited Bukhara and Samarkand.",
+        "uzbek": "Buxoro va Samarqandga ham keldi."
+      },
+      {
+        "arabic": "رَكِبَ السُّفُنَ وَالْجِمَالَ، وَمَشَى فِي الصَّحْرَاءِ.",
+        "english": "He rode ships and camels, and walked in the desert.",
+        "uzbek": "Kema va tuyalarda yurdi, sahrolarni kezdi."
+      },
+      {
+        "arabic": "وَقَابَلَ الْمُلُوكَ وَالْعُلَمَاءَ وَالتُّجَّارَ.",
+        "english": "And he met kings, scholars and merchants.",
+        "uzbek": "Podshohlar, olimlar va savdogarlar bilan uchrashdi."
+      },
+      {
+        "arabic": "وَعَمِلَ قَاضِيًا فِي الْهِنْدِ عِدَّةَ سَنَوَاتٍ.",
+        "english": "And he worked as a judge in India for several years.",
+        "uzbek": "Hindistonda bir necha yil qozilik qildi."
+      },
+      {
+        "arabic": "سَافَرَ أَكْثَرَ مِنْ خَمْسٍ وَعِشْرِينَ سَنَةً.",
+        "english": "He travelled for more than twenty-five years.",
+        "uzbek": "Yigirma besh yildan ortiq sayohat qildi."
+      },
+      {
+        "arabic": "ثُمَّ رَجَعَ إِلَى بَلَدِهِ وَحَكَى لِلنَّاسِ مَا رَأَى.",
+        "english": "Then he returned to his country and told people what he had seen.",
+        "uzbek": "Keyin yurtiga qaytib, ko'rganlarini odamlarga aytib berdi."
+      },
+      {
+        "arabic": "وَكِتَابُهُ مَعْرُوفٌ فِي الْعَالَمِ كُلِّهِ إِلَى الْيَوْمِ.",
+        "english": "And his book is known all over the world to this day.",
+        "uzbek": "Kitobi bugungacha butun dunyoda mashhur."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why did he first leave home?",
+        "questionUz": "U avval nega uydan chiqdi?",
+        "options": [
+          "For trade",
+          "For hajj",
+          "For study"
+        ],
+        "optionsUz": [
+          "Savdo uchun",
+          "Haj uchun",
+          "O'qish uchun"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which city did he visit?",
+        "questionUz": "U qaysi shaharda bo'lgan?",
+        "options": [
+          "Samarkand",
+          "Paris",
+          "Moscow"
+        ],
+        "optionsUz": [
+          "Samarqandda",
+          "Parijda",
+          "Moskvada"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How long did he travel?",
+        "questionUz": "Qancha sayohat qildi?",
+        "options": [
+          "More than 25 years",
+          "Five years",
+          "One year"
+        ],
+        "optionsUz": [
+          "25 yildan ortiq",
+          "Besh yil",
+          "Bir yil"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 9020,
+    "level": 3,
+    "title": "الْهَاتِفُ وَالْوَقْتُ",
+    "topic": "The phone and time",
+    "topicUz": "Telefon va vaqt",
+    "lines": [
+      {
+        "arabic": "هَلْ تَعْرِفُ كَمْ سَاعَةً تَنْظُرُ إِلَى هَاتِفِكَ كُلَّ يَوْمٍ؟",
+        "english": "Do you know how many hours you look at your phone every day?",
+        "uzbek": "Har kuni telefoningizga necha soat qaraysiz, bilasizmi?"
+      },
+      {
+        "arabic": "فِي الْأُسْبُوعِ الْمَاضِي حَسَبْتُ وَقْتِي، فَوَجَدْتُهُ أَرْبَعَ سَاعَاتٍ.",
+        "english": "Last week I counted my time and found it was four hours.",
+        "uzbek": "O'tgan hafta vaqtimni hisobladim, to'rt soat chiqdi."
+      },
+      {
+        "arabic": "حَزِنْتُ كَثِيرًا، لِأَنَّ الْوَقْتَ لَا يَرْجِعُ.",
+        "english": "I was very sad, because time does not come back.",
+        "uzbek": "Juda xafa bo'ldim, chunki vaqt qaytmaydi."
+      },
+      {
+        "arabic": "فَوَضَعْتُ لِنَفْسِي خُطَّةً سَهْلَةً.",
+        "english": "So I made an easy plan for myself.",
+        "uzbek": "Shunda o'zimga oson reja tuzdim."
+      },
+      {
+        "arabic": "لَا أَحْمِلُ الْهَاتِفَ عِنْدَ الطَّعَامِ وَلَا قَبْلَ النَّوْمِ.",
+        "english": "I do not carry the phone at meals or before sleeping.",
+        "uzbek": "Ovqat paytida va uxlashdan oldin telefonni qo'lga olmayman."
+      },
+      {
+        "arabic": "وَأَتَعَلَّمُ بِهِ الْعَرَبِيَّةَ رُبْعَ سَاعَةٍ كُلَّ يَوْمٍ.",
+        "english": "And I learn Arabic with it for a quarter of an hour every day.",
+        "uzbek": "Har kuni u bilan o'n besh daqiqa arab tilini o'rganaman."
+      },
+      {
+        "arabic": "الْآنَ أَتَكَلَّمُ مَعَ أُسْرَتِي أَكْثَرَ، وَأَنَامُ أَفْضَلَ.",
+        "english": "Now I talk with my family more, and I sleep better.",
+        "uzbek": "Hozir oilam bilan ko'proq gaplashaman, yaxshiroq uxlayman."
+      },
+      {
+        "arabic": "وَضَعْتُ كِتَابًا قُرْبَ سَرِيرِي مَكَانَ الْهَاتِفِ.",
+        "english": "I put a book near my bed in place of the phone.",
+        "uzbek": "Karavotim yoniga telefon o'rniga kitob qo'ydim."
+      },
+      {
+        "arabic": "فِي الْأَيَّامِ الْأُولَى كَانَ الْأَمْرُ صَعْبًا.",
+        "english": "In the first days it was hard.",
+        "uzbek": "Dastlabki kunlar qiyin bo'ldi."
+      },
+      {
+        "arabic": "وَبَعْدَ أُسْبُوعَيْنِ أَصْبَحَ سَهْلًا.",
+        "english": "And after two weeks it became easy.",
+        "uzbek": "Ikki haftadan keyin osonlashdi."
+      },
+      {
+        "arabic": "الْهَاتِفُ خَادِمٌ جَيِّدٌ، وَلٰكِنَّهُ سَيِّدٌ سَيِّئٌ.",
+        "english": "The phone is a good servant, but it is a bad master.",
+        "uzbek": "Telefon yaxshi xizmatkor, lekin yomon xo'jayin."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many hours did the speaker count?",
+        "questionUz": "U necha soat hisoblab chiqdi?",
+        "options": [
+          "Two",
+          "Six",
+          "Four"
+        ],
+        "optionsUz": [
+          "Ikki",
+          "Olti",
+          "To'rt"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "When does the speaker not use the phone?",
+        "questionUz": "Telefonni qachon ishlatmaydi?",
+        "options": [
+          "On Friday",
+          "At meals",
+          "At work"
+        ],
+        "optionsUz": [
+          "Juma kuni",
+          "Ovqat paytida",
+          "Ishda"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does the speaker learn with it?",
+        "questionUz": "Telefon bilan nima o'rganadi?",
+        "options": [
+          "Cooking",
+          "Arabic",
+          "Mathematics"
+        ],
+        "optionsUz": [
+          "Pazandalik",
+          "Arab tili",
+          "Matematika"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

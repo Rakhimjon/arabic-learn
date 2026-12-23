@@ -9,6 +9,7 @@ import '../../domain/facades/content_facade.dart';
 import '../../domain/models/content/book_pages_model.dart';
 import '../../domain/models/content/course_model.dart';
 import '../../domain/models/content/lesson_model.dart';
+import '../../domain/models/content/minute_model.dart';
 import '../../domain/models/content/video_model.dart';
 
 /// Lessons bundled with the app (copied from the iOS app's Resources).
@@ -20,6 +21,7 @@ class ContentRepository implements ContentFacade {
   final AssetBundle _bundle;
   List<CourseModel>? _courses;
   List<VideoModel>? _videos;
+  List<MinuteModel>? _minutes;
   final _lessons = <String, List<LessonModel>>{};
 
   ContentRepository() : _bundle = rootBundle;
@@ -76,6 +78,19 @@ class ContentRepository implements ContentFacade {
     try {
       final all = (await _readList('book_pages')).map(BookPagesModel.fromJson);
       return right(all.where((p) => p.lessonId == lessonId).firstOrNull);
+    } catch (e) {
+      return left(e);
+    }
+  }
+
+  @override
+  Future<Either<dynamic, List<MinuteModel>>> minutes() async {
+    try {
+      return right(
+        _minutes ??= (await _readList(
+          'minutes',
+        )).map(MinuteModel.fromJson).toList(),
+      );
     } catch (e) {
       return left(e);
     }

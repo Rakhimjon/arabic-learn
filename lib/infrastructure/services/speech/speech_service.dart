@@ -142,6 +142,9 @@ class SpeechService {
   Future<void> speak(String text, {bool slower = false}) async {
     await prepare();
     await _tts.stop();
+    // Browsers report the stop a moment later; until then flutter_tts drops
+    // a new speak() without a word.
+    if (kIsWeb) await Future.delayed(const Duration(milliseconds: 80));
     await _tts.setSpeechRate(_normalRate * speed * (slower ? 0.7 : 1));
     await _tts.speak(text);
   }

@@ -14,6 +14,7 @@ import 'dart:io';
 
 import 'package:arabic_learn/domain/models/content/book_pages_model.dart';
 import 'package:arabic_learn/domain/models/content/lesson_model.dart';
+import 'package:arabic_learn/domain/models/content/minute_model.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -88,5 +89,26 @@ void main() {
     };
     expect(files, hasLength(1322));
     expect(used, files);
+  });
+
+  test('one-minute texts are translated and their answers in range', () {
+    final texts = [
+      for (final j
+          in jsonDecode(File('assets/content/minutes.json').readAsStringSync())
+              as List)
+        MinuteModel.fromJson(j as Map<String, dynamic>),
+    ];
+    expect(texts, isNotEmpty);
+    // Scores share the lesson score keys, so the ids must not meet.
+    expect({for (final t in texts) t.id}, hasLength(texts.length));
+    expect(ids.intersection({for (final t in texts) t.id}), isEmpty);
+    for (final t in texts) {
+      expect(t.lines.every((l) => l.uzbek != null), isTrue, reason: '${t.id}');
+      expect(t.quiz, isNotEmpty, reason: '${t.id}');
+      for (final q in t.quiz) {
+        expect(q.answerIndex, inInclusiveRange(0, q.options.length - 1));
+        expect(q.optionsUz, hasLength(q.options.length));
+      }
+    }
   });
 }

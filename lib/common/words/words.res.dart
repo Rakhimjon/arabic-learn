@@ -60,6 +60,10 @@ abstract class Words {
   static const String locked = 'locked';
   static const String matchPercent = 'match_percent';
   static const String micUnavailable = 'mic_unavailable';
+  static const String minuteArabic = 'minute_arabic';
+  static const String minuteArabicDesc = 'minute_arabic_desc';
+  static const String minuteHint = 'minute_hint';
+  static const String minuteLevel = 'minute_level';
   static const String missedToReview = 'missed_to_review';
   static const String newChat = 'new_chat';
   static const String newWords = 'new_words';
@@ -82,6 +86,7 @@ abstract class Words {
   static const String qualityBest = 'quality_best';
   static const String qualityGood = 'quality_good';
   static const String questionOf = 'question_of';
+  static const String questions = 'questions';
   static const String quiz = 'quiz';
   static const String reset = 'reset';
   static const String resetConfirm = 'reset_confirm';
@@ -95,12 +100,14 @@ abstract class Words {
   static const String settings = 'settings';
   static const String signInGoogle = 'sign_in_google';
   static const String signOut = 'sign_out';
+  static const String slow = 'slow';
   static const String soon = 'soon';
   static const String speak = 'speak';
   static const String speakFromLesson = 'speak_from_lesson';
   static const String speakOtherLesson = 'speak_other_lesson';
   static const String speed = 'speed';
   static const String startQuiz = 'start_quiz';
+  static const String stop = 'stop';
   static const String streakDays = 'streak_days';
   static const String sync = 'sync';
   static const String syncFooter = 'sync_footer';
@@ -108,6 +115,8 @@ abstract class Words {
   static const String tapToSee = 'tap_to_see';
   static const String tapToSpeak = 'tap_to_speak';
   static const String testVoice = 'test_voice';
+  static const String textHidden = 'text_hidden';
+  static const String textTranslated = 'text_translated';
   static const String theme = 'theme';
   static const String traceHint = 'trace_hint';
   static const String tryAgain = 'try_again';

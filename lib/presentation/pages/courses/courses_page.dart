@@ -36,6 +36,19 @@ class CoursesPage extends StatelessWidget {
         slivers: [
           if (state.next != null)
             SliverToBoxAdapter(child: _ContinueCard(state: state)),
+          SliverToBoxAdapter(
+            child: CupertinoListSection.insetGrouped(
+              children: [
+                CupertinoListTile(
+                  leading: const Icon(CupertinoIcons.headphones),
+                  title: Text(Words.minuteArabic.str),
+                  subtitle: Text(Words.minuteArabicDesc.str),
+                  trailing: const CupertinoListTileChevron(),
+                  onTap: () => context.push(RoutesPath.minutes),
+                ),
+              ],
+            ),
+          ),
           SliverPadding(
             padding: const .fromLTRB(20, 8, 20, 6),
             sliver: SliverToBoxAdapter(child: SectionHeader(Words.courses.str)),

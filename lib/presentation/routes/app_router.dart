@@ -6,6 +6,8 @@ import '../pages/courses/courses_page.dart';
 import '../pages/lesson/lesson_page.dart';
 import '../pages/lessons/lessons_page.dart';
 import '../pages/main/main_page.dart';
+import '../pages/minutes/minute_page.dart';
+import '../pages/minutes/minutes_page.dart';
 import '../pages/quiz/quiz_page.dart';
 import '../pages/review/review_page.dart';
 import '../pages/settings/settings_page.dart';
@@ -37,6 +39,18 @@ final router = GoRouter(
                   path: RoutesPath.lessons.substring(1),
                   builder: (_, state) =>
                       LessonsPage(courseId: state.pathParameters['courseId']!),
+                ),
+              ],
+            ),
+            GoRoute(
+              path: RoutesPath.minutes,
+              builder: (_, _) => const MinutesPage(),
+              routes: [
+                GoRoute(
+                  path: ':id',
+                  builder: (_, state) => MinutePage(
+                    id: int.tryParse(state.pathParameters['id']!) ?? -1,
+                  ),
                 ),
               ],
             ),

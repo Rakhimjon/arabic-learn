@@ -3,6 +3,7 @@ abstract final class RoutesPath {
   static const lessons = '/courses/:courseId';
   static const lesson = '/lessons/:lessonId';
   static const quiz = '/lessons/:lessonId/quiz';
+  static const minutes = '/minutes';
   static const review = '/review';
   static const speak = '/speak';
   static const tutor = '/tutor';
@@ -11,6 +12,8 @@ abstract final class RoutesPath {
   static String lessonsOf(String courseId) => '/courses/$courseId';
 
   static String lessonOf(int lessonId) => '/lessons/$lessonId';
+
+  static String minuteOf(int id) => '/minutes/$id';
 
   static String quizOf(int lessonId) => '/lessons/$lessonId/quiz';
 
