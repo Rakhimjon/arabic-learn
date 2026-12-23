@@ -6,7 +6,7 @@ _Last updated: 2026-12-23_
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
 
 ## Recent issues
-- No issues logged yet.
+- [DONE] #0001 Lesson explanation: an Arabic word ending a sentence and an Arabic word starting the next one swap places on screen (bidi), 102 of 152 lessons [lib/presentation/pages/lesson/lesson_page.dart] -> Insert a left to right mark after Latin punctuation that follows Arabic in the explanation text; checked on screen in lesson 1055 [lib/presentation/pages/lesson/lesson_page.dart] (fixed)
 
 ## Decisions
 - ...1 earlier decision not shown (`pjm search`, or `search_events(query)` via MCP)

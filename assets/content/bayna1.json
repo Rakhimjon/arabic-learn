@@ -1674,6 +1674,12 @@
         "plural": "سَجَّادَاتٌ",
         "english": "a carpet, rug",
         "uzbek": "gilam, joynamoz"
+      },
+      {
+        "arabic": "سَخَّانٌ",
+        "plural": "سَخَّانَاتٌ",
+        "english": "a water heater",
+        "uzbek": "suv isitgich"
       }
     ],
     "examples": [
@@ -3448,6 +3454,13 @@
         "arabic": "وَزْنٌ",
         "english": "weight",
         "uzbek": "vazn, og'irlik"
+      },
+      {
+        "arabic": "ضَيْفٌ",
+        "plural": "ضُيُوفٌ",
+        "english": "a guest",
+        "uzbek": "mehmon",
+        "image": "guest"
       }
     ],
     "examples": [
@@ -5222,6 +5235,12 @@
         "english": "the faculty of medicine",
         "uzbek": "tibbiyot fakulteti",
         "image": "university"
+      },
+      {
+        "arabic": "مُضِيفَةٌ",
+        "plural": "مُضِيفَاتٌ",
+        "english": "a flight attendant (woman)",
+        "uzbek": "styuardessa"
       }
     ],
     "examples": [
@@ -6392,6 +6411,4893 @@
           "بَصَلٌ"
         ],
         "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1037,
+    "title": "كَيْفَ الْجَوُّ؟",
+    "topic": "Dialogue: rain outside",
+    "topicUz": "Suhbat: tashqarida yomg'ir",
+    "explanation": "كَيْفَ الْجَوُّ؟ asks about the weather. For rain Arabic says السَّمَاءُ تُمْطِرُ, \"the sky is raining\": السَّمَاءُ is feminine, so the verb starts with تَـ/تُـ. Answer a plan you like with هٰذِهِ فِكْرَةٌ طَيِّبَةٌ (that is a good idea) and add إِنْ شَاءَ اللهُ when you speak about tomorrow.",
+    "explanationUz": "كَيْفَ الْجَوُّ؟ ob-havoni so'raydi. Yomg'ir haqida arabchada السَّمَاءُ تُمْطِرُ, ya'ni \"osmon yomg'ir yog'diryapti\" deyiladi: السَّمَاءُ muannas, shuning uchun fe'l تُـ bilan boshlanadi. Taklif yoqsa هٰذِهِ فِكْرَةٌ طَيِّبَةٌ (bu yaxshi fikr) deng, ertangi ish haqida gapirsangiz إِنْ شَاءَ اللهُ qo'shing.",
+    "words": [
+      {
+        "arabic": "جَوٌّ",
+        "english": "weather",
+        "uzbek": "ob-havo"
+      },
+      {
+        "arabic": "السَّمَاءُ تُمْطِرُ",
+        "english": "it is raining",
+        "uzbek": "yomg'ir yog'yapti"
+      },
+      {
+        "arabic": "مُبْتَلٌّ",
+        "english": "wet",
+        "uzbek": "ho'l"
+      },
+      {
+        "arabic": "مِظَلَّةٌ",
+        "plural": "مِظَلَّاتٌ",
+        "english": "an umbrella",
+        "uzbek": "soyabon"
+      },
+      {
+        "arabic": "فِي الْخَارِجِ",
+        "english": "outside",
+        "uzbek": "tashqarida"
+      },
+      {
+        "arabic": "دَافِئٌ",
+        "english": "warm",
+        "uzbek": "iliq"
+      },
+      {
+        "arabic": "تَرَكَ / يَتْرُكُ",
+        "english": "to leave",
+        "uzbek": "qoldirmoq, tark etmoq"
+      },
+      {
+        "arabic": "خَرَجَ / يَخْرُجُ",
+        "english": "to go out",
+        "uzbek": "chiqmoq"
+      },
+      {
+        "arabic": "بَقِيَ / يَبْقَى",
+        "english": "to stay",
+        "uzbek": "qolmoq"
+      },
+      {
+        "arabic": "اللَّيْلَةَ",
+        "english": "tonight",
+        "uzbek": "bugun kechasi"
+      },
+      {
+        "arabic": "غَدًا",
+        "english": "tomorrow",
+        "uzbek": "ertaga"
+      },
+      {
+        "arabic": "فِكْرَةٌ طَيِّبَةٌ",
+        "english": "a good idea",
+        "uzbek": "yaxshi fikr"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "كَيْفَ الْجَوُّ الْيَوْمَ؟",
+        "english": "How is the weather today?",
+        "uzbek": "Bugun havo qanday?"
+      },
+      {
+        "arabic": "السَّمَاءُ تُمْطِرُ فِي الْخَارِجِ.",
+        "english": "It is raining outside.",
+        "uzbek": "Tashqarida yomg'ir yog'yapti."
+      },
+      {
+        "arabic": "قَمِيصِي مُبْتَلٌّ، وَالْمِظَلَّةُ فِي الْمَكْتَبِ.",
+        "english": "My shirt is wet, and the umbrella is in the office.",
+        "uzbek": "Ko'ylagim ho'l, soyabon esa idorada."
+      },
+      {
+        "arabic": "هَلْ نَخْرُجُ الْآنَ؟",
+        "english": "Shall we go out now?",
+        "uzbek": "Hozir chiqamizmi?"
+      },
+      {
+        "arabic": "لَا، نَبْقَى اللَّيْلَةَ فِي الْبَيْتِ.",
+        "english": "No, we will stay at home tonight.",
+        "uzbek": "Yo'q, bugun kechasi uyda qolamiz."
+      },
+      {
+        "arabic": "نَخْرُجُ غَدًا إِنْ شَاءَ اللهُ.",
+        "english": "We will go out tomorrow, God willing.",
+        "uzbek": "Xudo xohlasa, ertaga chiqamiz."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "السَّمَاءُ تُمْطِرُ.",
+        "options": [
+          "The sky is blue.",
+          "It is cold.",
+          "It is hot.",
+          "It is raining."
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Osmon ko'k.",
+          "Sovuq.",
+          "Issiq.",
+          "Yomg'ir yog'yapti."
+        ]
+      },
+      {
+        "question": "How do you say \"an umbrella\"?",
+        "questionUz": "\"soyabon\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مِعْطَفٌ",
+          "خَيْمَةٌ",
+          "مِظَلَّةٌ",
+          "سَمَاءٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: السَّمَاءُ ___ الْآنَ.",
+        "questionUz": "To'ldiring: السَّمَاءُ ___ الْآنَ.",
+        "arabic": null,
+        "options": [
+          "يُمْطِرُ",
+          "أُمْطِرُ",
+          "تُمْطِرُ",
+          "نُمْطِرُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"tomorrow\"?",
+        "questionUz": "\"ertaga\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "اللَّيْلَةَ",
+          "غَدًا",
+          "الْآنَ",
+          "الْيَوْمَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "نَبْقَى فِي الْبَيْتِ.",
+        "options": [
+          "We leave the house.",
+          "We stay at home.",
+          "We go to the market.",
+          "We clean the house."
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Uydan chiqamiz.",
+          "Uyda qolamiz.",
+          "Bozorga boramiz.",
+          "Uyni tozalaymiz."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1038,
+    "title": "فُصُولُ السَّنَةِ",
+    "topic": "Words: seasons and temperature",
+    "topicUz": "So'zlar: fasllar va harorat",
+    "explanation": "A season is فَصْلٌ: فَصْلُ الشِّتَاءِ (winter), and the season's name is in kasra because of the idafa. Do not mix the adjective with the noun: الْجَوُّ حَارٌّ (the weather is hot), but ذَهَبَ الْحَرُّ (the heat has gone). In the same way بَارِدٌ is \"cold\" and الْبَرْدُ is \"the cold\". مُعْتَدِلٌ means mild.",
+    "explanationUz": "Fasl — فَصْلٌ: فَصْلُ الشِّتَاءِ (qish fasli); izofa bo'lgani uchun fasl nomi kasra oladi. Sifat bilan otni adashtirmang: الْجَوُّ حَارٌّ (havo issiq), lekin ذَهَبَ الْحَرُّ (issiq ketdi). Xuddi shunday بَارِدٌ — \"sovuq\" (sifat), الْبَرْدُ — \"sovuq\" (ot). مُعْتَدِلٌ — mo'tadil.",
+    "words": [
+      {
+        "arabic": "فَصْلٌ",
+        "plural": "فُصُولٌ",
+        "english": "a season",
+        "uzbek": "fasl"
+      },
+      {
+        "arabic": "الرَّبِيعُ",
+        "english": "spring",
+        "uzbek": "bahor",
+        "image": "spring"
+      },
+      {
+        "arabic": "الصَّيْفُ",
+        "english": "summer",
+        "uzbek": "yoz",
+        "image": "summer"
+      },
+      {
+        "arabic": "الْخَرِيفُ",
+        "english": "autumn",
+        "uzbek": "kuz",
+        "image": "autumn"
+      },
+      {
+        "arabic": "الشِّتَاءُ",
+        "english": "winter",
+        "uzbek": "qish",
+        "image": "winter"
+      },
+      {
+        "arabic": "حَارٌّ",
+        "english": "hot",
+        "uzbek": "issiq",
+        "image": "hot"
+      },
+      {
+        "arabic": "بَارِدٌ",
+        "english": "cold",
+        "uzbek": "sovuq",
+        "image": "cold"
+      },
+      {
+        "arabic": "مُعْتَدِلٌ",
+        "english": "mild",
+        "uzbek": "mo'tadil"
+      },
+      {
+        "arabic": "حَرٌّ",
+        "english": "heat",
+        "uzbek": "issiq (ot)"
+      },
+      {
+        "arabic": "بَرْدٌ",
+        "english": "the cold",
+        "uzbek": "sovuq (ot)"
+      },
+      {
+        "arabic": "دَرَجَةُ الْحَرَارَةِ",
+        "english": "temperature",
+        "uzbek": "harorat"
+      },
+      {
+        "arabic": "تَحْتَ الصِّفْرِ",
+        "english": "below zero",
+        "uzbek": "noldan past"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "الْجَوُّ حَارٌّ فِي الصَّيْفِ.",
+        "english": "The weather is hot in summer.",
+        "uzbek": "Yozda havo issiq."
+      },
+      {
+        "arabic": "هٰذَا فَصْلُ الشِّتَاءِ، وَالْجَوُّ بَارِدٌ.",
+        "english": "This is winter, and the weather is cold.",
+        "uzbek": "Bu qish fasli, havo sovuq."
+      },
+      {
+        "arabic": "أُحِبُّ فَصْلَ الرَّبِيعِ.",
+        "english": "I love spring.",
+        "uzbek": "Bahor faslini yaxshi ko'raman."
+      },
+      {
+        "arabic": "دَرَجَةُ الْحَرَارَةِ تَحْتَ الصِّفْرِ.",
+        "english": "The temperature is below zero.",
+        "uzbek": "Harorat noldan past."
+      },
+      {
+        "arabic": "ذَهَبَ الصَّيْفُ وَذَهَبَ الْحَرُّ.",
+        "english": "Summer has gone, and the heat has gone.",
+        "uzbek": "Yoz ketdi, issiq ham ketdi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"winter\"?",
+        "questionUz": "\"qish\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "الصَّيْفُ",
+          "الرَّبِيعُ",
+          "الشِّتَاءُ",
+          "الْخَرِيفُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْجَوُّ مُعْتَدِلٌ.",
+        "options": [
+          "The weather is hot.",
+          "The weather is mild.",
+          "The weather is cold.",
+          "It is raining."
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Havo issiq.",
+          "Havo mo'tadil.",
+          "Havo sovuq.",
+          "Yomg'ir yog'yapti."
+        ]
+      },
+      {
+        "question": "Complete: هٰذَا فَصْلُ ___.",
+        "questionUz": "To'ldiring: هٰذَا فَصْلُ ___.",
+        "arabic": null,
+        "options": [
+          "الْخَرِيفُ",
+          "الْخَرِيفِ",
+          "الْخَرِيفَ",
+          "خَرِيفٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Which word means \"the heat\" (a noun)?",
+        "questionUz": "Qaysi so'z ot: \"issiq\"?",
+        "arabic": null,
+        "options": [
+          "الْحَرُّ",
+          "حَارٌّ",
+          "بَارِدٌ",
+          "دَافِئٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "تَحْتَ الصِّفْرِ",
+        "options": [
+          "below zero",
+          "above zero",
+          "ten degrees",
+          "the temperature"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "noldan past",
+          "noldan yuqori",
+          "o'n daraja",
+          "harorat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1039,
+    "title": "تَرَكْتُهُ فِي السَّيَّارَةِ",
+    "topic": "Grammar: \"it\" after a verb, كَانَ, سَـ",
+    "topicUz": "Grammatika: fe'ldan keyin \"uni\", كَانَ, سَـ",
+    "explanation": "To say \"it\" or \"him/her\" after a verb, join ـهُ for a masculine noun and ـهَا for a feminine one: أَيْنَ الْمِعْطَفُ؟ تَرَكْتُهُ, but أَيْنَ الْمِظَلَّةُ؟ تَرَكْتُهَا. كَانَ means \"was\", and the word that describes takes fatha: كَانَ الْجَوُّ حَارًّا. Compare يَحْضُرُ (he comes) with يُحْضِرُ (he brings): one vowel changes the meaning.",
+    "explanationUz": "Fe'ldan keyin \"uni\" deyish uchun muzakkar otga ـهُ, muannasga ـهَا qo'shiladi: أَيْنَ الْمِعْطَفُ؟ تَرَكْتُهُ, lekin أَيْنَ الْمِظَلَّةُ؟ تَرَكْتُهَا. كَانَ \"edi\" degani, undan keyingi kesim fatha oladi: كَانَ الْجَوُّ حَارًّا. يَحْضُرُ (keladi) bilan يُحْضِرُ (olib keladi) ni solishtiring: harakat ma'noni o'zgartiradi.",
+    "words": [
+      {
+        "arabic": "تَرَكْتُهُ",
+        "english": "I left it (masculine)",
+        "uzbek": "uni qoldirdim (muzakkar)"
+      },
+      {
+        "arabic": "تَرَكْتُهَا",
+        "english": "I left it (feminine)",
+        "uzbek": "uni qoldirdim (muannas)"
+      },
+      {
+        "arabic": "كَانَ",
+        "english": "was",
+        "uzbek": "edi"
+      },
+      {
+        "arabic": "حَضَرَ / يَحْضُرُ",
+        "english": "to come, attend",
+        "uzbek": "kelmoq, hozir bo'lmoq"
+      },
+      {
+        "arabic": "أَحْضَرَ / يُحْضِرُ",
+        "english": "to bring",
+        "uzbek": "olib kelmoq"
+      },
+      {
+        "arabic": "قَضَى / يَقْضِي",
+        "english": "to spend (time)",
+        "uzbek": "(vaqtni) o'tkazmoq"
+      },
+      {
+        "arabic": "تَكَلَّمَ / يَتَكَلَّمُ",
+        "english": "to speak",
+        "uzbek": "gapirmoq"
+      },
+      {
+        "arabic": "كَمْ دَرَجَةُ الْحَرَارَةِ؟",
+        "english": "what is the temperature?",
+        "uzbek": "harorat necha daraja?"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ الْكِتَابُ؟ تَرَكْتُهُ فِي الصَّفِّ.",
+        "english": "Where is the book? I left it in the classroom.",
+        "uzbek": "Kitob qani? Uni sinfda qoldirdim."
+      },
+      {
+        "arabic": "أَيْنَ السَّاعَةُ؟ تَرَكْتُهَا فِي الْغُرْفَةِ.",
+        "english": "Where is the watch? I left it in the room.",
+        "uzbek": "Soat qani? Uni xonada qoldirdim."
+      },
+      {
+        "arabic": "كَانَ الْجَوُّ بَارِدًا، وَهُوَ الْآنَ مُعْتَدِلٌ.",
+        "english": "The weather was cold, and now it is mild.",
+        "uzbek": "Havo sovuq edi, hozir mo'tadil."
+      },
+      {
+        "arabic": "كَمْ دَرَجَةُ الْحَرَارَةِ فِي طَشْقَنْدَ؟",
+        "english": "What is the temperature in Tashkent?",
+        "uzbek": "Toshkentda harorat necha daraja?"
+      },
+      {
+        "arabic": "سَأُحْضِرُ الشَّايَ وَالتَّمْرَ.",
+        "english": "I will bring the tea and the dates.",
+        "uzbek": "Choy va xurmo olib kelaman."
+      },
+      {
+        "arabic": "سَتَحْضُرُ أُسْرَتِي غَدًا.",
+        "english": "My family will come tomorrow.",
+        "uzbek": "Oilam ertaga keladi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: أَيْنَ الْمِظَلَّةُ؟ ___ فِي السَّيَّارَةِ.",
+        "questionUz": "To'ldiring: أَيْنَ الْمِظَلَّةُ؟ ___ فِي السَّيَّارَةِ.",
+        "arabic": null,
+        "options": [
+          "تَرَكْتُهُ",
+          "تَرَكْتُهَا",
+          "تَرَكْتُكَ",
+          "تَرَكَنِي"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: كَانَ الْجَوُّ ___.",
+        "questionUz": "To'ldiring: كَانَ الْجَوُّ ___.",
+        "arabic": null,
+        "options": [
+          "حَارًّا",
+          "حَارٌّ",
+          "حَارٍّ",
+          "الْحَارُّ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "سَأُحْضِرُ الطَّعَامَ.",
+        "options": [
+          "I will bring the food.",
+          "I will eat the food.",
+          "I will come to the food.",
+          "I brought the food."
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "Ovqatni olib kelaman.",
+          "Ovqatni yeyman.",
+          "Ovqatga kelaman.",
+          "Ovqatni olib keldim."
+        ]
+      },
+      {
+        "question": "Complete: أَيْنَ الْقَلَمُ؟ ___ فِي الْمَكْتَبِ.",
+        "questionUz": "To'ldiring: أَيْنَ الْقَلَمُ؟ ___ فِي الْمَكْتَبِ.",
+        "arabic": null,
+        "options": [
+          "تَرَكْتُهَا",
+          "تَرَكْتُهُمْ",
+          "تَرَكْتِ",
+          "تَرَكْتُهُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"to spend (time)\"?",
+        "questionUz": "\"(vaqtni) o'tkazmoq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "بَقِيَ / يَبْقَى",
+          "تَرَكَ / يَتْرُكُ",
+          "حَضَرَ / يَحْضُرُ",
+          "قَضَى / يَقْضِي"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1040,
+    "title": "إِلَى الْبَرِّ",
+    "topic": "Words: a day out and place words",
+    "topicUz": "So'zlar: sayr va o'rin so'zlari",
+    "explanation": "Place words such as فَوْقَ, تَحْتَ, أَمَامَ and خَلْفَ end in fatha, and the noun after them takes kasra: خَلْفَ السَّيَّارَةِ. Right and left are يَمِينٌ and شِمَالٌ: عَلَى يَمِينِ الْبَيْتِ. Note that شِمَالٌ with kasra is \"left\", while شَمَالٌ with fatha is \"north\". الْبَرُّ is open country, away from the town.",
+    "explanationUz": "فَوْقَ, تَحْتَ, أَمَامَ, خَلْفَ kabi o'rin so'zlari fatha bilan tugaydi, ulardan keyingi ot kasra oladi: خَلْفَ السَّيَّارَةِ. O'ng va chap — يَمِينٌ va شِمَالٌ: عَلَى يَمِينِ الْبَيْتِ. Diqqat: kasrali شِمَالٌ — \"chap\", fathali شَمَالٌ — \"shimol\". الْبَرُّ — shahardan tashqaridagi ochiq dala.",
+    "words": [
+      {
+        "arabic": "بَرٌّ",
+        "english": "open country",
+        "uzbek": "ochiq dala, shahar tashqarisi"
+      },
+      {
+        "arabic": "شَاطِئٌ",
+        "plural": "شَوَاطِئُ",
+        "english": "a beach, shore",
+        "uzbek": "sohil"
+      },
+      {
+        "arabic": "خَيْمَةٌ",
+        "plural": "خِيَامٌ",
+        "english": "a tent",
+        "uzbek": "chodir"
+      },
+      {
+        "arabic": "سَجَّادَةٌ",
+        "plural": "سَجَّادَاتٌ",
+        "english": "a carpet, rug",
+        "uzbek": "gilam"
+      },
+      {
+        "arabic": "عُطْلَةُ الْأُسْبُوعِ",
+        "english": "the weekend",
+        "uzbek": "dam olish kunlari"
+      },
+      {
+        "arabic": "فَوْقَ",
+        "english": "above, on top of",
+        "uzbek": "ustida, tepasida"
+      },
+      {
+        "arabic": "تَحْتَ",
+        "english": "under",
+        "uzbek": "tagida",
+        "image": "under"
+      },
+      {
+        "arabic": "أَمَامَ",
+        "english": "in front of",
+        "uzbek": "oldida",
+        "image": "in_front"
+      },
+      {
+        "arabic": "خَلْفَ",
+        "english": "behind",
+        "uzbek": "orqasida",
+        "image": "behind"
+      },
+      {
+        "arabic": "يَمِينٌ",
+        "english": "right",
+        "uzbek": "o'ng"
+      },
+      {
+        "arabic": "شِمَالٌ",
+        "english": "left",
+        "uzbek": "chap"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "نَذْهَبُ إِلَى الْبَرِّ فِي عُطْلَةِ الْأُسْبُوعِ.",
+        "english": "We go to the countryside at the weekend.",
+        "uzbek": "Dam olish kunlari dalaga boramiz."
+      },
+      {
+        "arabic": "الْخَيْمَةُ أَمَامَ السَّيَّارَةِ.",
+        "english": "The tent is in front of the car.",
+        "uzbek": "Chodir mashina oldida."
+      },
+      {
+        "arabic": "السَّجَّادَةُ تَحْتَ الشَّجَرَةِ.",
+        "english": "The rug is under the tree.",
+        "uzbek": "Gilam daraxt tagida."
+      },
+      {
+        "arabic": "الشَّاطِئُ بَعِيدٌ، وَالْبَرُّ قَرِيبٌ.",
+        "english": "The beach is far, and the countryside is near.",
+        "uzbek": "Sohil uzoq, dala esa yaqin."
+      },
+      {
+        "arabic": "الْمَسْجِدُ عَلَى يَمِينِ الْبَيْتِ.",
+        "english": "The mosque is to the right of the house.",
+        "uzbek": "Masjid uyning o'ng tomonida."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"a tent\"?",
+        "questionUz": "\"chodir\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "خَيْمَةٌ",
+          "سَجَّادَةٌ",
+          "شَاطِئٌ",
+          "مِظَلَّةٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: الْقِطَّةُ تَحْتَ ___.",
+        "questionUz": "To'ldiring: الْقِطَّةُ تَحْتَ ___.",
+        "arabic": null,
+        "options": [
+          "السَّيَّارَةُ",
+          "السَّيَّارَةَ",
+          "سَيَّارَةٌ",
+          "السَّيَّارَةِ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "خَلْفَ الْبَيْتِ",
+        "options": [
+          "in front of the house",
+          "above the house",
+          "inside the house",
+          "behind the house"
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "uyning oldida",
+          "uyning tepasida",
+          "uyning ichida",
+          "uyning orqasida"
+        ]
+      },
+      {
+        "question": "How do you say \"the weekend\"?",
+        "questionUz": "\"dam olish kunlari\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "يَوْمُ الْأُسْبُوعِ",
+          "فَصْلُ الصَّيْفِ",
+          "عُطْلَةُ الْأُسْبُوعِ",
+          "أَيَّامُ الْعَمَلِ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the opposite of يَمِينٌ?",
+        "questionUz": "يَمِينٌ ning aksi qaysi?",
+        "arabic": null,
+        "options": [
+          "أَمَامَ",
+          "فَوْقَ",
+          "شِمَالٌ",
+          "خَلْفَ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1041,
+    "title": "مَا رَأْيُكَ فِي الْمَدِينَةِ؟",
+    "topic": "Dialogue: a new city",
+    "topicUz": "Suhbat: yangi shahar",
+    "explanation": "مَا رَأْيُكَ فِي …؟ asks \"What do you think of …?\" (to a woman: رَأْيُكِ). انْتَقَلَ إِلَى means to move to a new place: انْتَقَلْتُ إِلَى جُدَّةَ. City names such as جُدَّةُ and مَكَّةُ do not take tanwin, and after إِلَى or فِي they take fatha instead of kasra: فِي جُدَّةَ.",
+    "explanationUz": "مَا رَأْيُكَ فِي …؟ \"… haqida fikringiz qanday?\" degani (ayolga: رَأْيُكِ). انْتَقَلَ إِلَى yangi joyga ko'chishni bildiradi: انْتَقَلْتُ إِلَى جُدَّةَ. جُدَّةُ va مَكَّةُ kabi shahar nomlari tanvin olmaydi, إِلَى yoki فِي dan keyin esa kasra o'rniga fatha oladi: فِي جُدَّةَ.",
+    "words": [
+      {
+        "arabic": "اِنْتَقَلَ / يَنْتَقِلُ",
+        "english": "to move",
+        "uzbek": "ko'chmoq"
+      },
+      {
+        "arabic": "مُدِيرٌ",
+        "plural": "مُدِيرُونَ",
+        "english": "a manager, director",
+        "uzbek": "direktor, boshliq"
+      },
+      {
+        "arabic": "شَرِكَةٌ",
+        "plural": "شَرِكَاتٌ",
+        "english": "a company",
+        "uzbek": "kompaniya"
+      },
+      {
+        "arabic": "سَعِيدٌ",
+        "plural": "سُعَدَاءُ",
+        "english": "happy",
+        "uzbek": "baxtli",
+        "image": "happy"
+      },
+      {
+        "arabic": "صَدِيقٌ",
+        "plural": "أَصْدِقَاءُ",
+        "english": "a friend",
+        "uzbek": "do'st"
+      },
+      {
+        "arabic": "هُنَاكَ",
+        "english": "there",
+        "uzbek": "u yerda"
+      },
+      {
+        "arabic": "مَا رَأْيُكَ؟",
+        "english": "what do you think?",
+        "uzbek": "fikringiz qanday?"
+      },
+      {
+        "arabic": "صَحِيحٌ",
+        "english": "right, true",
+        "uzbek": "to'g'ri"
+      },
+      {
+        "arabic": "بَحْرٌ",
+        "plural": "بِحَارٌ",
+        "english": "a sea",
+        "uzbek": "dengiz",
+        "image": "sea"
+      },
+      {
+        "arabic": "عُمْرَةٌ",
+        "english": "umrah",
+        "uzbek": "umra"
+      },
+      {
+        "arabic": "رِحْلَةٌ",
+        "plural": "رِحْلَاتٌ",
+        "english": "a trip, journey",
+        "uzbek": "safar"
+      },
+      {
+        "arabic": "تَقْرِيبًا",
+        "english": "approximately",
+        "uzbek": "taxminan"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ تَعْمَلُ الْآنَ؟",
+        "english": "Where do you work now?",
+        "uzbek": "Hozir qayerda ishlaysiz?"
+      },
+      {
+        "arabic": "اِنْتَقَلْتُ إِلَى سَمَرْقَنْدَ، وَأَنَا مُدِيرُ شَرِكَةٍ هُنَاكَ.",
+        "english": "I moved to Samarkand, and I am a company manager there.",
+        "uzbek": "Samarqandga ko'chdim, u yerda kompaniya direktoriman."
+      },
+      {
+        "arabic": "مَا رَأْيُكَ فِي سَمَرْقَنْدَ؟",
+        "english": "What do you think of Samarkand?",
+        "uzbek": "Samarqand haqida fikringiz qanday?"
+      },
+      {
+        "arabic": "مَدِينَةٌ جَمِيلَةٌ، وَلِي أَصْدِقَاءُ هُنَاكَ.",
+        "english": "A beautiful city, and I have friends there.",
+        "uzbek": "Chiroyli shahar, u yerda do'stlarim bor."
+      },
+      {
+        "arabic": "هَلْ أَنْتَ سَعِيدٌ؟",
+        "english": "Are you happy?",
+        "uzbek": "Baxtlimisiz?"
+      },
+      {
+        "arabic": "نَعَمْ، وَالْحَمْدُ لِلّٰهِ.",
+        "english": "Yes, praise be to God.",
+        "uzbek": "Ha, Allohga hamd bo'lsin."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "مَا رَأْيُكَ؟",
+        "options": [
+          "What is your name?",
+          "Where is your friend?",
+          "What do you want?",
+          "What do you think?"
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Ismingiz nima?",
+          "Do'stingiz qayerda?",
+          "Nima xohlaysiz?",
+          "Fikringiz qanday?"
+        ]
+      },
+      {
+        "question": "How do you say \"a company\"?",
+        "questionUz": "\"kompaniya\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "رِحْلَةٌ",
+          "مَدِينَةٌ",
+          "شَرِكَةٌ",
+          "مَكْتَبَةٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the plural of صَدِيقٌ?",
+        "questionUz": "صَدِيقٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "صَدِيقَةٌ",
+          "صَدِيقَانِ",
+          "أَصْدِقَاءُ",
+          "صِدْقٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: اِنْتَقَلْتُ إِلَى ___.",
+        "questionUz": "To'ldiring: اِنْتَقَلْتُ إِلَى ___.",
+        "arabic": null,
+        "options": [
+          "جُدَّةُ",
+          "جُدَّةَ",
+          "جُدَّةٍ",
+          "جُدَّةٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "تَقْرِيبًا",
+        "options": [
+          "quickly",
+          "approximately",
+          "always",
+          "tomorrow"
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "tezda",
+          "taxminan",
+          "doim",
+          "ertaga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1042,
+    "title": "الْمَدِينَةُ وَالْقَرْيَةُ",
+    "topic": "Words: city and village",
+    "topicUz": "So'zlar: shahar va qishloq",
+    "explanation": "Learn the good and bad sides of each place. The village is هَادِئَةٌ (quiet) and its air is نَقِيٌّ (clean). The city has جَامِعَاتٌ and مُسْتَشْفَيَاتٌ, but also ضَوْضَاءُ (noise), تَلَوُّثٌ (pollution) and ازْدِحَامٌ (crowds). Travel \"by\" something takes بِـ: أَذْهَبُ بِالْقِطَارِ.",
+    "explanationUz": "Har bir joyning yaxshi va yomon tomonini o'rganing. Qishloq هَادِئَةٌ (tinch), havosi نَقِيٌّ (toza). Shaharda جَامِعَاتٌ va مُسْتَشْفَيَاتٌ bor, lekin ضَوْضَاءُ (shovqin), تَلَوُّثٌ (ifloslanish) va ازْدِحَامٌ (tirbandlik) ham bor. Nimada borishni بِـ bildiradi: أَذْهَبُ بِالْقِطَارِ (poyezdda boraman).",
+    "words": [
+      {
+        "arabic": "مَدِينَةٌ",
+        "plural": "مُدُنٌ",
+        "english": "a city",
+        "uzbek": "shahar",
+        "image": "city"
+      },
+      {
+        "arabic": "قَرْيَةٌ",
+        "plural": "قُرًى",
+        "english": "a village",
+        "uzbek": "qishloq",
+        "image": "village"
+      },
+      {
+        "arabic": "هَادِئٌ",
+        "english": "quiet, calm",
+        "uzbek": "tinch, sokin"
+      },
+      {
+        "arabic": "نَقِيٌّ",
+        "english": "pure, clean",
+        "uzbek": "toza, musaffo"
+      },
+      {
+        "arabic": "هَوَاءٌ",
+        "english": "air",
+        "uzbek": "havo"
+      },
+      {
+        "arabic": "ضَوْضَاءُ",
+        "english": "noise",
+        "uzbek": "shovqin"
+      },
+      {
+        "arabic": "تَلَوُّثٌ",
+        "english": "pollution",
+        "uzbek": "ifloslanish"
+      },
+      {
+        "arabic": "اِزْدِحَامٌ",
+        "english": "crowding, traffic",
+        "uzbek": "tirbandlik"
+      },
+      {
+        "arabic": "جَامِعَةٌ",
+        "plural": "جَامِعَاتٌ",
+        "english": "a university",
+        "uzbek": "universitet",
+        "image": "university"
+      },
+      {
+        "arabic": "مُسْتَشْفًى",
+        "plural": "مُسْتَشْفَيَاتٌ",
+        "english": "a hospital",
+        "uzbek": "kasalxona",
+        "image": "hospital"
+      },
+      {
+        "arabic": "قِطَارٌ",
+        "plural": "قِطَارَاتٌ",
+        "english": "a train",
+        "uzbek": "poyezd"
+      },
+      {
+        "arabic": "مُشْكِلَةٌ",
+        "plural": "مُشْكِلَاتٌ",
+        "english": "a problem",
+        "uzbek": "muammo"
+      },
+      {
+        "arabic": "بَلَدٌ",
+        "plural": "بِلَادٌ",
+        "english": "a country",
+        "uzbek": "mamlakat, yurt"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَسْكُنُ فِي قَرْيَةٍ هَادِئَةٍ.",
+        "english": "I live in a quiet village.",
+        "uzbek": "Tinch qishloqda yashayman."
+      },
+      {
+        "arabic": "الْهَوَاءُ نَقِيٌّ فِي الْقَرْيَةِ.",
+        "english": "The air is clean in the village.",
+        "uzbek": "Qishloqda havo toza."
+      },
+      {
+        "arabic": "فِي الْمَدِينَةِ جَامِعَاتٌ وَمُسْتَشْفَيَاتٌ.",
+        "english": "There are universities and hospitals in the city.",
+        "uzbek": "Shaharda universitetlar va kasalxonalar bor."
+      },
+      {
+        "arabic": "لَا أُحِبُّ الضَّوْضَاءَ وَالِازْدِحَامَ.",
+        "english": "I do not like noise and crowds.",
+        "uzbek": "Shovqin va tirbandlikni yoqtirmayman."
+      },
+      {
+        "arabic": "يَذْهَبُ جَدِّي إِلَى الْمَدِينَةِ بِالْقِطَارِ.",
+        "english": "My grandfather goes to the city by train.",
+        "uzbek": "Bobom shaharga poyezdda boradi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"noise\"?",
+        "questionUz": "\"shovqin\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "هَوَاءٌ",
+          "تَلَوُّثٌ",
+          "ضَوْضَاءُ",
+          "مُشْكِلَةٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْهَوَاءُ نَقِيٌّ.",
+        "options": [
+          "The air is cold.",
+          "The air is clean.",
+          "The village is quiet.",
+          "There is noise."
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Havo sovuq.",
+          "Havo toza.",
+          "Qishloq tinch.",
+          "Shovqin bor."
+        ]
+      },
+      {
+        "question": "What is the plural of مَدِينَةٌ?",
+        "questionUz": "مَدِينَةٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "مَدِينَتَانِ",
+          "مُدُنٌ",
+          "قُرًى",
+          "مَدَنِيٌّ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: أَذْهَبُ إِلَى الْعَمَلِ ___.",
+        "questionUz": "To'ldiring: أَذْهَبُ إِلَى الْعَمَلِ ___.",
+        "arabic": null,
+        "options": [
+          "بِالْقِطَارِ",
+          "الْقِطَارُ",
+          "قِطَارٌ",
+          "فِي قِطَارًا"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"a village\"?",
+        "questionUz": "\"qishloq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "قَرْيَةٌ",
+          "مَدِينَةٌ",
+          "جَامِعَةٌ",
+          "بَلَدٌ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1043,
+    "title": "كَمْ تَسْتَغْرِقُ الرِّحْلَةُ؟",
+    "topic": "Grammar: قَبْلَ, مَعِي, how long, لَيْسَ, لٰكِنْ",
+    "topicUz": "Grammatika: قَبْلَ, مَعِي, qancha vaqt, لَيْسَ, لٰكِنْ",
+    "explanation": "\"Ago\" is قَبْلَ: حَضَرْتُ قَبْلَ ثَلَاثِ سَنَوَاتٍ (I came three years ago). كَمْ تَسْتَغْرِقُ الرِّحْلَةُ؟ asks how long a trip takes; the time in the answer takes fatha: تَسْتَغْرِقُ سَاعَةً وَنِصْفَ السَّاعَةِ. مَعَ with a pronoun means \"have with me\": مَعِي جَوَازُ السَّفَرِ. لَيْسَ says \"is not, there is not\": لَيْسَ هُنَاكَ مُشْكِلَةٌ. وَلٰكِنْ means \"but\".",
+    "explanationUz": "\"… oldin\" — قَبْلَ: حَضَرْتُ قَبْلَ ثَلَاثِ سَنَوَاتٍ (uch yil oldin keldim). كَمْ تَسْتَغْرِقُ الرِّحْلَةُ؟ yo'l qancha vaqt olishini so'raydi; javobdagi vaqt fatha oladi: تَسْتَغْرِقُ سَاعَةً وَنِصْفَ السَّاعَةِ. مَعَ olmosh bilan \"yonimda bor\" degani: مَعِي جَوَازُ السَّفَرِ. لَيْسَ — \"emas, yo'q\": لَيْسَ هُنَاكَ مُشْكِلَةٌ. وَلٰكِنْ — \"lekin\".",
+    "words": [
+      {
+        "arabic": "قَبْلَ",
+        "english": "before, ago",
+        "uzbek": "oldin"
+      },
+      {
+        "arabic": "بَعْدَ",
+        "english": "after",
+        "uzbek": "keyin"
+      },
+      {
+        "arabic": "سَنَةٌ",
+        "plural": "سَنَوَاتٌ",
+        "english": "a year",
+        "uzbek": "yil",
+        "image": "year"
+      },
+      {
+        "arabic": "اِسْتَغْرَقَ / يَسْتَغْرِقُ",
+        "english": "to take (time)",
+        "uzbek": "(vaqt) olmoq, davom etmoq"
+      },
+      {
+        "arabic": "نِصْفٌ",
+        "english": "a half",
+        "uzbek": "yarim"
+      },
+      {
+        "arabic": "مَعِي",
+        "english": "with me, I have",
+        "uzbek": "menda, yonimda"
+      },
+      {
+        "arabic": "جَوَازُ سَفَرٍ",
+        "plural": "جَوَازَاتُ سَفَرٍ",
+        "english": "a passport",
+        "uzbek": "pasport"
+      },
+      {
+        "arabic": "جِنْسِيَّةٌ",
+        "plural": "جِنْسِيَّاتٌ",
+        "english": "nationality, citizenship",
+        "uzbek": "fuqarolik"
+      },
+      {
+        "arabic": "لَيْسَ",
+        "english": "is not",
+        "uzbek": "emas, yo'q"
+      },
+      {
+        "arabic": "لٰكِنْ",
+        "english": "but",
+        "uzbek": "lekin"
+      },
+      {
+        "arabic": "يَمَنِيٌّ",
+        "plural": "يَمَنِيُّونَ",
+        "english": "Yemeni",
+        "uzbek": "yamanlik"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَتَى حَضَرْتَ إِلَى هُنَا؟",
+        "english": "When did you come here?",
+        "uzbek": "Bu yerga qachon keldingiz?"
+      },
+      {
+        "arabic": "حَضَرْتُ قَبْلَ خَمْسِ سَنَوَاتٍ.",
+        "english": "I came five years ago.",
+        "uzbek": "Besh yil oldin keldim."
+      },
+      {
+        "arabic": "كَمْ تَسْتَغْرِقُ الرِّحْلَةُ إِلَى بُخَارَى؟",
+        "english": "How long does the trip to Bukhara take?",
+        "uzbek": "Buxorogacha yo'l qancha vaqt oladi?"
+      },
+      {
+        "arabic": "تَسْتَغْرِقُ أَرْبَعَ سَاعَاتٍ تَقْرِيبًا.",
+        "english": "It takes about four hours.",
+        "uzbek": "Taxminan to'rt soat oladi."
+      },
+      {
+        "arabic": "هَلْ مَعَكَ جَوَازُ السَّفَرِ؟",
+        "english": "Do you have your passport with you?",
+        "uzbek": "Pasportingiz yoningizdami?"
+      },
+      {
+        "arabic": "الْمَدِينَةُ جَمِيلَةٌ وَلٰكِنْ لَيْسَتْ هَادِئَةً.",
+        "english": "The city is beautiful, but it is not quiet.",
+        "uzbek": "Shahar chiroyli, lekin tinch emas."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "قَبْلَ عَشْرِ سَنَوَاتٍ",
+        "options": [
+          "after ten years",
+          "ten years ago",
+          "for ten hours",
+          "ten days ago"
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "o'n yildan keyin",
+          "o'n yil oldin",
+          "o'n soat davomida",
+          "o'n kun oldin"
+        ]
+      },
+      {
+        "question": "Complete: تَسْتَغْرِقُ الرِّحْلَةُ ___ وَاحِدَةً.",
+        "questionUz": "To'ldiring: تَسْتَغْرِقُ الرِّحْلَةُ ___ وَاحِدَةً.",
+        "arabic": null,
+        "options": [
+          "سَاعَةً",
+          "سَاعَةٌ",
+          "سَاعَةٍ",
+          "السَّاعَةُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"a passport\"?",
+        "questionUz": "\"pasport\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "جَوَازُ سَفَرٍ",
+          "تَذْكِرَةٌ",
+          "جِنْسِيَّةٌ",
+          "رِحْلَةٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: ___ هُنَاكَ مُشْكِلَةٌ.",
+        "questionUz": "To'ldiring: ___ هُنَاكَ مُشْكِلَةٌ.",
+        "arabic": null,
+        "options": [
+          "لَا",
+          "لٰكِنْ",
+          "مَعَ",
+          "لَيْسَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "مَعِي كِتَابٌ.",
+        "options": [
+          "This is my book.",
+          "I want a book.",
+          "Where is my book?",
+          "I have a book with me."
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Bu mening kitobim.",
+          "Kitob xohlayman.",
+          "Kitobim qayerda?",
+          "Yonimda kitob bor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1044,
+    "title": "بَيْضَاءُ وَسَوْدَاءُ",
+    "topic": "Words: colours for feminine nouns",
+    "topicUz": "So'zlar: muannas otlar uchun ranglar",
+    "explanation": "A colour also agrees in gender. The masculine أَفْعَلُ becomes فَعْلَاءُ in the feminine: أَبْيَضُ – بَيْضَاءُ, أَحْمَرُ – حَمْرَاءُ. So قَلَمٌ أَحْمَرُ but سَيَّارَةٌ حَمْرَاءُ. Neither form takes tanwin. This lesson also adds four verbs for talking about your life.",
+    "explanationUz": "Rang ham jinsda moslashadi. Muzakkar أَفْعَلُ muannasda فَعْلَاءُ bo'ladi: أَبْيَضُ – بَيْضَاءُ, أَحْمَرُ – حَمْرَاءُ. Demak, قَلَمٌ أَحْمَرُ, lekin سَيَّارَةٌ حَمْرَاءُ. Ikkala shakl ham tanvin olmaydi. Bu darsda hayotingiz haqida gapirish uchun fe'llar ham bor.",
+    "words": [
+      {
+        "arabic": "بَيْضَاءُ",
+        "english": "white (feminine)",
+        "uzbek": "oq (muannas)",
+        "image": "white"
+      },
+      {
+        "arabic": "سَوْدَاءُ",
+        "english": "black (feminine)",
+        "uzbek": "qora (muannas)",
+        "image": "black"
+      },
+      {
+        "arabic": "حَمْرَاءُ",
+        "english": "red (feminine)",
+        "uzbek": "qizil (muannas)",
+        "image": "red"
+      },
+      {
+        "arabic": "خَضْرَاءُ",
+        "english": "green (feminine)",
+        "uzbek": "yashil (muannas)",
+        "image": "green"
+      },
+      {
+        "arabic": "صَفْرَاءُ",
+        "english": "yellow (feminine)",
+        "uzbek": "sariq (muannas)",
+        "image": "yellow"
+      },
+      {
+        "arabic": "زَرْقَاءُ",
+        "english": "blue (feminine)",
+        "uzbek": "ko'k (muannas)",
+        "image": "blue"
+      },
+      {
+        "arabic": "سَكَنَ / يَسْكُنُ",
+        "english": "to live, reside",
+        "uzbek": "yashamoq"
+      },
+      {
+        "arabic": "زَارَ / يَزُورُ",
+        "english": "to visit",
+        "uzbek": "ziyorat qilmoq, borib ko'rmoq"
+      },
+      {
+        "arabic": "تَزَوَّجَ / يَتَزَوَّجُ",
+        "english": "to get married",
+        "uzbek": "uylanmoq, turmush qurmoq"
+      },
+      {
+        "arabic": "أُسْتَاذٌ",
+        "plural": "أَسَاتِذَةٌ",
+        "english": "a professor, teacher",
+        "uzbek": "ustoz, professor"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذِهِ سَيَّارَةٌ بَيْضَاءُ.",
+        "english": "This is a white car.",
+        "uzbek": "Bu oq mashina."
+      },
+      {
+        "arabic": "عِنْدِي حَقِيبَةٌ سَوْدَاءُ وَقَلَمٌ أَسْوَدُ.",
+        "english": "I have a black bag and a black pen.",
+        "uzbek": "Menda qora sumka va qora qalam bor."
+      },
+      {
+        "arabic": "السَّمَاءُ زَرْقَاءُ وَالشَّجَرَةُ خَضْرَاءُ.",
+        "english": "The sky is blue and the tree is green.",
+        "uzbek": "Osmon ko'k, daraxt yashil."
+      },
+      {
+        "arabic": "تَزَوَّجَ أَخِي قَبْلَ سَنَةٍ.",
+        "english": "My brother got married a year ago.",
+        "uzbek": "Akam bir yil oldin uylandi."
+      },
+      {
+        "arabic": "أَزُورُ أُسْتَاذِي فِي الْعُطْلَةِ.",
+        "english": "I visit my teacher in the holidays.",
+        "uzbek": "Ta'tilda ustozimni borib ko'raman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: هٰذِهِ سَيَّارَةٌ ___.",
+        "questionUz": "To'ldiring: هٰذِهِ سَيَّارَةٌ ___.",
+        "arabic": null,
+        "options": [
+          "حَمْرَاءُ",
+          "أَحْمَرُ",
+          "حَمْرَاءٌ",
+          "أَحْمَرٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the feminine of أَزْرَقُ?",
+        "questionUz": "أَزْرَقُ ning muannasi qaysi?",
+        "arabic": null,
+        "options": [
+          "صَفْرَاءُ",
+          "أَزْرَقَةٌ",
+          "خَضْرَاءُ",
+          "زَرْقَاءُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: هٰذَا بَابٌ ___.",
+        "questionUz": "To'ldiring: هٰذَا بَابٌ ___.",
+        "arabic": null,
+        "options": [
+          "بَيْضَاءُ",
+          "أَبْيَضٌ",
+          "بَيْضَاءٌ",
+          "أَبْيَضُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "زَارَ / يَزُورُ",
+        "options": [
+          "to live",
+          "to move",
+          "to visit",
+          "to get married"
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "yashamoq",
+          "ko'chmoq",
+          "borib ko'rmoq",
+          "uylanmoq"
+        ]
+      },
+      {
+        "question": "How do you say \"yellow (feminine)\"?",
+        "questionUz": "\"sariq (muannas)\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "أَصْفَرُ",
+          "بَيْضَاءُ",
+          "صَفْرَاءُ",
+          "سَوْدَاءُ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1045,
+    "title": "مَا هِوَايَتُكَ؟",
+    "topic": "Dialogue: hobbies",
+    "topicUz": "Suhbat: sevimli mashg'ulotlar",
+    "explanation": "Ask مَا هِوَايَتُكَ؟ (to a woman: هِوَايَتُكِ) and answer هِوَايَتِي الْقِرَاءَةُ. Hobbies are nouns with الْ: الْقِرَاءَةُ, السَّفَرُ, الرِّيَاضَةُ. \"I have\" can also be لَدَيَّ, with the same meaning as عِنْدِي: لَدَيَّ مَكْتَبَةٌ. \"You have\" is لَدَيْكَ. مَكْتَبَةٌ is a library, or a bookcase at home.",
+    "explanationUz": "مَا هِوَايَتُكَ؟ deb so'rang (ayolga: هِوَايَتُكِ), javobi: هِوَايَتِي الْقِرَاءَةُ. Mashg'ulotlar الْ li otlar bilan aytiladi: الْقِرَاءَةُ, السَّفَرُ, الرِّيَاضَةُ. \"Menda bor\" ni لَدَيَّ bilan ham aytish mumkin, ma'nosi عِنْدِي bilan bir xil: لَدَيَّ مَكْتَبَةٌ. \"Sizda bor\" — لَدَيْكَ. مَكْتَبَةٌ — kutubxona yoki uydagi kitob javoni.",
+    "words": [
+      {
+        "arabic": "هِوَايَةٌ",
+        "plural": "هِوَايَاتٌ",
+        "english": "a hobby",
+        "uzbek": "sevimli mashg'ulot"
+      },
+      {
+        "arabic": "الْقِرَاءَةُ",
+        "english": "reading",
+        "uzbek": "o'qish, mutolaa",
+        "image": "read"
+      },
+      {
+        "arabic": "السَّفَرُ",
+        "english": "travel",
+        "uzbek": "sayohat, safar"
+      },
+      {
+        "arabic": "الْمُرَاسَلَةُ",
+        "english": "letter writing",
+        "uzbek": "xat yozishish",
+        "image": "letter"
+      },
+      {
+        "arabic": "الرِّيَاضَةُ",
+        "english": "sport",
+        "uzbek": "sport"
+      },
+      {
+        "arabic": "الرِّحْلَاتُ",
+        "english": "trips, outings",
+        "uzbek": "sayohatlar"
+      },
+      {
+        "arabic": "مَجَلَّةٌ",
+        "plural": "مَجَلَّاتٌ",
+        "english": "a magazine",
+        "uzbek": "jurnal",
+        "image": "magazine"
+      },
+      {
+        "arabic": "إِسْلَامِيٌّ",
+        "english": "Islamic",
+        "uzbek": "islomiy"
+      },
+      {
+        "arabic": "عِلْمِيٌّ",
+        "english": "scientific",
+        "uzbek": "ilmiy"
+      },
+      {
+        "arabic": "مُفِيدٌ",
+        "english": "useful",
+        "uzbek": "foydali"
+      },
+      {
+        "arabic": "لَدَيَّ",
+        "english": "I have",
+        "uzbek": "menda bor"
+      },
+      {
+        "arabic": "لَدَيْكَ",
+        "english": "you have",
+        "uzbek": "sizda bor"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَا هِوَايَتُكَ يَا عُمَرُ؟",
+        "english": "What is your hobby, Umar?",
+        "uzbek": "Sevimli mashg'ulotingiz nima, Umar?"
+      },
+      {
+        "arabic": "هِوَايَتِي الرِّيَاضَةُ، وَأَنْتَ؟",
+        "english": "My hobby is sport, and you?",
+        "uzbek": "Mening mashg'ulotim sport, sizniki-chi?"
+      },
+      {
+        "arabic": "أُحِبُّ السَّفَرَ وَالْقِرَاءَةَ.",
+        "english": "I love travel and reading.",
+        "uzbek": "Sayohat va kitob o'qishni yaxshi ko'raman."
+      },
+      {
+        "arabic": "مَاذَا تَقْرَأُ؟",
+        "english": "What do you read?",
+        "uzbek": "Nima o'qiysiz?"
+      },
+      {
+        "arabic": "أَقْرَأُ الْمَجَلَّاتِ الْعِلْمِيَّةَ.",
+        "english": "I read scientific magazines.",
+        "uzbek": "Ilmiy jurnallarni o'qiyman."
+      },
+      {
+        "arabic": "لَدَيَّ مَكْتَبَةٌ صَغِيرَةٌ فِي الْبَيْتِ.",
+        "english": "I have a small bookcase at home.",
+        "uzbek": "Uyda kichik kutubxonam bor."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "هِوَايَتِي السَّفَرُ.",
+        "options": [
+          "My hobby is reading.",
+          "My trip is long.",
+          "I have a passport.",
+          "My hobby is travel."
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Mashg'ulotim kitob o'qish.",
+          "Safarim uzun.",
+          "Pasportim bor.",
+          "Mashg'ulotim sayohat."
+        ]
+      },
+      {
+        "question": "How do you say \"useful\"?",
+        "questionUz": "\"foydali\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "عِلْمِيٌّ",
+          "جَمِيلٌ",
+          "مُفِيدٌ",
+          "سَعِيدٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: هَلْ ___ مَكْتَبَةٌ؟ نَعَمْ، لَدَيَّ مَكْتَبَةٌ.",
+        "questionUz": "To'ldiring: هَلْ ___ مَكْتَبَةٌ؟ نَعَمْ، لَدَيَّ مَكْتَبَةٌ.",
+        "arabic": null,
+        "options": [
+          "لَدَيَّ",
+          "لَدَيْهِ",
+          "لَدَيْكَ",
+          "لَدَيْهَا"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"sport\"?",
+        "questionUz": "\"sport\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "الْقِرَاءَةُ",
+          "الرِّيَاضَةُ",
+          "الْمُرَاسَلَةُ",
+          "السَّفَرُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What is the plural of مَجَلَّةٌ?",
+        "questionUz": "مَجَلَّةٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "مَجَلَّتَانِ",
+          "مَجَلَّاتٌ",
+          "مَجَالِسُ",
+          "جَمِيلَاتٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 1046,
+    "title": "مَعْرِضُ الْهِوَايَاتِ",
+    "topic": "Words: at the hobby exhibition",
+    "topicUz": "So'zlar: mashg'ulotlar ko'rgazmasida",
+    "explanation": "An exhibition (مَعْرِضٌ) is divided into sections, each one a جَنَاحٌ: جَنَاحُ الْخَطِّ الْعَرَبِيِّ. جَنَاحٌ also means \"wing\". Many hobbies are an idafa: جَمْعُ الطَّوَابِعِ (collecting stamps), كُرَةُ الْقَدَمِ (football). When both words of the name take الْ, it is noun + adjective: الْخَطُّ الْعَرَبِيُّ.",
+    "explanationUz": "Ko'rgazma (مَعْرِضٌ) bo'limlarga bo'linadi, har biri جَنَاحٌ: جَنَاحُ الْخَطِّ الْعَرَبِيِّ. جَنَاحٌ \"qanot\" ma'nosini ham bildiradi. Ko'p mashg'ulotlar izofa bilan aytiladi: جَمْعُ الطَّوَابِعِ (marka yig'ish), كُرَةُ الْقَدَمِ (futbol). Ikkala so'z ham الْ olsa, bu ot + sifat: الْخَطُّ الْعَرَبِيُّ.",
+    "words": [
+      {
+        "arabic": "مَعْرِضٌ",
+        "plural": "مَعَارِضُ",
+        "english": "an exhibition",
+        "uzbek": "ko'rgazma"
+      },
+      {
+        "arabic": "جَنَاحٌ",
+        "plural": "أَجْنِحَةٌ",
+        "english": "a section, pavilion",
+        "uzbek": "bo'lim, pavilyon"
+      },
+      {
+        "arabic": "طَابَعٌ",
+        "plural": "طَوَابِعُ",
+        "english": "a stamp",
+        "uzbek": "pochta markasi"
+      },
+      {
+        "arabic": "جَمْعُ الطَّوَابِعِ",
+        "english": "stamp collecting",
+        "uzbek": "marka yig'ish"
+      },
+      {
+        "arabic": "الْخَطُّ الْعَرَبِيُّ",
+        "english": "Arabic calligraphy",
+        "uzbek": "arab xattotligi"
+      },
+      {
+        "arabic": "صَحِيفَةٌ",
+        "plural": "صُحُفٌ",
+        "english": "a newspaper",
+        "uzbek": "gazeta"
+      },
+      {
+        "arabic": "كُرَةُ الْقَدَمِ",
+        "english": "football",
+        "uzbek": "futbol"
+      },
+      {
+        "arabic": "السِّبَاحَةُ",
+        "english": "swimming",
+        "uzbek": "suzish"
+      },
+      {
+        "arabic": "الْفُرُوسِيَّةُ",
+        "english": "horse riding",
+        "uzbek": "ot sporti",
+        "image": "horse"
+      },
+      {
+        "arabic": "التَّدْبِيرُ الْمَنْزِلِيُّ",
+        "english": "home economics",
+        "uzbek": "uy-ro'zg'or yuritish"
+      },
+      {
+        "arabic": "لُغَةٌ",
+        "plural": "لُغَاتٌ",
+        "english": "a language",
+        "uzbek": "til"
+      },
+      {
+        "arabic": "كَلِمَةٌ",
+        "plural": "كَلِمَاتٌ",
+        "english": "a word",
+        "uzbek": "so'z"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا مَعْرِضُ الْكُتُبِ.",
+        "english": "This is the book exhibition.",
+        "uzbek": "Bu kitoblar ko'rgazmasi."
+      },
+      {
+        "arabic": "فِي هٰذَا الْجَنَاحِ طَوَابِعُ قَدِيمَةٌ.",
+        "english": "There are old stamps in this section.",
+        "uzbek": "Bu bo'limda eski markalar bor."
+      },
+      {
+        "arabic": "أُحِبُّ الْخَطَّ الْعَرَبِيَّ.",
+        "english": "I love Arabic calligraphy.",
+        "uzbek": "Arab xattotligini yaxshi ko'raman."
+      },
+      {
+        "arabic": "يَلْعَبُ أَخِي كُرَةَ الْقَدَمِ.",
+        "english": "My brother plays football.",
+        "uzbek": "Ukam futbol o'ynaydi."
+      },
+      {
+        "arabic": "هٰذِهِ كَلِمَةٌ عَرَبِيَّةٌ جَمِيلَةٌ.",
+        "english": "This is a beautiful Arabic word.",
+        "uzbek": "Bu chiroyli arabcha so'z."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"football\"?",
+        "questionUz": "\"futbol\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "السِّبَاحَةُ",
+          "الْفُرُوسِيَّةُ",
+          "كُرَةُ الْقَدَمِ",
+          "جَمْعُ الطَّوَابِعِ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the plural of صَحِيفَةٌ?",
+        "questionUz": "صَحِيفَةٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "صَحِيفَتَانِ",
+          "صُحُفٌ",
+          "أَصْحَابٌ",
+          "صُفُوفٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "السِّبَاحَةُ",
+        "options": [
+          "horse riding",
+          "swimming",
+          "reading",
+          "cooking"
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "ot sporti",
+          "suzish",
+          "o'qish",
+          "pazandalik"
+        ]
+      },
+      {
+        "question": "How do you say \"an exhibition\"?",
+        "questionUz": "\"ko'rgazma\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مَعْرِضٌ",
+          "جَنَاحٌ",
+          "مَطْعَمٌ",
+          "مَكْتَبٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: هٰذَا جَنَاحُ جَمْعِ ___.",
+        "questionUz": "To'ldiring: هٰذَا جَنَاحُ جَمْعِ ___.",
+        "arabic": null,
+        "options": [
+          "الطَّوَابِعِ",
+          "الطَّوَابِعُ",
+          "الطَّوَابِعَ",
+          "طَوَابِعٌ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1047,
+    "title": "أَيَّ جَمْعِيَّةٍ تَخْتَارِينَ؟",
+    "topic": "Grammar: verbs to a woman, \"not\" in the past, how many hours",
+    "topicUz": "Grammatika: ayolga murojaat, o'tgan zamonda inkor, necha soat",
+    "explanation": "When you speak to a woman, the present verb ends in ـِينَ: تَخْتَارُ (you, m.) – تَخْتَارِينَ (you, f.), تَقْرَأُ – تَقْرَئِينَ. The past tense is made negative with مَا: مَا زُرْتُهُ (I have not visited it). After كَمْ the noun is singular with fatha: كَمْ سَاعَةً تَقْرَأُ؟, but in the answer 3–10 take a plural in kasra: ثَلَاثَ سَاعَاتٍ. هَيَّا بِنَا means \"let's go\".",
+    "explanationUz": "Ayolga gapirganda hozirgi zamon fe'li ـِينَ bilan tugaydi: تَخْتَارُ (siz, erkak) – تَخْتَارِينَ (siz, ayol), تَقْرَأُ – تَقْرَئِينَ. O'tgan zamon مَا bilan inkor qilinadi: مَا زُرْتُهُ (u yerga bormaganman). كَمْ dan keyin ot birlikda, fatha bilan: كَمْ سَاعَةً تَقْرَأُ؟ Javobda 3–10 dan keyin ot ko'plikda, kasra bilan: ثَلَاثَ سَاعَاتٍ. هَيَّا بِنَا — \"ketdik\".",
+    "words": [
+      {
+        "arabic": "اِخْتَارَ / يَخْتَارُ",
+        "english": "to choose",
+        "uzbek": "tanlamoq"
+      },
+      {
+        "arabic": "تَخْتَارِينَ",
+        "english": "you choose (to a woman)",
+        "uzbek": "tanlaysiz (ayolga)"
+      },
+      {
+        "arabic": "جَمْعِيَّةٌ",
+        "plural": "جَمْعِيَّاتٌ",
+        "english": "a club, society",
+        "uzbek": "to'garak, jamiyat"
+      },
+      {
+        "arabic": "مَا زُرْتُهُ",
+        "english": "I have not visited it",
+        "uzbek": "u yerga bormaganman"
+      },
+      {
+        "arabic": "هَيَّا بِنَا",
+        "english": "let's go",
+        "uzbek": "ketdik"
+      },
+      {
+        "arabic": "تِلْكَ",
+        "english": "that (feminine)",
+        "uzbek": "ana u (muannas)"
+      },
+      {
+        "arabic": "كَمْ سَاعَةً؟",
+        "english": "how many hours?",
+        "uzbek": "necha soat?"
+      },
+      {
+        "arabic": "فِي الْيَوْمِ",
+        "english": "per day",
+        "uzbek": "bir kunda"
+      },
+      {
+        "arabic": "جَمِيعٌ",
+        "english": "all",
+        "uzbek": "barcha, hamma"
+      },
+      {
+        "arabic": "حَاسُوبٌ",
+        "plural": "حَوَاسِيبُ",
+        "english": "a computer",
+        "uzbek": "kompyuter"
+      },
+      {
+        "arabic": "أَهْوَى",
+        "english": "I am fond of",
+        "uzbek": "yoqtiraman, ishqibozman"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيَّ كِتَابٍ تَخْتَارِينَ يَا مَرْيَمُ؟",
+        "english": "Which book do you choose, Maryam?",
+        "uzbek": "Qaysi kitobni tanlaysiz, Maryam?"
+      },
+      {
+        "arabic": "أَخْتَارُ كِتَابَ الْعُلُومِ.",
+        "english": "I choose the science book.",
+        "uzbek": "Fan kitobini tanlayman."
+      },
+      {
+        "arabic": "هَلْ زُرْتَ الْمَعْرِضَ؟ لَا، مَا زُرْتُهُ.",
+        "english": "Have you visited the exhibition? No, I have not.",
+        "uzbek": "Ko'rgazmaga borganmisiz? Yo'q, bormaganman."
+      },
+      {
+        "arabic": "هَيَّا بِنَا إِلَى الْمَكْتَبَةِ.",
+        "english": "Let's go to the library.",
+        "uzbek": "Ketdik, kutubxonaga."
+      },
+      {
+        "arabic": "كَمْ سَاعَةً تَدْرُسُ فِي الْيَوْمِ؟",
+        "english": "How many hours a day do you study?",
+        "uzbek": "Bir kunda necha soat o'qiysiz?"
+      },
+      {
+        "arabic": "أَدْرُسُ خَمْسَ سَاعَاتٍ فِي الْيَوْمِ.",
+        "english": "I study five hours a day.",
+        "uzbek": "Bir kunda besh soat o'qiyman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: مَاذَا ___ يَا فَاطِمَةُ؟",
+        "questionUz": "To'ldiring: مَاذَا ___ يَا فَاطِمَةُ؟",
+        "arabic": null,
+        "options": [
+          "تَقْرَأُ",
+          "تَقْرَئِينَ",
+          "يَقْرَأُ",
+          "أَقْرَأُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: كَمْ ___ تَنَامُ؟",
+        "questionUz": "To'ldiring: كَمْ ___ تَنَامُ؟",
+        "arabic": null,
+        "options": [
+          "سَاعَةً",
+          "سَاعَاتٍ",
+          "سَاعَةٌ",
+          "سَاعَةٍ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "مَا زُرْتُهُ.",
+        "options": [
+          "I have not visited it.",
+          "I visited it.",
+          "I will visit it.",
+          "What did I visit?"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "U yerga bormaganman.",
+          "U yerga borganman.",
+          "U yerga boraman.",
+          "Qayerga bordim?"
+        ]
+      },
+      {
+        "question": "How do you say \"let's go\"?",
+        "questionUz": "\"ketdik\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مَرْحَبًا",
+          "تَفَضَّلْ",
+          "شُكْرًا",
+          "هَيَّا بِنَا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: أَقْرَأُ ثَلَاثَ ___.",
+        "questionUz": "To'ldiring: أَقْرَأُ ثَلَاثَ ___.",
+        "arabic": null,
+        "options": [
+          "سَاعَةً",
+          "سَاعَاتٌ",
+          "سَاعَةٍ",
+          "سَاعَاتٍ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1048,
+    "title": "كَبِيرٌ وَصَغِيرٌ",
+    "topic": "Words: opposites and clubs",
+    "topicUz": "So'zlar: qarama-qarshi sifatlar va to'garaklar",
+    "explanation": "Learn adjectives in pairs: كَبِيرٌ – صَغِيرٌ, قَرِيبٌ – بَعِيدٌ, كَثِيرٌ – قَلِيلٌ, غَالٍ – رَخِيصٌ. غَالٍ (expensive) has lost its final ي; it comes back with الْ and in the feminine: الْغَالِي, غَالِيَةٌ. For the feminine of the others just add ة: صَغِيرَةٌ.",
+    "explanationUz": "Sifatlarni juft qilib yodlang: كَبِيرٌ – صَغِيرٌ, قَرِيبٌ – بَعِيدٌ, كَثِيرٌ – قَلِيلٌ, غَالٍ – رَخِيصٌ. غَالٍ (qimmat) so'zining oxiridagi ي tushgan; الْ bilan va muannasda u qaytadi: الْغَالِي, غَالِيَةٌ. Boshqalarining muannasi uchun ة qo'shish kifoya: صَغِيرَةٌ.",
+    "words": [
+      {
+        "arabic": "كَبِيرٌ",
+        "english": "big",
+        "uzbek": "katta",
+        "image": "big"
+      },
+      {
+        "arabic": "صَغِيرٌ",
+        "english": "small",
+        "uzbek": "kichik",
+        "image": "small"
+      },
+      {
+        "arabic": "قَرِيبٌ",
+        "english": "near",
+        "uzbek": "yaqin",
+        "image": "near"
+      },
+      {
+        "arabic": "بَعِيدٌ",
+        "english": "far",
+        "uzbek": "uzoq",
+        "image": "far"
+      },
+      {
+        "arabic": "كَثِيرٌ",
+        "english": "much, many",
+        "uzbek": "ko'p"
+      },
+      {
+        "arabic": "قَلِيلٌ",
+        "english": "little, few",
+        "uzbek": "oz, kam"
+      },
+      {
+        "arabic": "غَالٍ",
+        "english": "expensive",
+        "uzbek": "qimmat"
+      },
+      {
+        "arabic": "رَخِيصٌ",
+        "english": "cheap",
+        "uzbek": "arzon"
+      },
+      {
+        "arabic": "آيَةٌ",
+        "plural": "آيَاتٌ",
+        "english": "a verse of the Quran",
+        "uzbek": "oyat"
+      },
+      {
+        "arabic": "حَدِيثٌ",
+        "plural": "أَحَادِيثُ",
+        "english": "a hadith",
+        "uzbek": "hadis"
+      },
+      {
+        "arabic": "الصِّحَافَةُ",
+        "english": "journalism, the press",
+        "uzbek": "jurnalistika, matbuot"
+      },
+      {
+        "arabic": "الثَّقَافَةُ",
+        "english": "culture",
+        "uzbek": "madaniyat"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا الْقَلَمُ رَخِيصٌ وَذٰلِكَ الْقَلَمُ غَالٍ.",
+        "english": "This pen is cheap and that pen is expensive.",
+        "uzbek": "Bu qalam arzon, ana u qalam qimmat."
+      },
+      {
+        "arabic": "الْمَكْتَبَةُ قَرِيبَةٌ وَالْجَامِعَةُ بَعِيدَةٌ.",
+        "english": "The library is near and the university is far.",
+        "uzbek": "Kutubxona yaqin, universitet uzoq."
+      },
+      {
+        "arabic": "لَدَيَّ كُتُبٌ كَثِيرَةٌ.",
+        "english": "I have many books.",
+        "uzbek": "Menda ko'p kitob bor."
+      },
+      {
+        "arabic": "قَرَأْتُ آيَاتٍ مِنَ الْقُرْآنِ.",
+        "english": "I read verses from the Quran.",
+        "uzbek": "Qur'ondan oyatlar o'qidim."
+      },
+      {
+        "arabic": "أَخْتَارُ جَمْعِيَّةَ الصِّحَافَةِ.",
+        "english": "I choose the journalism club.",
+        "uzbek": "Jurnalistika to'garagini tanlayman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the opposite of غَالٍ?",
+        "questionUz": "غَالٍ ning aksi qaysi?",
+        "arabic": null,
+        "options": [
+          "رَخِيصٌ",
+          "كَبِيرٌ",
+          "بَعِيدٌ",
+          "كَثِيرٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"little, few\"?",
+        "questionUz": "\"oz, kam\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "كَثِيرٌ",
+          "صَغِيرٌ",
+          "قَصِيرٌ",
+          "قَلِيلٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: السَّيَّارَةُ ___.",
+        "questionUz": "To'ldiring: السَّيَّارَةُ ___.",
+        "arabic": null,
+        "options": [
+          "غَالٍ",
+          "الْغَالِي",
+          "رَخِيصٌ",
+          "غَالِيَةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْبَيْتُ قَرِيبٌ.",
+        "options": [
+          "The house is far.",
+          "The house is small.",
+          "The house is near.",
+          "The house is cheap."
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "Uy uzoq.",
+          "Uy kichik.",
+          "Uy yaqin.",
+          "Uy arzon."
+        ]
+      },
+      {
+        "question": "What is the plural of حَدِيثٌ?",
+        "questionUz": "حَدِيثٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "آيَاتٌ",
+          "حَدَائِقُ",
+          "أَحَادِيثُ",
+          "حَوَادِثُ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1049,
+    "title": "حَجْزٌ إِلَى جُدَّةَ",
+    "topic": "Dialogue: at the airline office",
+    "topicUz": "Suhbat: aviakassada",
+    "explanation": "At a ticket desk say لَدَيَّ حَجْزٌ إِلَى … (I have a booking to …) and أُرِيدُ تَأْكِيدَ الْحَجْزِ (I want to confirm the booking). الْحَجْزُ عَلَى الْخُطُوطِ … names the airline. رَقْمُ الرِّحْلَةِ is the flight number: رِحْلَةٌ means both a trip and a flight. The clerk says goodbye with رِحْلَةً سَعِيدَةً (have a good trip).",
+    "explanationUz": "Kassada لَدَيَّ حَجْزٌ إِلَى … (…ga bronim bor) va أُرِيدُ تَأْكِيدَ الْحَجْزِ (bronni tasdiqlamoqchiman) deng. الْحَجْزُ عَلَى الْخُطُوطِ … aviakompaniyani bildiradi. رَقْمُ الرِّحْلَةِ — reys raqami: رِحْلَةٌ ham safar, ham reys degani. Xodim رِحْلَةً سَعِيدَةً (oq yo'l) deb xayrlashadi.",
+    "words": [
+      {
+        "arabic": "مُوَظَّفٌ",
+        "plural": "مُوَظَّفُونَ",
+        "english": "an employee, clerk",
+        "uzbek": "xodim"
+      },
+      {
+        "arabic": "مُسَافِرٌ",
+        "plural": "مُسَافِرُونَ",
+        "english": "a traveller",
+        "uzbek": "yo'lovchi, musofir"
+      },
+      {
+        "arabic": "حَجْزٌ",
+        "english": "a booking",
+        "uzbek": "bron"
+      },
+      {
+        "arabic": "تَأْكِيدُ الْحَجْزِ",
+        "english": "confirming the booking",
+        "uzbek": "bronni tasdiqlash"
+      },
+      {
+        "arabic": "تَذْكِرَةٌ",
+        "plural": "تَذَاكِرُ",
+        "english": "a ticket",
+        "uzbek": "chipta"
+      },
+      {
+        "arabic": "خُطُوطُ الطَّيَرَانِ",
+        "english": "an airline",
+        "uzbek": "aviakompaniya"
+      },
+      {
+        "arabic": "طَائِرَةٌ",
+        "plural": "طَائِرَاتٌ",
+        "english": "an aeroplane",
+        "uzbek": "samolyot",
+        "image": "airplane"
+      },
+      {
+        "arabic": "مَطَارٌ",
+        "plural": "مَطَارَاتٌ",
+        "english": "an airport",
+        "uzbek": "aeroport",
+        "image": "airport"
+      },
+      {
+        "arabic": "رَقْمٌ",
+        "plural": "أَرْقَامٌ",
+        "english": "a number",
+        "uzbek": "raqam"
+      },
+      {
+        "arabic": "غَادَرَ / يُغَادِرُ",
+        "english": "to leave, depart",
+        "uzbek": "jo'nab ketmoq"
+      },
+      {
+        "arabic": "تَأْشِيرَةٌ",
+        "plural": "تَأْشِيرَاتٌ",
+        "english": "a visa",
+        "uzbek": "viza"
+      },
+      {
+        "arabic": "رِحْلَةً سَعِيدَةً",
+        "english": "have a good trip",
+        "uzbek": "oq yo'l"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لَدَيَّ حَجْزٌ إِلَى الْقَاهِرَةِ.",
+        "english": "I have a booking to Cairo.",
+        "uzbek": "Qohiraga bronim bor."
+      },
+      {
+        "arabic": "هَلِ التَّذْكِرَةُ مَعَكَ؟",
+        "english": "Do you have the ticket with you?",
+        "uzbek": "Chipta yoningizdami?"
+      },
+      {
+        "arabic": "نَعَمْ، هٰذِهِ تَذْكِرَتِي وَهٰذَا جَوَازِي.",
+        "english": "Yes, this is my ticket and this is my passport.",
+        "uzbek": "Ha, mana chiptam, mana pasportim."
+      },
+      {
+        "arabic": "مَتَى تُغَادِرُ الطَّائِرَةُ؟",
+        "english": "When does the plane leave?",
+        "uzbek": "Samolyot qachon uchadi?"
+      },
+      {
+        "arabic": "تُغَادِرُ السَّاعَةَ التَّاسِعَةَ صَبَاحًا.",
+        "english": "It leaves at nine in the morning.",
+        "uzbek": "Ertalab soat to'qqizda uchadi."
+      },
+      {
+        "arabic": "شُكْرًا. رِحْلَةً سَعِيدَةً!",
+        "english": "Thank you. Have a good trip!",
+        "uzbek": "Rahmat. Oq yo'l!"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"a ticket\"?",
+        "questionUz": "\"chipta\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "تَأْشِيرَةٌ",
+          "طَائِرَةٌ",
+          "حَقِيبَةٌ",
+          "تَذْكِرَةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "رِحْلَةً سَعِيدَةً!",
+        "options": [
+          "Welcome!",
+          "Where is the plane?",
+          "Have a good trip!",
+          "Happy holiday!"
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "Xush kelibsiz!",
+          "Samolyot qayerda?",
+          "Oq yo'l!",
+          "Bayram muborak!"
+        ]
+      },
+      {
+        "question": "Complete: أُرِيدُ ___ الْحَجْزِ.",
+        "questionUz": "To'ldiring: أُرِيدُ ___ الْحَجْزِ.",
+        "arabic": null,
+        "options": [
+          "تَأْكِيدُ",
+          "تَأْكِيدِ",
+          "تَأْكِيدَ",
+          "التَّأْكِيدَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the plural of تَذْكِرَةٌ?",
+        "questionUz": "تَذْكِرَةٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "تَذْكِرَتَانِ",
+          "تَذَاكِرُ",
+          "ذَاكِرَةٌ",
+          "دَفَاتِرُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "مَتَى تُغَادِرُ الطَّائِرَةُ؟",
+        "options": [
+          "Where is the airport?",
+          "When does the plane leave?",
+          "What is the flight number?",
+          "When did you travel?"
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Aeroport qayerda?",
+          "Samolyot qachon uchadi?",
+          "Reys raqami necha?",
+          "Qachon safar qildingiz?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1050,
+    "title": "جَوَازَ السَّفَرِ مِنْ فَضْلِكَ",
+    "topic": "Words: at passport control",
+    "topicUz": "So'zlar: pasport nazoratida",
+    "explanation": "The officer (ضَابِطٌ) asks هَلْ أَنْتَ قَادِمٌ لِلْعَمَلِ؟ (Are you coming for work?). Give the reason with لِـ: لِلزِّيَارَةِ, لِلدِّرَاسَةِ, لِلْعُمْرَةِ. Good wishes are said in fatha, because a verb is left out: إِقَامَةً طَيِّبَةً (have a pleasant stay), عُمْرَةً مَقْبُولَةً (may your umrah be accepted). Reply جَزَاكَ اللهُ خَيْرًا.",
+    "explanationUz": "Ofitser (ضَابِطٌ) هَلْ أَنْتَ قَادِمٌ لِلْعَمَلِ؟ (ish uchun kelyapsizmi?) deb so'raydi. Sababni لِـ bilan ayting: لِلزِّيَارَةِ, لِلدِّرَاسَةِ, لِلْعُمْرَةِ. Tilaklar fatha bilan aytiladi, chunki fe'l tushirib qoldirilgan: إِقَامَةً طَيِّبَةً (yaxshi turing), عُمْرَةً مَقْبُولَةً (umrangiz qabul bo'lsin). Javobi: جَزَاكَ اللهُ خَيْرًا.",
+    "words": [
+      {
+        "arabic": "ضَابِطٌ",
+        "plural": "ضُبَّاطٌ",
+        "english": "an officer",
+        "uzbek": "ofitser"
+      },
+      {
+        "arabic": "قَادِمٌ",
+        "plural": "قَادِمُونَ",
+        "english": "coming, arriving",
+        "uzbek": "kelayotgan"
+      },
+      {
+        "arabic": "زِيَارَةٌ",
+        "plural": "زِيَارَاتٌ",
+        "english": "a visit",
+        "uzbek": "tashrif, ziyorat"
+      },
+      {
+        "arabic": "أَقَامَ / يُقِيمُ",
+        "english": "to stay, reside",
+        "uzbek": "turmoq, istiqomat qilmoq"
+      },
+      {
+        "arabic": "فُنْدُقٌ",
+        "plural": "فَنَادِقُ",
+        "english": "a hotel",
+        "uzbek": "mehmonxona",
+        "image": "hotel"
+      },
+      {
+        "arabic": "أُسْبُوعٌ",
+        "plural": "أَسَابِيعُ",
+        "english": "a week",
+        "uzbek": "hafta"
+      },
+      {
+        "arabic": "تَأْشِيرَةُ دُخُولٍ",
+        "english": "an entry visa",
+        "uzbek": "kirish vizasi"
+      },
+      {
+        "arabic": "تَأْشِيرَةُ خُرُوجٍ",
+        "english": "an exit visa",
+        "uzbek": "chiqish vizasi"
+      },
+      {
+        "arabic": "إِقَامَةً طَيِّبَةً",
+        "english": "have a pleasant stay",
+        "uzbek": "yaxshi turing"
+      },
+      {
+        "arabic": "عُمْرَةً مَقْبُولَةً",
+        "english": "may your umrah be accepted",
+        "uzbek": "umrangiz qabul bo'lsin"
+      },
+      {
+        "arabic": "جَزَاكَ اللهُ خَيْرًا",
+        "english": "may God reward you",
+        "uzbek": "Alloh sizga yaxshilik bersin"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَنَا قَادِمٌ لِلدِّرَاسَةِ.",
+        "english": "I am coming to study.",
+        "uzbek": "O'qish uchun kelyapman."
+      },
+      {
+        "arabic": "أَيْنَ سَتُقِيمُ؟",
+        "english": "Where will you stay?",
+        "uzbek": "Qayerda turasiz?"
+      },
+      {
+        "arabic": "سَأُقِيمُ فِي فُنْدُقٍ قَرِيبٍ مِنَ الْمَطَارِ.",
+        "english": "I will stay in a hotel near the airport.",
+        "uzbek": "Aeroportga yaqin mehmonxonada turaman."
+      },
+      {
+        "arabic": "سَأُقِيمُ أُسْبُوعًا وَاحِدًا.",
+        "english": "I will stay for one week.",
+        "uzbek": "Bir hafta turaman."
+      },
+      {
+        "arabic": "هٰذِهِ تَأْشِيرَةُ الدُّخُولِ.",
+        "english": "This is the entry visa.",
+        "uzbek": "Mana kirish vizasi."
+      },
+      {
+        "arabic": "إِقَامَةً طَيِّبَةً! جَزَاكَ اللهُ خَيْرًا.",
+        "english": "Have a pleasant stay! May God reward you.",
+        "uzbek": "Yaxshi turing! Alloh sizga yaxshilik bersin."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"a hotel\"?",
+        "questionUz": "\"mehmonxona\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مَطَارٌ",
+          "بَيْتٌ",
+          "فُنْدُقٌ",
+          "مَطْعَمٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: أَنَا قَادِمٌ ___.",
+        "questionUz": "To'ldiring: أَنَا قَادِمٌ ___.",
+        "arabic": null,
+        "options": [
+          "الزِّيَارَةُ",
+          "لِلزِّيَارَةِ",
+          "زِيَارَةٌ",
+          "لِلزِّيَارَةُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "سَأُقِيمُ أُسْبُوعًا.",
+        "options": [
+          "I will travel in a week.",
+          "I will stay a week.",
+          "I stayed a week.",
+          "I will stay a month."
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Bir haftadan keyin ketaman.",
+          "Bir hafta turaman.",
+          "Bir hafta turdim.",
+          "Bir oy turaman."
+        ]
+      },
+      {
+        "question": "What is the plural of أُسْبُوعٌ?",
+        "questionUz": "أُسْبُوعٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "أَسَابِيعُ",
+          "أَسْبَابٌ",
+          "سَبْعَةٌ",
+          "أَيَّامٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"an entry visa\"?",
+        "questionUz": "\"kirish vizasi\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "تَأْشِيرَةُ دُخُولٍ",
+          "تَأْشِيرَةُ خُرُوجٍ",
+          "جَوَازُ سَفَرٍ",
+          "بَابُ الدُّخُولِ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1051,
+    "title": "أَيْنَ حَقِيبَتِي؟",
+    "topic": "Grammar: \"here it is\", قَادِمٌ / قَادِمَةٌ, كَمْ يَوْمًا",
+    "topicUz": "Grammatika: \"mana u\", قَادِمٌ / قَادِمَةٌ, كَمْ يَوْمًا",
+    "explanation": "To hand over exactly the thing asked for, put the pronoun in the middle: هٰذَا هُوَ الْجَوَازُ, هٰذِهِ هِيَ التَّذْكِرَةُ. A non-human plural is treated as feminine singular: هٰذِهِ هِيَ التَّذَاكِرُ. قَادِمٌ works like an adjective, so a woman says أَنَا قَادِمَةٌ مِنْ …. مَا لَوْنُ الْحَقِيبَةِ؟ asks the colour; answer لَوْنُهَا أَسْوَدُ: the colour follows لَوْنٌ, which is masculine.",
+    "explanationUz": "So'ralgan narsaning aynan o'zini ko'rsatish uchun o'rtaga olmosh qo'yiladi: هٰذَا هُوَ الْجَوَازُ, هٰذِهِ هِيَ التَّذْكِرَةُ. Inson bo'lmagan ko'plik muannas birlik hisoblanadi: هٰذِهِ هِيَ التَّذَاكِرُ. قَادِمٌ sifat kabi o'zgaradi, ayol أَنَا قَادِمَةٌ مِنْ … deydi. مَا لَوْنُ الْحَقِيبَةِ؟ rangni so'raydi; javobi لَوْنُهَا أَسْوَدُ: rang muzakkar لَوْنٌ so'ziga moslashadi.",
+    "words": [
+      {
+        "arabic": "حَقِيبَةٌ",
+        "plural": "حَقَائِبُ",
+        "english": "a bag, suitcase",
+        "uzbek": "sumka, chamadon",
+        "image": "bag"
+      },
+      {
+        "arabic": "لَوْنٌ",
+        "plural": "أَلْوَانٌ",
+        "english": "a colour",
+        "uzbek": "rang"
+      },
+      {
+        "arabic": "لَوْنُهَا",
+        "english": "its colour",
+        "uzbek": "uning rangi"
+      },
+      {
+        "arabic": "فَقَدَ / يَفْقِدُ",
+        "english": "to lose",
+        "uzbek": "yo'qotmoq"
+      },
+      {
+        "arabic": "فَتَحَ / يَفْتَحُ",
+        "english": "to open",
+        "uzbek": "ochmoq",
+        "image": "opened"
+      },
+      {
+        "arabic": "هٰذِهِ هِيَ",
+        "english": "here it is (feminine)",
+        "uzbek": "mana shu (muannas)"
+      },
+      {
+        "arabic": "قَادِمَةٌ",
+        "english": "coming (feminine)",
+        "uzbek": "kelayotgan (ayol)"
+      },
+      {
+        "arabic": "كَمْ يَوْمًا؟",
+        "english": "how many days?",
+        "uzbek": "necha kun?"
+      },
+      {
+        "arabic": "مَلَابِسُ",
+        "english": "clothes",
+        "uzbek": "kiyim-kechak"
+      },
+      {
+        "arabic": "اِبْنٌ",
+        "plural": "أَبْنَاءٌ",
+        "english": "a son",
+        "uzbek": "o'g'il"
+      },
+      {
+        "arabic": "بِنْتٌ",
+        "plural": "بَنَاتٌ",
+        "english": "a daughter, girl",
+        "uzbek": "qiz",
+        "image": "girl"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فَقَدْتُ حَقِيبَتِي فِي الْمَطَارِ.",
+        "english": "I lost my bag at the airport.",
+        "uzbek": "Aeroportda sumkamni yo'qotdim."
+      },
+      {
+        "arabic": "مَا لَوْنُ الْحَقِيبَةِ؟ لَوْنُهَا أَزْرَقُ.",
+        "english": "What colour is the bag? It is blue.",
+        "uzbek": "Sumkaning rangi qanday? Ko'k."
+      },
+      {
+        "arabic": "مَاذَا فِي الْحَقِيبَةِ؟ فِيهَا مَلَابِسُ وَكُتُبٌ.",
+        "english": "What is in the bag? There are clothes and books in it.",
+        "uzbek": "Sumkada nima bor? Unda kiyim va kitoblar bor."
+      },
+      {
+        "arabic": "هٰذِهِ هِيَ حَقِيبَتِي!",
+        "english": "This is my bag!",
+        "uzbek": "Mana shu mening sumkam!"
+      },
+      {
+        "arabic": "مِنْ أَيْنَ أَنْتِ قَادِمَةٌ؟",
+        "english": "Where are you coming from? (to a woman)",
+        "uzbek": "Qayerdan kelyapsiz? (ayolga)"
+      },
+      {
+        "arabic": "كَمْ يَوْمًا سَتُقِيمُ ابْنَتُكَ هُنَا؟",
+        "english": "How many days will your daughter stay here?",
+        "uzbek": "Qizingiz bu yerda necha kun turadi?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: هٰذِهِ ___ التَّذَاكِرُ.",
+        "questionUz": "To'ldiring: هٰذِهِ ___ التَّذَاكِرُ.",
+        "arabic": null,
+        "options": [
+          "هُوَ",
+          "هِيَ",
+          "هُمْ",
+          "أَنْتَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: مِنْ أَيْنَ أَنْتِ ___؟",
+        "questionUz": "To'ldiring: مِنْ أَيْنَ أَنْتِ ___؟",
+        "arabic": null,
+        "options": [
+          "قَادِمَةٌ",
+          "قَادِمٌ",
+          "قَادِمُونَ",
+          "قَادِمَةً"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: كَمْ ___ سَتُقِيمُ هُنَا؟",
+        "questionUz": "To'ldiring: كَمْ ___ سَتُقِيمُ هُنَا؟",
+        "arabic": null,
+        "options": [
+          "يَوْمًا",
+          "أَيَّامٍ",
+          "يَوْمٌ",
+          "الْيَوْمُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "فَقَدْتُ حَقِيبَتِي.",
+        "options": [
+          "I opened my bag.",
+          "I found my bag.",
+          "My bag is blue.",
+          "I lost my bag."
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Sumkamni ochdim.",
+          "Sumkamni topdim.",
+          "Sumkam ko'k.",
+          "Sumkamni yo'qotdim."
+        ]
+      },
+      {
+        "question": "How do you say \"its colour is black (the bag)\"?",
+        "questionUz": "\"uning rangi qora (sumka)\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "لَوْنُهُ أَبْيَضُ",
+          "لَوْنُهَا أَحْمَرُ",
+          "حَقِيبَةٌ كَبِيرَةٌ",
+          "لَوْنُهَا أَسْوَدُ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1052,
+    "title": "شَمَالٌ وَجَنُوبٌ",
+    "topic": "Words: directions and nationalities",
+    "topicUz": "So'zlar: tomonlar va millatlar",
+    "explanation": "The directions work like other place words: جَنُوبَ الْمَدِينَةِ (south of the city). To make a nationality, add ـِيٌّ to the country, or ـِيَّةٌ for a woman: قَطَرُ – قَطَرِيٌّ – قَطَرِيَّةٌ. If the country ends in ا or ة, drop that ending first: مَالِيزِيَا – مَالِيزِيٌّ.",
+    "explanationUz": "Tomonlar ham boshqa o'rin so'zlari kabi ishlatiladi: جَنُوبَ الْمَدِينَةِ (shahar janubida). Millat yasash uchun mamlakat nomiga ـِيٌّ, ayol uchun ـِيَّةٌ qo'shiladi: قَطَرُ – قَطَرِيٌّ – قَطَرِيَّةٌ. Nom ا yoki ة bilan tugasa, avval u tushiriladi: مَالِيزِيَا – مَالِيزِيٌّ.",
+    "words": [
+      {
+        "arabic": "شَمَالٌ",
+        "english": "north",
+        "uzbek": "shimol"
+      },
+      {
+        "arabic": "جَنُوبٌ",
+        "english": "south",
+        "uzbek": "janub"
+      },
+      {
+        "arabic": "شَرْقٌ",
+        "english": "east",
+        "uzbek": "sharq",
+        "image": "east"
+      },
+      {
+        "arabic": "غَرْبٌ",
+        "english": "west",
+        "uzbek": "g'arb",
+        "image": "west"
+      },
+      {
+        "arabic": "سُعُودِيٌّ",
+        "plural": "سُعُودِيُّونَ",
+        "english": "Saudi",
+        "uzbek": "saudiyalik"
+      },
+      {
+        "arabic": "أُوزْبَكِيٌّ",
+        "english": "Uzbek",
+        "uzbek": "o'zbek, o'zbekistonlik"
+      },
+      {
+        "arabic": "مَالِيزِيٌّ",
+        "plural": "مَالِيزِيُّونَ",
+        "english": "Malaysian",
+        "uzbek": "malayziyalik"
+      },
+      {
+        "arabic": "إِنْدُونِيسِيٌّ",
+        "plural": "إِنْدُونِيسِيُّونَ",
+        "english": "Indonesian",
+        "uzbek": "indoneziyalik"
+      },
+      {
+        "arabic": "قَطَرِيٌّ",
+        "plural": "قَطَرِيُّونَ",
+        "english": "Qatari",
+        "uzbek": "qatarlik"
+      },
+      {
+        "arabic": "هِنْدِيٌّ",
+        "plural": "هُنُودٌ",
+        "english": "Indian",
+        "uzbek": "hindistonlik"
+      },
+      {
+        "arabic": "بَاكِسْتَانِيٌّ",
+        "plural": "بَاكِسْتَانِيُّونَ",
+        "english": "Pakistani",
+        "uzbek": "pokistonlik"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "الْيَمَنُ جَنُوبَ السُّعُودِيَّةِ.",
+        "english": "Yemen is south of Saudi Arabia.",
+        "uzbek": "Yaman Saudiyaning janubida."
+      },
+      {
+        "arabic": "الْمَطَارُ شَرْقَ الْمَدِينَةِ.",
+        "english": "The airport is east of the city.",
+        "uzbek": "Aeroport shaharning sharqida."
+      },
+      {
+        "arabic": "أَنَا أُوزْبَكِيٌّ، وَصَدِيقِي مَالِيزِيٌّ.",
+        "english": "I am Uzbek, and my friend is Malaysian.",
+        "uzbek": "Men o'zbekman, do'stim malayziyalik."
+      },
+      {
+        "arabic": "هَلْ هِيَ قَطَرِيَّةٌ؟ لَا، هِيَ سُعُودِيَّةٌ.",
+        "english": "Is she Qatari? No, she is Saudi.",
+        "uzbek": "U qatarlikmi? Yo'q, saudiyalik."
+      },
+      {
+        "arabic": "الشَّمْسُ فِي الشَّرْقِ صَبَاحًا.",
+        "english": "The sun is in the east in the morning.",
+        "uzbek": "Quyosh ertalab sharqda bo'ladi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"south\"?",
+        "questionUz": "\"janub\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "جَنُوبٌ",
+          "شَمَالٌ",
+          "شَرْقٌ",
+          "غَرْبٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: صَدِيقَتِي ___.",
+        "questionUz": "To'ldiring: صَدِيقَتِي ___.",
+        "arabic": null,
+        "options": [
+          "إِنْدُونِيسِيٌّ",
+          "إِنْدُونِيسِيَا",
+          "إِنْدُونِيسِيُّونَ",
+          "إِنْدُونِيسِيَّةٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the opposite of شَرْقٌ?",
+        "questionUz": "شَرْقٌ ning aksi qaysi?",
+        "arabic": null,
+        "options": [
+          "جَنُوبٌ",
+          "شَمَالٌ",
+          "يَمِينٌ",
+          "غَرْبٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What is the plural of هِنْدِيٌّ?",
+        "questionUz": "هِنْدِيٌّ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "هِنْدِيَّةٌ",
+          "الْهِنْدُ",
+          "هُنُودٌ",
+          "هِنْدَاتٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْمَدْرَسَةُ غَرْبَ الْبَيْتِ.",
+        "options": [
+          "The school is east of the house.",
+          "The house is far from the school.",
+          "The school is west of the house.",
+          "The school is behind the house."
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "Maktab uyning sharqida.",
+          "Uy maktabdan uzoq.",
+          "Maktab uyning g'arbida.",
+          "Maktab uyning orqasida."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1053,
+    "title": "رَمَضَانُ فِي مَكَّةَ",
+    "topic": "Dialogue: Ramadan in Makkah",
+    "topicUz": "Suhbat: Makkada Ramazon",
+    "explanation": "Months follow شَهْرٌ in an idafa: فِي شَهْرِ رَمَضَانَ; رَمَضَانُ takes no tanwin, so it has fatha here. طَافَ حَوْلَ means to walk around: أَطُوفُ حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ. A feeling is said with شَعَرَ بِـ: أَشْعُرُ بِالسُّرُورِ (I feel joy), and the question is بِمَ تَشْعُرُ؟.",
+    "explanationUz": "Oy nomi شَهْرٌ bilan izofa bo'ladi: فِي شَهْرِ رَمَضَانَ; رَمَضَانُ tanvin olmaydi, shuning uchun bu yerda fatha bilan keladi. طَافَ حَوْلَ — atrofida aylanmoq: أَطُوفُ حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ. His-tuyg'u شَعَرَ بِـ bilan aytiladi: أَشْعُرُ بِالسُّرُورِ (xursandchilik his qilaman), savoli: بِمَ تَشْعُرُ؟",
+    "words": [
+      {
+        "arabic": "شَهْرُ رَمَضَانَ",
+        "english": "the month of Ramadan",
+        "uzbek": "Ramazon oyi",
+        "image": "calendar"
+      },
+      {
+        "arabic": "اِعْتَمَرَ / يَعْتَمِرُ",
+        "english": "to perform umrah",
+        "uzbek": "umra qilmoq"
+      },
+      {
+        "arabic": "صَامَ / يَصُومُ",
+        "english": "to fast",
+        "uzbek": "ro'za tutmoq"
+      },
+      {
+        "arabic": "طَافَ / يَطُوفُ",
+        "english": "to walk around, do tawaf",
+        "uzbek": "tavof qilmoq"
+      },
+      {
+        "arabic": "حَوْلَ",
+        "english": "around",
+        "uzbek": "atrofida"
+      },
+      {
+        "arabic": "الْكَعْبَةُ",
+        "english": "the Kaaba",
+        "uzbek": "Ka'ba",
+        "image": "kaaba"
+      },
+      {
+        "arabic": "شَوْطٌ",
+        "plural": "أَشْوَاطٌ",
+        "english": "a round, lap",
+        "uzbek": "aylanish, shavt"
+      },
+      {
+        "arabic": "رَكْعَةٌ",
+        "plural": "رَكَعَاتٌ",
+        "english": "a unit of prayer",
+        "uzbek": "rakat"
+      },
+      {
+        "arabic": "مَقَامُ إِبْرَاهِيمَ",
+        "english": "the Station of Abraham",
+        "uzbek": "Maqomi Ibrohim"
+      },
+      {
+        "arabic": "عِيدٌ",
+        "plural": "أَعْيَادٌ",
+        "english": "a festival, Eid",
+        "uzbek": "hayit, bayram"
+      },
+      {
+        "arabic": "شَعَرَ / يَشْعُرُ",
+        "english": "to feel",
+        "uzbek": "his qilmoq"
+      },
+      {
+        "arabic": "سُرُورٌ",
+        "english": "joy",
+        "uzbek": "xursandchilik"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيْنَ تَقْضِي شَهْرَ رَمَضَانَ؟",
+        "english": "Where do you spend the month of Ramadan?",
+        "uzbek": "Ramazon oyini qayerda o'tkazasiz?"
+      },
+      {
+        "arabic": "أَقْضِيهِ مَعَ أُسْرَتِي فِي مَكَّةَ.",
+        "english": "I spend it with my family in Makkah.",
+        "uzbek": "Uni oilam bilan Makkada o'tkazaman."
+      },
+      {
+        "arabic": "مَاذَا تَفْعَلُونَ هُنَاكَ؟",
+        "english": "What do you do there?",
+        "uzbek": "U yerda nima qilasizlar?"
+      },
+      {
+        "arabic": "نَصُومُ وَنَعْتَمِرُ وَنَقْرَأُ الْقُرْآنَ.",
+        "english": "We fast, perform umrah and read the Quran.",
+        "uzbek": "Ro'za tutamiz, umra qilamiz va Qur'on o'qiymiz."
+      },
+      {
+        "arabic": "يَطُوفُ النَّاسُ حَوْلَ الْكَعْبَةِ.",
+        "english": "People walk around the Kaaba.",
+        "uzbek": "Odamlar Ka'ba atrofida tavof qiladi."
+      },
+      {
+        "arabic": "أَشْعُرُ بِالسُّرُورِ فِي الْعِيدِ.",
+        "english": "I feel joy at Eid.",
+        "uzbek": "Hayitda xursandchilik his qilaman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"to fast\"?",
+        "questionUz": "\"ro'za tutmoq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "طَافَ / يَطُوفُ",
+          "نَامَ / يَنَامُ",
+          "زَارَ / يَزُورُ",
+          "صَامَ / يَصُومُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: يَطُوفُ الْحَاجُّ ___ الْكَعْبَةِ.",
+        "questionUz": "To'ldiring: يَطُوفُ الْحَاجُّ ___ الْكَعْبَةِ.",
+        "arabic": null,
+        "options": [
+          "تَحْتَ",
+          "فَوْقَ",
+          "حَوْلَ",
+          "عَنِ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "أَشْعُرُ بِالسُّرُورِ.",
+        "options": [
+          "I feel cold.",
+          "I feel pain.",
+          "I feel joy.",
+          "I am hungry."
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "Sovuq qotyapman.",
+          "Og'riq his qilaman.",
+          "Xursandchilik his qilaman.",
+          "Qornim och."
+        ]
+      },
+      {
+        "question": "What is the plural of شَوْطٌ?",
+        "questionUz": "شَوْطٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "شُهُورٌ",
+          "أَشْوَاطٌ",
+          "أَسْوَاقٌ",
+          "شَوَاطِئُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: أَصُومُ فِي شَهْرِ ___.",
+        "questionUz": "To'ldiring: أَصُومُ فِي شَهْرِ ___.",
+        "arabic": null,
+        "options": [
+          "رَمَضَانُ",
+          "رَمَضَانَ",
+          "رَمَضَانٍ",
+          "رَمَضَانٌ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 1054,
+    "title": "أَعْمَالُ الْعُمْرَةِ وَالْحَجِّ",
+    "topic": "Words: the steps of umrah and hajj",
+    "topicUz": "So'zlar: umra va haj amallari",
+    "explanation": "Umrah in order: ihram at the مِيقَاتٌ and the talbiyah (يُلَبِّي), طَوَافٌ, two rak'ahs, السَّعْيُ between الصَّفَا and الْمَرْوَةُ, then shaving or cutting the hair (يَحْلِقُ). The days of hajj: عَرَفَةُ on the ninth of Dhul-Hijjah, the night at مُزْدَلِفَةُ, then مِنًى, where pilgrims throw stones at الْجَمْرَةُ الْكُبْرَى. طَوَافُ الْوَدَاعِ is the last act before leaving Makkah.",
+    "explanationUz": "Umra tartibi: مِيقَاتٌ da ehrom va talbiya (يُلَبِّي), طَوَافٌ, ikki rakat namoz, الصَّفَا va الْمَرْوَةُ orasida sa'y (السَّعْيُ), so'ng soch oldirish yoki qisqartirish (يَحْلِقُ — sochini oldiradi). Haj kunlari: Zulhijjaning to'qqizinchisida عَرَفَةُ, tunda مُزْدَلِفَةُ, keyin مِنًى, u yerda الْجَمْرَةُ الْكُبْرَى ga tosh otiladi. طَوَافُ الْوَدَاعِ — Makkadan ketishdan oldingi oxirgi amal.",
+    "words": [
+      {
+        "arabic": "الْمِيقَاتُ",
+        "english": "the place where ihram begins",
+        "uzbek": "miqot"
+      },
+      {
+        "arabic": "مَلَابِسُ الْإِحْرَامِ",
+        "english": "ihram clothes",
+        "uzbek": "ehrom kiyimi",
+        "image": "pilgrim"
+      },
+      {
+        "arabic": "لَبَّى / يُلَبِّي",
+        "english": "to say the talbiyah",
+        "uzbek": "talbiya aytmoq"
+      },
+      {
+        "arabic": "سَعَى / يَسْعَى",
+        "english": "to walk between Safa and Marwah",
+        "uzbek": "sa'y qilmoq"
+      },
+      {
+        "arabic": "الصَّفَا وَالْمَرْوَةُ",
+        "english": "Safa and Marwah",
+        "uzbek": "Safo va Marva"
+      },
+      {
+        "arabic": "حَلَقَ / يَحْلِقُ",
+        "english": "to shave",
+        "uzbek": "soch oldirmoq"
+      },
+      {
+        "arabic": "عَرَفَةُ",
+        "english": "Arafah",
+        "uzbek": "Arafot"
+      },
+      {
+        "arabic": "مُزْدَلِفَةُ",
+        "english": "Muzdalifah",
+        "uzbek": "Muzdalifa"
+      },
+      {
+        "arabic": "مِنًى",
+        "english": "Mina",
+        "uzbek": "Mino"
+      },
+      {
+        "arabic": "رَمَى / يَرْمِي",
+        "english": "to throw",
+        "uzbek": "otmoq, uloqtirmoq"
+      },
+      {
+        "arabic": "الْجَمْرَةُ الْكُبْرَى",
+        "english": "the great Jamrah",
+        "uzbek": "katta jamra"
+      },
+      {
+        "arabic": "ذَبَحَ / يَذْبَحُ",
+        "english": "to slaughter",
+        "uzbek": "so'ymoq"
+      },
+      {
+        "arabic": "الْهَدْيُ",
+        "english": "the hajj sacrifice",
+        "uzbek": "hady, haj qurbonligi"
+      },
+      {
+        "arabic": "طَوَافُ الْإِفَاضَةِ",
+        "english": "the main tawaf of hajj",
+        "uzbek": "ifoza tavofi"
+      },
+      {
+        "arabic": "طَوَافُ الْوَدَاعِ",
+        "english": "the farewell tawaf",
+        "uzbek": "vido tavofi"
+      },
+      {
+        "arabic": "الْوُقُوفُ بِعَرَفَةَ",
+        "english": "the standing at Arafah",
+        "uzbek": "Arafotda turish (vuquf)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "يَلْبَسُ الْحَاجُّ مَلَابِسَ الْإِحْرَامِ فِي الْمِيقَاتِ.",
+        "english": "The pilgrim puts on ihram clothes at the miqat.",
+        "uzbek": "Hoji miqotda ehrom kiyimini kiyadi."
+      },
+      {
+        "arabic": "نَسْعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ.",
+        "english": "We walk between Safa and Marwah.",
+        "uzbek": "Safo va Marva orasida sa'y qilamiz."
+      },
+      {
+        "arabic": "الْحُجَّاجُ فِي عَرَفَةَ الْيَوْمَ.",
+        "english": "The pilgrims are at Arafah today.",
+        "uzbek": "Hojilar bugun Arafotda."
+      },
+      {
+        "arabic": "نَرْمِي الْجَمْرَةَ الْكُبْرَى فِي مِنًى.",
+        "english": "We stone the great Jamrah at Mina.",
+        "uzbek": "Minoda katta jamraga tosh otamiz."
+      },
+      {
+        "arabic": "طَوَافُ الْوَدَاعِ قَبْلَ السَّفَرِ.",
+        "english": "The farewell tawaf is before the journey.",
+        "uzbek": "Vido tavofi safardan oldin bo'ladi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where does the pilgrim put on ihram?",
+        "questionUz": "Hoji ehromni qayerda kiyadi?",
+        "arabic": null,
+        "options": [
+          "فِي مُزْدَلِفَةَ",
+          "فِي مِنًى",
+          "فِي الْمِيقَاتِ",
+          "فِي عَرَفَةَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: نَسْعَى بَيْنَ الصَّفَا وَ___.",
+        "questionUz": "To'ldiring: نَسْعَى بَيْنَ الصَّفَا وَ___.",
+        "arabic": null,
+        "options": [
+          "الْمَرْوَةُ",
+          "الْمَرْوَةِ",
+          "الْمَرْوَةَ",
+          "مَرْوَةٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "طَوَافُ الْوَدَاعِ",
+        "options": [
+          "the main tawaf of hajj",
+          "the farewell tawaf",
+          "walking between Safa and Marwah",
+          "the hajj sacrifice"
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "ifoza tavofi",
+          "vido tavofi",
+          "Safo va Marva orasidagi sa'y",
+          "haj qurbonligi"
+        ]
+      },
+      {
+        "question": "How do you say \"to throw\"?",
+        "questionUz": "\"otmoq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "رَمَى / يَرْمِي",
+          "سَعَى / يَسْعَى",
+          "ذَبَحَ / يَذْبَحُ",
+          "حَلَقَ / يَحْلِقُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "يَحْلِقُ رَأْسَهُ.",
+        "options": [
+          "He shaves his head.",
+          "He washes his head.",
+          "He covers his head.",
+          "He raises his head."
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "U sochini oldiradi.",
+          "U boshini yuvadi.",
+          "U boshini yopadi.",
+          "U boshini ko'taradi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1055,
+    "title": "طُفْتُ وَصَلَّيْتُ",
+    "topic": "Grammar: past verbs with a weak letter, the dual object",
+    "topicUz": "Grammatika: o'zagida zaif harf bor fe'llar, ikkilik",
+    "explanation": "Verbs with a long ا in the middle lose it when you add ـتُ: طَافَ – طُفْتُ, زَارَ – زُرْتُ, صَامَ – صُمْتُ. Verbs ending in ى change it to يْ: صَلَّى – صَلَّيْتُ, سَعَى – سَعَيْتُ. \"Two\" is said with an ending, not a number: subject رَكْعَتَانِ, object رَكْعَتَيْنِ: صَلَّيْتُ رَكْعَتَيْنِ. After كَمْ use the singular: كَمْ شَوْطًا طُفْتَ؟ سَبْعَةَ أَشْوَاطٍ.",
+    "explanationUz": "O'rtasida cho'ziq ا bo'lgan fe'llar ـتُ qo'shilganda uni yo'qotadi: طَافَ – طُفْتُ, زَارَ – زُرْتُ, صَامَ – صُمْتُ. ى bilan tugaganlarida u يْ ga aylanadi: صَلَّى – صَلَّيْتُ, سَعَى – سَعَيْتُ. \"Ikkita\" son bilan emas, qo'shimcha bilan aytiladi: ega bo'lsa رَكْعَتَانِ, to'ldiruvchi bo'lsa رَكْعَتَيْنِ: صَلَّيْتُ رَكْعَتَيْنِ. كَمْ dan keyin birlik keladi: كَمْ شَوْطًا طُفْتَ؟ سَبْعَةَ أَشْوَاطٍ.",
+    "words": [
+      {
+        "arabic": "طُفْتُ",
+        "english": "I did tawaf",
+        "uzbek": "tavof qildim"
+      },
+      {
+        "arabic": "سَعَيْتُ",
+        "english": "I did the sa'y",
+        "uzbek": "sa'y qildim"
+      },
+      {
+        "arabic": "صَلَّيْتُ",
+        "english": "I prayed",
+        "uzbek": "namoz o'qidim"
+      },
+      {
+        "arabic": "رَكْعَتَيْنِ",
+        "english": "two rak'ahs (object)",
+        "uzbek": "ikki rakat (to'ldiruvchi)"
+      },
+      {
+        "arabic": "وَصَلَ / يَصِلُ",
+        "english": "to arrive",
+        "uzbek": "yetib bormoq"
+      },
+      {
+        "arabic": "لَبِسَ / يَلْبَسُ",
+        "english": "to wear, put on",
+        "uzbek": "kiymoq"
+      },
+      {
+        "arabic": "خَلَعَ / يَخْلَعُ",
+        "english": "to take off",
+        "uzbek": "yechmoq"
+      },
+      {
+        "arabic": "رَأْسٌ",
+        "plural": "رُؤُوسٌ",
+        "english": "a head",
+        "uzbek": "bosh",
+        "image": "head"
+      },
+      {
+        "arabic": "بِمَ؟",
+        "english": "with what?",
+        "uzbek": "nima bilan?, nimani?"
+      },
+      {
+        "arabic": "شُرُوقُ الشَّمْسِ",
+        "english": "sunrise",
+        "uzbek": "quyosh chiqishi",
+        "image": "sun"
+      },
+      {
+        "arabic": "غُرُوبُ الشَّمْسِ",
+        "english": "sunset",
+        "uzbek": "quyosh botishi"
+      },
+      {
+        "arabic": "الزَّوَالُ",
+        "english": "midday, after the zenith",
+        "uzbek": "zavol, tush vaqti"
+      },
+      {
+        "arabic": "جَمْعًا وَقَصْرًا",
+        "english": "joined and shortened (prayers)",
+        "uzbek": "jamlab va qisqartirib (namoz)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَتَى وَصَلْتَ إِلَى مَكَّةَ؟",
+        "english": "When did you arrive in Makkah?",
+        "uzbek": "Makkaga qachon yetib keldingiz?"
+      },
+      {
+        "arabic": "وَصَلْتُ قَبْلَ غُرُوبِ الشَّمْسِ.",
+        "english": "I arrived before sunset.",
+        "uzbek": "Quyosh botishidan oldin yetib keldim."
+      },
+      {
+        "arabic": "طُفْتُ سَبْعَةَ أَشْوَاطٍ.",
+        "english": "I went around seven times.",
+        "uzbek": "Yetti marta aylandim."
+      },
+      {
+        "arabic": "صَلَّيْتُ رَكْعَتَيْنِ فِي الْمَسْجِدِ.",
+        "english": "I prayed two rak'ahs in the mosque.",
+        "uzbek": "Masjidda ikki rakat namoz o'qidim."
+      },
+      {
+        "arabic": "زُرْتُ الْمَسْجِدَ النَّبَوِيَّ.",
+        "english": "I visited the Prophet's Mosque.",
+        "uzbek": "Masjidi Nabaviyni ziyorat qildim."
+      },
+      {
+        "arabic": "قَرَأْتُ كِتَابَيْنِ فِي هٰذَا الْأُسْبُوعِ.",
+        "english": "I read two books this week.",
+        "uzbek": "Bu hafta ikkita kitob o'qidim."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"I visited\" from زَارَ?",
+        "questionUz": "زَارَ dan \"ziyorat qildim\" qanday bo'ladi?",
+        "arabic": null,
+        "options": [
+          "زَارْتُ",
+          "زُرْتُ",
+          "زَارَتْ",
+          "أَزُورُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: صَلَّيْتُ ___.",
+        "questionUz": "To'ldiring: صَلَّيْتُ ___.",
+        "arabic": null,
+        "options": [
+          "رَكْعَتَيْنِ",
+          "رَكْعَتَانِ",
+          "رَكْعَةٌ",
+          "رَكَعَاتٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: كَمْ ___ طُفْتَ؟",
+        "questionUz": "To'ldiring: كَمْ ___ طُفْتَ؟",
+        "arabic": null,
+        "options": [
+          "شَوْطًا",
+          "أَشْوَاطٍ",
+          "شَوْطٌ",
+          "الشَّوْطُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"I prayed\"?",
+        "questionUz": "\"namoz o'qidim\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "صَلَّى",
+          "أُصَلِّي",
+          "صُمْتُ",
+          "صَلَّيْتُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "غُرُوبُ الشَّمْسِ",
+        "options": [
+          "sunrise",
+          "midday",
+          "midnight",
+          "sunset"
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "quyosh chiqishi",
+          "tush vaqti",
+          "yarim tun",
+          "quyosh botishi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1056,
+    "title": "أَحَدَ عَشَرَ",
+    "topic": "Words: numbers 11–19",
+    "topicUz": "So'zlar: 11–19 sonlari",
+    "explanation": "From 11 to 19 both parts always end in fatha, in every case; only the first part of 12 changes (اِثْنَا عَشَرَ, but اِثْنَيْ عَشَرَ as an object or after a preposition). These are the forms for a masculine noun. The noun after them is singular with fatha: أَحَدَ عَشَرَ كِتَابًا. In 13–19 the first part takes ة with a masculine noun: ثَلَاثَةَ عَشَرَ طَالِبًا, but ثَلَاثَ عَشْرَةَ طَالِبَةً. \"The twelfth day\" is الْيَوْمُ الثَّانِي عَشَرَ.",
+    "explanationUz": "11 dan 19 gacha ikkala qism ham har doim fatha bilan tugaydi; faqat 12 ning birinchi qismi o'zgaradi (اِثْنَا عَشَرَ, to'ldiruvchi bo'lsa yoki predlogdan keyin اِثْنَيْ عَشَرَ). Bu yerdagi shakllar muzakkar ot uchun. Sanalgan ot birlikda, fatha bilan: أَحَدَ عَشَرَ كِتَابًا. 13–19 da muzakkar ot bilan birinchi qism ة oladi: ثَلَاثَةَ عَشَرَ طَالِبًا, muannasda esa ثَلَاثَ عَشْرَةَ طَالِبَةً. \"O'n ikkinchi kun\" — الْيَوْمُ الثَّانِي عَشَرَ.",
+    "words": [
+      {
+        "arabic": "أَحَدَ عَشَرَ",
+        "english": "eleven",
+        "uzbek": "o'n bir"
+      },
+      {
+        "arabic": "اِثْنَا عَشَرَ",
+        "english": "twelve",
+        "uzbek": "o'n ikki"
+      },
+      {
+        "arabic": "ثَلَاثَةَ عَشَرَ",
+        "english": "thirteen",
+        "uzbek": "o'n uch"
+      },
+      {
+        "arabic": "أَرْبَعَةَ عَشَرَ",
+        "english": "fourteen",
+        "uzbek": "o'n to'rt"
+      },
+      {
+        "arabic": "خَمْسَةَ عَشَرَ",
+        "english": "fifteen",
+        "uzbek": "o'n besh"
+      },
+      {
+        "arabic": "سِتَّةَ عَشَرَ",
+        "english": "sixteen",
+        "uzbek": "o'n olti"
+      },
+      {
+        "arabic": "سَبْعَةَ عَشَرَ",
+        "english": "seventeen",
+        "uzbek": "o'n yetti"
+      },
+      {
+        "arabic": "ثَمَانِيَةَ عَشَرَ",
+        "english": "eighteen",
+        "uzbek": "o'n sakkiz"
+      },
+      {
+        "arabic": "تِسْعَةَ عَشَرَ",
+        "english": "nineteen",
+        "uzbek": "o'n to'qqiz"
+      },
+      {
+        "arabic": "الثَّانِي عَشَرَ",
+        "english": "the twelfth",
+        "uzbek": "o'n ikkinchi"
+      },
+      {
+        "arabic": "الثَّالِثَ عَشَرَ",
+        "english": "the thirteenth",
+        "uzbek": "o'n uchinchi"
+      },
+      {
+        "arabic": "رَجُلٌ",
+        "plural": "رِجَالٌ",
+        "english": "a man",
+        "uzbek": "erkak kishi",
+        "image": "man"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فِي الصَّفِّ خَمْسَةَ عَشَرَ طَالِبًا.",
+        "english": "There are fifteen students in the class.",
+        "uzbek": "Sinfda o'n beshta talaba bor."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ أَحَدَ عَشَرَ قَلَمًا.",
+        "english": "I bought eleven pens.",
+        "uzbek": "O'n bitta qalam sotib oldim."
+      },
+      {
+        "arabic": "فِي السَّنَةِ اثْنَا عَشَرَ شَهْرًا.",
+        "english": "There are twelve months in a year.",
+        "uzbek": "Bir yilda o'n ikki oy bor."
+      },
+      {
+        "arabic": "سَنُسَافِرُ فِي الْيَوْمِ الثَّالِثَ عَشَرَ.",
+        "english": "We will travel on the thirteenth day.",
+        "uzbek": "O'n uchinchi kuni safarga chiqamiz."
+      },
+      {
+        "arabic": "هُنَاكَ سَبْعَةَ عَشَرَ رَجُلًا أَمَامَ الْفُنْدُقِ.",
+        "english": "There are seventeen men in front of the hotel.",
+        "uzbek": "Mehmonxona oldida o'n yetti kishi bor."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "سِتَّةَ عَشَرَ",
+        "options": [
+          "sixteen",
+          "sixty",
+          "eighteen",
+          "six"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "o'n olti",
+          "oltmish",
+          "o'n sakkiz",
+          "olti"
+        ]
+      },
+      {
+        "question": "How do you say \"twelve\"?",
+        "questionUz": "\"o'n ikki\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "أَحَدَ عَشَرَ",
+          "عِشْرُونَ",
+          "ثَلَاثَةَ عَشَرَ",
+          "اِثْنَا عَشَرَ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: أَحَدَ عَشَرَ ___.",
+        "questionUz": "To'ldiring: أَحَدَ عَشَرَ ___.",
+        "arabic": null,
+        "options": [
+          "كُتُبٍ",
+          "كِتَابٌ",
+          "كِتَابٍ",
+          "كِتَابًا"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: فِي الصَّفِّ ___ طَالِبًا.",
+        "questionUz": "To'ldiring: فِي الصَّفِّ ___ طَالِبًا.",
+        "arabic": null,
+        "options": [
+          "خَمْسَ عَشْرَةَ",
+          "خَمْسَةٌ",
+          "خَمْسَةَ عَشَرَ",
+          "الْخَامِسَ عَشَرَ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْيَوْمُ الثَّانِي عَشَرَ",
+        "options": [
+          "twelve days",
+          "the second day",
+          "the twelfth day",
+          "the tenth day"
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "o'n ikki kun",
+          "ikkinchi kun",
+          "o'n ikkinchi kun",
+          "o'ninchi kun"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1057,
+    "title": "عِنْدَ الطَّبِيبِ",
+    "topic": "Dialogue: at the clinic",
+    "topicUz": "Suhbat: klinikada",
+    "explanation": "The doctor asks بِمَ تَشْعُرُ؟ (What do you feel?). Answer أَشْعُرُ بِأَلَمٍ فِي … and add the part of the body with ـِي: فِي أُذُنِي. أَلَمٌ شَدِيدٌ is a strong pain. A specialist is an idafa: طَبِيبُ الْأَسْنَانِ (dentist). An appointment is مَوْعِدٌ: مَوْعِدِي السَّاعَةَ الْعَاشِرَةَ, with the hour in fatha.",
+    "explanationUz": "Shifokor بِمَ تَشْعُرُ؟ (nimani his qilyapsiz?) deb so'raydi. Javob: أَشْعُرُ بِأَلَمٍ فِي …, keyin tana a'zosi ـِي bilan: فِي أُذُنِي. أَلَمٌ شَدِيدٌ — kuchli og'riq. Mutaxassis izofa bilan aytiladi: طَبِيبُ الْأَسْنَانِ (tish shifokori). Qabul vaqti — مَوْعِدٌ: مَوْعِدِي السَّاعَةَ الْعَاشِرَةَ, soat fatha bilan keladi.",
+    "words": [
+      {
+        "arabic": "صِحَّةٌ",
+        "english": "health",
+        "uzbek": "sog'liq"
+      },
+      {
+        "arabic": "سِنٌّ",
+        "plural": "أَسْنَانٌ",
+        "english": "a tooth",
+        "uzbek": "tish"
+      },
+      {
+        "arabic": "طَبِيبُ الْأَسْنَانِ",
+        "english": "a dentist",
+        "uzbek": "tish shifokori",
+        "image": "doctor"
+      },
+      {
+        "arabic": "أُذُنٌ",
+        "plural": "آذَانٌ",
+        "english": "an ear",
+        "uzbek": "quloq",
+        "image": "ear"
+      },
+      {
+        "arabic": "أَنْفٌ",
+        "plural": "أُنُوفٌ",
+        "english": "a nose",
+        "uzbek": "burun",
+        "image": "nose"
+      },
+      {
+        "arabic": "حَنْجَرَةٌ",
+        "plural": "حَنَاجِرُ",
+        "english": "a throat, larynx",
+        "uzbek": "tomoq, hiqildoq"
+      },
+      {
+        "arabic": "أَلَمٌ",
+        "plural": "آلَامٌ",
+        "english": "pain",
+        "uzbek": "og'riq"
+      },
+      {
+        "arabic": "شَدِيدٌ",
+        "english": "strong, severe",
+        "uzbek": "kuchli, qattiq"
+      },
+      {
+        "arabic": "مَوْعِدٌ",
+        "plural": "مَوَاعِيدُ",
+        "english": "an appointment",
+        "uzbek": "qabul vaqti, uchrashuv"
+      },
+      {
+        "arabic": "الْبَاقِي",
+        "english": "the rest, what is left",
+        "uzbek": "qolgani"
+      },
+      {
+        "arabic": "بِخَيْرٍ",
+        "english": "well, fine",
+        "uzbek": "yaxshi, sog'-omon"
+      },
+      {
+        "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+        "english": "peace be upon you, and God's mercy and blessings",
+        "uzbek": "sizga tinchlik, Allohning rahmati va barakalari bo'lsin"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "بِمَ تَشْعُرُ؟",
+        "english": "What do you feel?",
+        "uzbek": "Nimani his qilyapsiz?"
+      },
+      {
+        "arabic": "أَشْعُرُ بِأَلَمٍ شَدِيدٍ فِي أُذُنِي.",
+        "english": "I feel a severe pain in my ear.",
+        "uzbek": "Qulog'imda qattiq og'riq bor."
+      },
+      {
+        "arabic": "هَلْ لَدَيْكَ مَوْعِدٌ؟",
+        "english": "Do you have an appointment?",
+        "uzbek": "Qabulga yozilganmisiz?"
+      },
+      {
+        "arabic": "نَعَمْ، مَوْعِدِي السَّاعَةَ الْحَادِيَةَ عَشْرَةَ.",
+        "english": "Yes, my appointment is at eleven.",
+        "uzbek": "Ha, qabulim soat o'n birda."
+      },
+      {
+        "arabic": "أَيْنَ طَبِيبُ الْأَسْنَانِ؟",
+        "english": "Where is the dentist?",
+        "uzbek": "Tish shifokori qayerda?"
+      },
+      {
+        "arabic": "كَيْفَ صِحَّتُكَ الْآنَ؟ أَنَا بِخَيْرٍ.",
+        "english": "How is your health now? I am fine.",
+        "uzbek": "Hozir sog'lig'ingiz qalay? Yaxshiman."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "أَشْعُرُ بِأَلَمٍ فِي أَسْنَانِي.",
+        "options": [
+          "My ear hurts.",
+          "My head hurts.",
+          "My nose hurts.",
+          "My teeth hurt."
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Qulog'im og'riyapti.",
+          "Boshim og'riyapti.",
+          "Burnim og'riyapti.",
+          "Tishlarim og'riyapti."
+        ]
+      },
+      {
+        "question": "How do you say \"an appointment\"?",
+        "questionUz": "\"qabul vaqti\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مَوْقِفٌ",
+          "أَلَمٌ",
+          "مَوْعِدٌ",
+          "صِحَّةٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: مَوْعِدِي السَّاعَةَ ___.",
+        "questionUz": "To'ldiring: مَوْعِدِي السَّاعَةَ ___.",
+        "arabic": null,
+        "options": [
+          "الْعَاشِرَةُ",
+          "عَشَرَةٌ",
+          "الْعَاشِرَةَ",
+          "الْعَاشِرُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"a nose\"?",
+        "questionUz": "\"burun\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "أُذُنٌ",
+          "أَنْفٌ",
+          "سِنٌّ",
+          "رَأْسٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: أَشْعُرُ بِأَلَمٍ ___.",
+        "questionUz": "To'ldiring: أَشْعُرُ بِأَلَمٍ ___.",
+        "arabic": null,
+        "options": [
+          "شَدِيدٌ",
+          "شَدِيدٍ",
+          "شَدِيدًا",
+          "الشَّدِيدِ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 1058,
+    "title": "زُكَامٌ وَصُدَاعٌ",
+    "topic": "Words: illness and treatment",
+    "topicUz": "So'zlar: kasallik va davolash",
+    "explanation": "زُكَامٌ is a cold and صُدَاعٌ a headache; both share the pattern فُعَالٌ, which many illnesses follow (سُعَالٌ, a cough). The heart (قَلْبٌ) and the chest (صَدْرٌ) are masculine; the ear (أُذُنٌ) is feminine, like most parts of the body that come in pairs. To a sick person say شَفَاكَ اللهُ (may God heal you); the answer is آمِينَ.",
+    "explanationUz": "زُكَامٌ — shamollash, صُدَاعٌ — bosh og'rig'i; ikkalasi ham فُعَالٌ qolipida, ko'p kasalliklar shu qolipda keladi (سُعَالٌ — yo'tal). Yurak (قَلْبٌ) va ko'krak (صَدْرٌ) muzakkar; quloq (أُذُنٌ) esa muannas, juft a'zolarning ko'pchiligi shunday. Bemorga شَفَاكَ اللهُ (Alloh shifo bersin) deyiladi, javobi: آمِينَ.",
+    "words": [
+      {
+        "arabic": "زُكَامٌ",
+        "english": "a cold",
+        "uzbek": "shamollash, tumov"
+      },
+      {
+        "arabic": "صُدَاعٌ",
+        "english": "a headache",
+        "uzbek": "bosh og'rig'i"
+      },
+      {
+        "arabic": "دَوَاءٌ",
+        "plural": "أَدْوِيَةٌ",
+        "english": "medicine",
+        "uzbek": "dori"
+      },
+      {
+        "arabic": "رَاحَةٌ",
+        "english": "rest",
+        "uzbek": "dam, orom"
+      },
+      {
+        "arabic": "إِسْعَافٌ",
+        "english": "ambulance, first aid",
+        "uzbek": "tez yordam"
+      },
+      {
+        "arabic": "تَقْرِيرٌ طِبِّيٌّ",
+        "english": "a medical report",
+        "uzbek": "tibbiy ma'lumotnoma",
+        "image": "paper"
+      },
+      {
+        "arabic": "صَدْرٌ",
+        "plural": "صُدُورٌ",
+        "english": "a chest",
+        "uzbek": "ko'krak"
+      },
+      {
+        "arabic": "قَلْبٌ",
+        "plural": "قُلُوبٌ",
+        "english": "a heart",
+        "uzbek": "yurak"
+      },
+      {
+        "arabic": "كُلْيَةٌ",
+        "plural": "كُلًى",
+        "english": "a kidney",
+        "uzbek": "buyrak"
+      },
+      {
+        "arabic": "ضَغْطُ الدَّمِ",
+        "english": "blood pressure",
+        "uzbek": "qon bosimi"
+      },
+      {
+        "arabic": "السُّكَّرِيُّ",
+        "english": "diabetes",
+        "uzbek": "qandli diabet"
+      },
+      {
+        "arabic": "نَتِيجَةٌ",
+        "plural": "نَتَائِجُ",
+        "english": "a result",
+        "uzbek": "natija"
+      },
+      {
+        "arabic": "سَلِيمٌ",
+        "english": "healthy, sound",
+        "uzbek": "sog'lom"
+      },
+      {
+        "arabic": "شَفَاكَ اللهُ",
+        "english": "may God heal you",
+        "uzbek": "Alloh shifo bersin"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "عِنْدِي زُكَامٌ وَصُدَاعٌ.",
+        "english": "I have a cold and a headache.",
+        "uzbek": "Shamolladim va boshim og'riyapti."
+      },
+      {
+        "arabic": "هٰذَا الدَّوَاءُ لِلصُّدَاعِ.",
+        "english": "This medicine is for headaches.",
+        "uzbek": "Bu dori bosh og'rig'i uchun."
+      },
+      {
+        "arabic": "الْقَلْبُ سَلِيمٌ وَالْحَمْدُ لِلّٰهِ.",
+        "english": "The heart is healthy, praise be to God.",
+        "uzbek": "Yurak sog'lom, Allohga hamd bo'lsin."
+      },
+      {
+        "arabic": "النَّتِيجَةُ فِي التَّقْرِيرِ الطِّبِّيِّ.",
+        "english": "The result is in the medical report.",
+        "uzbek": "Natija tibbiy ma'lumotnomada."
+      },
+      {
+        "arabic": "شَفَاكَ اللهُ يَا أَخِي. آمِينَ.",
+        "english": "May God heal you, my brother. Amen.",
+        "uzbek": "Alloh shifo bersin, birodar. Omin."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"a headache\"?",
+        "questionUz": "\"bosh og'rig'i\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "زُكَامٌ",
+          "رَاحَةٌ",
+          "صُدَاعٌ",
+          "صَدْرٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "شَفَاكَ اللهُ.",
+        "options": [
+          "May God reward you.",
+          "May God heal you.",
+          "Thank you.",
+          "Have a good trip."
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Alloh yaxshilik bersin.",
+          "Alloh shifo bersin.",
+          "Rahmat.",
+          "Oq yo'l."
+        ]
+      },
+      {
+        "question": "What is the plural of دَوَاءٌ?",
+        "questionUz": "دَوَاءٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "دُورٌ",
+          "أَدْوِيَةٌ",
+          "أَدَوَاتٌ",
+          "دُوَلٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "How do you say \"a heart\"?",
+        "questionUz": "\"yurak\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "قَلْبٌ",
+          "كَلْبٌ",
+          "صَدْرٌ",
+          "كُلْيَةٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْقَلْبُ سَلِيمٌ.",
+        "options": [
+          "The heart is healthy.",
+          "The heart is weak.",
+          "The pain is strong.",
+          "The result is good."
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "Yurak sog'lom.",
+          "Yurak zaif.",
+          "Og'riq kuchli.",
+          "Natija yaxshi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1059,
+    "title": "نَصَحَنِي الطَّبِيبُ",
+    "topic": "Grammar: verb + \"me\", لِـ and بِـ with a verbal noun",
+    "topicUz": "Grammatika: fe'l + \"meni\", لِـ va بِـ masdar bilan",
+    "explanation": "\"Me\" after a verb is ـنِي: نَصَحَنِي (he advised me). Some verbs need a fixed preposition: نَصَحَ بِـ, شَعَرَ بِـ, طَلَبَ مِنْ. Instead of a second verb Arabic often uses a verbal noun (masdar): حَضَرْتُ لِزِيَارَةِ الطَّبِيبِ (I came to visit the doctor), نَصَحَنِي بِالرَّاحَةِ (he advised me to rest), طَلَبَ مِنِّي تَرْكَ الْمِلْحِ (he asked me to give up salt). The word after the masdar takes kasra.",
+    "explanationUz": "Fe'ldan keyin \"meni, menga\" — ـنِي: نَصَحَنِي (menga maslahat berdi). Ba'zi fe'llar doim bitta predlog bilan keladi: نَصَحَ بِـ, شَعَرَ بِـ, طَلَبَ مِنْ. Arabchada ikkinchi fe'l o'rniga ko'pincha masdar (harakat nomi) ishlatiladi: حَضَرْتُ لِزِيَارَةِ الطَّبِيبِ (shifokorga ko'rinish uchun keldim), نَصَحَنِي بِالرَّاحَةِ (dam olishni maslahat berdi), طَلَبَ مِنِّي تَرْكَ الْمِلْحِ (tuzni tashlashimni so'radi). Masdardan keyingi so'z kasra oladi.",
+    "words": [
+      {
+        "arabic": "قَابَلَ / يُقَابِلُ",
+        "english": "to meet",
+        "uzbek": "uchrashmoq"
+      },
+      {
+        "arabic": "فَحَصَ / يَفْحَصُ",
+        "english": "to examine",
+        "uzbek": "tekshirmoq, ko'rikdan o'tkazmoq"
+      },
+      {
+        "arabic": "قَاسَ / يَقِيسُ",
+        "english": "to measure",
+        "uzbek": "o'lchamoq"
+      },
+      {
+        "arabic": "نَصَحَ / يَنْصَحُ",
+        "english": "to advise",
+        "uzbek": "maslahat bermoq"
+      },
+      {
+        "arabic": "طَلَبَ / يَطْلُبُ",
+        "english": "to ask for, request",
+        "uzbek": "so'ramoq, talab qilmoq"
+      },
+      {
+        "arabic": "تَغَيَّبَ / يَتَغَيَّبُ",
+        "english": "to be absent",
+        "uzbek": "kelmay qolmoq"
+      },
+      {
+        "arabic": "اِرْتَفَعَ / يَرْتَفِعُ",
+        "english": "to rise",
+        "uzbek": "ko'tarilmoq"
+      },
+      {
+        "arabic": "أُصِيبَ بِـ",
+        "english": "to catch, suffer from (an illness)",
+        "uzbek": "(kasallikka) chalinmoq"
+      },
+      {
+        "arabic": "تَنَاوُلُ الدَّوَاءِ",
+        "english": "taking medicine",
+        "uzbek": "dori ichish"
+      },
+      {
+        "arabic": "مُمَارَسَةُ الرِّيَاضَةِ",
+        "english": "doing sport",
+        "uzbek": "sport bilan shug'ullanish"
+      },
+      {
+        "arabic": "تَرْكٌ",
+        "english": "giving up, leaving",
+        "uzbek": "tashlash, tark etish"
+      },
+      {
+        "arabic": "سَبَبٌ",
+        "plural": "أَسْبَابٌ",
+        "english": "a reason, cause",
+        "uzbek": "sabab"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "لِمَاذَا تَغَيَّبْتَ أَمْسِ؟",
+        "english": "Why were you absent yesterday?",
+        "uzbek": "Kecha nega kelmadingiz?"
+      },
+      {
+        "arabic": "اِرْتَفَعَتْ دَرَجَةُ حَرَارَتِي.",
+        "english": "My temperature went up.",
+        "uzbek": "Haroratim ko'tarildi."
+      },
+      {
+        "arabic": "ذَهَبْتُ إِلَى الْمُسْتَشْفَى لِمُقَابَلَةِ الطَّبِيبِ.",
+        "english": "I went to the hospital to meet the doctor.",
+        "uzbek": "Shifokor bilan uchrashish uchun kasalxonaga bordim."
+      },
+      {
+        "arabic": "فَحَصَنِي الطَّبِيبُ وَقَاسَ ضَغْطِي.",
+        "english": "The doctor examined me and measured my blood pressure.",
+        "uzbek": "Shifokor meni tekshirdi va qon bosimimni o'lchadi."
+      },
+      {
+        "arabic": "نَصَحَنِي بِمُمَارَسَةِ الرِّيَاضَةِ.",
+        "english": "He advised me to do sport.",
+        "uzbek": "Menga sport bilan shug'ullanishni maslahat berdi."
+      },
+      {
+        "arabic": "طَلَبَ مِنِّي تَرْكَ الْقَهْوَةِ.",
+        "english": "He asked me to give up coffee.",
+        "uzbek": "Mendan qahvani tashlashni so'radi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: نَصَحَنِي الطَّبِيبُ ___.",
+        "questionUz": "To'ldiring: نَصَحَنِي الطَّبِيبُ ___.",
+        "arabic": null,
+        "options": [
+          "الرَّاحَةُ",
+          "بِالرَّاحَةِ",
+          "رَاحَةٌ",
+          "مِنَ الرَّاحَةُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: حَضَرْتُ لِزِيَارَةِ ___.",
+        "questionUz": "To'ldiring: حَضَرْتُ لِزِيَارَةِ ___.",
+        "arabic": null,
+        "options": [
+          "الْمُدِيرِ",
+          "الْمُدِيرُ",
+          "الْمُدِيرَ",
+          "مُدِيرٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "طَلَبَ مِنِّي تَرْكَ السُّكَّرِ.",
+        "options": [
+          "He asked me to give up sugar.",
+          "He asked me for sugar.",
+          "He gave me sugar.",
+          "He left the sugar with me."
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "Mendan shakarni tashlashni so'radi.",
+          "Mendan shakar so'radi.",
+          "Menga shakar berdi.",
+          "Shakarni menda qoldirdi."
+        ]
+      },
+      {
+        "question": "How do you say \"he advised me\"?",
+        "questionUz": "\"menga maslahat berdi\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "نَصَحْتُ",
+          "نَصَحَهُ",
+          "يَنْصَحُ",
+          "نَصَحَنِي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"to measure\"?",
+        "questionUz": "\"o'lchamoq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "فَحَصَ / يَفْحَصُ",
+          "قَابَلَ / يُقَابِلُ",
+          "طَلَبَ / يَطْلُبُ",
+          "قَاسَ / يَقِيسُ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1060,
+    "title": "مِئَةٌ وَأَلْفٌ",
+    "topic": "Words: healthy food, 100 and 1000",
+    "topicUz": "So'zlar: foydali taom, 100 va 1000",
+    "explanation": "After مِئَةٌ and أَلْفٌ the counted noun is singular with kasra: مِئَةُ كِتَابٍ, أَلْفُ رِيَالٍ. The older spelling مِائَةٌ is read in the same way. From 21 to 99 the units come first and are joined with وَ: خَمْسَةٌ وَعِشْرُونَ is 25. زِيَادَةُ الْوَزْنِ (excess weight) is a common cause of illness; eat فَوَاكِهُ and خَضْرَاوَاتٌ and give up سُكَّرِيَّاتٌ.",
+    "explanationUz": "مِئَةٌ va أَلْفٌ dan keyin sanalgan ot birlikda, kasra bilan keladi: مِئَةُ كِتَابٍ, أَلْفُ رِيَالٍ. Eskicha yozilishi مِائَةٌ, o'qilishi bir xil. 21 dan 99 gacha avval birliklar aytiladi va وَ bilan bog'lanadi: خَمْسَةٌ وَعِشْرُونَ — 25. زِيَادَةُ الْوَزْنِ (ortiqcha vazn) — kasallikning keng tarqalgan sababi; فَوَاكِهُ va خَضْرَاوَاتٌ yeng, سُكَّرِيَّاتٌ ni kamaytiring.",
+    "words": [
+      {
+        "arabic": "مِئَةٌ",
+        "plural": "مِئَاتٌ",
+        "english": "a hundred",
+        "uzbek": "yuz"
+      },
+      {
+        "arabic": "أَلْفٌ",
+        "plural": "آلَافٌ",
+        "english": "a thousand",
+        "uzbek": "ming"
+      },
+      {
+        "arabic": "مِئَتَانِ",
+        "english": "two hundred",
+        "uzbek": "ikki yuz"
+      },
+      {
+        "arabic": "خَمْسَةٌ وَعِشْرُونَ",
+        "english": "twenty-five",
+        "uzbek": "yigirma besh"
+      },
+      {
+        "arabic": "وَاحِدٌ وَأَرْبَعُونَ",
+        "english": "forty-one",
+        "uzbek": "qirq bir"
+      },
+      {
+        "arabic": "فَاكِهَةٌ",
+        "plural": "فَوَاكِهُ",
+        "english": "fruit",
+        "uzbek": "meva",
+        "image": "fruit"
+      },
+      {
+        "arabic": "خَضْرَاوَاتٌ",
+        "english": "vegetables",
+        "uzbek": "sabzavotlar"
+      },
+      {
+        "arabic": "سُكَّرِيَّاتٌ",
+        "english": "sweets, sugary food",
+        "uzbek": "shirinliklar",
+        "image": "sugar"
+      },
+      {
+        "arabic": "وَزْنٌ",
+        "plural": "أَوْزَانٌ",
+        "english": "weight",
+        "uzbek": "vazn"
+      },
+      {
+        "arabic": "زِيَادَةُ الْوَزْنِ",
+        "english": "excess weight",
+        "uzbek": "ortiqcha vazn"
+      },
+      {
+        "arabic": "لَحْمٌ",
+        "plural": "لُحُومٌ",
+        "english": "meat",
+        "uzbek": "go'sht"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "فِي الْمَكْتَبَةِ أَلْفُ كِتَابٍ.",
+        "english": "There are a thousand books in the library.",
+        "uzbek": "Kutubxonada mingta kitob bor."
+      },
+      {
+        "arabic": "بِكَمِ الثَّوْبُ؟ بِمِئَةِ رِيَالٍ.",
+        "english": "How much is the robe? A hundred riyals.",
+        "uzbek": "Libos necha pul? Yuz riyol."
+      },
+      {
+        "arabic": "وَزْنِي خَمْسَةٌ وَسَبْعُونَ كِيلُو.",
+        "english": "My weight is seventy-five kilos.",
+        "uzbek": "Vaznim yetmish besh kilo."
+      },
+      {
+        "arabic": "آكُلُ الْفَوَاكِهَ وَالْخَضْرَاوَاتِ كُلَّ يَوْمٍ.",
+        "english": "I eat fruit and vegetables every day.",
+        "uzbek": "Har kuni meva va sabzavot yeyman."
+      },
+      {
+        "arabic": "السُّكَّرِيَّاتُ سَبَبُ زِيَادَةِ الْوَزْنِ.",
+        "english": "Sweets are the cause of excess weight.",
+        "uzbek": "Shirinliklar ortiqcha vaznga sabab bo'ladi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: مِئَةُ ___.",
+        "questionUz": "To'ldiring: مِئَةُ ___.",
+        "arabic": null,
+        "options": [
+          "رِيَالٍ",
+          "رِيَالًا",
+          "رِيَالَاتٍ",
+          "رِيَالٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "خَمْسَةٌ وَثَلَاثُونَ",
+        "options": [
+          "fifty-three",
+          "fifteen",
+          "thirty-three",
+          "thirty-five"
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "ellik uch",
+          "o'n besh",
+          "o'ttiz uch",
+          "o'ttiz besh"
+        ]
+      },
+      {
+        "question": "How do you say \"a thousand\"?",
+        "questionUz": "\"ming\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مِئَةٌ",
+          "مِئَتَانِ",
+          "عَشَرَةٌ",
+          "أَلْفٌ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"vegetables\"?",
+        "questionUz": "\"sabzavotlar\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "سُكَّرِيَّاتٌ",
+          "فَوَاكِهُ",
+          "خَضْرَاوَاتٌ",
+          "لُحُومٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is 21?",
+        "questionUz": "21 arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "عِشْرُونَ وَوَاحِدٌ",
+          "اِثْنَا عَشَرَ",
+          "وَاحِدٌ وَعِشْرُونَ",
+          "أَحَدَ عَشَرَ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1061,
+    "title": "عِيدُ الْفِطْرِ وَعِيدُ الْأَضْحَى",
+    "topic": "Dialogue: the two Eids",
+    "topicUz": "Suhbat: ikki hayit",
+    "explanation": "Islam has two festivals: عِيدُ الْفِطْرِ on the first of Shawwal, after Ramadan, and عِيدُ الْأَضْحَى on the tenth of Dhul-Hijjah. Before the first Eid prayer people give زَكَاةُ الْفِطْرِ to the poor: a صَاعٌ of food عَنْ كُلِّ شَخْصٍ (for each person). كُلُّ before an indefinite singular noun means \"every\". أَعْطَى لِـ is \"to give to\".",
+    "explanationUz": "Islomda ikki hayit bor: عِيدُ الْفِطْرِ (Ramazon hayiti) — Ramazondan keyin, Shavvolning birinchi kuni, عِيدُ الْأَضْحَى (Qurbon hayiti) — Zulhijjaning o'ninchi kuni. Ramazon hayiti namozidan oldin kambag'allarga زَكَاةُ الْفِطْرِ beriladi: عَنْ كُلِّ شَخْصٍ (har bir kishi uchun) bir صَاعٌ taom. كُلُّ noaniq birlik ot oldidan \"har bir\" degani. أَعْطَى لِـ — kimgadir bermoq.",
+    "words": [
+      {
+        "arabic": "عِيدُ الْفِطْرِ",
+        "english": "Eid al-Fitr",
+        "uzbek": "Ramazon hayiti"
+      },
+      {
+        "arabic": "عِيدُ الْأَضْحَى",
+        "english": "Eid al-Adha",
+        "uzbek": "Qurbon hayiti"
+      },
+      {
+        "arabic": "صَلَاةُ الْعِيدِ",
+        "english": "the Eid prayer",
+        "uzbek": "hayit namozi",
+        "image": "prayer"
+      },
+      {
+        "arabic": "زَكَاةُ الْفِطْرِ",
+        "english": "the charity at the end of Ramadan",
+        "uzbek": "fitr zakoti, fitr sadaqasi"
+      },
+      {
+        "arabic": "صَاعٌ",
+        "english": "a measure of about 2.5 kg",
+        "uzbek": "so' (taxminan 2,5 kg o'lchov)"
+      },
+      {
+        "arabic": "فَقِيرٌ",
+        "plural": "فُقَرَاءُ",
+        "english": "poor",
+        "uzbek": "kambag'al",
+        "image": "poor"
+      },
+      {
+        "arabic": "أَعْطَى / يُعْطِي",
+        "english": "to give",
+        "uzbek": "bermoq"
+      },
+      {
+        "arabic": "كُلُّ",
+        "english": "every, all",
+        "uzbek": "har bir, hamma"
+      },
+      {
+        "arabic": "شَخْصٌ",
+        "plural": "أَشْخَاصٌ",
+        "english": "a person",
+        "uzbek": "kishi, shaxs"
+      },
+      {
+        "arabic": "أَهْلٌ",
+        "english": "family, relatives",
+        "uzbek": "oila, qarindoshlar"
+      },
+      {
+        "arabic": "أُضْحِيَّةٌ",
+        "plural": "أَضَاحِيُّ",
+        "english": "the Eid sacrifice",
+        "uzbek": "qurbonlik"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَاذَا تَفْعَلُونَ فِي يَوْمِ الْعِيدِ؟",
+        "english": "What do you do on the day of Eid?",
+        "uzbek": "Hayit kuni nima qilasizlar?"
+      },
+      {
+        "arabic": "نُصَلِّي صَلَاةَ الْعِيدِ، ثُمَّ نَزُورُ الْأَهْلَ.",
+        "english": "We pray the Eid prayer, then we visit our relatives.",
+        "uzbek": "Hayit namozini o'qiymiz, keyin qarindoshlarni ko'rgani boramiz."
+      },
+      {
+        "arabic": "يُعْطِي أَبِي زَكَاةَ الْفِطْرِ لِلْفُقَرَاءِ.",
+        "english": "My father gives the zakat of Fitr to the poor.",
+        "uzbek": "Otam fitr zakotini kambag'allarga beradi."
+      },
+      {
+        "arabic": "مَتَى عِيدُ الْأَضْحَى؟",
+        "english": "When is Eid al-Adha?",
+        "uzbek": "Qurbon hayiti qachon?"
+      },
+      {
+        "arabic": "فِي الْيَوْمِ الْعَاشِرِ مِنْ ذِي الْحِجَّةِ.",
+        "english": "On the tenth day of Dhul-Hijjah.",
+        "uzbek": "Zulhijja oyining o'ninchi kunida."
+      },
+      {
+        "arabic": "كُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ!",
+        "english": "Happy Eid! (every year may you be well)",
+        "uzbek": "Hayitingiz muborak! (har yili sog'-omon bo'ling)"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "عِيدُ الْفِطْرِ",
+        "options": [
+          "Eid al-Adha",
+          "the Eid prayer",
+          "the month of Ramadan",
+          "Eid al-Fitr"
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "Qurbon hayiti",
+          "hayit namozi",
+          "Ramazon oyi",
+          "Ramazon hayiti"
+        ]
+      },
+      {
+        "question": "What is the plural of فَقِيرٌ?",
+        "questionUz": "فَقِيرٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "فَقِيرَةٌ",
+          "أَفْكَارٌ",
+          "فُقَرَاءُ",
+          "فَوَاكِهُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "Complete: عَنْ كُلِّ ___.",
+        "questionUz": "To'ldiring: عَنْ كُلِّ ___.",
+        "arabic": null,
+        "options": [
+          "شَخْصٌ",
+          "الشَّخْصُ",
+          "شَخْصٍ",
+          "أَشْخَاصًا"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"to give\"?",
+        "questionUz": "\"bermoq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "صَلَّى / يُصَلِّي",
+          "أَعْطَى / يُعْطِي",
+          "زَارَ / يَزُورُ",
+          "ذَبَحَ / يَذْبَحُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "When is Eid al-Adha?",
+        "questionUz": "Qurbon hayiti qachon?",
+        "arabic": null,
+        "options": [
+          "فِي شَوَّالٍ",
+          "فِي ذِي الْحِجَّةِ",
+          "فِي رَمَضَانَ",
+          "فِي الْمُحَرَّمِ"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": 1062,
+    "title": "أَيْنَ نُسَافِرُ؟",
+    "topic": "Words: planning a holiday",
+    "topicUz": "So'zlar: ta'til rejasi",
+    "explanation": "\"By air\" is بِالْجَوِّ (جَوٌّ is both weather and air), \"by sea\" بِالْبَحْرِ. Agree with مُوَافِقٌ (a woman says مُوَافِقَةٌ), and draw a conclusion with إِذَنْ (then, so): الطَّائِرَةُ غَالِيَةٌ، إِذَنْ نُسَافِرُ بِالْقِطَارِ. اقْتَرَبَتِ الْعُطْلَةُ means \"the holiday is near\": the verb has تْ because الْعُطْلَةُ is feminine.",
+    "explanationUz": "\"Havo yo'li bilan\" — بِالْجَوِّ (جَوٌّ ham ob-havo, ham havo), \"dengiz yo'li bilan\" — بِالْبَحْرِ. Rozilik — مُوَافِقٌ (ayol مُوَافِقَةٌ deydi), xulosa إِذَنْ (unda, demak) bilan aytiladi: الطَّائِرَةُ غَالِيَةٌ، إِذَنْ نُسَافِرُ بِالْقِطَارِ. اقْتَرَبَتِ الْعُطْلَةُ — \"ta'til yaqinlashdi\": الْعُطْلَةُ muannas bo'lgani uchun fe'l تْ oladi.",
+    "words": [
+      {
+        "arabic": "عُطْلَةُ الصَّيْفِ",
+        "english": "the summer holiday",
+        "uzbek": "yozgi ta'til",
+        "image": "summer"
+      },
+      {
+        "arabic": "سَافَرَ / يُسَافِرُ",
+        "english": "to travel",
+        "uzbek": "safar qilmoq"
+      },
+      {
+        "arabic": "اِقْتَرَبَ / يَقْتَرِبُ",
+        "english": "to come near",
+        "uzbek": "yaqinlashmoq"
+      },
+      {
+        "arabic": "بِالْجَوِّ",
+        "english": "by air",
+        "uzbek": "havo yo'li bilan",
+        "image": "airplane"
+      },
+      {
+        "arabic": "بِالْبَحْرِ",
+        "english": "by sea",
+        "uzbek": "dengiz yo'li bilan",
+        "image": "sea"
+      },
+      {
+        "arabic": "مُوَافِقٌ",
+        "english": "I agree",
+        "uzbek": "roziman"
+      },
+      {
+        "arabic": "إِذَنْ",
+        "english": "then, so",
+        "uzbek": "unda, demak"
+      },
+      {
+        "arabic": "نَهْرٌ",
+        "plural": "أَنْهَارٌ",
+        "english": "a river",
+        "uzbek": "daryo",
+        "image": "river"
+      },
+      {
+        "arabic": "جَبَلٌ",
+        "plural": "جِبَالٌ",
+        "english": "a mountain",
+        "uzbek": "tog'",
+        "image": "mountains"
+      },
+      {
+        "arabic": "عَاصِمَةٌ",
+        "plural": "عَوَاصِمُ",
+        "english": "a capital city",
+        "uzbek": "poytaxt",
+        "image": "city"
+      },
+      {
+        "arabic": "مَتْحَفٌ",
+        "plural": "مَتَاحِفُ",
+        "english": "a museum",
+        "uzbek": "muzey"
+      },
+      {
+        "arabic": "مَزْرَعَةٌ",
+        "plural": "مَزَارِعُ",
+        "english": "a farm",
+        "uzbek": "ferma, dala hovli",
+        "image": "field"
+      },
+      {
+        "arabic": "فَرِيقٌ",
+        "plural": "فِرَقٌ",
+        "english": "a team",
+        "uzbek": "jamoa"
+      },
+      {
+        "arabic": "جَوَّالَةٌ",
+        "english": "scouts, hikers",
+        "uzbek": "sayyohlar (skautlar)"
+      },
+      {
+        "arabic": "عُطْلَةً سَعِيدَةً",
+        "english": "have a nice holiday",
+        "uzbek": "ta'tilingiz yaxshi o'tsin"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "اِقْتَرَبَتِ الْعُطْلَةُ، أَيْنَ نُسَافِرُ؟",
+        "english": "The holiday is near; where shall we travel?",
+        "uzbek": "Ta'til yaqinlashdi, qayerga boramiz?"
+      },
+      {
+        "arabic": "نُسَافِرُ إِلَى الْجِبَالِ.",
+        "english": "Let us travel to the mountains.",
+        "uzbek": "Tog'larga boramiz."
+      },
+      {
+        "arabic": "السَّفَرُ بِالْجَوِّ غَالٍ.",
+        "english": "Travelling by air is expensive.",
+        "uzbek": "Havo yo'li bilan safar qimmat."
+      },
+      {
+        "arabic": "إِذَنْ نُسَافِرُ بِالْقِطَارِ. مُوَافِقٌ!",
+        "english": "Then let us travel by train. Agreed!",
+        "uzbek": "Unda poyezdda boramiz. Roziman!"
+      },
+      {
+        "arabic": "سَنَزُورُ الْمَتَاحِفَ فِي الْعَاصِمَةِ.",
+        "english": "We will visit the museums in the capital.",
+        "uzbek": "Poytaxtda muzeylarga boramiz."
+      },
+      {
+        "arabic": "عُطْلَةً سَعِيدَةً يَا أَبْنَائِي!",
+        "english": "Have a nice holiday, my children!",
+        "uzbek": "Ta'tilingiz yaxshi o'tsin, bolalarim!"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"a museum\"?",
+        "questionUz": "\"muzey\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مَزْرَعَةٌ",
+          "مَطَارٌ",
+          "مَتْحَفٌ",
+          "مَلْعَبٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "نُسَافِرُ بِالْبَحْرِ.",
+        "options": [
+          "We travel by air.",
+          "We travel by sea.",
+          "We go to the beach.",
+          "We travel by train."
+        ],
+        "answerIndex": 1,
+        "optionsUz": [
+          "Havo yo'li bilan boramiz.",
+          "Dengiz yo'li bilan boramiz.",
+          "Sohilga boramiz.",
+          "Poyezdda boramiz."
+        ]
+      },
+      {
+        "question": "What is the plural of جَبَلٌ?",
+        "questionUz": "جَبَلٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "جَمِيلٌ",
+          "جِبَالٌ",
+          "أَنْهَارٌ",
+          "رِجَالٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: ___ الْعُطْلَةُ.",
+        "questionUz": "To'ldiring: ___ الْعُطْلَةُ.",
+        "arabic": null,
+        "options": [
+          "اِقْتَرَبَتِ",
+          "اِقْتَرَبَ",
+          "يَقْتَرِبُ",
+          "اِقْتَرَبْتُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "How do you say \"I agree\"?",
+        "questionUz": "\"roziman\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "مُوَافِقٌ",
+          "إِذَنْ",
+          "سَعِيدٌ",
+          "صَحِيحٌ"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": 1063,
+    "title": "لِنَرَى النَّهْرَ",
+    "topic": "Grammar: the dual, \"you\" (plural), لِـ of purpose",
+    "topicUz": "Grammatika: ikkilik, \"sizlar\", maqsad لِـ si",
+    "explanation": "Two of something: add ـَانِ to the subject: عِيدٌ – عِيدَانِ, طَبِيبٌ – طَبِيبَانِ. When you speak to a group, the present verb ends in ـُونَ: أَيْنَ سَتَقْضُونَ الْعُطْلَةَ؟, تَقْرَؤُونَ, تَشْرَبُونَ. لِـ before a present verb means \"in order to\", and the verb takes fatha: نُسَافِرُ إِلَى مَكَّةَ لِنَزُورَ الْمَسْجِدَ. A verb ending in ى shows no change: لِنَرَى.",
+    "explanationUz": "Ikkita narsa uchun egaga ـَانِ qo'shiladi: عِيدٌ – عِيدَانِ, طَبِيبٌ – طَبِيبَانِ. Bir necha kishiga gapirganda hozirgi zamon fe'li ـُونَ bilan tugaydi: أَيْنَ سَتَقْضُونَ الْعُطْلَةَ؟, تَقْرَؤُونَ, تَشْرَبُونَ. Hozirgi zamon fe'li oldidagi لِـ \"uchun\" degani, fe'l fatha oladi: نُسَافِرُ إِلَى مَكَّةَ لِنَزُورَ الْمَسْجِدَ. ى bilan tugagan fe'lda o'zgarish ko'rinmaydi: لِنَرَى.",
+    "words": [
+      {
+        "arabic": "عِيدَانِ",
+        "english": "two festivals",
+        "uzbek": "ikki hayit"
+      },
+      {
+        "arabic": "كِتَابَانِ",
+        "english": "two books",
+        "uzbek": "ikki kitob",
+        "image": "book"
+      },
+      {
+        "arabic": "سَتَقْضُونَ",
+        "english": "you will spend (plural)",
+        "uzbek": "o'tkazasizlar"
+      },
+      {
+        "arabic": "تَقْرَؤُونَ",
+        "english": "you read (plural)",
+        "uzbek": "o'qiysizlar",
+        "image": "read"
+      },
+      {
+        "arabic": "رَأَى / يَرَى",
+        "english": "to see",
+        "uzbek": "ko'rmoq",
+        "image": "saw"
+      },
+      {
+        "arabic": "لِنَرَى",
+        "english": "in order to see",
+        "uzbek": "ko'rishimiz uchun"
+      },
+      {
+        "arabic": "لِنَزُورَ",
+        "english": "in order to visit",
+        "uzbek": "ziyorat qilishimiz uchun"
+      },
+      {
+        "arabic": "حَجَّ / يَحُجُّ",
+        "english": "to perform hajj",
+        "uzbek": "haj qilmoq",
+        "image": "pilgrim"
+      },
+      {
+        "arabic": "سَاعَدَ / يُسَاعِدُ",
+        "english": "to help",
+        "uzbek": "yordam bermoq"
+      },
+      {
+        "arabic": "قَالَ / يَقُولُ",
+        "english": "to say",
+        "uzbek": "aytmoq"
+      },
+      {
+        "arabic": "مَكَانٌ",
+        "plural": "أَمَاكِنُ",
+        "english": "a place",
+        "uzbek": "joy"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "كَمْ كِتَابًا فِي الْحَقِيبَةِ؟ فِيهَا كِتَابَانِ.",
+        "english": "How many books are in the bag? There are two books in it.",
+        "uzbek": "Sumkada nechta kitob bor? Unda ikkita kitob bor."
+      },
+      {
+        "arabic": "أَيْنَ سَتَقْضُونَ عُطْلَةَ الصَّيْفِ؟",
+        "english": "Where will you spend the summer holiday? (plural)",
+        "uzbek": "Yozgi ta'tilni qayerda o'tkazasizlar?"
+      },
+      {
+        "arabic": "سَنُسَافِرُ إِلَى الْقَاهِرَةِ لِنَرَى نَهْرَ النِّيلِ.",
+        "english": "We will travel to Cairo to see the River Nile.",
+        "uzbek": "Nil daryosini ko'rish uchun Qohiraga boramiz."
+      },
+      {
+        "arabic": "سَأُسَاعِدُ وَالِدِي فِي الْمَزْرَعَةِ.",
+        "english": "I will help my father on the farm.",
+        "uzbek": "Fermada otamga yordam beraman."
+      },
+      {
+        "arabic": "سَيَحُجُّ جَدِّي فِي هٰذِهِ السَّنَةِ.",
+        "english": "My grandfather will perform hajj this year.",
+        "uzbek": "Bobom bu yil haj qiladi."
+      },
+      {
+        "arabic": "هٰذَا مَكَانٌ هَادِئٌ.",
+        "english": "This is a quiet place.",
+        "uzbek": "Bu tinch joy."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: فِي الْغُرْفَةِ ___.",
+        "questionUz": "To'ldiring: فِي الْغُرْفَةِ ___.",
+        "arabic": null,
+        "options": [
+          "سَرِيرَيْنِ",
+          "سَرِيرَانِ",
+          "سَرِيرًا",
+          "سَرِيرٍ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: مَاذَا ___ يَا طُلَّابُ؟",
+        "questionUz": "To'ldiring: مَاذَا ___ يَا طُلَّابُ؟",
+        "arabic": null,
+        "options": [
+          "تَقْرَؤُونَ",
+          "تَقْرَئِينَ",
+          "تَقْرَأُ",
+          "يَقْرَأُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "Complete: نَذْهَبُ إِلَى الْمَدِينَةِ لِـ___ الْمَسْجِدَ.",
+        "questionUz": "To'ldiring: نَذْهَبُ إِلَى الْمَدِينَةِ لِـ___ الْمَسْجِدَ.",
+        "arabic": null,
+        "options": [
+          "نَزُورَ",
+          "نَزُورُ",
+          "زُرْنَا",
+          "نَزُورِ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "لِنَرَى الْبَحْرَ",
+        "options": [
+          "we saw the sea",
+          "the sea is ours",
+          "in order to swim",
+          "in order to see the sea"
+        ],
+        "answerIndex": 3,
+        "optionsUz": [
+          "dengizni ko'rdik",
+          "dengiz bizniki",
+          "suzishimiz uchun",
+          "dengizni ko'rishimiz uchun"
+        ]
+      },
+      {
+        "question": "How do you say \"to help\"?",
+        "questionUz": "\"yordam bermoq\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "سَافَرَ / يُسَافِرُ",
+          "رَأَى / يَرَى",
+          "قَالَ / يَقُولُ",
+          "سَاعَدَ / يُسَاعِدُ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1064,
+    "title": "الشُّهُورُ الْعَرَبِيَّةُ",
+    "topic": "Words: the Islamic months",
+    "topicUz": "So'zlar: hijriy oylar",
+    "explanation": "The Islamic year has twelve lunar months and is about eleven days shorter than the solar year, so its months move through the seasons. Muslims fast in رَمَضَانُ and perform hajj in ذُو الْحِجَّةِ. ذُو (owner of) changes after a preposition: فِي ذِي الْقَعْدَةِ. To order the months use قَبْلَ and بَعْدَ: شَعْبَانُ قَبْلَ رَمَضَانَ.",
+    "explanationUz": "Hijriy yilda o'n ikki qamariy oy bor, u shamsiy yildan taxminan o'n bir kun qisqa, shuning uchun oylar fasllar bo'ylab siljib boradi. Musulmonlar رَمَضَانُ da ro'za tutadi, ذُو الْحِجَّةِ da haj qiladi. ذُو (ega) predlogdan keyin o'zgaradi: فِي ذِي الْقَعْدَةِ. Oylar tartibini قَبْلَ va بَعْدَ bilan ayting: شَعْبَانُ قَبْلَ رَمَضَانَ.",
+    "words": [
+      {
+        "arabic": "شَهْرٌ",
+        "plural": "أَشْهُرٌ",
+        "english": "a month",
+        "uzbek": "oy",
+        "image": "calendar"
+      },
+      {
+        "arabic": "الْمُحَرَّمُ",
+        "english": "Muharram (1)",
+        "uzbek": "Muharram (1)"
+      },
+      {
+        "arabic": "صَفَرٌ",
+        "english": "Safar (2)",
+        "uzbek": "Safar (2)"
+      },
+      {
+        "arabic": "رَبِيعٌ الْأَوَّلُ",
+        "english": "Rabi al-Awwal (3)",
+        "uzbek": "Rabi'ul-avval (3)"
+      },
+      {
+        "arabic": "رَبِيعٌ الْآخِرُ",
+        "english": "Rabi al-Akhir (4)",
+        "uzbek": "Rabi'ul-oxir (4)"
+      },
+      {
+        "arabic": "جُمَادَى الْأُولَى",
+        "english": "Jumada al-Ula (5)",
+        "uzbek": "Jumodul-avval (5)"
+      },
+      {
+        "arabic": "جُمَادَى الْآخِرَةُ",
+        "english": "Jumada al-Akhirah (6)",
+        "uzbek": "Jumodul-oxir (6)"
+      },
+      {
+        "arabic": "رَجَبٌ",
+        "english": "Rajab (7)",
+        "uzbek": "Rajab (7)"
+      },
+      {
+        "arabic": "شَعْبَانُ",
+        "english": "Shaban (8)",
+        "uzbek": "Sha'bon (8)"
+      },
+      {
+        "arabic": "رَمَضَانُ",
+        "english": "Ramadan (9)",
+        "uzbek": "Ramazon (9)"
+      },
+      {
+        "arabic": "شَوَّالٌ",
+        "english": "Shawwal (10)",
+        "uzbek": "Shavvol (10)"
+      },
+      {
+        "arabic": "ذُو الْقَعْدَةِ",
+        "english": "Dhul-Qadah (11)",
+        "uzbek": "Zulqa'da (11)"
+      },
+      {
+        "arabic": "ذُو الْحِجَّةِ",
+        "english": "Dhul-Hijjah (12)",
+        "uzbek": "Zulhijja (12)"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "الْمُحَرَّمُ أَوَّلُ شَهْرٍ فِي السَّنَةِ.",
+        "english": "Muharram is the first month of the year.",
+        "uzbek": "Muharram — yilning birinchi oyi."
+      },
+      {
+        "arabic": "شَوَّالٌ بَعْدَ رَمَضَانَ.",
+        "english": "Shawwal is after Ramadan.",
+        "uzbek": "Shavvol Ramazondan keyin keladi."
+      },
+      {
+        "arabic": "يَصُومُ الْمُسْلِمُونَ فِي رَمَضَانَ.",
+        "english": "Muslims fast in Ramadan.",
+        "uzbek": "Musulmonlar Ramazonda ro'za tutadi."
+      },
+      {
+        "arabic": "الْحَجُّ فِي ذِي الْحِجَّةِ.",
+        "english": "Hajj is in Dhul-Hijjah.",
+        "uzbek": "Haj Zulhijja oyida bo'ladi."
+      },
+      {
+        "arabic": "فِي أَيِّ شَهْرٍ تَبْدَأُ الْعُطْلَةُ؟",
+        "english": "In which month does the holiday begin?",
+        "uzbek": "Ta'til qaysi oyda boshlanadi?"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which month comes after شَعْبَانُ?",
+        "questionUz": "شَعْبَانُ dan keyin qaysi oy keladi?",
+        "arabic": null,
+        "options": [
+          "رَمَضَانُ",
+          "رَجَبٌ",
+          "صَفَرٌ",
+          "شَوَّالٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What is the first month of the Islamic year?",
+        "questionUz": "Hijriy yilning birinchi oyi qaysi?",
+        "arabic": null,
+        "options": [
+          "رَجَبٌ",
+          "ذُو الْحِجَّةِ",
+          "رَمَضَانُ",
+          "الْمُحَرَّمُ"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "Complete: الْحَجُّ فِي ___ الْحِجَّةِ.",
+        "questionUz": "To'ldiring: الْحَجُّ فِي ___ الْحِجَّةِ.",
+        "arabic": null,
+        "options": [
+          "ذُو",
+          "ذَا",
+          "ذَاتِ",
+          "ذِي"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "question": "How do you say \"a month\"?",
+        "questionUz": "\"oy (yil bo'lagi)\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "سَنَةٌ",
+          "أُسْبُوعٌ",
+          "شَهْرٌ",
+          "يَوْمٌ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "شَوَّالٌ بَعْدَ رَمَضَانَ.",
+        "options": [
+          "Shawwal is before Ramadan.",
+          "Ramadan is after Shaban.",
+          "Shawwal is after Ramadan.",
+          "Ramadan is a month."
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "Shavvol Ramazondan oldin.",
+          "Ramazon Sha'bondan keyin.",
+          "Shavvol Ramazondan keyin.",
+          "Ramazon — oy."
+        ]
       }
     ]
   }

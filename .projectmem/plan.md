@@ -22,7 +22,7 @@ assets/books (46 MB) and open from each lesson ("Kitob sahifalari": text, key, a
 - [ ] 2. Word pictures (9 done: Madinah 1 lesson 1): flat SVG illustrations (one style, 128x128, soft circle background) for concrete nouns, shown in PhraseTile. Check: Madinah 1 lesson 1 shows 9 pictures on iOS, Android, web.
 - [ ] 3. Full lessons: longer explanation, Uzbek + English meanings, more examples for every Madinah 1–3 lesson. Check: each lesson has uz text. Done: Madinah 1 (uz + gaps vs Book1.pdf), Bayna 1A (32 lessons, uz). Madinah 2–3 have uz too.
   Madinah 1–3 checked against OCR of all four book PDFs and the books' own topic index; gaps filled, words have plurals.
-  Bayna 1B: unit 9 done (ids 1033–1036). Left: units 10–16 (ids 1037–1064), then books 2–4.
+  Bayna Yadayk 1 (1A + 1B, units 1–16) done: 64 lessons, ids 1001–1064. Left: books 2–4.
   Bayna OCR: Apple Vision (VNRecognizeTextRequest, ar-SA) on PDFKit pages at 1.5x reads the
   scans in ~/Downloads well. 1B: unit 9 starts at PDF page 24, unit word index at PDF p259–260.
   Use OCR for topics, words and grammar only; dialogues and sentences stay our own.

@@ -154,9 +154,16 @@ class _ExplanationStep extends StatelessWidget {
       Padding(
         padding: const .fromLTRB(20, 14, 20, 16),
         // Explanation mixes Latin and Arabic: Flutter's bidi algorithm
-        // keeps each Arabic run right to left inside the paragraph.
+        // keeps each Arabic run right to left inside the paragraph. A left to
+        // right mark after Latin punctuation stops two Arabic runs from
+        // joining, which would swap the end of a sentence with the next one.
         child: Text(
-          lesson.explanationIn(context.locale.languageCode),
+          lesson
+              .explanationIn(context.locale.languageCode)
+              .replaceAllMapped(
+                RegExp(r'[\u0600-\u06FF][.,:;]'),
+                (m) => '${m[0]}\u200E',
+              ),
           style: context.textStyles.body.copyWith(height: 1.5),
         ),
       ),
