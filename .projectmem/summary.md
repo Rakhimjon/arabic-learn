@@ -27,7 +27,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - One-minute Arabic listening (after ELLLO's One Minute English): 20 own texts in assets/content/minutes.json, ids 9001+ so best scores reuse the score_ keys. Opened from the courses page, not a sixth tab. Device TTS sentence by sentence with a 1 s pause; about 67 words lasts about 60 s at speed 0.85. [lib/presentation/pages/minutes/minute_page.dart]
 
 ## Notes
-- New feature: Add Firebase configuration for iOS and enable Google sign-in [ios/GoogleService-Info.plist]
 - New feature: Add Speak tab: say the last lesson's words and sentences [lib/common/words/words.res.dart]
 - New feature: Add 41 word pictures and link them in all courses; animate pictures [lib/presentation/widgets/word_picture.dart]
 - New feature: Add Arabic-only listening practice and 30 word pictures [lib/application/quiz/quiz_cubit.dart]
@@ -37,6 +36,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - New feature: Add 1308 words from Madinah Books 2 and 3, lesson by lesson [assets/content/madinah2.json]
 - New feature: Add grammar from Madinah Books 2 and 3 to 62 lessons [assets/content/madinah2.json]
 - Madinah 1-3 were checked against OCR of Book1, Book2, Book3A and Book3B and the books' own topic index (Book2 PDF p220-222, Book3B PDF p178-179); 20 grammar gaps and 55 words were added in our own words. Remaining OCR misses are mostly names, exercise terms and OCR errors. [assets/content/madinah3.json]
+- New feature: feat: add minute model and related pages for one-minute listening texts [lib/common/words/words.res.dart]
 
 ## Key files
 - `.env.dev.json`
