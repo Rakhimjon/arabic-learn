@@ -67,7 +67,8 @@ class SpeechService {
 
   final AppCache _cache;
   final _tts = FlutterTts();
-  bool? _hasArabicVoice;
+  bool _ready = false;
+  bool _waitedForVoices = false;
   List<ArabicVoice>? _voices;
 
   SpeechService(this._cache);
@@ -81,9 +82,11 @@ class SpeechService {
 
   /// Arabic voices, best first. Browsers load voices asynchronously and
   /// return an empty list at first, so the web build asks a few times.
+  /// An empty result is not kept: voices can still arrive later.
   Future<List<ArabicVoice>> arabicVoices() async {
     if (_voices != null) return _voices!;
-    for (var attempt = 0; attempt < (kIsWeb ? 6 : 1); attempt++) {
+    final attempts = kIsWeb && !_waitedForVoices ? 6 : 1;
+    for (var attempt = 0; attempt < attempts; attempt++) {
       final all = (await _tts.getVoices as List?) ?? const [];
       final arabic = [
         for (final v in all.cast<Map>())
@@ -91,9 +94,12 @@ class SpeechService {
             ArabicVoice.fromMap(v),
       ]..sort((a, b) => b.score.compareTo(a.score));
       if (arabic.isNotEmpty) return _voices = arabic;
-      if (kIsWeb) await Future.delayed(const Duration(milliseconds: 350));
+      if (attempt < attempts - 1) {
+        await Future.delayed(const Duration(milliseconds: 350));
+      }
     }
-    return _voices = const [];
+    _waitedForVoices = true;
+    return const [];
   }
 
   /// The voice in use: the saved one if the device still has it, else the best.
@@ -109,9 +115,10 @@ class SpeechService {
     await _apply(voice);
   }
 
-  /// Sets up the engine once. Returns false when no Arabic voice exists.
+  /// Sets up the engine once. Returns false when no Arabic voice exists;
+  /// the next call then looks again.
   Future<bool> prepare() async {
-    if (_hasArabicVoice != null) return _hasArabicVoice!;
+    if (_ready) return true;
     await _tts.awaitSpeakCompletion(true);
     if (defaultTargetPlatform == TargetPlatform.iOS && !kIsWeb) {
       // Play even with the silent switch on: the learner tapped to hear it.
@@ -125,11 +132,11 @@ class SpeechService {
     final voice = await currentVoice();
     if (voice != null) {
       await _apply(voice);
-      return _hasArabicVoice = true;
+      return _ready = true;
     }
     // No voice listed: let the engine pick one by language, if it has any.
     await _tts.setLanguage('ar-SA');
-    return _hasArabicVoice = await _tts.isLanguageAvailable('ar-SA') == true;
+    return _ready = await _tts.isLanguageAvailable('ar-SA') == true;
   }
 
   Future<void> _apply(ArabicVoice voice) => _tts.setVoice({

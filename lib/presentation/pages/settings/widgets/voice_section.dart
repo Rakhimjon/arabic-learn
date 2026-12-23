@@ -15,6 +15,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 
 import '../../../widgets/ios_page.dart';
+import '../../../widgets/listen_button.dart';
 
 /// Short phrase with harakat to judge a voice by.
 const _testPhrase = 'السَّلَامُ عَلَيْكُمْ، هٰذَا كِتَابٌ وَذٰلِكَ قَلَمٌ';
@@ -99,10 +100,20 @@ class _VoiceSectionState extends State<VoiceSection> {
           Words.testVoice.str,
           style: TextStyle(color: context.appColors.primary),
         ),
-        onTap: () => _speech.speak(_testPhrase),
+        onTap: _test,
       ),
     ],
   );
+
+  /// Says why nothing is heard when the device has no Arabic voice.
+  Future<void> _test() async {
+    if (!await _speech.prepare()) {
+      if (mounted) await showNoArabicVoice(context);
+      return;
+    }
+    if (_current == null) await _load();
+    await _speech.speak(_testPhrase);
+  }
 
   String get _footer {
     if (kIsWeb) return Words.voiceFooterWeb.str;
