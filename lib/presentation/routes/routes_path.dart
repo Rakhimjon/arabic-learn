@@ -14,5 +14,7 @@ abstract final class RoutesPath {
 
   static String quizOf(int lessonId) => '/lessons/$lessonId/quiz';
 
+  static String bookOf(int lessonId) => '/lessons/$lessonId/book';
+
   static String listenOf(int lessonId) => '/lessons/$lessonId/listen';
 }

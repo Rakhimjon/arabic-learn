@@ -1,6 +1,6 @@
 # projectmem - arabic_learn
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-23_
 
 ## Project purpose
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
@@ -9,8 +9,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - No issues logged yet.
 
 ## Decisions
-- Lesson videos open on YouTube through url_launcher (thumbnail card), not an embedded player: no new dependency. Videos are matched by lessonID == LessonModel.id. [lib/presentation/pages/lesson/widgets/video_card.dart]
-- Never host Madinah book PDFs, scans or book text (copyright). Books page links to official free pages; lesson content, explanations and word pictures are our own, following the books' order.
+- ...1 earlier decision not shown (`pjm search`, or `search_events(query)` via MCP)
 - Refactor: Refactor app to adopt iOS design principles [lib/application/courses/courses_cubit.dart]
 - UI is Cupertino on every platform: IosPage (large or inline nav bar), CupertinoListSection.insetGrouped with SectionHeader/SectionFooter, iOS system colors in colors.dart/dark_colors.dart, Cupertino page transitions for all platforms, quiz as fullscreen CupertinoPage sheet. [lib/presentation/widgets/ios_page.dart]
 - Arabic TTS picks the saved voice, else the best quality one (iOS premium/enhanced, Android very high/high, web Google/Natural); iOS audio category is playback so the silent switch does not mute it; default speed 0.85, long press on listen plays at 0.7x. [lib/infrastructure/services/speech/speech_service.dart]
@@ -24,9 +23,10 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Madinah 1 is rebuilt to follow the book lesson by lesson: every word and grammar point from the English KEY (audit in scratchpad book1/audit.json: 432 words, 124 grammar points; old app had 85 words in the right lesson). Lesson ids 1-23 stay the same. Explanations, examples and quizzes are our own writing; no book sentences, dialogues or exercises are copied. [assets/content/madinah1.json]
 - Listening practice (route /lessons/:id/listen) reuses QuizPage/QuizCubit with listening=true: Arabic-only exercises (picture, look, listen, build by ear, speak), auto-play audio, Arabic instructions and feedback. It does not save the lesson score or unlock lessons; missed words still go to review. [lib/application/quiz/quiz_cubit.dart]
 - Madinah 2-3 content was compared with the book scans (rendered with PDFKit, read by 8 read-only agents): 1308 missing words and grammar paragraphs for 62 lessons were added in our own words; no book sentences copied. Tutor now gets the last lesson's title/words in its system prompt, has an Arabic-only mode (answers read aloud) and a mic (speech_to_text). [assets/content/madinah2.json]
+- Words have an optional Arabic `plural` field shown under the word in every language; do not write "(pl. X)" inside the English meaning any more, because Uzbek users never saw it. [lib/domain/models/content/lesson_model.dart]
+- Owner decided on 2026-12-23 to bundle the scanned Madinah book pages (text, key, answers) in the app for personal use; the owner states the author permits downloading and using them. Lessons link to their pages through assets/content/book_pages.json. [assets/books/]
 
 ## Notes
-- New feature: Add animations: step slide, answer pop and shake, card flip, confetti [lib/presentation/pages/lesson/lesson_page.dart]
 - New feature: Add Firebase configuration for iOS and enable Google sign-in [ios/GoogleService-Info.plist]
 - New feature: Add Speak tab: say the last lesson's words and sentences [lib/common/words/words.res.dart]
 - New feature: Add 41 word pictures and link them in all courses; animate pictures [lib/presentation/widgets/word_picture.dart]
@@ -36,6 +36,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - New feature: Add 120 word pictures and link 401 more words [assets/content/bayna1.json]
 - New feature: Add 1308 words from Madinah Books 2 and 3, lesson by lesson [assets/content/madinah2.json]
 - New feature: Add grammar from Madinah Books 2 and 3 to 62 lessons [assets/content/madinah2.json]
+- Madinah 1-3 were checked against OCR of Book1, Book2, Book3A and Book3B and the books' own topic index (Book2 PDF p220-222, Book3B PDF p178-179); 20 grammar gaps and 55 words were added in our own words. Remaining OCR misses are mostly names, exercise terms and OCR errors. [assets/content/madinah3.json]
 
 ## Key files
 - `.env.dev.json`

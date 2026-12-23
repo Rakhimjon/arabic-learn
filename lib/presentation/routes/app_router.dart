@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:go_router/go_router.dart';
 
+import '../pages/book/book_page.dart';
 import '../pages/courses/courses_page.dart';
 import '../pages/lesson/lesson_page.dart';
 import '../pages/lessons/lessons_page.dart';
@@ -51,6 +52,14 @@ final router = GoRouter(
                   pageBuilder: (_, state) => CupertinoPage(
                     fullscreenDialog: true,
                     child: QuizPage(lessonId: _lessonId(state)),
+                  ),
+                ),
+                GoRoute(
+                  path: 'book',
+                  parentNavigatorKey: rootNavigatorKey,
+                  pageBuilder: (_, state) => CupertinoPage(
+                    fullscreenDialog: true,
+                    child: BookPage(lessonId: _lessonId(state)),
                   ),
                 ),
                 GoRoute(

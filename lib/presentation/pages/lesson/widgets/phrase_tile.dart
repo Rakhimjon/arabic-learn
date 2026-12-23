@@ -1,4 +1,5 @@
 import 'package:arabic_learn/common/theme/core/functions.dart';
+import 'package:arabic_learn/common/words/words.dart';
 import 'package:flutter/cupertino.dart';
 
 import '../../../widgets/arabic_text.dart';
@@ -10,12 +11,14 @@ import '../../../widgets/word_picture.dart';
 class PhraseTile extends StatelessWidget {
   final String arabic;
   final String meaning;
+  final String? plural;
   final String? image;
 
   const PhraseTile({
     super.key,
     required this.arabic,
     required this.meaning,
+    this.plural,
     this.image,
   });
 
@@ -30,6 +33,19 @@ class PhraseTile extends StatelessWidget {
             crossAxisAlignment: .end,
             children: [
               ArabicText(arabic, size: 26),
+              if (plural != null)
+                Wrap(
+                  spacing: 6,
+                  crossAxisAlignment: .center,
+                  alignment: .end,
+                  children: [
+                    Text(
+                      Words.plural.str,
+                      style: context.textStyles.secondary,
+                    ),
+                    ArabicText(plural!, size: 20),
+                  ],
+                ),
               Text(
                 meaning,
                 textAlign: .right,

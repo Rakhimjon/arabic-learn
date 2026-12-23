@@ -18,6 +18,10 @@ abstract class Words {
   static const String appearance = 'appearance';
   static const String backToLesson = 'back_to_lesson';
   static const String bestScore = 'best_score';
+  static const String bookAnswers = 'book_answers';
+  static const String bookKey = 'book_key';
+  static const String bookPages = 'book_pages';
+  static const String bookText = 'book_text';
   static const String buildSentence = 'build_sentence';
   static const String cancel = 'cancel';
   static const String cantSpeak = 'cant_speak';
@@ -69,6 +73,7 @@ abstract class Words {
   static const String notebookHint = 'notebook_hint';
   static const String onScreen = 'on_screen';
   static const String passed = 'passed';
+  static const String plural = 'plural';
   static const String practice = 'practice';
   static const String previous = 'previous';
   static const String progress = 'progress';

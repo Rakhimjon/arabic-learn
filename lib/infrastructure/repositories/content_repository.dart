@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../domain/facades/content_facade.dart';
+import '../../domain/models/content/book_pages_model.dart';
 import '../../domain/models/content/course_model.dart';
 import '../../domain/models/content/lesson_model.dart';
 import '../../domain/models/content/video_model.dart';
@@ -65,6 +66,16 @@ class ContentRepository implements ContentFacade {
     try {
       _videos ??= (await _readList('videos')).map(VideoModel.fromJson).toList();
       return right(_videos!.where((v) => v.lessonId == lessonId).firstOrNull);
+    } catch (e) {
+      return left(e);
+    }
+  }
+
+  @override
+  Future<Either<dynamic, BookPagesModel?>> bookPages(int lessonId) async {
+    try {
+      final all = (await _readList('book_pages')).map(BookPagesModel.fromJson);
+      return right(all.where((p) => p.lessonId == lessonId).firstOrNull);
     } catch (e) {
       return left(e);
     }

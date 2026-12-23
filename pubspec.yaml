@@ -59,6 +59,10 @@ flutter:
     - assets/images/words/
     - assets/tr/
     - assets/content/
+    - assets/books/book1/
+    - assets/books/book2/
+    - assets/books/book3a/
+    - assets/books/book3b/
 
 flutter_native_splash:
   background_image: assets/images/splash.png

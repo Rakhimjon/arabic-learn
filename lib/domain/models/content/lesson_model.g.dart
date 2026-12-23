@@ -47,6 +47,7 @@ _WordModel _$WordModelFromJson(Map<String, dynamic> json) => _WordModel(
   arabic: json['arabic'] as String,
   english: json['english'] as String,
   uzbek: json['uzbek'] as String?,
+  plural: json['plural'] as String?,
   image: json['image'] as String?,
 );
 
@@ -55,6 +56,7 @@ Map<String, dynamic> _$WordModelToJson(_WordModel instance) =>
       'arabic': instance.arabic,
       'english': instance.english,
       'uzbek': instance.uzbek,
+      'plural': instance.plural,
       'image': instance.image,
     };
 

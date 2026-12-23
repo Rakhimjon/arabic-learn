@@ -16,9 +16,16 @@ _What we're working toward now. Use `- [ ]` / `- [x]` checklists._
 ### Full lessons, own content (no copyrighted book files)
 Decided 2026-12-16: never host Madinah book PDFs, scans or text. Books page links to the
 official free pages; lesson content is our own, in the books' order.
+Changed 2026-12-23 by the owner: for personal use, all 1322 scanned pages of Madinah Books 1–3 are bundled in
+assets/books (46 MB) and open from each lesson ("Kitob sahifalari": text, key, answers).
 - [ ] 1. Remote content: static JSON + SVG on Cloudflare Pages (custom subdomain), app loads it and falls back to bundled assets. Check: app works offline; changing JSON on server changes the app.
 - [ ] 2. Word pictures (9 done: Madinah 1 lesson 1): flat SVG illustrations (one style, 128x128, soft circle background) for concrete nouns, shown in PhraseTile. Check: Madinah 1 lesson 1 shows 9 pictures on iOS, Android, web.
-- [ ] 3. Full lessons: longer explanation, Uzbek + English meanings, more examples for every Madinah 1–3 lesson. Check: each lesson has uz text. Done: Madinah 1 (uz + gaps vs Book1.pdf), Bayna 1A (32 lessons, uz). Left: Madinah 2–3 uz, Bayna 1B (needs PDF).
+- [ ] 3. Full lessons: longer explanation, Uzbek + English meanings, more examples for every Madinah 1–3 lesson. Check: each lesson has uz text. Done: Madinah 1 (uz + gaps vs Book1.pdf), Bayna 1A (32 lessons, uz). Madinah 2–3 have uz too.
+  Madinah 1–3 checked against OCR of all four book PDFs and the books' own topic index; gaps filled, words have plurals.
+  Bayna 1B: unit 9 done (ids 1033–1036). Left: units 10–16 (ids 1037–1064), then books 2–4.
+  Bayna OCR: Apple Vision (VNRecognizeTextRequest, ar-SA) on PDFKit pages at 1.5x reads the
+  scans in ~/Downloads well. 1B: unit 9 starts at PDF page 24, unit word index at PDF p259–260.
+  Use OCR for topics, words and grammar only; dialogues and sentences stay our own.
 - [x] 4. Practice: quiz screen from `quiz` in lesson JSON, best score saved, next lesson opens at 80%.
 - [x] Bottom tab bar (Darslar, Takrorlash, Sozlamalar) and flashcards with Leitner boxes, ported from the iOS app.
 - [ ] 5. Books page: links from books.json open in the browser.

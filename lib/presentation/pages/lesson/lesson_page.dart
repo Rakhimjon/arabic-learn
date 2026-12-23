@@ -134,6 +134,7 @@ class _WordsStep extends StatelessWidget {
           PhraseTile(
             arabic: w.arabic,
             meaning: w.meaningIn(lang),
+            plural: w.plural,
             image: w.image,
           ),
       ],
@@ -211,6 +212,13 @@ class _Header extends StatelessWidget {
           ],
         ),
       ),
+      if (lesson.hasBookPages)
+        CupertinoListTile(
+          leading: const Icon(CupertinoIcons.book),
+          title: Text(Words.bookPages.str),
+          trailing: const CupertinoListTileChevron(),
+          onTap: () => context.push(RoutesPath.bookOf(lesson.id)),
+        ),
     ],
   );
 }

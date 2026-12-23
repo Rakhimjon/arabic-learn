@@ -39,44 +39,52 @@
       },
       {
         "arabic": "مُهَنْدِسٌ",
+        "plural": "مُهَنْدِسُونَ",
         "english": "an engineer",
         "uzbek": "muhandis",
         "image": "engineer"
       },
       {
         "arabic": "مَرِيضٌ",
+        "plural": "مَرْضَى",
         "english": "sick",
         "uzbek": "kasal",
         "image": "sick"
       },
       {
         "arabic": "مُجْتَهِدٌ",
+        "plural": "مُجْتَهِدُونَ",
         "english": "hard-working",
         "uzbek": "tirishqoq"
       },
       {
         "arabic": "مِئَةٌ",
+        "plural": "مِئَاتٌ",
         "english": "a hundred",
         "uzbek": "yuz"
       },
       {
         "arabic": "أَلْفٌ",
+        "plural": "آلَافٌ",
         "english": "a thousand",
         "uzbek": "ming"
       },
       {
         "arabic": "ذَكِيٌّ",
-        "english": "clever, intelligent (pl. أَذْكِيَاءُ)",
+        "plural": "أَذْكِيَاءُ",
+        "english": "clever, intelligent",
         "uzbek": "aqlli, zehnli"
       },
       {
         "arabic": "غَبِيٌّ",
-        "english": "stupid, dull (pl. أَغْبِيَاءُ)",
+        "plural": "أَغْبِيَاءُ",
+        "english": "stupid, dull",
         "uzbek": "ahmoq, zehni past"
       },
       {
         "arabic": "خُلُقٌ",
-        "english": "character, manners (pl. أَخْلَاقٌ)",
+        "plural": "أَخْلَاقٌ",
+        "english": "character, manners",
         "uzbek": "xulq, odob"
       },
       {
@@ -91,7 +99,8 @@
       },
       {
         "arabic": "تَاجِرٌ",
-        "english": "merchant (pl. تُجَّارٌ)",
+        "plural": "تُجَّارٌ",
+        "english": "merchant",
         "uzbek": "savdogar",
         "image": "merchant"
       },
@@ -107,41 +116,49 @@
       },
       {
         "arabic": "يَهُودِيٌّ",
-        "english": "Jew (pl. يَهُودٌ)",
+        "plural": "يَهُودٌ",
+        "english": "Jew",
         "uzbek": "yahudiy"
       },
       {
         "arabic": "مُعْجَمٌ",
-        "english": "dictionary (pl. مَعَاجِمُ)",
+        "plural": "مَعَاجِمُ",
+        "english": "dictionary",
         "uzbek": "lug'at"
       },
       {
         "arabic": "دُولَارٌ",
-        "english": "dollar (pl. دُولَارَاتٌ)",
+        "plural": "دُولَارَاتٌ",
+        "english": "dollar",
         "uzbek": "dollar"
       },
       {
         "arabic": "رُوبِيَّةٌ",
-        "english": "rupee (pl. رُوبِيَّاتٌ)",
+        "plural": "رُوبِيَّاتٌ",
+        "english": "rupee",
         "uzbek": "rupiya"
       },
       {
         "arabic": "صَفْحَةٌ",
-        "english": "page (pl. صَفَحَاتٌ)",
+        "plural": "صَفَحَاتٌ",
+        "english": "page",
         "uzbek": "sahifa, bet"
       },
       {
         "arabic": "نَاجِحٌ",
-        "english": "successful, passing (pl. نَاجِحُونَ)",
+        "plural": "نَاجِحُونَ",
+        "english": "successful, passing",
         "uzbek": "muvaffaqiyatli, imtihondan o'tgan"
       },
       {
         "arabic": "كُمٌّ",
-        "english": "sleeve (pl. أَكْمَامٌ)",
+        "plural": "أَكْمَامٌ",
+        "english": "sleeve",
         "uzbek": "yeng"
       },
       {
         "arabic": "زَمِيلٌ",
+        "plural": "زُمَلَاءُ",
         "english": "classmate, colleague",
         "uzbek": "sinfdosh, hamkasb"
       },
@@ -154,6 +171,12 @@
         "arabic": "عَزَبٌ",
         "english": "unmarried",
         "uzbek": "bo'ydoq"
+      },
+      {
+        "arabic": "تِلْفَازٌ",
+        "plural": "تَلَافِيزُ",
+        "english": "a television",
+        "uzbek": "televizor"
       }
     ],
     "examples": [
@@ -316,12 +339,14 @@
       },
       {
         "arabic": "جَدِيدٌ",
+        "plural": "جُدُدٌ",
         "english": "new",
         "uzbek": "yangi",
         "image": "new"
       },
       {
         "arabic": "قَدِيمٌ",
+        "plural": "قُدَامَى",
         "english": "old",
         "uzbek": "eski",
         "image": "old"
@@ -350,13 +375,15 @@
       },
       {
         "arabic": "فَقِيرٌ",
+        "plural": "فُقَرَاءُ",
         "english": "poor",
         "uzbek": "kambag'al",
         "image": "poor"
       },
       {
         "arabic": "اِبْنٌ",
-        "english": "son (pl. أَبْنَاءٌ)",
+        "plural": "أَبْنَاءٌ",
+        "english": "son",
         "uzbek": "o'g'il"
       },
       {
@@ -371,24 +398,28 @@
       },
       {
         "arabic": "جَيْبٌ",
-        "english": "pocket (pl. جُيُوبٌ)",
+        "plural": "جُيُوبٌ",
+        "english": "pocket",
         "uzbek": "cho'ntak",
         "image": "pocket"
       },
       {
         "arabic": "نَهْرٌ",
-        "english": "river (pl. أَنْهَارٌ)",
+        "plural": "أَنْهَارٌ",
+        "english": "river",
         "uzbek": "daryo",
         "image": "river"
       },
       {
         "arabic": "بَرْقِيَّةٌ",
-        "english": "telegram (pl. بَرْقِيَّاتٌ)",
+        "plural": "بَرْقِيَّاتٌ",
+        "english": "telegram",
         "uzbek": "telegramma"
       },
       {
         "arabic": "مَصْرِفٌ",
-        "english": "bank (pl. مَصَارِفُ)",
+        "plural": "مَصَارِفُ",
+        "english": "bank",
         "uzbek": "bank"
       },
       {
@@ -600,12 +631,14 @@
       },
       {
         "arabic": "مَهْجَعٌ",
-        "english": "dormitory (pl. مَهَاجِعُ)",
+        "plural": "مَهَاجِعُ",
+        "english": "dormitory",
         "uzbek": "yotoqxona"
       },
       {
         "arabic": "كَوْكَبٌ",
-        "english": "star, planet (pl. كَوَاكِبُ)",
+        "plural": "كَوَاكِبُ",
+        "english": "star, planet",
         "uzbek": "yulduz, sayyora",
         "image": "star"
       },
@@ -616,16 +649,19 @@
       },
       {
         "arabic": "فَرِيقٌ",
-        "english": "team (pl. فِرَقٌ)",
+        "plural": "فِرَقٌ",
+        "english": "team",
         "uzbek": "jamoa"
       },
       {
         "arabic": "شَقِيقٌ",
-        "english": "full brother (pl. أَشِقَّاءُ)",
+        "plural": "أَشِقَّاءُ",
+        "english": "full brother",
         "uzbek": "tug'ishgan aka-uka"
       },
       {
         "arabic": "ثَمَنٌ",
+        "plural": "أَثْمَانٌ",
         "english": "price",
         "uzbek": "narx"
       },
@@ -636,7 +672,8 @@
       },
       {
         "arabic": "شَهْرٌ",
-        "english": "month (pl. شُهُورٌ، أَشْهُرٌ)",
+        "plural": "شُهُورٌ، أَشْهُرٌ",
+        "english": "month",
         "uzbek": "oy"
       },
       {
@@ -646,7 +683,8 @@
       },
       {
         "arabic": "لَاعِبٌ",
-        "english": "player (pl. لَاعِبُونَ)",
+        "plural": "لَاعِبُونَ",
+        "english": "player",
         "uzbek": "o'yinchi"
       },
       {
@@ -656,13 +694,15 @@
       },
       {
         "arabic": "فُنْدُقٌ",
-        "english": "hotel (pl. فَنَادِقُ)",
+        "plural": "فَنَادِقُ",
+        "english": "hotel",
         "uzbek": "mehmonxona",
         "image": "hotel"
       },
       {
         "arabic": "نَافِذَةٌ",
-        "english": "window (pl. نَوَافِذُ)",
+        "plural": "نَوَافِذُ",
+        "english": "window",
         "uzbek": "deraza",
         "image": "window"
       },
@@ -673,6 +713,7 @@
       },
       {
         "arabic": "قَوِيٌّ",
+        "plural": "أَقْوِيَاءُ",
         "english": "strong",
         "uzbek": "kuchli"
       },
@@ -881,6 +922,7 @@
       },
       {
         "arabic": "سُوقٌ",
+        "plural": "أَسْوَاقٌ",
         "english": "a market",
         "uzbek": "bozor",
         "image": "market"
@@ -897,12 +939,14 @@
       },
       {
         "arabic": "خَالٌ",
+        "plural": "أَخْوَالٌ",
         "english": "maternal uncle (fem. خَالَةٌ = maternal aunt)",
         "uzbek": "tog'a (xola)"
       },
       {
         "arabic": "حِصَّةٌ",
-        "english": "class period (pl. حِصَصٌ)",
+        "plural": "حِصَصٌ",
+        "english": "class period",
         "uzbek": "dars soati"
       },
       {
@@ -912,24 +956,28 @@
       },
       {
         "arabic": "مَلْعَبٌ",
+        "plural": "مَلَاعِبُ",
         "english": "playground, stadium",
         "uzbek": "o'yingoh, stadion"
       },
       {
         "arabic": "مَطَارٌ",
+        "plural": "مَطَارَاتٌ",
         "english": "airport",
         "uzbek": "aeroport",
         "image": "airport"
       },
       {
         "arabic": "مُسْتَشْفًى",
+        "plural": "مُسْتَشْفَيَاتٌ",
         "english": "hospital",
         "uzbek": "kasalxona",
         "image": "hospital"
       },
       {
         "arabic": "طَبِيبٌ",
-        "english": "doctor (pl. أَطِبَّاءُ)",
+        "plural": "أَطِبَّاءُ",
+        "english": "doctor",
         "uzbek": "shifokor",
         "image": "doctor"
       },
@@ -1121,6 +1169,7 @@
       },
       {
         "arabic": "مَاءٌ",
+        "plural": "مِيَاهٌ",
         "english": "water",
         "uzbek": "suv",
         "image": "water"
@@ -1147,12 +1196,14 @@
       },
       {
         "arabic": "جَوَابٌ",
-        "english": "answer (pl. أَجْوِبَةٌ)",
+        "plural": "أَجْوِبَةٌ",
+        "english": "answer",
         "uzbek": "javob"
       },
       {
         "arabic": "سُؤَالٌ",
-        "english": "question (pl. أَسْئِلَةٌ)",
+        "plural": "أَسْئِلَةٌ",
+        "english": "question",
         "uzbek": "savol",
         "image": "question"
       },
@@ -1183,30 +1234,35 @@
       },
       {
         "arabic": "حَيَّةٌ",
-        "english": "snake (pl. حَيَّاتٌ)",
+        "plural": "حَيَّاتٌ",
+        "english": "snake",
         "uzbek": "ilon"
       },
       {
         "arabic": "حَجَرٌ",
+        "plural": "أَحْجَارٌ",
         "english": "stone",
         "uzbek": "tosh",
         "image": "stone"
       },
       {
         "arabic": "سَبُّورَةٌ",
+        "plural": "سَبُّورَاتٌ",
         "english": "blackboard",
         "uzbek": "doska",
         "image": "blackboard"
       },
       {
         "arabic": "دُكَّانٌ",
-        "english": "shop (pl. دَكَاكِينُ)",
+        "plural": "دَكَاكِينُ",
+        "english": "shop",
         "uzbek": "do'kon",
         "image": "shop"
       },
       {
         "arabic": "مِنْدِيلٌ",
-        "english": "handkerchief (pl. مَنَادِيلُ)",
+        "plural": "مَنَادِيلُ",
+        "english": "handkerchief",
         "uzbek": "ro'mol, dastro'mol",
         "image": "handkerchief"
       },
@@ -1382,12 +1438,14 @@
       },
       {
         "arabic": "مَجَلَّةٌ",
+        "plural": "مَجَلَّاتٌ",
         "english": "a magazine",
         "uzbek": "jurnal",
         "image": "magazine"
       },
       {
         "arabic": "طَالِبَةٌ",
+        "plural": "طَالِبَاتٌ",
         "english": "a female student",
         "uzbek": "talaba qiz",
         "image": "female_student"
@@ -1436,27 +1494,32 @@
       },
       {
         "arabic": "رَاكِبٌ",
-        "english": "passenger (pl. رُكَّابٌ)",
+        "plural": "رُكَّابٌ",
+        "english": "passenger",
         "uzbek": "yo'lovchi"
       },
       {
         "arabic": "شَقَّةٌ",
-        "english": "flat, apartment (pl. شُقَقٌ)",
+        "plural": "شُقَقٌ",
+        "english": "flat, apartment",
         "uzbek": "kvartira"
       },
       {
         "arabic": "عِمَارَةٌ",
-        "english": "building (pl. عَمَائِرُ)",
+        "plural": "عَمَائِرُ",
+        "english": "building",
         "uzbek": "bino"
       },
       {
         "arabic": "كَلِمَةٌ",
-        "english": "word (pl. كَلِمَاتٌ)",
+        "plural": "كَلِمَاتٌ",
+        "english": "word",
         "uzbek": "so'z"
       },
       {
         "arabic": "سُورَةٌ",
-        "english": "sura (pl. سُوَرٌ)",
+        "plural": "سُوَرٌ",
+        "english": "sura",
         "uzbek": "sura"
       },
       {
@@ -1471,18 +1534,21 @@
       },
       {
         "arabic": "حَافِلَةٌ",
+        "plural": "حَافِلَاتٌ",
         "english": "bus",
         "uzbek": "avtobus",
         "image": "bus"
       },
       {
         "arabic": "دَقِيقَةٌ",
-        "english": "minute (pl. دَقَائِقُ)",
+        "plural": "دَقَائِقُ",
+        "english": "minute",
         "uzbek": "daqiqa"
       },
       {
         "arabic": "عَطْشَانُ",
-        "english": "thirsty (fem. عَطْشَى, pl. عِطَاشٌ)",
+        "plural": "عِطَاشٌ",
+        "english": "thirsty (fem. عَطْشَى)",
         "uzbek": "chanqagan",
         "image": "thirsty"
       },
@@ -1691,28 +1757,33 @@
       },
       {
         "arabic": "مَطْبَخٌ",
+        "plural": "مَطَابِخُ",
         "english": "a kitchen",
         "uzbek": "oshxona",
         "image": "kitchen"
       },
       {
         "arabic": "مَكْتَبَةٌ",
+        "plural": "مَكْتَبَاتٌ",
         "english": "a library",
         "uzbek": "kutubxona",
         "image": "library"
       },
       {
         "arabic": "نِصْفٌ",
+        "plural": "أَنْصَافٌ",
         "english": "half",
         "uzbek": "yarim"
       },
       {
         "arabic": "ثُلُثٌ",
+        "plural": "أَثْلَاثٌ",
         "english": "a third",
         "uzbek": "uchdan bir"
       },
       {
         "arabic": "رُبُعٌ",
+        "plural": "أَرْبَاعٌ",
         "english": "a quarter",
         "uzbek": "chorak"
       },
@@ -1739,12 +1810,14 @@
       },
       {
         "arabic": "صَحِيفَةٌ",
-        "english": "newspaper (pl. صُحُفٌ)",
+        "plural": "صُحُفٌ",
+        "english": "newspaper",
         "uzbek": "gazeta"
       },
       {
         "arabic": "إِذَاعَةٌ",
-        "english": "radio station (pl. إِذَاعَاتٌ)",
+        "plural": "إِذَاعَاتٌ",
+        "english": "radio station",
         "uzbek": "radio"
       },
       {
@@ -1769,23 +1842,27 @@
       },
       {
         "arabic": "مِكْنَسَةٌ",
-        "english": "broom (pl. مَكَانِسُ)",
+        "plural": "مَكَانِسُ",
+        "english": "broom",
         "uzbek": "supurgi",
         "image": "broom"
       },
       {
         "arabic": "سُلَّمٌ",
-        "english": "ladder, stairs (pl. سَلَالِمُ)",
+        "plural": "سَلَالِمُ",
+        "english": "ladder, stairs",
         "uzbek": "narvon, zina"
       },
       {
         "arabic": "نَظَّارَةٌ",
-        "english": "glasses (pl. نَظَّارَاتٌ)",
+        "plural": "نَظَّارَاتٌ",
+        "english": "glasses",
         "uzbek": "ko'zoynak"
       },
       {
         "arabic": "صُورَةٌ",
-        "english": "picture (pl. صُوَرٌ)",
+        "plural": "صُوَرٌ",
+        "english": "picture",
         "uzbek": "rasm"
       },
       {
@@ -1805,6 +1882,7 @@
       },
       {
         "arabic": "ثَلَّاجَةٌ",
+        "plural": "ثَلَّاجَاتٌ",
         "english": "fridge",
         "uzbek": "muzlatgich",
         "image": "fridge"
@@ -2158,8 +2236,8 @@
     "title": "مَا أَجْمَلَ!",
     "topic": "How beautiful! and plurals in -āt",
     "topicUz": "Naqadar go'zal! va -āt ko'pligi; nido, alladhī",
-    "explanation": "Plurals that end in ـَاتٌ never take fatha. As an object they end in kasra: رَأَيْتُ الطَّالِبَاتِ. To show wonder, say مَا أَجْمَلَ + a noun with fatha: مَا أَجْمَلَ السَّمَاءَ! (How beautiful the sky is!). A pronoun can join a verb as its object: رَأَيْتُهُ (I saw him), رَأَيْتُكَ (I saw you, man), رَأَيْتُكِ (I saw you, woman). يَا before a noun followed by another noun takes fatha: يَا عَبْدَ اللّٰهِ. A question hamza before اَلْ becomes آ: آلْكِتَابُ جَدِيدٌ؟ After a preposition مَا loses its alif: لِمَ (why), بِمَ (with what), عَمَّ (about what). Relative words: اَلَّذِي (who/which, masculine), اَلَّتِي (feminine), اَلَّذِينَ (men, plural).\n\nWhen you call someone by one name, it ends in damma without tanween: يَا خَالِدُ، يَا وَلَدُ. After يَا, أَبُو becomes أَبَا: يَا أَبَا حَامِدٍ. When the object is \"me\", a nūn comes before ـِي: نَصَحَنِي (he advised me), عَلَّمْتَنِي (you taught me). مِنْ + مَا becomes مِمَّ (from what?): مِمَّ هٰذَا الْبَابُ؟ (What is this door made of?). A final ى read as ā is written ا when a pronoun is added: مَعْنًى → مَعْنَاهُ (its meaning), بَنَى → بَنَاهُ (he built it).",
-    "explanationUz": "ـَاتٌ bilan tugaydigan ko'plik hech qachon fatha olmaydi. To'ldiruvchi bo'lganda kasra bilan tugaydi: رَأَيْتُ الطَّالِبَاتِ. Hayratni bildirish uchun مَا أَجْمَلَ + fathali ot: مَا أَجْمَلَ السَّمَاءَ! (Osmon naqadar go'zal!). Olmosh fe'lga to'ldiruvchi bo'lib qo'shiladi: رَأَيْتُهُ (uni ko'rdim), رَأَيْتُكَ (seni ko'rdim, erkak), رَأَيْتُكِ (seni ko'rdim, ayol). يَا dan keyin izofali ot fatha oladi: يَا عَبْدَ اللّٰهِ. اَلْ oldidagi so'roq hamzasi آ bo'ladi: آلْكِتَابُ جَدِيدٌ؟ Old ko'makchidan keyin مَا alifini yo'qotadi: لِمَ (nega), بِمَ (nima bilan), عَمَّ (nima haqida). Nisbiy so'zlar: اَلَّذِي (...gan, muzakkar), اَلَّتِي (muannas), اَلَّذِينَ (erkaklar, ko'plik).\n\nKishini bitta ismi bilan chaqirganda ism tanvinsiz damma bilan tugaydi: يَا خَالِدُ، يَا وَلَدُ. يَا dan keyin أَبُو → أَبَا bo'ladi: يَا أَبَا حَامِدٍ. To'ldiruvchi \"meni\" bo'lsa, ـِي oldidan nūn qo'shiladi: نَصَحَنِي (u menga nasihat qildi), عَلَّمْتَنِي (sen menga o'rgatding). مِنْ + مَا → مِمَّ (nimadan?): مِمَّ هٰذَا الْبَابُ؟ (bu eshik nimadan?). ā deb o'qiladigan oxirgi ى olmosh qo'shilganda ا bilan yoziladi: مَعْنًى → مَعْنَاهُ (uning ma'nosi), بَنَى → بَنَاهُ (uni qurdi).",
+    "explanation": "Plurals that end in ـَاتٌ never take fatha. As an object they end in kasra: رَأَيْتُ الطَّالِبَاتِ. To show wonder, say مَا أَجْمَلَ + a noun with fatha: مَا أَجْمَلَ السَّمَاءَ! (How beautiful the sky is!). A pronoun can join a verb as its object: رَأَيْتُهُ (I saw him), رَأَيْتُكَ (I saw you, man), رَأَيْتُكِ (I saw you, woman). يَا before a noun followed by another noun takes fatha: يَا عَبْدَ اللّٰهِ. A question hamza before اَلْ becomes آ: آلْكِتَابُ جَدِيدٌ؟ After a preposition مَا loses its alif: لِمَ (why), بِمَ (with what), عَمَّ (about what). Relative words: اَلَّذِي (who/which, masculine), اَلَّتِي (feminine), اَلَّذِينَ (men, plural).\n\nWhen you call someone by one name, it ends in damma without tanween: يَا خَالِدُ، يَا وَلَدُ. After يَا, أَبُو becomes أَبَا: يَا أَبَا حَامِدٍ. When the object is \"me\", a nūn comes before ـِي: نَصَحَنِي (he advised me), عَلَّمْتَنِي (you taught me). مِنْ + مَا becomes مِمَّ (from what?): مِمَّ هٰذَا الْبَابُ؟ (What is this door made of?). A final ى read as ā is written ا when a pronoun is added: مَعْنًى → مَعْنَاهُ (its meaning), بَنَى → بَنَاهُ (he built it).\n\nFor two people or things the relative words are اَللَّذَانِ (masculine) and اَللَّتَانِ (feminine): اَلطَّالِبَانِ اللَّذَانِ نَجَحَا (the two students who passed). As an object or after a preposition they become اَللَّذَيْنِ and اَللَّتَيْنِ.",
+    "explanationUz": "ـَاتٌ bilan tugaydigan ko'plik hech qachon fatha olmaydi. To'ldiruvchi bo'lganda kasra bilan tugaydi: رَأَيْتُ الطَّالِبَاتِ. Hayratni bildirish uchun مَا أَجْمَلَ + fathali ot: مَا أَجْمَلَ السَّمَاءَ! (Osmon naqadar go'zal!). Olmosh fe'lga to'ldiruvchi bo'lib qo'shiladi: رَأَيْتُهُ (uni ko'rdim), رَأَيْتُكَ (seni ko'rdim, erkak), رَأَيْتُكِ (seni ko'rdim, ayol). يَا dan keyin izofali ot fatha oladi: يَا عَبْدَ اللّٰهِ. اَلْ oldidagi so'roq hamzasi آ bo'ladi: آلْكِتَابُ جَدِيدٌ؟ Old ko'makchidan keyin مَا alifini yo'qotadi: لِمَ (nega), بِمَ (nima bilan), عَمَّ (nima haqida). Nisbiy so'zlar: اَلَّذِي (...gan, muzakkar), اَلَّتِي (muannas), اَلَّذِينَ (erkaklar, ko'plik).\n\nKishini bitta ismi bilan chaqirganda ism tanvinsiz damma bilan tugaydi: يَا خَالِدُ، يَا وَلَدُ. يَا dan keyin أَبُو → أَبَا bo'ladi: يَا أَبَا حَامِدٍ. To'ldiruvchi \"meni\" bo'lsa, ـِي oldidan nūn qo'shiladi: نَصَحَنِي (u menga nasihat qildi), عَلَّمْتَنِي (sen menga o'rgatding). مِنْ + مَا → مِمَّ (nimadan?): مِمَّ هٰذَا الْبَابُ؟ (bu eshik nimadan?). ā deb o'qiladigan oxirgi ى olmosh qo'shilganda ا bilan yoziladi: مَعْنًى → مَعْنَاهُ (uning ma'nosi), بَنَى → بَنَاهُ (uni qurdi).\n\nIkki kishi yoki narsa uchun nisbiy so'zlar: اَللَّذَانِ (muzakkar) va اَللَّتَانِ (muannas): اَلطَّالِبَانِ اللَّذَانِ نَجَحَا (imtihondan o'tgan ikki talaba). To'ldiruvchi bo'lsa yoki old ko'makchidan keyin اَللَّذَيْنِ va اَللَّتَيْنِ bo'ladi.",
     "words": [
       {
         "arabic": "مَا أَجْمَلَ!",
@@ -2203,12 +2281,14 @@
       },
       {
         "arabic": "سَمَاءٌ",
+        "plural": "سَمَاوَاتٌ",
         "english": "sky",
         "uzbek": "osmon",
         "image": "sky"
       },
       {
         "arabic": "حَدِيقَةٌ",
+        "plural": "حَدَائِقُ",
         "english": "a garden",
         "uzbek": "bog'",
         "image": "garden"
@@ -2265,11 +2345,13 @@
       },
       {
         "arabic": "قَائِمَةٌ",
-        "english": "list (pl. قَوَائِمُ)",
+        "plural": "قَوَائِمُ",
+        "english": "list",
         "uzbek": "ro'yxat"
       },
       {
         "arabic": "جَدٌّ",
+        "plural": "أَجْدَادٌ",
         "english": "grandfather",
         "uzbek": "bobo"
       },
@@ -2280,7 +2362,8 @@
       },
       {
         "arabic": "نَجْمٌ",
-        "english": "star (pl. نُجُومٌ)",
+        "plural": "نُجُومٌ",
+        "english": "star",
         "uzbek": "yulduz",
         "image": "star"
       },
@@ -2291,7 +2374,8 @@
       },
       {
         "arabic": "بَحْرٌ",
-        "english": "sea (pl. بِحَارٌ)",
+        "plural": "بِحَارٌ",
+        "english": "sea",
         "uzbek": "dengiz",
         "image": "sea"
       },
@@ -2317,12 +2401,14 @@
       },
       {
         "arabic": "عَلَاقَةٌ",
-        "english": "connection (pl. عَلَاقَاتٌ)",
+        "plural": "عَلَاقَاتٌ",
+        "english": "connection",
         "uzbek": "aloqa"
       },
       {
         "arabic": "جَرَسٌ",
-        "english": "bell (pl. أَجْرَاسٌ)",
+        "plural": "أَجْرَاسٌ",
+        "english": "bell",
         "uzbek": "qo'ng'iroq"
       },
       {
@@ -2359,6 +2445,12 @@
         "arabic": "هٰكَذَا",
         "english": "like this",
         "uzbek": "shunday"
+      },
+      {
+        "arabic": "خُرْطُومٌ",
+        "plural": "خَرَاطِيمُ",
+        "english": "an elephant's trunk",
+        "uzbek": "fil xartumi"
       }
     ],
     "examples": [
@@ -2565,7 +2657,8 @@
       },
       {
         "arabic": "عَامِلٌ",
-        "english": "worker (pl. عُمَّالٌ)",
+        "plural": "عُمَّالٌ",
+        "english": "worker",
         "uzbek": "ishchi"
       },
       {
@@ -2590,7 +2683,8 @@
       },
       {
         "arabic": "مِتْرٌ",
-        "english": "metre (pl. أَمْتَارٌ)",
+        "plural": "أَمْتَارٌ",
+        "english": "metre",
         "uzbek": "metr"
       },
       {
@@ -2625,6 +2719,7 @@
       },
       {
         "arabic": "مَكْتَبٌ",
+        "plural": "مَكَاتِبُ",
         "english": "office; desk",
         "uzbek": "idora; stol"
       },
@@ -2856,17 +2951,20 @@
       },
       {
         "arabic": "كُلِّيَّةٌ",
+        "plural": "كُلِّيَّاتٌ",
         "english": "faculty, college",
         "uzbek": "fakultet"
       },
       {
         "arabic": "عُنْوَانٌ",
-        "english": "address (pl. عَنَاوِينُ)",
+        "plural": "عَنَاوِينُ",
+        "english": "address",
         "uzbek": "manzil"
       },
       {
         "arabic": "بِطَاقَةٌ",
-        "english": "card (pl. بِطَاقَاتٌ)",
+        "plural": "بِطَاقَاتٌ",
+        "english": "card",
         "uzbek": "karta, kartochka"
       },
       {
@@ -2876,12 +2974,14 @@
       },
       {
         "arabic": "ثَوْبٌ",
-        "english": "garment (pl. ثِيَابٌ)",
+        "plural": "ثِيَابٌ",
+        "english": "garment",
         "uzbek": "kiyim"
       },
       {
         "arabic": "رِسَالَةٌ",
-        "english": "letter (pl. رَسَائِلُ)",
+        "plural": "رَسَائِلُ",
+        "english": "letter",
         "uzbek": "xat",
         "image": "letter"
       },
@@ -2892,6 +2992,7 @@
       },
       {
         "arabic": "مُسْتَوْصَفٌ",
+        "plural": "مُسْتَوْصَفَاتٌ",
         "english": "clinic",
         "uzbek": "poliklinika",
         "image": "clinic"
@@ -3120,37 +3221,44 @@
       },
       {
         "arabic": "دَوَاءٌ",
-        "english": "medicine (pl. أَدْوِيَةٌ)",
+        "plural": "أَدْوِيَةٌ",
+        "english": "medicine",
         "uzbek": "dori"
       },
       {
         "arabic": "وَاجِبٌ",
-        "english": "homework, duty (pl. وَاجِبَاتٌ)",
+        "plural": "وَاجِبَاتٌ",
+        "english": "homework, duty",
         "uzbek": "uy vazifasi, burch"
       },
       {
         "arabic": "تِلْمِيذٌ",
-        "english": "pupil (pl. تَلَامِيذُ)",
+        "plural": "تَلَامِيذُ",
+        "english": "pupil",
         "uzbek": "o'quvchi"
       },
       {
         "arabic": "جَارٌ",
-        "english": "neighbour (pl. جِيرَانٌ)",
+        "plural": "جِيرَانٌ",
+        "english": "neighbour",
         "uzbek": "qo'shni"
       },
       {
         "arabic": "رَقْمٌ",
-        "english": "number (pl. أَرْقَامٌ)",
+        "plural": "أَرْقَامٌ",
+        "english": "number",
         "uzbek": "raqam"
       },
       {
         "arabic": "هَاتِفٌ",
-        "english": "telephone (pl. هَوَاتِفُ)",
+        "plural": "هَوَاتِفُ",
+        "english": "telephone",
         "uzbek": "telefon"
       },
       {
         "arabic": "وَقْتٌ",
-        "english": "time (pl. أَوْقَاتٌ)",
+        "plural": "أَوْقَاتٌ",
+        "english": "time",
         "uzbek": "vaqt"
       },
       {
@@ -3160,17 +3268,20 @@
       },
       {
         "arabic": "وَزِيرٌ",
+        "plural": "وُزَرَاءُ",
         "english": "minister (وَزِيرُ الْخَارِجِيَّةِ = foreign minister)",
         "uzbek": "vazir"
       },
       {
         "arabic": "ضَعِيفٌ",
+        "plural": "ضِعَافٌ",
         "english": "weak",
         "uzbek": "zaif"
       },
       {
         "arabic": "لُغَةٌ",
-        "english": "language (pl. لُغَاتٌ)",
+        "plural": "لُغَاتٌ",
+        "english": "language",
         "uzbek": "til"
       },
       {
@@ -3383,7 +3494,8 @@
       },
       {
         "arabic": "صَفٌّ",
-        "english": "row, line; class (pl. صُفُوفٌ)",
+        "plural": "صُفُوفٌ",
+        "english": "row, line; class",
         "uzbek": "qator; sinf"
       },
       {
@@ -3614,29 +3726,34 @@
       },
       {
         "arabic": "عَقْرَبٌ",
-        "english": "scorpion (pl. عَقَارِبُ)",
+        "plural": "عَقَارِبُ",
+        "english": "scorpion",
         "uzbek": "chayon"
       },
       {
         "arabic": "حِذَاءٌ",
-        "english": "shoe (pl. أَحْذِيَةٌ)",
+        "plural": "أَحْذِيَةٌ",
+        "english": "shoe",
         "uzbek": "oyoq kiyim"
       },
       {
         "arabic": "كُوبٌ",
-        "english": "cup, glass (pl. أَكْوَابٌ)",
+        "plural": "أَكْوَابٌ",
+        "english": "cup, glass",
         "uzbek": "stakan",
         "image": "cup"
       },
       {
         "arabic": "يَدٌ",
-        "english": "hand (pl. أَيْدٍ)",
+        "plural": "أَيْدٍ",
+        "english": "hand",
         "uzbek": "qo'l",
         "image": "hand"
       },
       {
         "arabic": "صَوْتٌ",
-        "english": "voice, sound (pl. أَصْوَاتٌ)",
+        "plural": "أَصْوَاتٌ",
+        "english": "voice, sound",
         "uzbek": "ovoz"
       },
       {
@@ -3651,11 +3768,13 @@
       },
       {
         "arabic": "غَرِيبٌ",
-        "english": "stranger (pl. غُرَبَاءُ)",
+        "plural": "غُرَبَاءُ",
+        "english": "stranger",
         "uzbek": "begona, musofir"
       },
       {
         "arabic": "حَمَّامٌ",
+        "plural": "حَمَّامَاتٌ",
         "english": "bathroom",
         "uzbek": "hammom",
         "image": "bathroom"
@@ -3677,6 +3796,7 @@
       },
       {
         "arabic": "زَوْجٌ",
+        "plural": "أَزْوَاجٌ",
         "english": "spouse, husband",
         "uzbek": "er, turmush o'rtoq"
       },
@@ -3862,13 +3982,15 @@
       },
       {
         "arabic": "طِفْلٌ",
+        "plural": "أَطْفَالٌ",
         "english": "a child",
         "uzbek": "bola, go'dak",
         "image": "child"
       },
       {
         "arabic": "مَقْعَدٌ",
-        "english": "seat (pl. مَقَاعِدُ)",
+        "plural": "مَقَاعِدُ",
+        "english": "seat",
         "uzbek": "o'rindiq"
       },
       {
@@ -4069,6 +4191,7 @@
       },
       {
         "arabic": "شَيْءٌ",
+        "plural": "أَشْيَاءُ",
         "english": "a thing, something",
         "uzbek": "narsa"
       },
@@ -4117,7 +4240,8 @@
       },
       {
         "arabic": "مِسْطَرَةٌ",
-        "english": "ruler (pl. مَسَاطِرُ)",
+        "plural": "مَسَاطِرُ",
+        "english": "ruler",
         "uzbek": "chizg'ich",
         "image": "ruler"
       },
@@ -4128,22 +4252,26 @@
       },
       {
         "arabic": "مُصْحَفٌ",
-        "english": "copy of the Quran (pl. مَصَاحِفُ)",
+        "plural": "مَصَاحِفُ",
+        "english": "copy of the Quran",
         "uzbek": "Qur'on nusxasi"
       },
       {
         "arabic": "قُمَاشٌ",
-        "english": "cloth (pl. أَقْمِشَةٌ)",
+        "plural": "أَقْمِشَةٌ",
+        "english": "cloth",
         "uzbek": "mato"
       },
       {
         "arabic": "نَمُوذَجٌ",
-        "english": "sample (pl. نَمَاذِجُ)",
+        "plural": "نَمَاذِجُ",
+        "english": "sample",
         "uzbek": "namuna"
       },
       {
         "arabic": "حَلْوَى",
-        "english": "sweets (pl. حَلَاوَى)",
+        "plural": "حَلَاوَى",
+        "english": "sweets",
         "uzbek": "shirinlik"
       },
       {
@@ -4176,6 +4304,7 @@
       },
       {
         "arabic": "شَجَرَةٌ",
+        "plural": "أَشْجَارٌ",
         "english": "tree",
         "uzbek": "daraxt",
         "image": "tree"
@@ -4365,6 +4494,7 @@
       },
       {
         "arabic": "أُسْبُوعٌ",
+        "plural": "أَسَابِيعُ",
         "english": "a week",
         "uzbek": "hafta"
       },
@@ -4405,6 +4535,7 @@
       },
       {
         "arabic": "عُطْلَةٌ",
+        "plural": "عُطَلٌ",
         "english": "holiday, vacation",
         "uzbek": "ta'til"
       },
@@ -4476,7 +4607,8 @@
       },
       {
         "arabic": "ظَرْفٌ",
-        "english": "envelope (pl. ظُرُوفٌ)",
+        "plural": "ظُرُوفٌ",
+        "english": "envelope",
         "uzbek": "konvert"
       },
       {
@@ -4690,6 +4822,7 @@
       },
       {
         "arabic": "قَمَرٌ",
+        "plural": "أَقْمَارٌ",
         "english": "the moon",
         "uzbek": "oy",
         "image": "moon"
@@ -4736,7 +4869,8 @@
       },
       {
         "arabic": "سَيِّدٌ",
-        "english": "sir, master (pl. سَادَةٌ)",
+        "plural": "سَادَةٌ",
+        "english": "sir, master",
         "uzbek": "janob"
       },
       {
@@ -5169,6 +5303,7 @@
       },
       {
         "arabic": "صَدِيقٌ",
+        "plural": "أَصْدِقَاءُ",
         "english": "a friend",
         "uzbek": "do'st",
         "image": "friends"
@@ -5373,16 +5508,19 @@
       },
       {
         "arabic": "اِسْمٌ",
+        "plural": "أَسْمَاءٌ",
         "english": "a noun",
         "uzbek": "ot"
       },
       {
         "arabic": "فِعْلٌ",
+        "plural": "أَفْعَالٌ",
         "english": "a verb",
         "uzbek": "fe'l"
       },
       {
         "arabic": "حَرْفٌ",
+        "plural": "حُرُوفٌ",
         "english": "a particle (like فِي، لَمْ)",
         "uzbek": "yordamchi so'z (فِي، لَمْ kabi)"
       },
@@ -5463,7 +5601,8 @@
       },
       {
         "arabic": "اِسْتَرِحْ",
-        "english": "rest! (pl. اِسْتَرِيحُوا)",
+        "plural": "اِسْتَرِيحُوا",
+        "english": "rest!",
         "uzbek": "dam oling"
       },
       {
@@ -5853,6 +5992,7 @@
       },
       {
         "arabic": "اِجْتِمَاعٌ",
+        "plural": "اِجْتِمَاعَاتٌ",
         "english": "meeting",
         "uzbek": "majlis, yig'ilish"
       },
@@ -5914,13 +6054,15 @@
       },
       {
         "arabic": "فَلَّاحٌ",
+        "plural": "فَلَّاحُونَ",
         "english": "farmer",
         "uzbek": "dehqon",
         "image": "farmer"
       },
       {
         "arabic": "حَقْلٌ",
-        "english": "field (pl. حُقُولٌ)",
+        "plural": "حُقُولٌ",
+        "english": "field",
         "uzbek": "dala",
         "image": "field"
       }
@@ -6096,11 +6238,13 @@
       },
       {
         "arabic": "مِئَةٌ",
+        "plural": "مِئَاتٌ",
         "english": "a hundred",
         "uzbek": "yuz"
       },
       {
         "arabic": "أَلْفٌ",
+        "plural": "آلَافٌ",
         "english": "a thousand",
         "uzbek": "ming"
       },
@@ -6279,8 +6423,8 @@
     "title": "كَانَ · مَا زَالَ",
     "topic": "Was, still; abū / abā / abī",
     "topicUz": "Edi, hali ham; abū / abā / abī",
-    "explanation": "After كَانَ, a one-word description ends in fatha: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (The weather was cold). مَا زَالَ (still) works the same way: مَا زَالَ أَخِي مَرِيضًا (My brother is still sick). Some nouns show their case with a long vowel when a noun follows them: أَبُو حَامِدٍ (subject), أَبَا حَامِدٍ (object), أَبِي حَامِدٍ (after a preposition). أَخُو and ذُو change in the same way.\n\nThe subject of كَانَ is called اِسْمُ كَانَ (in damma) and its predicate خَبَرُ كَانَ (in fatha). If the predicate is a phrase like فِي الْبَيْتِ, it does not change. The present of مَا زَالَ is لَا يَزَالُ (still), and it works the same way: لَا يَزَالُ الْمَطَرُ شَدِيدًا. أَخٌ and أَبٌ also show the long vowel with a pronoun: هٰذَا أَخُوكَ، رَأَيْتُ أَخَاكَ، سَلَّمْتُ عَلَى أَخِيكَ. When the noun after قَبْلُ or بَعْدُ is dropped, they end in damma: مِنْ قَبْلُ (before), مِنْ بَعْدُ (afterwards). Plurals on فَعْلَى, like مَرْضَى (sick people), take no tanween.",
-    "explanationUz": "كَانَ dan keyin bir so'zli sifat fatha bilan tugaydi: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (havo sovuq edi). مَا زَالَ (hali ham) ham shunday ishlaydi: مَا زَالَ أَخِي مَرِيضًا (akam hali ham kasal). Ba'zi otlar keyin ot kelganda holatini cho'ziq unli bilan ko'rsatadi: أَبُو حَامِدٍ (ega), أَبَا حَامِدٍ (to'ldiruvchi), أَبِي حَامِدٍ (old ko'makchidan keyin). أَخُو va ذُو ham shunday o'zgaradi.\n\nكَانَ ning egasi اِسْمُ كَانَ (damma bilan), kesimi خَبَرُ كَانَ (fatha bilan) deyiladi. Kesim فِي الْبَيْتِ kabi birikma bo'lsa, o'zgarmaydi. مَا زَالَ ning hozirgi zamoni لَا يَزَالُ (hali ham), u ham shunday ishlaydi: لَا يَزَالُ الْمَطَرُ شَدِيدًا. أَخٌ va أَبٌ olmosh bilan ham cho'ziq unlini ko'rsatadi: هٰذَا أَخُوكَ، رَأَيْتُ أَخَاكَ، سَلَّمْتُ عَلَى أَخِيكَ. قَبْلُ yoki بَعْدُ dan keyingi ot tushirilsa, ular damma bilan tugaydi: مِنْ قَبْلُ (avval), مِنْ بَعْدُ (keyin). فَعْلَى qolipidagi ko'pliklar, masalan مَرْضَى (bemorlar), tanvin olmaydi.",
+    "explanation": "After كَانَ, a one-word description ends in fatha: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (The weather was cold). مَا زَالَ (still) works the same way: مَا زَالَ أَخِي مَرِيضًا (My brother is still sick). Some nouns show their case with a long vowel when a noun follows them: أَبُو حَامِدٍ (subject), أَبَا حَامِدٍ (object), أَبِي حَامِدٍ (after a preposition). أَخُو and ذُو change in the same way.\n\nThe subject of كَانَ is called اِسْمُ كَانَ (in damma) and its predicate خَبَرُ كَانَ (in fatha). If the predicate is a phrase like فِي الْبَيْتِ, it does not change. The present of مَا زَالَ is لَا يَزَالُ (still), and it works the same way: لَا يَزَالُ الْمَطَرُ شَدِيدًا. أَخٌ and أَبٌ also show the long vowel with a pronoun: هٰذَا أَخُوكَ، رَأَيْتُ أَخَاكَ، سَلَّمْتُ عَلَى أَخِيكَ. When the noun after قَبْلُ or بَعْدُ is dropped, they end in damma: مِنْ قَبْلُ (before), مِنْ بَعْدُ (afterwards). Plurals on فَعْلَى, like مَرْضَى (sick people), take no tanween.\n\nThe nouns that show their case with a long vowel are called اَلْأَسْمَاءُ الْخَمْسَةُ (the five nouns): أَبٌ (father), أَخٌ (brother), حَمٌ (father-in-law), فَمٌ (mouth, in the short form فُو) and ذُو (having). They have و in the subject, ا in the object and ي after a preposition: فُوكَ نَظِيفٌ، اِغْسِلْ فَاكَ، فِي فِيكَ. With \"my\" this does not happen: أَبِي is the same in all cases.",
+    "explanationUz": "كَانَ dan keyin bir so'zli sifat fatha bilan tugaydi: اَلْجَوُّ بَارِدٌ → كَانَ الْجَوُّ بَارِدًا (havo sovuq edi). مَا زَالَ (hali ham) ham shunday ishlaydi: مَا زَالَ أَخِي مَرِيضًا (akam hali ham kasal). Ba'zi otlar keyin ot kelganda holatini cho'ziq unli bilan ko'rsatadi: أَبُو حَامِدٍ (ega), أَبَا حَامِدٍ (to'ldiruvchi), أَبِي حَامِدٍ (old ko'makchidan keyin). أَخُو va ذُو ham shunday o'zgaradi.\n\nكَانَ ning egasi اِسْمُ كَانَ (damma bilan), kesimi خَبَرُ كَانَ (fatha bilan) deyiladi. Kesim فِي الْبَيْتِ kabi birikma bo'lsa, o'zgarmaydi. مَا زَالَ ning hozirgi zamoni لَا يَزَالُ (hali ham), u ham shunday ishlaydi: لَا يَزَالُ الْمَطَرُ شَدِيدًا. أَخٌ va أَبٌ olmosh bilan ham cho'ziq unlini ko'rsatadi: هٰذَا أَخُوكَ، رَأَيْتُ أَخَاكَ، سَلَّمْتُ عَلَى أَخِيكَ. قَبْلُ yoki بَعْدُ dan keyingi ot tushirilsa, ular damma bilan tugaydi: مِنْ قَبْلُ (avval), مِنْ بَعْدُ (keyin). فَعْلَى qolipidagi ko'pliklar, masalan مَرْضَى (bemorlar), tanvin olmaydi.\n\nHolatini cho'ziq unli bilan ko'rsatadigan otlar اَلْأَسْمَاءُ الْخَمْسَةُ (besh ot) deyiladi: أَبٌ (ota), أَخٌ (aka-uka), حَمٌ (qaynota), فَمٌ (og'iz, qisqa shakli فُو) va ذُو (egasi). Ega bo'lsa و, to'ldiruvchi bo'lsa ا, old ko'makchidan keyin ي keladi: فُوكَ نَظِيفٌ، اِغْسِلْ فَاكَ، فِي فِيكَ. \"Mening\" qo'shimchasi bilan bunday bo'lmaydi: أَبِي hamma holatda bir xil.",
     "words": [
       {
         "arabic": "كَانَ",
@@ -6385,13 +6529,20 @@
       },
       {
         "arabic": "أَسِيرٌ",
-        "english": "prisoner (pl. أَسْرَى)",
+        "plural": "أَسْرَى",
+        "english": "prisoner",
         "uzbek": "asir"
       },
       {
         "arabic": "جَرِيحٌ",
-        "english": "wounded (pl. جَرْحَى)",
+        "plural": "جَرْحَى",
+        "english": "wounded",
         "uzbek": "yarador"
+      },
+      {
+        "arabic": "فُو",
+        "english": "mouth (before another noun)",
+        "uzbek": "og'iz (birikmada)"
       }
     ],
     "examples": [
@@ -6505,6 +6656,18 @@
         ],
         "answerIndex": 1,
         "questionUz": "Qaysi so'z mos keladi? \"كَانَتِ الْبِنْتُ ___.\" (kasal)"
+      },
+      {
+        "question": "Complete: اِغْسِلْ ___.",
+        "questionUz": "To'ldiring: اِغْسِلْ ___.",
+        "arabic": null,
+        "options": [
+          "فُوكَ",
+          "فَاكَ",
+          "فِيكَ",
+          "فَمُكَ"
+        ],
+        "answerIndex": 1
       }
     ]
   },
@@ -6559,6 +6722,7 @@
       },
       {
         "arabic": "كُتَيِّبٌ",
+        "plural": "كُتَيِّبَاتٌ",
         "english": "a booklet",
         "uzbek": "kitobcha",
         "image": "book"
@@ -6689,6 +6853,11 @@
         "arabic": "أَقَلُّ",
         "english": "less, fewer",
         "uzbek": "kamroq"
+      },
+      {
+        "arabic": "أَلَذُّ",
+        "english": "more delicious",
+        "uzbek": "mazaliroq"
       }
     ],
     "examples": [
@@ -6969,6 +7138,7 @@
       },
       {
         "arabic": "غَابَةٌ",
+        "plural": "غَابَاتٌ",
         "english": "forest",
         "uzbek": "o'rmon"
       },
@@ -6979,7 +7149,8 @@
       },
       {
         "arabic": "قِطَارٌ",
-        "english": "train (pl. قُطُرٌ)",
+        "plural": "قُطُرٌ",
+        "english": "train",
         "uzbek": "poyezd"
       },
       {
@@ -7271,6 +7442,7 @@
       },
       {
         "arabic": "هَدِيَّةٌ",
+        "plural": "هَدَايَا",
         "english": "gift",
         "uzbek": "sovg'a",
         "image": "gift"
@@ -7540,7 +7712,8 @@
       },
       {
         "arabic": "كَفٌّ",
-        "english": "palm (pl. أَكُفٌّ)",
+        "plural": "أَكُفٌّ",
+        "english": "palm",
         "uzbek": "kaft"
       },
       {
@@ -7550,7 +7723,8 @@
       },
       {
         "arabic": "مَرَّةٌ",
-        "english": "once, one time (pl. مِرَارٌ)",
+        "plural": "مِرَارٌ",
+        "english": "once, one time",
         "uzbek": "bir marta"
       },
       {
@@ -7817,6 +7991,7 @@
       },
       {
         "arabic": "مُصَلًّى",
+        "plural": "مُصَلَّيَاتٌ",
         "english": "prayer place",
         "uzbek": "namozgoh"
       },
@@ -7980,6 +8155,7 @@
     "words": [
       {
         "arabic": "كَبِيرٌ",
+        "plural": "كِبَارٌ",
         "english": "big",
         "uzbek": "katta",
         "image": "big"
@@ -7992,6 +8168,7 @@
       },
       {
         "arabic": "صَغِيرٌ",
+        "plural": "صِغَارٌ",
         "english": "small",
         "uzbek": "kichik",
         "image": "small"
@@ -8004,24 +8181,28 @@
       },
       {
         "arabic": "جَدِيدٌ",
+        "plural": "جُدُدٌ",
         "english": "new",
         "uzbek": "yangi",
         "image": "new"
       },
       {
         "arabic": "قَدِيمٌ",
+        "plural": "قُدَامَى",
         "english": "old",
         "uzbek": "eski",
         "image": "old"
       },
       {
         "arabic": "طَوِيلٌ",
+        "plural": "طِوَالٌ",
         "english": "tall, long",
         "uzbek": "uzun, baland bo'yli",
         "image": "tall"
       },
       {
         "arabic": "قَصِيرٌ",
+        "plural": "قِصَارٌ",
         "english": "short",
         "uzbek": "qisqa, past bo'yli",
         "image": "short"
@@ -8069,7 +8250,8 @@
       },
       {
         "arabic": "حَيٌّ",
-        "english": "district (pl. أَحْيَاءٌ)",
+        "plural": "أَحْيَاءٌ",
+        "english": "district",
         "uzbek": "mahalla"
       },
       {

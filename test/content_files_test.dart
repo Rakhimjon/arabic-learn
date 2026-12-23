@@ -12,6 +12,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:arabic_learn/domain/models/content/book_pages_model.dart';
 import 'package:arabic_learn/domain/models/content/lesson_model.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -56,4 +57,36 @@ void main() {
       expect(problems, isEmpty);
     });
   }
+
+  test('every scanned book page belongs to a Madinah lesson', () {
+    final pages = [
+      for (final j
+          in jsonDecode(
+                File('assets/content/book_pages.json').readAsStringSync(),
+              )
+              as List)
+        BookPagesModel.fromJson(j as Map<String, dynamic>),
+    ];
+    final lessonIds = [
+      for (final n in [1, 2, 3])
+        for (final j
+            in jsonDecode(
+                  File('assets/content/madinah$n.json').readAsStringSync(),
+                )
+                as List)
+          (j as Map<String, dynamic>)['id'] as int,
+    ];
+    expect(pages.map((p) => p.lessonId), lessonIds);
+
+    final used = {
+      for (final p in pages)
+        for (final part in [p.text, p.key, p.answers]) ...p.images(part),
+    };
+    final files = {
+      for (final f in Directory('assets/books').listSync(recursive: true))
+        if (f.path.endsWith('.webp')) f.path,
+    };
+    expect(files, hasLength(1322));
+    expect(used, files);
+  });
 }

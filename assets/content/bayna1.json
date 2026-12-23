@@ -200,41 +200,48 @@
       },
       {
         "arabic": "أَخٌ",
+        "plural": "إِخْوَةٌ",
         "english": "a brother",
         "uzbek": "aka, uka",
         "image": "brother"
       },
       {
         "arabic": "أُخْتٌ",
+        "plural": "أَخَوَاتٌ",
         "english": "a sister",
         "uzbek": "opa, singil",
         "image": "sister"
       },
       {
         "arabic": "صَدِيقٌ",
+        "plural": "أَصْدِقَاءُ",
         "english": "a friend (m)",
         "uzbek": "do'st (erkak)",
         "image": "friends"
       },
       {
         "arabic": "مُدَرِّسٌ",
+        "plural": "مُدَرِّسُونَ",
         "english": "a teacher (m)",
         "uzbek": "o'qituvchi (erkak)",
         "image": "teacher"
       },
       {
         "arabic": "مُهَنْدِسٌ",
+        "plural": "مُهَنْدِسُونَ",
         "english": "an engineer",
         "uzbek": "muhandis",
         "image": "engineer"
       },
       {
         "arabic": "طَبِيبَةٌ",
+        "plural": "طَبِيبَاتٌ",
         "english": "a doctor (f)",
         "uzbek": "shifokor (ayol)"
       },
       {
         "arabic": "طَالِبَةٌ",
+        "plural": "طَالِبَاتٌ",
         "english": "a student (f)",
         "uzbek": "talaba qiz",
         "image": "female_student"
@@ -382,11 +389,13 @@
       },
       {
         "arabic": "اِسْمٌ",
+        "plural": "أَسْمَاءٌ",
         "english": "a name",
         "uzbek": "ism"
       },
       {
         "arabic": "جِنْسِيَّةٌ",
+        "plural": "جِنْسِيَّاتٌ",
         "english": "a nationality",
         "uzbek": "millat, fuqarolik"
       },
@@ -568,6 +577,7 @@
       },
       {
         "arabic": "مُدَرِّسَةٌ",
+        "plural": "مُدَرِّسَاتٌ",
         "english": "a teacher (f)",
         "uzbek": "o'qituvchi (ayol)",
         "image": "female_teacher"
@@ -685,12 +695,14 @@
     "words": [
       {
         "arabic": "أُسْرَةٌ",
+        "plural": "أُسَرٌ",
         "english": "a family",
         "uzbek": "oila",
         "image": "family"
       },
       {
         "arabic": "صُورَةٌ",
+        "plural": "صُوَرٌ",
         "english": "a picture, photo",
         "uzbek": "surat"
       },
@@ -862,12 +874,14 @@
     "words": [
       {
         "arabic": "أَبٌ",
+        "plural": "آبَاءٌ",
         "english": "a father",
         "uzbek": "ota",
         "image": "father"
       },
       {
         "arabic": "أُمٌّ",
+        "plural": "أُمَّهَاتٌ",
         "english": "a mother",
         "uzbek": "ona",
         "image": "mother"
@@ -886,32 +900,38 @@
       },
       {
         "arabic": "اِبْنٌ",
+        "plural": "أَبْنَاءٌ",
         "english": "a son",
         "uzbek": "o'g'il"
       },
       {
         "arabic": "اِبْنَةٌ",
+        "plural": "بَنَاتٌ",
         "english": "a daughter",
         "uzbek": "qiz (farzand)"
       },
       {
         "arabic": "جَدٌّ",
+        "plural": "أَجْدَادٌ",
         "english": "a grandfather",
         "uzbek": "bobo",
         "image": "old_man"
       },
       {
         "arabic": "جَدَّةٌ",
+        "plural": "جَدَّاتٌ",
         "english": "a grandmother",
         "uzbek": "buvi"
       },
       {
         "arabic": "عَمٌّ",
+        "plural": "أَعْمَامٌ",
         "english": "an uncle (father's brother)",
         "uzbek": "amaki"
       },
       {
         "arabic": "عَمَّةٌ",
+        "plural": "عَمَّاتٌ",
         "english": "an aunt (father's sister)",
         "uzbek": "amma"
       },
@@ -923,6 +943,7 @@
       },
       {
         "arabic": "طَالِبٌ",
+        "plural": "طُلَّابٌ",
         "english": "a student (m)",
         "uzbek": "talaba",
         "image": "student"
@@ -1062,29 +1083,34 @@
       },
       {
         "arabic": "غُرْفَةٌ",
+        "plural": "غُرَفٌ",
         "english": "a room",
         "uzbek": "xona",
         "image": "room"
       },
       {
         "arabic": "حَمَّامٌ",
+        "plural": "حَمَّامَاتٌ",
         "english": "a bathroom",
         "uzbek": "hammom, yuvinish xonasi",
         "image": "bathroom"
       },
       {
         "arabic": "مَسْجِدٌ",
+        "plural": "مَسَاجِدُ",
         "english": "a mosque",
         "uzbek": "masjid",
         "image": "mosque"
       },
       {
         "arabic": "مُصَلًّى",
+        "plural": "مُصَلَّيَاتٌ",
         "english": "a prayer room",
         "uzbek": "namozxona"
       },
       {
         "arabic": "شَجَرَةٌ",
+        "plural": "أَشْجَارٌ",
         "english": "a tree",
         "uzbek": "daraxt",
         "image": "tree"
@@ -1096,11 +1122,13 @@
       },
       {
         "arabic": "مِعْطَفٌ",
+        "plural": "مَعَاطِفُ",
         "english": "a coat",
         "uzbek": "palto"
       },
       {
         "arabic": "مُعَلِّمَةٌ",
+        "plural": "مُعَلِّمَاتٌ",
         "english": "a teacher (f)",
         "uzbek": "muallima, o'qituvchi ayol",
         "image": "female_teacher"
@@ -1402,6 +1430,7 @@
       },
       {
         "arabic": "شَقَّةٌ",
+        "plural": "شُقَقٌ",
         "english": "a flat, apartment",
         "uzbek": "kvartira"
       },
@@ -1417,6 +1446,7 @@
       },
       {
         "arabic": "دَوْرٌ",
+        "plural": "أَدْوَارٌ",
         "english": "a floor, storey",
         "uzbek": "qavat"
       },
@@ -1437,11 +1467,13 @@
       },
       {
         "arabic": "مُؤَجِّرٌ",
+        "plural": "مُؤَجِّرُونَ",
         "english": "a landlord",
         "uzbek": "ijaraga beruvchi"
       },
       {
         "arabic": "مُسْتَأْجِرٌ",
+        "plural": "مُسْتَأْجِرُونَ",
         "english": "a tenant",
         "uzbek": "ijarachi"
       }
@@ -1569,12 +1601,14 @@
     "words": [
       {
         "arabic": "بَيْتٌ",
+        "plural": "بُيُوتٌ",
         "english": "a house",
         "uzbek": "uy",
         "image": "house"
       },
       {
         "arabic": "بَابٌ",
+        "plural": "أَبْوَابٌ",
         "english": "a door",
         "uzbek": "eshik",
         "image": "door"
@@ -1593,6 +1627,7 @@
       },
       {
         "arabic": "مَطْبَخٌ",
+        "plural": "مَطَابِخُ",
         "english": "a kitchen",
         "uzbek": "oshxona",
         "image": "kitchen"
@@ -1604,33 +1639,39 @@
       },
       {
         "arabic": "سَرِيرٌ",
+        "plural": "أَسِرَّةٌ",
         "english": "a bed",
         "uzbek": "karavot",
         "image": "bed"
       },
       {
         "arabic": "أَرِيكَةٌ",
+        "plural": "أَرَائِكُ",
         "english": "a sofa",
         "uzbek": "divan"
       },
       {
         "arabic": "ثَلَّاجَةٌ",
+        "plural": "ثَلَّاجَاتٌ",
         "english": "a fridge",
         "uzbek": "muzlatgich",
         "image": "fridge"
       },
       {
         "arabic": "فُرْنٌ",
+        "plural": "أَفْرَانٌ",
         "english": "an oven",
         "uzbek": "pech, duxovka"
       },
       {
         "arabic": "مِرْآةٌ",
+        "plural": "مَرَايَا",
         "english": "a mirror",
         "uzbek": "oyna, ko'zgu"
       },
       {
         "arabic": "سَجَّادَةٌ",
+        "plural": "سَجَّادَاتٌ",
         "english": "a carpet, rug",
         "uzbek": "gilam, joynamoz"
       }
@@ -1779,16 +1820,19 @@
       },
       {
         "arabic": "حَيٌّ",
+        "plural": "أَحْيَاءٌ",
         "english": "a neighbourhood",
         "uzbek": "mahalla"
       },
       {
         "arabic": "رَقْمٌ",
+        "plural": "أَرْقَامٌ",
         "english": "a number",
         "uzbek": "raqam"
       },
       {
         "arabic": "شَيْءٌ",
+        "plural": "أَشْيَاءُ",
         "english": "a thing",
         "uzbek": "narsa"
       },
@@ -1949,24 +1993,28 @@
       },
       {
         "arabic": "يَوْمٌ",
+        "plural": "أَيَّامٌ",
         "english": "a day",
         "uzbek": "kun",
         "image": "day"
       },
       {
         "arabic": "أُسْبُوعٌ",
+        "plural": "أَسَابِيعُ",
         "english": "a week",
         "uzbek": "hafta",
         "image": "calendar"
       },
       {
         "arabic": "جَامِعَةٌ",
+        "plural": "جَامِعَاتٌ",
         "english": "a university",
         "uzbek": "universitet",
         "image": "university"
       },
       {
         "arabic": "مَطَارٌ",
+        "plural": "مَطَارَاتٌ",
         "english": "an airport",
         "uzbek": "aeroport",
         "image": "airport"
@@ -2128,12 +2176,14 @@
       },
       {
         "arabic": "حَافِلَةٌ",
+        "plural": "حَافِلَاتٌ",
         "english": "a bus",
         "uzbek": "avtobus",
         "image": "bus"
       },
       {
         "arabic": "مَدْرَسَةٌ",
+        "plural": "مَدَارِسُ",
         "english": "a school",
         "uzbek": "maktab",
         "image": "school"
@@ -2317,6 +2367,7 @@
       },
       {
         "arabic": "صَحِيفَةٌ",
+        "plural": "صُحُفٌ",
         "english": "a newspaper",
         "uzbek": "gazeta"
       },
@@ -2490,6 +2541,7 @@
       },
       {
         "arabic": "سَيَّارَةٌ",
+        "plural": "سَيَّارَاتٌ",
         "english": "a car",
         "uzbek": "mashina",
         "image": "car"
@@ -2637,6 +2689,7 @@
       },
       {
         "arabic": "دَرْسٌ",
+        "plural": "دُرُوسٌ",
         "english": "a lesson",
         "uzbek": "dars",
         "image": "classroom"
@@ -2653,18 +2706,21 @@
       },
       {
         "arabic": "اَلصَّلَاةُ",
+        "plural": "صَلَوَاتٌ",
         "english": "the prayer",
         "uzbek": "namoz",
         "image": "prayer"
       },
       {
         "arabic": "كِتَابٌ",
+        "plural": "كُتُبٌ",
         "english": "a book",
         "uzbek": "kitob",
         "image": "book"
       },
       {
         "arabic": "كَبِيرٌ",
+        "plural": "كِبَارٌ",
         "english": "big",
         "uzbek": "katta",
         "image": "big"
@@ -2794,6 +2850,7 @@
       },
       {
         "arabic": "مَطْعَمٌ",
+        "plural": "مَطَاعِمُ",
         "english": "a restaurant",
         "uzbek": "restoran, oshxona",
         "image": "restaurant"
@@ -2833,6 +2890,7 @@
       },
       {
         "arabic": "مَاءٌ",
+        "plural": "مِيَاهٌ",
         "english": "water",
         "uzbek": "suv",
         "image": "water"
@@ -3000,6 +3058,7 @@
       },
       {
         "arabic": "فَاكِهَةٌ",
+        "plural": "فَوَاكِهُ",
         "english": "fruit",
         "uzbek": "meva",
         "image": "fruit"
@@ -3016,17 +3075,20 @@
       },
       {
         "arabic": "شَرَابٌ",
+        "plural": "أَشْرِبَةٌ",
         "english": "a drink",
         "uzbek": "ichimlik"
       },
       {
         "arabic": "مَائِدَةٌ",
+        "plural": "مَوَائِدُ",
         "english": "a dining table",
         "uzbek": "dasturxon, ovqat stoli",
         "image": "table"
       },
       {
         "arabic": "وَجْبَةٌ",
+        "plural": "وَجَبَاتٌ",
         "english": "a meal",
         "uzbek": "bir mahal ovqat"
       }
@@ -3511,6 +3573,7 @@
       },
       {
         "arabic": "صَلَاةٌ",
+        "plural": "صَلَوَاتٌ",
         "english": "a prayer",
         "uzbek": "namoz",
         "image": "prayer"
@@ -3735,6 +3798,7 @@
       },
       {
         "arabic": "مُنَبِّهٌ",
+        "plural": "مُنَبِّهَاتٌ",
         "english": "an alarm clock",
         "uzbek": "budilnik",
         "image": "clock"
@@ -3892,6 +3956,7 @@
       },
       {
         "arabic": "مَرِيضٌ",
+        "plural": "مَرْضَى",
         "english": "ill",
         "uzbek": "kasal",
         "image": "sick"
@@ -4064,6 +4129,7 @@
       },
       {
         "arabic": "طَائِرَةٌ",
+        "plural": "طَائِرَاتٌ",
         "english": "an airplane",
         "uzbek": "samolyot",
         "image": "airplane"
@@ -4196,6 +4262,7 @@
       },
       {
         "arabic": "أُسْبُوعٌ",
+        "plural": "أَسَابِيعُ",
         "english": "a week",
         "uzbek": "hafta"
       },
@@ -4227,12 +4294,14 @@
       },
       {
         "arabic": "شَهْرٌ",
+        "plural": "أَشْهُرٌ",
         "english": "a month",
         "uzbek": "oy",
         "image": "calendar"
       },
       {
         "arabic": "عُطْلَةٌ",
+        "plural": "عُطَلٌ",
         "english": "a holiday, vacation",
         "uzbek": "ta'til"
       },
@@ -4366,40 +4435,47 @@
     "words": [
       {
         "arabic": "مَدْرَسَةٌ",
+        "plural": "مَدَارِسُ",
         "english": "a school",
         "uzbek": "maktab",
         "image": "school"
       },
       {
         "arabic": "مُعَلِّمٌ",
+        "plural": "مُعَلِّمُونَ",
         "english": "a teacher",
         "uzbek": "o'qituvchi",
         "image": "teacher"
       },
       {
         "arabic": "صَفٌّ",
+        "plural": "صُفُوفٌ",
         "english": "a class, classroom",
         "uzbek": "sinf",
         "image": "classroom"
       },
       {
         "arabic": "لَوْحَةٌ",
+        "plural": "لَوْحَاتٌ",
         "english": "a board",
         "uzbek": "doska",
         "image": "blackboard"
       },
       {
         "arabic": "حَاسُوبٌ",
+        "plural": "حَوَاسِيبُ",
         "english": "a computer",
         "uzbek": "kompyuter"
       },
       {
         "arabic": "مُخْتَبَرٌ",
+        "plural": "مُخْتَبَرَاتٌ",
         "english": "a laboratory",
         "uzbek": "laboratoriya"
       },
       {
         "arabic": "مَكْتَبَةٌ",
+        "plural": "مَكْتَبَاتٌ",
         "english": "a library",
         "uzbek": "kutubxona",
         "image": "library"
@@ -4416,11 +4492,13 @@
       },
       {
         "arabic": "اِسْتِرَاحَةٌ",
+        "plural": "اِسْتِرَاحَاتٌ",
         "english": "a break",
         "uzbek": "tanaffus"
       },
       {
         "arabic": "كُلِّيَّةٌ",
+        "plural": "كُلِّيَّاتٌ",
         "english": "a college, faculty",
         "uzbek": "fakultet, kollej",
         "image": "university"
@@ -4912,11 +4990,13 @@
     "words": [
       {
         "arabic": "مِهْنَةٌ",
+        "plural": "مِهَنٌ",
         "english": "a job, profession",
         "uzbek": "kasb"
       },
       {
         "arabic": "طَبِيبٌ",
+        "plural": "أَطِبَّاءُ",
         "english": "a doctor",
         "uzbek": "shifokor",
         "image": "doctor"
@@ -4928,12 +5008,14 @@
       },
       {
         "arabic": "مُسْتَشْفًى",
+        "plural": "مُسْتَشْفَيَاتٌ",
         "english": "a hospital",
         "uzbek": "kasalxona",
         "image": "hospital"
       },
       {
         "arabic": "سَاعَةٌ",
+        "plural": "سَاعَاتٌ",
         "english": "an hour; a clock",
         "uzbek": "soat",
         "image": "watch"
@@ -4951,6 +5033,7 @@
       },
       {
         "arabic": "طِفْلٌ",
+        "plural": "أَطْفَالٌ",
         "english": "a child",
         "uzbek": "bola",
         "image": "child"
@@ -5079,28 +5162,33 @@
     "words": [
       {
         "arabic": "مُمَرِّضٌ",
+        "plural": "مُمَرِّضُونَ",
         "english": "a nurse",
         "uzbek": "hamshira",
         "image": "nurse"
       },
       {
         "arabic": "صَيْدَلِيٌّ",
+        "plural": "صَيَادِلَةٌ",
         "english": "a pharmacist",
         "uzbek": "farmatsevt, dorixonachi"
       },
       {
         "arabic": "طَيَّارٌ",
+        "plural": "طَيَّارُونَ",
         "english": "a pilot",
         "uzbek": "uchuvchi"
       },
       {
         "arabic": "مُهَنْدِسٌ",
+        "plural": "مُهَنْدِسُونَ",
         "english": "an engineer",
         "uzbek": "muhandis",
         "image": "engineer"
       },
       {
         "arabic": "شَرِكَةٌ",
+        "plural": "شَرِكَاتٌ",
         "english": "a company",
         "uzbek": "kompaniya, firma"
       },
@@ -5593,6 +5681,717 @@
           "kechasi",
           "peshinda"
         ]
+      }
+    ]
+  },
+  {
+    "id": 1033,
+    "title": "أَيَّ خِدْمَةٍ؟",
+    "topic": "Dialogue: at the shop",
+    "topicUz": "Suhbat: do'konda",
+    "explanation": "A seller greets you with مَرْحَبًا and asks أَيَّ خِدْمَةٍ؟ (How can I help?). Ask politely with أُرِيدُ … مِنْ فَضْلِكَ or لَوْ سَمَحْتَ (both mean \"please\"). The seller gives it to you with تَفَضَّلْ (to a woman: تَفَضَّلِي). At the end الْمَطْلُوبُ tells you how much to pay.",
+    "explanationUz": "Sotuvchi مَرْحَبًا deb kutib oladi va أَيَّ خِدْمَةٍ؟ (Nima xizmat?) deb so'raydi. Odob bilan so'rash: أُرِيدُ … مِنْ فَضْلِكَ yoki لَوْ سَمَحْتَ (ikkalasi \"iltimos\"). Sotuvchi narsani تَفَضَّلْ (marhamat; ayolga: تَفَضَّلِي) deb beradi. Oxirida الْمَطْلُوبُ to'lanadigan summani bildiradi.",
+    "words": [
+      {
+        "arabic": "سُوقٌ",
+        "plural": "أَسْوَاقٌ",
+        "english": "a market",
+        "uzbek": "bozor",
+        "image": "market"
+      },
+      {
+        "arabic": "مَرْحَبًا",
+        "english": "welcome, hello",
+        "uzbek": "xush kelibsiz, salom"
+      },
+      {
+        "arabic": "أَيَّ خِدْمَةٍ؟",
+        "english": "how can I help you?",
+        "uzbek": "nima xizmat?"
+      },
+      {
+        "arabic": "لَوْ سَمَحْتَ",
+        "english": "please, if you allow",
+        "uzbek": "iltimos, ruxsat bersangiz"
+      },
+      {
+        "arabic": "مِنْ فَضْلِكَ",
+        "english": "please",
+        "uzbek": "iltimos"
+      },
+      {
+        "arabic": "تَفَضَّلْ",
+        "english": "here you are",
+        "uzbek": "marhamat, oling"
+      },
+      {
+        "arabic": "بَائِعٌ",
+        "plural": "بَاعَةٌ",
+        "english": "a seller",
+        "uzbek": "sotuvchi",
+        "image": "merchant"
+      },
+      {
+        "arabic": "اِشْتَرَى / يَشْتَرِي",
+        "english": "to buy",
+        "uzbek": "sotib olmoq"
+      },
+      {
+        "arabic": "الْمَطْلُوبُ",
+        "english": "the amount to pay",
+        "uzbek": "to'lanadigan summa"
+      },
+      {
+        "arabic": "مُعْجَمٌ",
+        "plural": "مَعَاجِمُ",
+        "english": "a dictionary",
+        "uzbek": "lug'at (kitob)",
+        "image": "book"
+      },
+      {
+        "arabic": "دَفْتَرٌ",
+        "plural": "دَفَاتِرُ",
+        "english": "a notebook",
+        "uzbek": "daftar",
+        "image": "notebook"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "مَرْحَبًا، أَيَّ خِدْمَةٍ؟",
+        "english": "Welcome, how can I help you?",
+        "uzbek": "Xush kelibsiz, nima xizmat?"
+      },
+      {
+        "arabic": "أُرِيدُ دَفْتَرًا وَقَلَمًا لَوْ سَمَحْتَ.",
+        "english": "I want a notebook and a pen, please.",
+        "uzbek": "Menga daftar va qalam kerak, iltimos."
+      },
+      {
+        "arabic": "تَفَضَّلْ. هَلْ تُرِيدُ شَيْئًا آخَرَ؟",
+        "english": "Here you are. Do you want anything else?",
+        "uzbek": "Marhamat. Yana biror narsa kerakmi?"
+      },
+      {
+        "arabic": "نَعَمْ، أُرِيدُ مُعْجَمًا صَغِيرًا.",
+        "english": "Yes, I want a small dictionary.",
+        "uzbek": "Ha, kichik lug'at kerak."
+      },
+      {
+        "arabic": "الْمَطْلُوبُ عِشْرُونَ رِيَالًا.",
+        "english": "That will be twenty riyals.",
+        "uzbek": "Yigirma riyol bo'ladi."
+      },
+      {
+        "arabic": "تَفَضَّلْ، هٰذِهِ عِشْرُونَ رِيَالًا. شُكْرًا.",
+        "english": "Here you are, twenty riyals. Thank you.",
+        "uzbek": "Marhamat, mana yigirma riyol. Rahmat."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "أَيَّ خِدْمَةٍ؟",
+        "options": [
+          "How can I help you?",
+          "How much is it?",
+          "Where is the market?",
+          "What is your job?"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "Nima xizmat?",
+          "Bu necha pul?",
+          "Bozor qayerda?",
+          "Kasbingiz nima?"
+        ]
+      },
+      {
+        "question": "How do you say \"here you are\"?",
+        "questionUz": "\"marhamat, oling\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "شُكْرًا",
+          "تَفَضَّلْ",
+          "مَرْحَبًا",
+          "الْمَطْلُوبُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "What does a seller say to a woman?",
+        "questionUz": "Sotuvchi ayolga nima deydi?",
+        "arabic": null,
+        "options": [
+          "تَفَضَّلْ",
+          "تَفَضَّلِي",
+          "لَوْ سَمَحْتَ",
+          "مِنْ فَضْلِكَ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: أُرِيدُ ___ مِنْ فَضْلِكَ.",
+        "questionUz": "To'ldiring: أُرِيدُ ___ مِنْ فَضْلِكَ.",
+        "arabic": null,
+        "options": [
+          "مُعْجَمًا",
+          "مُعْجَمٌ",
+          "مُعْجَمٍ",
+          "الْمُعْجَمُ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "الْمَطْلُوبُ عِشْرُونَ رِيَالًا.",
+        "options": [
+          "I have twenty riyals.",
+          "I want twenty notebooks.",
+          "That will be twenty riyals.",
+          "The market is far."
+        ],
+        "answerIndex": 2,
+        "optionsUz": [
+          "Menda yigirma riyol bor.",
+          "Yigirmata daftar kerak.",
+          "Yigirma riyol bo'ladi.",
+          "Bozor uzoq."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1034,
+    "title": "اَلْأَلْوَانُ وَالْمَلَابِسُ",
+    "topic": "Words: colours and clothes",
+    "topicUz": "So'zlar: ranglar va kiyimlar",
+    "explanation": "Most colours follow the pattern أَفْعَلُ: أَبْيَضُ, أَسْوَدُ, أَحْمَرُ. They never take tanwin. A colour comes after the noun: قَمِيصٌ أَبْيَضُ (a white shirt). Learn clothes with their plurals: قَمِيصٌ – قُمْصَانٌ, ثَوْبٌ – أَثْوَابٌ. قِسْمُ الْقُمْصَانِ is the shirt section of a shop.",
+    "explanationUz": "Ko'p ranglar أَفْعَلُ qolipida keladi: أَبْيَضُ, أَسْوَدُ, أَحْمَرُ. Ular tanvin olmaydi. Rang otdan keyin turadi: قَمِيصٌ أَبْيَضُ (oq ko'ylak). Kiyimlarni ko'pligi bilan yodlang: قَمِيصٌ – قُمْصَانٌ, ثَوْبٌ – أَثْوَابٌ. قِسْمُ الْقُمْصَانِ — do'konning ko'ylaklar bo'limi.",
+    "words": [
+      {
+        "arabic": "أَبْيَضُ",
+        "english": "white",
+        "uzbek": "oq",
+        "image": "white"
+      },
+      {
+        "arabic": "أَسْوَدُ",
+        "english": "black",
+        "uzbek": "qora",
+        "image": "black"
+      },
+      {
+        "arabic": "أَحْمَرُ",
+        "english": "red",
+        "uzbek": "qizil",
+        "image": "red"
+      },
+      {
+        "arabic": "أَزْرَقُ",
+        "english": "blue",
+        "uzbek": "ko'k",
+        "image": "blue"
+      },
+      {
+        "arabic": "أَخْضَرُ",
+        "english": "green",
+        "uzbek": "yashil",
+        "image": "green"
+      },
+      {
+        "arabic": "أَصْفَرُ",
+        "english": "yellow",
+        "uzbek": "sariq",
+        "image": "yellow"
+      },
+      {
+        "arabic": "قَمِيصٌ",
+        "plural": "قُمْصَانٌ",
+        "english": "a shirt",
+        "uzbek": "ko'ylak",
+        "image": "shirt"
+      },
+      {
+        "arabic": "قُمْصَانٌ",
+        "english": "shirts",
+        "uzbek": "ko'ylaklar",
+        "image": "shirt"
+      },
+      {
+        "arabic": "ثَوْبٌ",
+        "plural": "أَثْوَابٌ",
+        "english": "a robe, garment",
+        "uzbek": "uzun ko'ylak, libos"
+      },
+      {
+        "arabic": "أَثْوَابٌ",
+        "english": "robes, garments",
+        "uzbek": "uzun ko'ylaklar, liboslar"
+      },
+      {
+        "arabic": "مِعْطَفٌ",
+        "plural": "مَعَاطِفُ",
+        "english": "a coat",
+        "uzbek": "palto"
+      },
+      {
+        "arabic": "قِسْمٌ",
+        "plural": "أَقْسَامٌ",
+        "english": "a section, department",
+        "uzbek": "bo'lim"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "هٰذَا قَمِيصٌ أَبْيَضُ.",
+        "english": "This is a white shirt.",
+        "uzbek": "Bu oq ko'ylak."
+      },
+      {
+        "arabic": "مِعْطَفِي أَسْوَدُ.",
+        "english": "My coat is black.",
+        "uzbek": "Paltom qora."
+      },
+      {
+        "arabic": "أَيْنَ قِسْمُ الْقُمْصَانِ؟",
+        "english": "Where is the shirt section?",
+        "uzbek": "Ko'ylaklar bo'limi qayerda?"
+      },
+      {
+        "arabic": "عِنْدَنَا أَثْوَابٌ جَمِيلَةٌ.",
+        "english": "We have beautiful robes.",
+        "uzbek": "Bizda chiroyli liboslar bor."
+      },
+      {
+        "arabic": "الْقَلَمُ أَخْضَرُ وَالدَّفْتَرُ أَصْفَرُ.",
+        "english": "The pen is green and the notebook is yellow.",
+        "uzbek": "Qalam yashil, daftar esa sariq."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "أَزْرَقُ",
+        "options": [
+          "blue",
+          "green",
+          "yellow",
+          "red"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "ko'k",
+          "yashil",
+          "sariq",
+          "qizil"
+        ]
+      },
+      {
+        "question": "How do you say \"black\"?",
+        "questionUz": "\"qora\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "أَبْيَضُ",
+          "أَحْمَرُ",
+          "أَسْوَدُ",
+          "أَصْفَرُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "What is the plural of قَمِيصٌ?",
+        "questionUz": "قَمِيصٌ ning ko'pligi qaysi?",
+        "arabic": null,
+        "options": [
+          "قُمْصَانٌ",
+          "أَقْمِصَاءُ",
+          "قَمِيصَاتٌ",
+          "أَثْوَابٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "قِسْمُ الْقُمْصَانِ",
+        "options": [
+          "the shirt section",
+          "a white shirt",
+          "the price of the shirts",
+          "a new robe"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "ko'ylaklar bo'limi",
+          "oq ko'ylak",
+          "ko'ylaklar narxi",
+          "yangi libos"
+        ]
+      },
+      {
+        "question": "How do you say \"a coat\"?",
+        "questionUz": "\"palto\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "ثَوْبٌ",
+          "قَمِيصٌ",
+          "قِسْمٌ",
+          "مِعْطَفٌ"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": 1035,
+    "title": "أَيَّ قَمِيصٍ تُرِيدُ؟",
+    "topic": "Grammar: أَيّ, the object, noun + adjective",
+    "topicUz": "Grammatika: أَيّ, to'ldiruvchi, ot + sifat",
+    "explanation": "After أُرِيدُ the thing you want is the object, so it takes fatha: أُرِيدُ قَمِيصًا. An adjective copies its noun: both without الْ (قَمِيصًا أَزْرَقَ) or both with الْ (الْقَمِيصَ الْأَزْرَقَ). أَيّ (which) is followed by an indefinite noun in kasra: أَيَّ قَمِيصٍ تُرِيدُ؟ To point to the exact one, say هٰذَا هُوَ الْقَمِيصُ. In كِتَابُ الْقِرَاءَةِ (the reading book) only the second word takes الْ.",
+    "explanationUz": "أُرِيدُ dan keyin istalgan narsa to'ldiruvchi bo'ladi va fatha oladi: أُرِيدُ قَمِيصًا. Sifat otga ergashadi: ikkalasi الْ siz (قَمِيصًا أَزْرَقَ) yoki ikkalasi الْ bilan (الْقَمِيصَ الْأَزْرَقَ). أَيّ (qaysi) dan keyin noaniq ot kasra bilan keladi: أَيَّ قَمِيصٍ تُرِيدُ؟ Aynan o'shani ko'rsatish uchun هٰذَا هُوَ الْقَمِيصُ deyiladi. كِتَابُ الْقِرَاءَةِ (o'qish kitobi) birikmasida الْ faqat ikkinchi so'zga qo'shiladi.",
+    "words": [
+      {
+        "arabic": "أَيُّ",
+        "english": "which",
+        "uzbek": "qaysi"
+      },
+      {
+        "arabic": "أُرِيدُ",
+        "english": "I want",
+        "uzbek": "xohlayman, menga kerak"
+      },
+      {
+        "arabic": "هٰذَا هُوَ",
+        "english": "this is the one",
+        "uzbek": "mana shu"
+      },
+      {
+        "arabic": "شَيْئًا آخَرَ",
+        "english": "something else",
+        "uzbek": "boshqa narsa"
+      },
+      {
+        "arabic": "كِتَابُ الْقِرَاءَةِ",
+        "english": "the reading book",
+        "uzbek": "o'qish kitobi",
+        "image": "book"
+      },
+      {
+        "arabic": "كِتَابُ الْقَوَاعِدِ",
+        "english": "the grammar book",
+        "uzbek": "grammatika kitobi",
+        "image": "book"
+      },
+      {
+        "arabic": "الْمُعْجَمُ الْعَرَبِيُّ",
+        "english": "the Arabic dictionary",
+        "uzbek": "arabcha lug'at",
+        "image": "book"
+      },
+      {
+        "arabic": "طَوِيلٌ",
+        "plural": "طِوَالٌ",
+        "english": "long",
+        "uzbek": "uzun"
+      },
+      {
+        "arabic": "قَصِيرٌ",
+        "plural": "قِصَارٌ",
+        "english": "short",
+        "uzbek": "kalta",
+        "image": "short"
+      },
+      {
+        "arabic": "جَمِيلٌ",
+        "english": "beautiful",
+        "uzbek": "chiroyli"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "أَيَّ قَمِيصٍ تُرِيدُ؟",
+        "english": "Which shirt do you want?",
+        "uzbek": "Qaysi ko'ylakni xohlaysiz?"
+      },
+      {
+        "arabic": "أُرِيدُ الْقَمِيصَ الْأَزْرَقَ.",
+        "english": "I want the blue shirt.",
+        "uzbek": "Ko'k ko'ylakni xohlayman."
+      },
+      {
+        "arabic": "أُرِيدُ مِعْطَفًا طَوِيلًا.",
+        "english": "I want a long coat.",
+        "uzbek": "Menga uzun palto kerak."
+      },
+      {
+        "arabic": "هٰذَا هُوَ الْمِعْطَفُ الطَّوِيلُ.",
+        "english": "This is the long coat.",
+        "uzbek": "Mana shu uzun palto."
+      },
+      {
+        "arabic": "أَيْنَ كِتَابُ الْقَوَاعِدِ؟",
+        "english": "Where is the grammar book?",
+        "uzbek": "Grammatika kitobi qayerda?"
+      },
+      {
+        "arabic": "اِشْتَرَى أَخِي الْمُعْجَمَ الْعَرَبِيَّ.",
+        "english": "My brother bought the Arabic dictionary.",
+        "uzbek": "Akam arabcha lug'atni sotib oldi."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complete: أُرِيدُ الْقَمِيصَ ___.",
+        "questionUz": "To'ldiring: أُرِيدُ الْقَمِيصَ ___.",
+        "arabic": null,
+        "options": [
+          "أَزْرَقَ",
+          "الْأَزْرَقَ",
+          "الْأَزْرَقُ",
+          "أَزْرَقُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: أَيَّ ___ تُرِيدُ؟",
+        "questionUz": "To'ldiring: أَيَّ ___ تُرِيدُ؟",
+        "arabic": null,
+        "options": [
+          "كِتَابٍ",
+          "الْكِتَابَ",
+          "كِتَابًا",
+          "كِتَابٌ"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "هٰذَا هُوَ الْمِعْطَفُ.",
+        "options": [
+          "This is the coat.",
+          "Where is the coat?",
+          "I want a coat.",
+          "Which coat?"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "Mana shu palto.",
+          "Palto qayerda?",
+          "Menga palto kerak.",
+          "Qaysi palto?"
+        ]
+      },
+      {
+        "question": "How do you say \"the reading book\"?",
+        "questionUz": "\"o'qish kitobi\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "الْكِتَابُ قِرَاءَةٌ",
+          "كِتَابُ الْقِرَاءَةِ",
+          "الْكِتَابُ الْقِرَاءَةِ",
+          "كِتَابٌ الْقِرَاءَةُ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: أُرِيدُ مِعْطَفًا ___.",
+        "questionUz": "To'ldiring: أُرِيدُ مِعْطَفًا ___.",
+        "arabic": null,
+        "options": [
+          "الطَّوِيلَ",
+          "طَوِيلٌ",
+          "طَوِيلًا",
+          "طَوِيلٍ"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 1036,
+    "title": "بِكَمْ هٰذَا؟",
+    "topic": "Words: food shopping, prices and tens 20–90",
+    "topicUz": "So'zlar: oziq-ovqat, narx va 20–90 o'nliklar",
+    "explanation": "بِكَمْ؟ asks the price: بِكَمِ الْبَصَلُ؟ The answer also starts with بِـ: بِثَلَاثِينَ رِيَالًا. The tens end in ـُونَ as a subject (الْمَطْلُوبُ ثَلَاثُونَ) and in ـِينَ after بِـ or as an object (بِثَلَاثِينَ). They are the same for masculine and feminine. The counted noun after them is singular with fatha tanwin: خَمْسُونَ دِينَارًا.",
+    "explanationUz": "بِكَمْ؟ narxni so'raydi: بِكَمِ الْبَصَلُ؟ Javob ham بِـ bilan boshlanadi: بِثَلَاثِينَ رِيَالًا. O'nliklar ega yoki kesim bo'lsa ـُونَ bilan (الْمَطْلُوبُ ثَلَاثُونَ), بِـ dan keyin yoki to'ldiruvchi bo'lsa ـِينَ bilan (بِثَلَاثِينَ) tugaydi. Muzakkar va muannas uchun bir xil. Sanalgan ot birlikda, fatha tanvin bilan keladi: خَمْسُونَ دِينَارًا.",
+    "words": [
+      {
+        "arabic": "بِكَمْ؟",
+        "english": "how much is it?",
+        "uzbek": "necha pul?",
+        "image": "coin"
+      },
+      {
+        "arabic": "بَصَلٌ",
+        "english": "onions",
+        "uzbek": "piyoz"
+      },
+      {
+        "arabic": "طَمَاطِمُ",
+        "english": "tomatoes",
+        "uzbek": "pomidor"
+      },
+      {
+        "arabic": "خِيَارٌ",
+        "english": "cucumbers",
+        "uzbek": "bodring"
+      },
+      {
+        "arabic": "طَبَقُ بَيْضٍ",
+        "english": "a tray of eggs",
+        "uzbek": "bir laganda tuxum",
+        "image": "egg"
+      },
+      {
+        "arabic": "عُلْبَةُ مِلْحٍ",
+        "english": "a box of salt",
+        "uzbek": "bir quti tuz"
+      },
+      {
+        "arabic": "بُنٌّ",
+        "english": "coffee beans",
+        "uzbek": "qahva doni",
+        "image": "coffee"
+      },
+      {
+        "arabic": "عِشْرُونَ",
+        "english": "twenty",
+        "uzbek": "yigirma"
+      },
+      {
+        "arabic": "ثَلَاثُونَ",
+        "english": "thirty",
+        "uzbek": "o'ttiz"
+      },
+      {
+        "arabic": "أَرْبَعُونَ",
+        "english": "forty",
+        "uzbek": "qirq"
+      },
+      {
+        "arabic": "خَمْسُونَ",
+        "english": "fifty",
+        "uzbek": "ellik"
+      },
+      {
+        "arabic": "سِتُّونَ",
+        "english": "sixty",
+        "uzbek": "oltmish"
+      },
+      {
+        "arabic": "سَبْعُونَ",
+        "english": "seventy",
+        "uzbek": "yetmish"
+      },
+      {
+        "arabic": "ثَمَانُونَ",
+        "english": "eighty",
+        "uzbek": "sakson"
+      },
+      {
+        "arabic": "تِسْعُونَ",
+        "english": "ninety",
+        "uzbek": "to'qson"
+      }
+    ],
+    "examples": [
+      {
+        "arabic": "بِكَمْ طَبَقُ الْبَيْضِ؟",
+        "english": "How much is the tray of eggs?",
+        "uzbek": "Bir laganda tuxum necha pul?"
+      },
+      {
+        "arabic": "طَبَقُ الْبَيْضِ بِعِشْرِينَ رِيَالًا.",
+        "english": "The tray of eggs is twenty riyals.",
+        "uzbek": "Bir laganda tuxum yigirma riyol."
+      },
+      {
+        "arabic": "تُرِيدُ أُمِّي بَصَلًا وَخِيَارًا.",
+        "english": "My mother wants onions and cucumbers.",
+        "uzbek": "Onamga piyoz va bodring kerak."
+      },
+      {
+        "arabic": "الْمَطْلُوبُ أَرْبَعُونَ دِينَارًا.",
+        "english": "That will be forty dinars.",
+        "uzbek": "Qirq dinor bo'ladi."
+      },
+      {
+        "arabic": "اِشْتَرَيْتُ الْبُنَّ بِسِتِّينَ رِيَالًا.",
+        "english": "I bought the coffee for sixty riyals.",
+        "uzbek": "Qahvani oltmish riyolga sotib oldim."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do you say \"how much is it?\"?",
+        "questionUz": "\"necha pul?\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "بِكَمْ؟",
+          "أَيْنَ؟",
+          "كَيْفَ؟",
+          "مَتَى؟"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "question": "What does this mean?",
+        "questionUz": "Bu nima degani?",
+        "arabic": "سَبْعُونَ",
+        "options": [
+          "seventy",
+          "ninety",
+          "seven",
+          "sixty"
+        ],
+        "answerIndex": 0,
+        "optionsUz": [
+          "yetmish",
+          "to'qson",
+          "yetti",
+          "oltmish"
+        ]
+      },
+      {
+        "question": "Complete: الْقَمِيصُ بِـ___ رِيَالًا.",
+        "questionUz": "To'ldiring: الْقَمِيصُ بِـ___ رِيَالًا.",
+        "arabic": null,
+        "options": [
+          "ثَلَاثُونَ",
+          "ثَلَاثِينَ",
+          "ثَلَاثَةٌ",
+          "ثَالِثٌ"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "question": "Complete: الْمَطْلُوبُ خَمْسُونَ ___.",
+        "questionUz": "To'ldiring: الْمَطْلُوبُ خَمْسُونَ ___.",
+        "arabic": null,
+        "options": [
+          "دَنَانِيرَ",
+          "دِينَارٌ",
+          "دِينَارًا",
+          "الدِّينَارُ"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "question": "How do you say \"onions\"?",
+        "questionUz": "\"piyoz\" arabcha qanday?",
+        "arabic": null,
+        "options": [
+          "خِيَارٌ",
+          "طَمَاطِمُ",
+          "بُنٌّ",
+          "بَصَلٌ"
+        ],
+        "answerIndex": 3
       }
     ]
   }

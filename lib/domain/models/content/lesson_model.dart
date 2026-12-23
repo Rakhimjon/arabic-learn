@@ -32,6 +32,9 @@ abstract class LessonModel with _$LessonModel {
   /// Number inside its course: 201 -> 1, 1003 -> 3.
   int get number => id % 100;
 
+  /// Madinah lessons come with the scanned pages of the book.
+  bool get hasBookPages => id < 1000;
+
   String topicIn(String lang) => lang == 'uz' ? topicUz ?? topic : topic;
 
   String explanationIn(String lang) =>
@@ -44,6 +47,9 @@ abstract class WordModel with _$WordModel {
     required String arabic,
     required String english,
     String? uzbek,
+
+    /// Plural in Arabic, e.g. بُيُوتٌ for بَيْتٌ; null when not given.
+    String? plural,
 
     /// Picture in assets/images/words, without ".svg"; null when none.
     String? image,

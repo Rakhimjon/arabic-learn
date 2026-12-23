@@ -328,7 +328,8 @@ as List<QuizQuestionModel>,
 /// @nodoc
 mixin _$WordModel {
 
- String get arabic; String get english; String? get uzbek;/// Picture in assets/images/words, without ".svg"; null when none.
+ String get arabic; String get english; String? get uzbek;/// Plural in Arabic, e.g. بُيُوتٌ for بَيْتٌ; null when not given.
+ String? get plural;/// Picture in assets/images/words, without ".svg"; null when none.
  String? get image;
 /// Create a copy of WordModel
 /// with the given fields replaced by the non-null parameter values.
@@ -342,16 +343,16 @@ $WordModelCopyWith<WordModel> get copyWith => _$WordModelCopyWithImpl<WordModel>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WordModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek)&&(identical(other.image, image) || other.image == image));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WordModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek)&&(identical(other.plural, plural) || other.plural == plural)&&(identical(other.image, image) || other.image == image));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,arabic,english,uzbek,image);
+int get hashCode => Object.hash(runtimeType,arabic,english,uzbek,plural,image);
 
 @override
 String toString() {
-  return 'WordModel(arabic: $arabic, english: $english, uzbek: $uzbek, image: $image)';
+  return 'WordModel(arabic: $arabic, english: $english, uzbek: $uzbek, plural: $plural, image: $image)';
 }
 
 
@@ -362,7 +363,7 @@ abstract mixin class $WordModelCopyWith<$Res>  {
   factory $WordModelCopyWith(WordModel value, $Res Function(WordModel) _then) = _$WordModelCopyWithImpl;
 @useResult
 $Res call({
- String arabic, String english, String? uzbek, String? image
+ String arabic, String english, String? uzbek, String? plural, String? image
 });
 
 
@@ -379,11 +380,12 @@ class _$WordModelCopyWithImpl<$Res>
 
 /// Create a copy of WordModel
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,Object? image = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,Object? plural = freezed,Object? image = freezed,}) {
   return _then(_self.copyWith(
 arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
 as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
 as String,uzbek: freezed == uzbek ? _self.uzbek : uzbek // ignore: cast_nullable_to_non_nullable
+as String?,plural: freezed == plural ? _self.plural : plural // ignore: cast_nullable_to_non_nullable
 as String?,image: freezed == image ? _self.image : image // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
@@ -470,10 +472,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek,  String? image)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek,  String? plural,  String? image)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _WordModel() when $default != null:
-return $default(_that.arabic,_that.english,_that.uzbek,_that.image);case _:
+return $default(_that.arabic,_that.english,_that.uzbek,_that.plural,_that.image);case _:
   return orElse();
 
 }
@@ -491,10 +493,10 @@ return $default(_that.arabic,_that.english,_that.uzbek,_that.image);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek,  String? image)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek,  String? plural,  String? image)  $default,) {final _that = this;
 switch (_that) {
 case _WordModel():
-return $default(_that.arabic,_that.english,_that.uzbek,_that.image);case _:
+return $default(_that.arabic,_that.english,_that.uzbek,_that.plural,_that.image);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -511,10 +513,10 @@ return $default(_that.arabic,_that.english,_that.uzbek,_that.image);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String arabic,  String english,  String? uzbek,  String? image)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String arabic,  String english,  String? uzbek,  String? plural,  String? image)?  $default,) {final _that = this;
 switch (_that) {
 case _WordModel() when $default != null:
-return $default(_that.arabic,_that.english,_that.uzbek,_that.image);case _:
+return $default(_that.arabic,_that.english,_that.uzbek,_that.plural,_that.image);case _:
   return null;
 
 }
@@ -526,12 +528,14 @@ return $default(_that.arabic,_that.english,_that.uzbek,_that.image);case _:
 @JsonSerializable()
 
 class _WordModel extends WordModel {
-  const _WordModel({required this.arabic, required this.english, this.uzbek, this.image}): super._();
+  const _WordModel({required this.arabic, required this.english, this.uzbek, this.plural, this.image}): super._();
   factory _WordModel.fromJson(Map<String, dynamic> json) => _$WordModelFromJson(json);
 
 @override final  String arabic;
 @override final  String english;
 @override final  String? uzbek;
+/// Plural in Arabic, e.g. بُيُوتٌ for بَيْتٌ; null when not given.
+@override final  String? plural;
 /// Picture in assets/images/words, without ".svg"; null when none.
 @override final  String? image;
 
@@ -548,16 +552,16 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WordModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek)&&(identical(other.image, image) || other.image == image));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WordModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek)&&(identical(other.plural, plural) || other.plural == plural)&&(identical(other.image, image) || other.image == image));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,arabic,english,uzbek,image);
+int get hashCode => Object.hash(runtimeType,arabic,english,uzbek,plural,image);
 
 @override
 String toString() {
-  return 'WordModel(arabic: $arabic, english: $english, uzbek: $uzbek, image: $image)';
+  return 'WordModel(arabic: $arabic, english: $english, uzbek: $uzbek, plural: $plural, image: $image)';
 }
 
 
@@ -568,7 +572,7 @@ abstract mixin class _$WordModelCopyWith<$Res> implements $WordModelCopyWith<$Re
   factory _$WordModelCopyWith(_WordModel value, $Res Function(_WordModel) _then) = __$WordModelCopyWithImpl;
 @override @useResult
 $Res call({
- String arabic, String english, String? uzbek, String? image
+ String arabic, String english, String? uzbek, String? plural, String? image
 });
 
 
@@ -585,11 +589,12 @@ class __$WordModelCopyWithImpl<$Res>
 
 /// Create a copy of WordModel
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,Object? image = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,Object? plural = freezed,Object? image = freezed,}) {
   return _then(_WordModel(
 arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
 as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
 as String,uzbek: freezed == uzbek ? _self.uzbek : uzbek // ignore: cast_nullable_to_non_nullable
+as String?,plural: freezed == plural ? _self.plural : plural // ignore: cast_nullable_to_non_nullable
 as String?,image: freezed == image ? _self.image : image // ignore: cast_nullable_to_non_nullable
 as String?,
   ));
