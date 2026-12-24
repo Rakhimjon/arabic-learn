@@ -56,8 +56,6 @@ lib/
 ├── main.dart                    # Entry point
 ├── di.dart                      # Dependency Injection (GetIt + Injectable)
 ├── common/
-│   ├── constants/
-│   │   └── app_env.dart         # Environment variables
 │   ├── extensions/              # Dart extensions
 │   ├── helpers/                 # Utility funksiyalar
 │   ├── theme/                   # AppColors, AppTheme
@@ -121,10 +119,8 @@ Build runner konfiguratsiyasi - qaysi fayllar uchun kod generatsiya qilinishini 
 | `make clean` | Tozalash va qayta build |
 | `make res` | Resurslarni generatsiya (icons, images) |
 | `make tr` | Tarjimalarni generatsiya |
-| `make run-dev` | Dev rejimda ishga tushirish |
-| `make run-prod` | Prod rejimda ishga tushirish |
-| `make build-dev` | Dev APK yaratish |
-| `make build-prod` | Prod APK yaratish |
+| `make run-release` | Release rejimda ishga tushirish |
+| `make build-apk` | Release APK yaratish |
 | `make add-android` | Android platforma qo'shish |
 | `make add-ios` | iOS platforma qo'shish |
 | `make splash` | Splash screen generatsiya |
@@ -213,16 +209,9 @@ Bu buyruq `prompt_generator.yaml` konfiguratsiyasi bo'yicha loyiha kodini AI uch
 
 ## 📱 Build
 
-### Development
 ```bash
-make build-dev
-# Natija: build/app/outputs/flutter-apk/app-dev-1.0.0+1.apk
-```
-
-### Production
-```bash
-make build-prod
-# Natija: build/app/outputs/flutter-apk/app-prod-1.0.0+1.apk
+make build-apk
+# Natija: build/app/outputs/flutter-apk/arabic_learn_<versiya>.apk
 ```
 
 ## 🧩 Asosiy Packagelar

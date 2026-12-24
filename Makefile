@@ -1,6 +1,6 @@
 # Flutter Development Makefile
 
-.PHONY: clean fix-ios fix-ios-clean gen-clean gen fix fmt build-apk-dev build-apk-prod run-dev run-prod res translate prompt add-all add-android add-ios add-web
+.PHONY: clean fix-ios fix-ios-clean gen-clean gen fix fmt build-apk run-release res translate prompt add-all add-android add-ios add-web
 
 # Variables from YAML
 PACKAGE_NAME = $(shell grep '^name:' pubspec.yaml | sed 's/name: *//' | tr -d '[:space:]')
