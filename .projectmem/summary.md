@@ -13,6 +13,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 
 ## Notes
 - New feature: feat: implement daily limit for tutor questions and enhance online/offline functionality [lib/application/tutor/tutor_cubit.dart]
+- New feature: feat: update project summary and Makefile, add new dependencies, and create events log [ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved]
 
 ## Key files
 - `lib/application/tutor/tutor_cubit.dart`
@@ -25,6 +26,9 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - `assets/tr/en-US.json`
 - `assets/tr/uz-UZ.json`
 - `ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved`
+- `ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved`
+- `.projectmem/events.jsonl`
+- `.projectmem/summary.md`
 
 ## Open questions
 - None logged yet.
