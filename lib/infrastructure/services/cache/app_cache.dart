@@ -49,7 +49,25 @@ class AppCache {
 
   Future<void> saveCard(WordCard card) async {
     await markActiveToday();
-    await _putDeck({for (final c in deck) c.arabic: c, card.arabic: card});
+    final cards = {for (final c in deck) c.arabic: c};
+    if (cards[card.arabic]?.isNew ?? false) {
+      // Before the deck: saving the deck makes the review page reload.
+      final now = DateTime.now();
+      await _box.put('new_words', {
+        'day': Progress.dayKey(now),
+        'count': _newToday(now) + 1,
+      });
+    }
+    await _putDeck({...cards, card.arabic: card});
+  }
+
+  /// Cards to review now, with the daily limit on new words.
+  List<WordCard> dueCards(DateTime now) =>
+      dueToday(deck, now: now, newToday: _newToday(now));
+
+  int _newToday(DateTime now) {
+    final saved = _box.get('new_words') as Map?;
+    return saved?['day'] == Progress.dayKey(now) ? saved!['count'] : 0;
   }
 
   /// Days with a finished quiz or a reviewed card, as Progress.dayKey.
@@ -115,6 +133,7 @@ class AppCache {
   /// Deletes quiz scores and flashcards; theme and language stay.
   Future<void> resetProgress() => _box.deleteAll([
     'deck',
+    'new_words',
     'days',
     'last_lesson',
     ..._box.keys.where(

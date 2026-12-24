@@ -8,6 +8,7 @@
 //
 
 import 'package:arabic_learn/domain/models/progress/progress_merge.dart';
+import 'package:arabic_learn/domain/models/progress/word_card.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -52,5 +53,36 @@ void main() {
 
   test('an empty remote document takes all local progress', () {
     expect(sameProgress(mergeProgress(phone, {}), {...phone}), isTrue);
+  });
+
+  test('a word forgotten later stays in box 1 after sync', () {
+    final monday = DateTime(2026, 12, 21, 9);
+    final known = WordCard(
+      arabic: 'x',
+      meaning: 'x',
+      lessonId: 1,
+      box: 3,
+      due: monday,
+    ).answered(knewIt: true, now: monday);
+    final friday = monday.add(const Duration(days: 4));
+
+    for (final forgot in [
+      known.answered(knewIt: false, now: friday),
+      known.missed(friday),
+    ]) {
+      final local = {
+        'deck': {'x': forgot.toJson()},
+      };
+      final remote = {
+        'deck': {'x': known.toJson()},
+      };
+      // The same result on both devices.
+      for (final m in [
+        mergeProgress(local, remote),
+        mergeProgress(remote, local),
+      ]) {
+        expect(WordCard.fromJson((m['deck'] as Map)['x'] as Map).box, 1);
+      }
+    }
   });
 }

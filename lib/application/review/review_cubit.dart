@@ -37,10 +37,12 @@ class ReviewCubit extends Cubit<ReviewState> {
 
   void load() {
     final now = DateTime.now();
-    final deck = _cache.deck;
-    final due = deck.where((c) => c.isDue(now)).toList()
-      ..sort((a, b) => a.due.compareTo(b.due));
-    emit(ReviewState.initial(deckSize: deck.length, due: due));
+    emit(
+      ReviewState.initial(
+        deckSize: _cache.deck.length,
+        due: _cache.dueCards(now),
+      ),
+    );
   }
 
   void flip() => emit(state.copyWith(isFlipped: !state.isFlipped));

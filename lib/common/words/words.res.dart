@@ -113,6 +113,7 @@ abstract class Words {
   static const String syncFooter = 'sync_footer';
   static const String system = 'system';
   static const String tapToSee = 'tap_to_see';
+  static const String tapToSeeArabic = 'tap_to_see_arabic';
   static const String tapToSpeak = 'tap_to_speak';
   static const String testVoice = 'test_voice';
   static const String textHidden = 'text_hidden';

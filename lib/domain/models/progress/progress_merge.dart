@@ -14,8 +14,9 @@ import 'dart:convert';
 typedef ProgressJson = Map<String, dynamic>;
 
 /// Best score and furthest step win, days are joined, and for a word the
-/// card in the higher box wins (same box: the later due date). The last
-/// lesson comes from [a] (this device) when it has one.
+/// card answered last wins, so a forgotten word stays in box 1. Cards without
+/// an answer time: the higher box wins (same box: the later due date). The
+/// last lesson comes from [a] (this device) when it has one.
 ProgressJson mergeProgress(ProgressJson a, ProgressJson b) {
   Map<String, dynamic> map(ProgressJson p, String key) =>
       Map<String, dynamic>.from(p[key] as Map? ?? const {});
@@ -47,6 +48,9 @@ ProgressJson mergeProgress(ProgressJson a, ProgressJson b) {
 }
 
 bool _newer(Map card, Map than) {
+  final at = card['answeredAt'] as int? ?? 0;
+  final otherAt = than['answeredAt'] as int? ?? 0;
+  if (at != otherAt) return at > otherAt;
   final box = card['box'] as int, otherBox = than['box'] as int;
   return box != otherBox
       ? box > otherBox

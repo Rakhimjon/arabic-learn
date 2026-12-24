@@ -4,7 +4,8 @@
 //
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
-//  Flashcards due today: Arabic on the front, picture and meaning on the back.
+//  Flashcards due today: Arabic on the front, picture and meaning on the
+//  back; every second box starts from the meaning instead.
 //
 
 import 'package:arabic_learn/application/review/review_cubit.dart';
@@ -75,7 +76,14 @@ class _CardScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 8),
-          ListenButton(arabic: card.arabic, size: 28),
+          // The sound would give the Arabic away.
+          Visibility(
+            visible: state.isFlipped || !card.meaningFirst,
+            maintainSize: true,
+            maintainAnimation: true,
+            maintainState: true,
+            child: ListenButton(arabic: card.arabic, size: 28),
+          ),
           const Spacer(),
           Row(
             children: [
@@ -109,20 +117,28 @@ class _CardScreen extends StatelessWidget {
 }
 
 /// iOS large prominent button with a symbol.
-/// One side of the card: the word, then picture and meaning on the back.
-Widget _face(BuildContext context, WordCard card, {required bool back}) =>
-    Container(
-      width: double.infinity,
-      constraints: const BoxConstraints(minHeight: 300),
-      padding: const .all(24),
-      decoration: BoxDecoration(
-        color: context.appColors.surface,
-        borderRadius: .circular(18),
-      ),
-      child: Column(
-        mainAxisAlignment: .center,
-        children: [
-          if (back && card.image != null) WordPicture(card.image!, size: 120),
+/// One side of the card: the question on the front, everything on the back.
+Widget _face(BuildContext context, WordCard card, {required bool back}) {
+  final arabic = back || !card.meaningFirst;
+  final meaning = back || card.meaningFirst;
+  return Container(
+    width: double.infinity,
+    constraints: const BoxConstraints(minHeight: 300),
+    padding: const .all(24),
+    decoration: BoxDecoration(
+      color: context.appColors.surface,
+      borderRadius: .circular(18),
+    ),
+    child: Column(
+      mainAxisAlignment: .center,
+      children: [
+        if (meaning && card.image != null)
+          // On the front a tap must turn the card, not bounce the picture.
+          IgnorePointer(
+            ignoring: !back,
+            child: WordPicture(card.image!, size: 120),
+          ),
+        if (arabic)
           Directionality(
             textDirection: .rtl,
             child: Text(
@@ -131,19 +147,25 @@ Widget _face(BuildContext context, WordCard card, {required bool back}) =>
               style: context.textStyles.arabic(size: 52),
             ),
           ),
-          const SizedBox(height: 8),
+        const SizedBox(height: 8),
+        if (meaning)
           Text(
-            back
-                ? card.meaningIn(context.locale.languageCode)
-                : Words.tapToSee.str,
+            card.meaningIn(context.locale.languageCode),
             textAlign: .center,
-            style: back
-                ? context.textStyles.pageTitle
-                : context.textStyles.secondary,
+            style: context.textStyles.pageTitle,
+          ),
+        if (!back) ...[
+          if (meaning) const SizedBox(height: 8),
+          Text(
+            meaning ? Words.tapToSeeArabic.str : Words.tapToSee.str,
+            textAlign: .center,
+            style: context.textStyles.secondary,
           ),
         ],
-      ),
-    );
+      ],
+    ),
+  );
+}
 
 class _AnswerButton extends StatelessWidget {
   final Color color;

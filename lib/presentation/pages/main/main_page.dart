@@ -66,7 +66,7 @@ class MainPage extends StatelessWidget {
 
   List<_Tab> _tabs() {
     final now = DateTime.now();
-    final due = di<AppCache>().deck.where((c) => c.isDue(now)).length;
+    final due = di<AppCache>().dueCards(now).length;
     return [
       _Tab(
         const Icon(CupertinoIcons.book),

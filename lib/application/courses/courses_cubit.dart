@@ -66,7 +66,7 @@ class CoursesCubit extends Cubit<CoursesState> {
         next: lesson,
         nextCourse: course,
         streak: Progress.streak(_cache.activeDays, now),
-        due: _cache.deck.where((c) => c.isDue(now)).length,
+        due: _cache.dueCards(now).length,
       ),
     );
   }
