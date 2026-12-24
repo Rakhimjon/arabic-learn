@@ -7,7 +7,8 @@ import '../../../widgets/listen_button.dart';
 import '../../../widgets/word_picture.dart';
 
 /// Listen button, then the Arabic with its meaning under it, right aligned
-/// as in the iOS app; a picture when the word has one.
+/// as in the iOS app; a picture when the word has one. The plural has its own
+/// listen button: broken plurals sound very different from the singular.
 class PhraseTile extends StatelessWidget {
   final String arabic;
   final String meaning;
@@ -39,6 +40,7 @@ class PhraseTile extends StatelessWidget {
                   crossAxisAlignment: .center,
                   alignment: .end,
                   children: [
+                    ListenButton(arabic: plural!, size: 18),
                     Text(
                       Words.plural.str,
                       style: context.textStyles.secondary,
