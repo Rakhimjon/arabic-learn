@@ -7,6 +7,14 @@ import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
+/// Public reCAPTCHA Enterprise keys for App Check. Each one only works for the
+/// domain, Android package or iOS bundle ID set in the Google Cloud console.
+abstract final class RecaptchaKeys {
+  static const web = '6LdwdE8uAAAAANMhG4I1vfbFeaKJPyDp4JVjKqrt';
+  static const android = '6Ldaik8uAAAAAHv-_7tXIZtGCUdvKDzulXM6C_pj';
+  static const ios = '6Lel0U8uAAAAAEyjPj5Y3Mi1qlgr6S395nzEVDET';
+}
+
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) return web;

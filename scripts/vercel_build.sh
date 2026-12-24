@@ -14,5 +14,4 @@ export PATH="$FLUTTER_DIR/bin:$PATH"
 
 flutter --version
 flutter pub get --enforce-lockfile
-flutter build web --release --no-wasm-dry-run \
-  --dart-define-from-file=.env.prod.json
+flutter build web --release --no-wasm-dry-run

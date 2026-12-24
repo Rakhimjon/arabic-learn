@@ -42,27 +42,11 @@ IDE'da **Replace All** orqali:
 - `ddd_clean_template` → `your_app_name`
 - `uz.digitagro` → `com.yourcompany`
 
-### 5. Environment sozlash
-
-`.env.dev.json` va `.env.prod.json` fayllarini to'ldiring:
-```json
-{
-  "BASE_URL": "https://api.yourapp.uz",
-  "ONE_ID_URL": "https://sso.egov.uz/...",
-  "USERNAME": "dev_user",
-  "PASSWORD": "dev_pass",
-  "DEV_MODE": "true",
-  "ONLY_PORTRAIT": "true"
-}
-```
-
-`lib/common/constants/app_env.dart` da yangi fieldlar qo'shing (agar kerak bo'lsa).
-
-### 6. Dependencies o'rnatish va ishga tushirish
+### 5. Dependencies o'rnatish va ishga tushirish
 ```bash
 make get           # Dependencies
 make gen           # Code generation
-make run-dev       # Dev rejimda ishga tushirish
+make run-release   # Release rejimda ishga tushirish
 ```
 
 ## 📁 Loyiha strukturasi
@@ -207,18 +191,6 @@ AppImages.logo
 ```dart
 AppIcons.home
 ```
-
-## 🔐 Environment & Xavfsizlik
-
-Maxfiy ma'lumotlar `.env.*.json` fayllarida saqlanadi:
-
-```dart
-// Ishlatish
-final baseUrl = AppEnv.baseUrl;
-final isDevMode = AppEnv.devMode;
-```
-
-**Muhim:** `.env.*.json` fayllarni `.gitignore` ga qo'shing!
 
 ## 🤖 AI bilan ishlash
 

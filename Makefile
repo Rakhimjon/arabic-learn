@@ -85,24 +85,15 @@ prompt:
 	dart run prompt_generator:generate
 
 # APK builds
-build-dev:
+build-apk:
 	flutter clean
-	flutter build apk --dart-define-from-file=.env.dev.json --release --obfuscate --split-debug-info=debug-info/
-	mv ./build/app/outputs/flutter-apk/app-release.apk "./build/app/outputs/flutter-apk/$(PACKAGE_NAME)_dev_$(VERSION)_$(shell date +%d.%m.%Y).apk"
-	open ./build/app/outputs/flutter-apk/
-
-build-prod:
-	flutter clean
-	flutter build apk --dart-define-from-file=.env.prod.json --release --obfuscate --split-debug-info=debug-info/
+	flutter build apk --release --obfuscate --split-debug-info=debug-info/
 	mv ./build/app/outputs/flutter-apk/app-release.apk "./build/app/outputs/flutter-apk/$(PACKAGE_NAME)_$(VERSION).apk"
 	open ./build/app/outputs/flutter-apk/
 
 # Run configurations
-run-dev:
-	flutter run --dart-define-from-file=.env.dev.json --release
-
-run-prod:
-	flutter run --dart-define-from-file=.env.prod.json --release
+run-release:
+	flutter run --release
 
 # Debug: Show loaded environment variables
 print:

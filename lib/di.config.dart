@@ -78,6 +78,7 @@ extension GetItInjectableX on _i174.GetIt {
         gh<_i369.ContentFacade>(),
         gh<_i490.AppCache>(),
         gh<_i826.SpeechService>(),
+        gh<_i561.SyncService>(),
       ),
     );
     return this;

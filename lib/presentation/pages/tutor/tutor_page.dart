@@ -4,7 +4,7 @@
 //
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
-//  Tutor tab: one-time model download, then an iMessage-style chat.
+//  Tutor tab: an iMessage-style chat, online or with a downloaded model.
 //  Type or speak; practise the last lesson; Arabic-only mode talks back.
 //
 
@@ -267,7 +267,8 @@ class _ChatState extends State<_Chat> {
                     child: Column(
                       children: [
                         Text(
-                          '${Words.tutorIntro.str}\n\n${Words.tutorExamples.str}',
+                          '${state.online ? Words.tutorIntroOnline.str : Words.tutorIntro.str}'
+                          '\n\n${Words.tutorExamples.str}',
                           textAlign: .center,
                           style: context.textStyles.secondary.copyWith(
                             height: 1.8,
@@ -292,6 +293,19 @@ class _ChatState extends State<_Chat> {
                               style: TextStyle(
                                 fontFamilyFallback: [_arabicFont],
                               ),
+                            ),
+                          ),
+                        ],
+                        if (state.online && !state.offlineInstalled) ...[
+                          const SizedBox(height: 16),
+                          CupertinoButton(
+                            onPressed: cubit.download,
+                            child: Text(
+                              Words.tutorDownloadOffline.tr(
+                                args: ['${TutorService.sizeGb}'],
+                              ),
+                              textAlign: .center,
+                              style: const TextStyle(fontSize: 14),
                             ),
                           ),
                         ],
@@ -378,6 +392,9 @@ class _ChatState extends State<_Chat> {
 /// Arabic words with the spaces between them, harakat included.
 final _arabicRuns = RegExp(r'[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*');
 
+/// The first letter is Arabic.
+final _arabicStart = RegExp(r'^[^A-Za-z\u0600-\u06FF]*[\u0600-\u06FF]');
+
 final _arabicFont = GoogleFonts.notoNaskhArabic().fontFamily!;
 
 class _Bubble extends StatelessWidget {
@@ -415,7 +432,16 @@ class _Bubble extends StatelessWidget {
           mainAxisSize: .min,
           children: [
             SelectableText(
-              message.text.trim(),
+              switch (message.notice) {
+                TutorNotice.noAnswer => Words.tutorNoAnswer.str,
+                TutorNotice.dailyLimit => Words.tutorDailyLimit.tr(
+                  args: ['${TutorCubit.dailyLimit}'],
+                ),
+                // Models sometimes write bold Markdown even when told not to.
+                null => message.text.replaceAll('**', '').trim(),
+              },
+              // Arabic-only answers: full stops belong on the left.
+              textDirection: _arabicStart.hasMatch(message.text) ? .rtl : .ltr,
               style: context.textStyles.body.copyWith(
                 color: user ? c.onPrimary : c.textPrimary,
                 height: 1.7,

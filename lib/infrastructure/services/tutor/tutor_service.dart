@@ -4,10 +4,12 @@
 //
 //  Created by Rakhim Abdullayev on 16.12.2026.
 //
-//  On-device Arabic tutor: Gemma 4 E2B through flutter_gemma.
-//  Downloaded once from Hugging Face (Apache 2.0, not gated), then offline.
+//  Arabic tutor. Online: Gemini through Firebase AI Logic, which keeps the
+//  API key on Google's side. Offline: Gemma 4 E2B through flutter_gemma,
+//  downloaded once from Hugging Face (Apache 2.0, not gated).
 //
 
+import 'package:firebase_ai/firebase_ai.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_gemma/flutter_gemma.dart';
 import 'package:injectable/injectable.dart';
@@ -25,7 +27,32 @@ class TutorService {
   /// Shown before download.
   static const sizeGb = kIsWeb ? 2.0 : 2.5;
 
+  static const _onlineModel = 'gemini-3.5-flash-lite';
+
   InferenceChat? _chat;
+  ChatSession? _online;
+
+  /// Starts a fresh online conversation. Needs Firebase to be running.
+  void startOnline(String instructions) => _online = FirebaseAI.googleAI()
+      .generativeModel(
+        model: _onlineModel,
+        systemInstruction: Content.system(instructions),
+        // Answers are short by instruction; this caps the cost of a bad one.
+        generationConfig: GenerationConfig(
+          temperature: 0.6,
+          maxOutputTokens: 1024,
+        ),
+      )
+      .startChat();
+
+  /// Streams Gemini's answer as text chunks.
+  Stream<String> askOnline(String question) async* {
+    final chat = _online;
+    if (chat == null) throw StateError('Online tutor not started');
+    await for (final r in chat.sendMessageStream(Content.text(question))) {
+      if (r.text case final text?) yield text;
+    }
+  }
 
   /// The 2 GB web model does not fit the Cache API quota: stream it into OPFS.
   static Future<void> _init() =>

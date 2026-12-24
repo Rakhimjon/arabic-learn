@@ -12,11 +12,13 @@
 import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_app_check/firebase_app_check.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../domain/models/progress/progress_merge.dart';
+import '../../../firebase_options.dart';
 import '../cache/app_cache.dart';
 
 @Singleton()
@@ -54,7 +56,31 @@ class SyncService {
       return;
     }
     _auth.authStateChanges().listen(_onUser);
+    await _activateAppCheck();
     _enabled.value = true;
+  }
+
+  /// Proves to Google that requests come from this app; the online tutor is
+  /// refused without it. Sync works either way.
+  Future<void> _activateAppCheck() async {
+    try {
+      await FirebaseAppCheck.instance.activate(
+        providerWeb: kDebugMode
+            ? WebDebugProvider()
+            : ReCaptchaEnterpriseProvider(RecaptchaKeys.web),
+        // reCAPTCHA also works for apps installed outside the stores.
+        providerAndroid: const AndroidReCaptchaProvider(RecaptchaKeys.android),
+        providerApple: const AppleReCaptchaProvider(RecaptchaKeys.ios),
+      );
+    } catch (e) {
+      debugPrint('App Check did not start: $e');
+    }
+  }
+
+  /// Waits for Firebase to start; false when it could not, or not in time.
+  Future<bool> ready() async {
+    await _connecting?.timeout(const Duration(seconds: 8), onTimeout: () {});
+    return _enabled.value;
   }
 
   Future<void> signInWithGoogle() => _signIn(GoogleAuthProvider());

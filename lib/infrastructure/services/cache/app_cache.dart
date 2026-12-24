@@ -119,6 +119,17 @@ class AppCache {
   Future<void> saveLessonStep(int lessonId, int step) =>
       _box.put('step_$lessonId', step);
 
+  /// Online tutor questions asked today, for the daily limit.
+  int tutorAsked(DateTime now) {
+    final saved = _box.get('tutor_asked') as Map?;
+    return saved?['day'] == Progress.dayKey(now) ? saved!['count'] : 0;
+  }
+
+  Future<void> countTutorQuestion(DateTime now) => _box.put('tutor_asked', {
+    'day': Progress.dayKey(now),
+    'count': tutorAsked(now) + 1,
+  });
+
   /// Emits whenever the deck changes (tab badge).
   Stream<void> get deckChanges => _box.watch(key: 'deck');
 
