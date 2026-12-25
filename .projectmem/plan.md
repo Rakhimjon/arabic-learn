@@ -18,6 +18,7 @@ Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, A
 - [ ] Stage 3, same voice on every device: pre-generate audio for all 7804 unique Arabic strings (168,041 characters) instead of the device voice.
   The owner likes Gemini TTS (gemini-3.8-flash-tts, voice Kore). The app plays assets/audio when index.json lists the text, else the device voice; 6 words of Madinah 1 lesson 1 are ready.
   Next, from 2026-12-26 13:00 Tashkent (free limit: 10 requests a day): read the other 54 texts of lesson 1 for free, 20-30 texts in one request, cut at the pauses, and check that every piece matches its text. Then the owner listens and chooses free or paid for all 7576 spoken texts; check the paid daily limit and the price first. All audio is 50-100 MB, so download it per lesson instead of bundling it.
+  Owner's idea, 2026-12-25: make audio every day within the free limit and let the app play it from a cache. Order: lesson 1 by hand on 2026-12-26; if the cuts are clean, a daily job on the owner's Mac (ask first); once there is too much audio to bundle, host the files and let the app download and cache them on first play (just_audio has LockCachingAudioSource). The app itself must not call Gemini TTS: the 10 requests a day are shared by all users.
   Fine-tuning a voice only makes sense later, with a native speaker's consent and 10–25 minutes of recordings.
 
 ## Active plans

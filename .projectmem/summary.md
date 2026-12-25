@@ -30,7 +30,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Join-two-sentences exercise reuses the sentence builder (ExerciseKind.build): LessonModel.joins holds ExampleModels with two `parts`. A lesson with joins asks up to 2 of them instead of the "put in order" sentences, so practice keeps its length. Sentences are our own, 3 to 7 words, with one clear word order. [lib/application/quiz/quiz_cubit.dart]
 
 ## Notes
-- gotcha: after adding Firebase packages, a release web build showed a blank page (PlatformException channel-error firebase_core initializeCore: web plugin not registered). flutter clean + rebuild fixed it. (recorded 2026-12-18) [lib/main.dart]
 - gotcha: a local release web build cannot reach the online tutor (app-check/recaptcha-error on 127.0.0.1). To check the tutor page locally, build a temporary entry point with a scripted TutorService; to check Gemini itself, use a real iPhone, the live site or a debug token the owner allows. [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: document issue #0002 regarding silent online tutor on iPhone and update sync service initialization [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: add .env.local.json to .gitignore and document debug token for app check [lib/infrastructure/services/sync/sync_service.dart]
@@ -40,6 +39,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - gotcha: Gemini TTS free tier allows only 10 requests per day (and 3 per minute) for gemini-3.8-flash-tts, reset at midnight Pacific (13:00 Tashkent). One request per text is not workable for free: either many lines in one request cut at the pauses, or billing. ~/tts-lab/make_audio.py <course> <lesson> makes the audio, continues after a stop and exports to assets/audio with index.json. [assets/audio/index.json]
 - New feature: Add new audio files and index for Arabic vocabulary [lib/infrastructure/services/speech/speech_service.dart]
 - ~/tts-lab/make_audio.py now sends up to 30 texts in one Gemini TTS request with <long pause> between them, cuts the recording at the pauses (cut.py, self-check: python3 cut.py) and lets another Gemini model write what it hears. Documented limit: 16,384 output tokens a request (about 11 minutes). Not yet tried with a real batch: the daily limit was used up on 2026-12-25. First run: python3 ~/tts-lab/make_audio.py madinah1 1 [~/tts-lab/make_audio.py]
+- New feature: feat: add functionality for joining sentences in lessons [lib/application/quiz/quiz_cubit.dart]
 
 ## Key files
 - `lib/application/tutor/tutor_cubit.dart`
