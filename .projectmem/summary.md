@@ -30,7 +30,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Tutor role-play: TutorScene (bookshop, directions, new student, doctor) holds the model's role and goal in English; the page has its own translated titles and goals. The student greets first so the tutor answers in its role. Only answer lines without Latin letters are read aloud, because the closing notes quote the student's mistakes. The rules tell the model never to call missing harakat a mistake: typed and recognized Arabic has none. [lib/application/tutor/tutor_cubit.dart]
 
 ## Notes
-- Arabic TTS: Kokoro-82M and Qwen3-TTS have no Arabic (checked model cards 2026-12-17). Chatterbox Multilingual (MIT) supports ar and keeps harakat as tokens; it runs in ~/tts-lab/.venv-cb (needs setuptools<81 for perth's pkg_resources, device passed as a string 'mps'). It takes 15–55 s per line on an M1 Pro, so it is for offline pre-generation only. Output is in ~/tts-lab/compare_chatterbox.m4a. (recorded 2026-12-17) [~/tts-lab/run_chatterbox.py]
 - gotcha: book PDFs in ~/Downloads are scans (no text layer, >100MB so Read refuses). Render pages with PDFKit Swift tool (scratchpad tools/pdftext png). Bayna 1A: book page N = PDF page N+22, unit vocab index at PDF p257-258. res_generator 'continue' key breaks Words (reserved word). (recorded 2026-12-18)
 - gotcha: after adding a web plugin (speech_to_text), flutter build web kept a stale .dart_tool/flutter_build/<hash>/web_plugin_registrant.dart without it (MissingPluginException on web). Delete that .dart_tool/flutter_build/<hash> dir and rebuild. (recorded 2026-12-18) [.dart_tool/flutter_build]
 - gotcha: WordPicture has its own GestureDetector (bounce on tap); inside a tappable button wrap it in IgnorePointer or it swallows the tap. Madinah Book2/3A/3B PDFs are image scans (no text layer, over 100MB), so content cannot be extracted without OCR. (recorded 2026-12-21) [lib/presentation/widgets/word_picture.dart]
@@ -40,6 +39,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - gotcha: a local release web build cannot reach the online tutor (app-check/recaptcha-error on 127.0.0.1). To check the tutor page locally, build a temporary entry point with a scripted TutorService; to check Gemini itself, use a real iPhone, the live site or a debug token the owner allows. [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: document issue #0002 regarding silent online tutor on iPhone and update sync service initialization [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: add .env.local.json to .gitignore and document debug token for app check [lib/infrastructure/services/sync/sync_service.dart]
+- gotcha: Flutter 3.47.0 iOS builds fail at random with "No Xcode build settings have been found" / "Could not resolve package dependencies ... .packages/<plugin> doesn't exist": generatePluginsSwiftPackage deletes ios/Flutter/ephemeral/Packages/.packages on every build while xcodebuild reads it. Not our code. flutter build ... -v shows the real error. [ios/Flutter/ephemeral]
 
 ## Key files
 - `lib/application/tutor/tutor_cubit.dart`

@@ -1,0 +1,5 @@
+{
+  // A pub get started by the editor during an iOS build deletes the Swift
+  // package links Xcode is reading: "No Xcode build settings have been found".
+  "dart.runPubGetOnPubspecChanges": "never"
+}
