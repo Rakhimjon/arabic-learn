@@ -248,7 +248,9 @@ class _AutoSpeakState extends State<_AutoSpeak> {
     final speech = di<SpeechService>();
     // Let the slide-in finish first.
     await Future.delayed(const Duration(milliseconds: 350));
-    if (mounted && await speech.prepare()) await speech.speak(widget.arabic);
+    if (mounted && await speech.prepare(widget.arabic)) {
+      await speech.speak(widget.arabic);
+    }
   }
 
   @override

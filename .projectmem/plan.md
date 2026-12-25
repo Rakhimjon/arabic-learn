@@ -16,7 +16,8 @@ Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, A
 - [ ] Stage 2, tutor role-play: built (4 scenes with a goal, rules and page tested with scripted answers). Left: one real conversation with Gemini that reaches its goal, on a real iPhone or the live site (reCAPTCHA refuses localhost).
 - Not chosen: one mixed "guided round" button (due words, speaking, one grammar question).
 - [ ] Stage 3, same voice on every device: pre-generate audio for all 7804 unique Arabic strings (168,041 characters) instead of the device voice.
-  First compare Google Chirp 3 HD (ar-XA), SILMA TTS v1 and VoxCPM2 on ~/tts-lab/words.py; the deciding check is tanween and case endings (بَيْتٌ must be "baytun").
+  The owner likes Gemini TTS (gemini-3.8-flash-tts, voice Kore). The app plays assets/audio when index.json lists the text, else the device voice; 6 words of Madinah 1 lesson 1 are ready.
+  Next, from 2026-12-26 13:00 Tashkent (free limit: 10 requests a day): read the other 54 texts of lesson 1 for free, 20-30 texts in one request, cut at the pauses, and check that every piece matches its text. Then the owner listens and chooses free or paid for all 7576 spoken texts; check the paid daily limit and the price first. All audio is 50-100 MB, so download it per lesson instead of bundling it.
   Fine-tuning a voice only makes sense later, with a native speaker's consent and 10–25 minutes of recordings.
 
 ## Active plans

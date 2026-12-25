@@ -1,6 +1,10 @@
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:injectable/injectable.dart';
+import 'package:just_audio/just_audio.dart';
 
 import '../cache/app_cache.dart';
 
@@ -52,9 +56,10 @@ class ArabicVoice {
   }
 }
 
-/// Arabic text-to-speech on top of the platform engine:
-/// AVSpeechSynthesizer on iOS, Android TTS, Web Speech API in the browser.
-/// Uses the voice chosen in Settings, else the best quality Arabic voice.
+/// Speaks Arabic: a ready recording from assets/audio when the text has one,
+/// else text-to-speech of the platform (AVSpeechSynthesizer on iOS, Android
+/// TTS, Web Speech API in the browser) with the voice chosen in Settings, or
+/// the best quality Arabic voice.
 ///
 /// One instance for the whole app: flutter_tts sends callbacks to the most
 /// recently created engine, so a second instance would steal them.
@@ -67,6 +72,17 @@ class SpeechService {
 
   final AppCache _cache;
   final _tts = FlutterTts();
+
+  /// [prepare] already sets the iOS audio session for both players.
+  late final _player = AudioPlayer(handleAudioSessionActivation: false);
+
+  /// Arabic text to file name in assets/audio.
+  late final Future<Map<String, String>> _recordings = rootBundle
+      .loadString('assets/audio/index.json')
+      .then((json) => (jsonDecode(json) as Map).cast());
+
+  /// Grows with every [speak] and [stop], so an older one knows it is over.
+  var _run = 0;
   var _ready = false;
   var _waitedForVoices = false;
   List<ArabicVoice>? _voices;
@@ -115,9 +131,14 @@ class SpeechService {
     await _apply(voice);
   }
 
+  /// Call before [speak]. Returns false when [text] has no recording and the
+  /// device has no Arabic voice.
+  Future<bool> prepare([String? text]) async =>
+      await _prepareVoice() || (await _recordings).containsKey(text);
+
   /// Sets up the engine once. Returns false when no Arabic voice exists;
   /// the next call then looks again.
-  Future<bool> prepare() async {
+  Future<bool> _prepareVoice() async {
     if (_ready) return true;
     await _tts.awaitSpeakCompletion(true);
     if (defaultTargetPlatform == TargetPlatform.iOS && !kIsWeb) {
@@ -146,15 +167,34 @@ class SpeechService {
   });
 
   /// Speaks [text] at the speed from Settings; [slower] for a second listen.
+  /// Completes when the speech ends or is stopped.
   Future<void> speak(String text, {bool slower = false}) async {
-    await prepare();
-    await _tts.stop();
+    await _prepareVoice();
+    await stop();
+    final run = _run;
+    final recording = (await _recordings)[text];
+    if (recording != null) {
+      try {
+        await _player.setAsset('assets/audio/$recording.m4a');
+        // Recordings are slow enough for learners: the default is as recorded.
+        await _player.setSpeed(speed / defaultSpeed * (slower ? 0.7 : 1));
+        if (run == _run) await _player.play();
+        return;
+      } catch (_) {
+        // Interrupted by a newer speak, or a broken file: use the voice.
+        if (run != _run) return;
+      }
+    }
     // Browsers report the stop a moment later; until then flutter_tts drops
     // a new speak() without a word.
     if (kIsWeb) await Future.delayed(const Duration(milliseconds: 80));
     await _tts.setSpeechRate(_normalRate * speed * (slower ? 0.7 : 1));
-    await _tts.speak(text);
+    if (run == _run) await _tts.speak(text);
   }
 
-  Future<void> stop() => _tts.stop();
+  Future<void> stop() async {
+    _run++;
+    await _player.pause();
+    await _tts.stop();
+  }
 }

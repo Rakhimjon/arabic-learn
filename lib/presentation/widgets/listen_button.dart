@@ -27,7 +27,7 @@ class ListenButton extends StatelessWidget {
 
   Future<void> _listen(BuildContext context, {bool slower = false}) async {
     final speech = di<SpeechService>();
-    if (await speech.prepare()) {
+    if (await speech.prepare(arabic)) {
       await speech.speak(arabic, slower: slower);
       return;
     }

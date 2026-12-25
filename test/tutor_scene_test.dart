@@ -65,7 +65,7 @@ class _Speech extends Fake implements SpeechService {
   final spoken = <String>[];
 
   @override
-  Future<bool> prepare() async => true;
+  Future<bool> prepare([String? text]) async => true;
 
   @override
   Future<void> speak(String text, {bool slower = false}) async =>

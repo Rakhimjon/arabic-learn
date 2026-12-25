@@ -6,7 +6,8 @@
 //
 //  Guards the lesson JSON that agents and people edit by hand: every course
 //  file loads, lesson ids are unique, every word picture exists, quiz
-//  answers point at an option, and every lesson has its Uzbek text.
+//  answers point at an option, every lesson has its Uzbek text, and every
+//  listed recording has its file.
 //
 
 import 'dart:convert';
@@ -116,5 +117,18 @@ void main() {
         expect(q.optionsUz, hasLength(q.options.length));
       }
     }
+  });
+
+  test('every recording in the index has its file, and no file is extra', () {
+    final index =
+        jsonDecode(File('assets/audio/index.json').readAsStringSync()) as Map;
+    expect(index, isNotEmpty);
+    expect(
+      {
+        for (final f in Directory('assets/audio').listSync())
+          if (!f.path.endsWith('index.json')) f.path,
+      },
+      {for (final name in index.values) 'assets/audio/$name.m4a'},
+    );
   });
 }
