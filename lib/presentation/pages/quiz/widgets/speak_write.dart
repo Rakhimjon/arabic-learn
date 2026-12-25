@@ -126,7 +126,7 @@ class _SpeakerState extends State<Speaker> {
     return Column(
       crossAxisAlignment: .stretch,
       children: [
-        if (_available == false)
+        if (_available == false && !widget.done)
           Text(
             Words.micUnavailable.str,
             textAlign: .center,

@@ -1,0 +1,137 @@
+//
+//  tutor_scene_test.dart
+//  arabic_learn
+//
+//  Created by Rakhim Abdullayev on 25.12.2026.
+//
+//  Role-play with the tutor: the rules it gets, how a scene starts and ends,
+//  and what is read aloud.
+//
+
+import 'package:arabic_learn/application/tutor/tutor_cubit.dart';
+import 'package:arabic_learn/domain/facades/content_facade.dart';
+import 'package:arabic_learn/domain/models/content/lesson_model.dart';
+import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
+import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
+import 'package:arabic_learn/infrastructure/services/sync/sync_service.dart';
+import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart';
+import 'package:dartz/dartz.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+const _lesson = LessonModel(
+  id: 1,
+  title: 'هٰذَا',
+  topic: '',
+  explanation: '',
+  words: [WordModel(arabic: 'كِتَابٌ', english: 'book')],
+);
+
+class _Tutor extends Fake implements TutorService {
+  var rules = '';
+  final asked = <String>[];
+  var answer = 'أَهْلًا!';
+
+  @override
+  void startOnline(String instructions) => rules = instructions;
+
+  @override
+  Stream<String> askOnline(String question) {
+    asked.add(question);
+    return Stream.value(answer);
+  }
+
+  @override
+  Future<bool> isInstalled() async => false;
+}
+
+class _Content extends Fake implements ContentFacade {
+  @override
+  Future<Either<dynamic, LessonModel>> lesson(int lessonId) async =>
+      right(_lesson);
+}
+
+class _Cache extends Fake implements AppCache {
+  @override
+  int? get lastLessonId => 1;
+
+  @override
+  int tutorAsked(DateTime now) => 0;
+
+  @override
+  Future<void> countTutorQuestion(DateTime now) async {}
+}
+
+class _Speech extends Fake implements SpeechService {
+  final spoken = <String>[];
+
+  @override
+  Future<bool> prepare() async => true;
+
+  @override
+  Future<void> speak(String text, {bool slower = false}) async =>
+      spoken.add(text);
+
+  @override
+  Future<void> stop() async {}
+}
+
+class _Sync extends Fake implements SyncService {
+  @override
+  Future<bool> ready() async => true;
+}
+
+void main() {
+  late _Tutor tutor;
+  late _Speech speech;
+  late TutorCubit cubit;
+
+  setUp(() async {
+    tutor = _Tutor();
+    speech = _Speech();
+    cubit = TutorCubit(tutor, _Content(), _Cache(), speech, _Sync());
+    await cubit.init('Uzbek');
+  });
+
+  tearDown(() => cubit.close());
+
+  test('the rules give the role, the goal and the lesson words', () {
+    for (final scene in TutorScene.values) {
+      final rules = TutorCubit.instructions(
+        'Uzbek',
+        scene: scene,
+        lesson: _lesson,
+      );
+      expect(rules, contains(scene.role));
+      expect(rules, contains(scene.goal));
+      expect(rules, contains('كِتَابٌ = book'));
+      expect(rules, contains('ONLY in very simple Arabic'));
+      expect(rules, contains('new paragraph in simple Uzbek'));
+    }
+  });
+
+  test('a scene starts with a greeting and a new chat ends it', () async {
+    await cubit.startScene(.bookshop);
+    expect(tutor.rules, contains('bookseller'));
+    expect(tutor.asked, ['السَّلَامُ عَلَيْكُمْ!']);
+    expect(cubit.state.messages.map((m) => m.isUser), [true, false]);
+    expect(cubit.state.inArabic, isTrue);
+    expect(speech.spoken, ['أَهْلًا!']);
+
+    await cubit.newChat();
+    expect(cubit.state.scene, isNull);
+    expect(cubit.state.messages, isEmpty);
+    expect(cubit.state.inArabic, isFalse);
+    expect(tutor.rules, isNot(contains('bookseller')));
+  });
+
+  test('the closing notes, which quote mistakes, are not read aloud', () async {
+    tutor.answer = 'مَعَ السَّلَامَةِ!\n\n«هذه كتاب» emas, هٰذَا كِتَابٌ.';
+    await cubit.startScene(.bookshop);
+    expect(speech.spoken.single, 'مَعَ السَّلَامَةِ!');
+  });
+
+  test('a normal chat in the app language is not read aloud', () async {
+    await cubit.ask('Salom');
+    expect(speech.spoken, isEmpty);
+  });
+}

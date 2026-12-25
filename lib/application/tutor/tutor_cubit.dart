@@ -46,11 +46,18 @@ class TutorCubit extends Cubit<TutorState> {
 
   /// Same rules as the iOS app's TutorPrompt, answering in the app language,
   /// or only in simple Arabic. With a [lesson], it practises that lesson.
+  /// With a [scene], it plays a role instead.
   static String instructions(
     String language, {
     bool arabicOnly = false,
+    TutorScene? scene,
     LessonModel? lesson,
   }) {
+    final words = lesson?.words
+        .take(20)
+        .map((w) => '${w.arabic} = ${w.english}')
+        .join(', ');
+    if (scene != null) return _sceneRules(scene, language, words);
     final teacher = arabicOnly
         ? 'You are a kind, patient Arabic teacher talking with a beginner who '
               'studies the Madinah Arabic books. Speak ONLY in very simple '
@@ -67,13 +74,34 @@ class TutorCubit extends Cubit<TutorState> {
               'أَيْنَ, iḍāfa, هٰذِهِ and the feminine ة.'
         : ' The student is now on the lesson "${lesson.title}" '
               '(${lesson.topic}). Its words: '
-              '${lesson.words.take(20).map((w) => '${w.arabic} = ${w.english}').join(', ')}. '
+              '$words. '
               'Use these words and grammar the student has already met.';
     return '$teacher$grammar When the student asks to practise, ask ONE '
         'short question at a time, wait for the answer, say if it is right, '
         'correct it gently, then ask the next question. If you are not sure '
         'about something, say so. Write plain text without Markdown.';
   }
+
+  /// Typed and recognized Arabic has no harakat, so the model must not
+  /// "correct" them; and a beginner may get stuck and ask for help.
+  static String _sceneRules(TutorScene scene, String language, String? words) =>
+      'Role-play with a beginner who studies the Madinah Arabic books. You '
+      'play ${scene.role}. The goal of the student: ${scene.goal}. Stay in '
+      'your role and speak ONLY in very simple Arabic with full harakat: one '
+      'or two short sentences, then wait for the student. Never say the '
+      "student's lines and do not reach the goal for them. If the student "
+      'makes a mistake, stay in your role and use the correct form in your '
+      'answer. If the student does not understand, is stuck or writes in '
+      'another language, give the one short Arabic sentence they need with '
+      'its meaning in $language, then go on. When the goal is reached, say '
+      'goodbye in your role. Then start a new paragraph in simple $language: '
+      'say that the goal is reached and explain at most two mistakes the '
+      'student made, each with the correct Arabic sentence. If there were no '
+      'mistakes, say so and do not invent any. The student writes without '
+      'harakat: never call that a mistake.'
+      '${words == null ? '' : ' Use these words the student knows where they '
+                'fit: $words.'}'
+      ' Write plain text without Markdown.';
 
   late String _language;
   LessonModel? _lesson;
@@ -125,6 +153,7 @@ class TutorCubit extends Cubit<TutorState> {
       final rules = instructions(
         _language,
         arabicOnly: state.arabicOnly,
+        scene: state.scene,
         lesson: _lesson,
       );
       state.online ? _tutor.startOnline(rules) : await _tutor.start(rules);
@@ -163,9 +192,15 @@ class TutorCubit extends Cubit<TutorState> {
       }
       if (session != _session || isClosed) return;
       if (answer.isEmpty) throw StateError('Empty answer');
-      // Arabic-only answers are meant to be heard, like a teacher talking.
-      if (state.arabicOnly && await _speech.prepare()) {
-        await _speech.speak(answer);
+      // Answers in Arabic are meant to be heard, like a teacher talking.
+      // The notes after a role-play are not: they also quote the mistakes.
+      final spoken = answer
+          .split('\n')
+          .where((line) => !line.contains(_latin))
+          .join('\n')
+          .trim();
+      if (state.inArabic && spoken.isNotEmpty && await _speech.prepare()) {
+        await _speech.speak(spoken);
       }
     } catch (e) {
       debugPrint('Tutor gave no answer: $e');
@@ -199,11 +234,21 @@ class TutorCubit extends Cubit<TutorState> {
     await newChat();
   }
 
-  Future<void> newChat() async {
+  /// Clears the chat; a role-play ends unless a new [scene] is given.
+  Future<void> newChat({TutorScene? scene}) async {
     _session++;
     if (state.isAnswering) await _tutor.stop();
     await _speech.stop();
-    emit(state.copyWith(messages: [], isAnswering: false));
+    emit(state.copyWith(messages: [], isAnswering: false, scene: scene));
     await _load();
   }
+
+  /// Starts a role-play. The student greets first, so the tutor answers in
+  /// its role at once.
+  Future<void> startScene(TutorScene scene) async {
+    await newChat(scene: scene);
+    await ask('السَّلَامُ عَلَيْكُمْ!');
+  }
 }
+
+final _latin = RegExp('[A-Za-z]');

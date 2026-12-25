@@ -10,6 +10,15 @@
 ## Ideas
 _Loose thoughts, not yet committed to._
 
+Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, Arabic TTS models). The owner approved the first four and the voice comparison on 2026-12-25, one stage at a time:
+- [x] Stage 1, Speak tab: "Listen and say" and "Say it in Arabic" in rounds of 10, rated Hard / OK / Easy into the review boxes. Left: try the mic on a real iPhone.
+- [ ] Stage 4, join two sentences: 3 examples each for lessons 217, 218, 221, 312, 314 first; the owner checks the Arabic.
+- [ ] Stage 2, tutor role-play: built (4 scenes with a goal, rules and page tested with scripted answers). Left: one real conversation with Gemini that reaches its goal, on a real iPhone or the live site (reCAPTCHA refuses localhost).
+- Not chosen: one mixed "guided round" button (due words, speaking, one grammar question).
+- [ ] Stage 3, same voice on every device: pre-generate audio for all 7804 unique Arabic strings (168,041 characters) instead of the device voice.
+  First compare Google Chirp 3 HD (ar-XA), SILMA TTS v1 and VoxCPM2 on ~/tts-lab/words.py; the deciding check is tanween and case endings (بَيْتٌ must be "baytun").
+  Fine-tuning a voice only makes sense later, with a native speaker's consent and 10–25 minutes of recordings.
+
 ## Active plans
 _What we're working toward now. Use `- [ ]` / `- [x]` checklists._
 

@@ -4,17 +4,18 @@
 //
 //  Created by Rakhim Abdullayev on 18.12.2026.
 //
-//  Speak tab: say the words and sentences of the last opened lesson, one
-//  card at a time. Listen first, tap the mic, see how much was heard.
+//  Speak tab: say the last opened lesson's words and sentences from memory.
+//  By ear: listen without the text, read along, hide it, say it. Or see only
+//  the meaning and say the Arabic. Then compare and rate yourself.
 //
 
+import 'package:arabic_learn/application/speak/speak_cubit.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
-import 'package:arabic_learn/domain/facades/content_facade.dart';
-import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../routes/routes_path.dart';
@@ -25,9 +26,6 @@ import '../../widgets/motion.dart';
 import '../quiz/widgets/speak_write.dart';
 import '../tutor/tutor_page.dart' show LinearProgressBar;
 
-/// One thing to say: Arabic and its meaning.
-typedef _Line = ({String arabic, String meaning});
-
 class SpeakPage extends StatefulWidget {
   const SpeakPage({super.key});
 
@@ -36,14 +34,7 @@ class SpeakPage extends StatefulWidget {
 }
 
 class _SpeakPageState extends State<SpeakPage> {
-  final _cache = di<AppCache>();
-  int? _lessonId;
-  int? _number;
-  List<_Line> _lines = const [];
-  var _index = 0;
-
-  /// Share heard per line, kept while the lesson stays the same.
-  final _scores = <int, double>{};
+  final _cubit = di<SpeakCubit>();
   GoRouter? _router;
 
   @override
@@ -60,128 +51,263 @@ class _SpeakPageState extends State<SpeakPage> {
     if (path == RoutesPath.speak) _load();
   }
 
-  Future<void> _load() async {
-    final id = _cache.lastLessonId ?? 1;
-    if (id == _lessonId) return;
-    _lessonId = id;
-    final lang = context.locale.languageCode;
-    final result = await di<ContentFacade>().lesson(id);
-    if (!mounted) return;
-    result.fold((_) {}, (lesson) {
-      setState(() {
-        _number = lesson.number;
-        // Words first, then the sentences that use them.
-        _lines = [
-          for (final w in lesson.words)
-            (arabic: w.arabic, meaning: w.meaningIn(lang)),
-          for (final e in lesson.examples)
-            (arabic: e.arabic, meaning: e.meaningIn(lang)),
-        ];
-        _index = 0;
-        _scores.clear();
-      });
-    });
-  }
+  void _load() => _cubit.load(context.locale.languageCode);
 
   @override
   void dispose() {
     _router?.routerDelegate.removeListener(_onRoute);
+    _cubit.close();
     super.dispose();
   }
 
-  void _move(int by) => setState(() => _index += by);
+  @override
+  Widget build(BuildContext context) => BlocProvider.value(
+    value: _cubit,
+    child: BlocBuilder<SpeakCubit, SpeakState>(
+      builder: (context, state) => IosPage(
+        title: Words.speak.str,
+        status: state.loadStatus,
+        onRetry: _load,
+        slivers: [
+          SliverPadding(
+            padding: const .all(20),
+            sliver: SliverToBoxAdapter(child: _Round(state: state)),
+          ),
+        ],
+      ),
+    ),
+  );
+}
+
+class _Round extends StatelessWidget {
+  final SpeakState state;
+
+  const _Round({required this.state});
 
   @override
   Widget build(BuildContext context) {
-    final c = context.appColors;
-    final line = _lines.isEmpty ? null : _lines[_index];
-    final score = _scores[_index];
-    return IosPage(
-      title: Words.speak.str,
-      slivers: [
-        SliverPadding(
-          padding: const .all(20),
-          sliver: SliverToBoxAdapter(
-            child: line == null
-                ? const Center(child: CupertinoActivityIndicator())
-                : Column(
-                    crossAxisAlignment: .stretch,
-                    children: [
-                      Text(
-                        Words.speakFromLesson.tr(args: ['$_number']),
-                        style: context.textStyles.secondary,
-                      ),
-                      const SizedBox(height: 6),
-                      ClipRRect(
-                        borderRadius: .circular(2),
-                        child: LinearProgressBar(
-                          value: (_index + 1) / _lines.length,
-                        ),
-                      ),
-                      const SizedBox(height: 20),
-                      SlideSwitcher(
-                        child: Container(
-                          key: ValueKey(_index),
-                          padding: const .all(20),
-                          decoration: BoxDecoration(
-                            color: c.surface,
-                            borderRadius: .circular(18),
-                          ),
-                          child: Column(
-                            children: [
-                              ArabicText(line.arabic, size: 40),
-                              const SizedBox(height: 6),
-                              Text(
-                                line.meaning,
-                                textAlign: .center,
-                                style: context.textStyles.secondary,
-                              ),
-                              ListenButton(arabic: line.arabic, size: 30),
-                              Speaker(
-                                key: ValueKey('mic$_index'),
-                                target: line.arabic,
-                                onHeard: (m) =>
-                                    setState(() => _scores[_index] = m),
-                              ),
-                              if (score != null) _Score(match: score),
-                            ],
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 16),
-                      Row(
-                        children: [
-                          Expanded(
-                            child: CupertinoButton(
-                              onPressed: _index > 0 ? () => _move(-1) : null,
-                              child: Text(Words.previous.str),
-                            ),
-                          ),
-                          Expanded(
-                            child: CupertinoButton.filled(
-                              onPressed: _index < _lines.length - 1
-                                  ? () => _move(1)
-                                  : null,
-                              child: Text(Words.next.str),
-                            ),
-                          ),
-                        ],
-                      ),
-                      const SizedBox(height: 12),
-                      Text(
-                        Words.speakOtherLesson.str,
-                        textAlign: .center,
-                        style: context.textStyles.secondary.copyWith(
-                          fontSize: 13,
-                        ),
-                      ),
-                    ],
-                  ),
+    final line = state.line;
+    return Column(
+      crossAxisAlignment: .stretch,
+      children: [
+        CupertinoSlidingSegmentedControl<SpeakMode>(
+          groupValue: state.mode,
+          onValueChanged: (m) => context.read<SpeakCubit>().setMode(m!),
+          children: {
+            SpeakMode.byEar: Text(Words.speakByEar.str),
+            SpeakMode.fromMeaning: Text(Words.speakFromMeaning.str),
+          },
+        ),
+        const SizedBox(height: 16),
+        Text(
+          Words.speakFromLesson.tr(args: ['${state.number}']),
+          style: context.textStyles.secondary,
+        ),
+        const SizedBox(height: 6),
+        ClipRRect(
+          borderRadius: .circular(2),
+          child: LinearProgressBar(
+            value: state.queue.isEmpty ? 0 : state.index / state.queue.length,
           ),
+        ),
+        const SizedBox(height: 20),
+        SlideSwitcher(
+          child: Container(
+            key: ValueKey((state.mode, state.index, line)),
+            padding: const .all(20),
+            decoration: BoxDecoration(
+              color: context.appColors.surface,
+              borderRadius: .circular(18),
+            ),
+            child: line == null
+                ? _Finished(count: state.lineCount)
+                : _Line(state: state, line: line),
+          ),
+        ),
+        const SizedBox(height: 16),
+        Text(
+          Words.speakOtherLesson.str,
+          textAlign: .center,
+          style: context.textStyles.secondary.copyWith(fontSize: 13),
         ),
       ],
     );
   }
+}
+
+/// One line: what is shown and what to do next depends on the step.
+class _Line extends StatelessWidget {
+  final SpeakState state;
+  final SpeakLine line;
+
+  const _Line({required this.state, required this.line});
+
+  @override
+  Widget build(BuildContext context) {
+    final cubit = context.read<SpeakCubit>();
+    final step = state.step;
+    final match = state.match;
+    return Column(
+      crossAxisAlignment: .stretch,
+      children: [
+        Text(
+          switch (step) {
+            .listen => Words.speakHintListen.str,
+            .read => Words.speakHintRead.str,
+            .say when state.mode == .byEar => Words.speakHintSay.str,
+            .say => Words.speakHintMeaning.str,
+            .rate => Words.speakHintRate.str,
+          },
+          textAlign: .center,
+          style: context.textStyles.secondary,
+        ),
+        const SizedBox(height: 12),
+        if (step == .read || step == .rate)
+          Center(child: ArabicText(line.arabic, size: 40)),
+        if (step != .listen) ...[
+          const SizedBox(height: 6),
+          Text(
+            line.meaning,
+            textAlign: .center,
+            // The only clue while saying it, so it must be easy to read.
+            style: step == .say
+                ? context.textStyles.pageTitle
+                : context.textStyles.secondary,
+          ),
+        ],
+        if (step != .say)
+          Center(
+            child: ListenButton(
+              arabic: line.arabic,
+              size: step == .listen ? 64 : 30,
+            ),
+          ),
+        // Kept while rating, to compare what was heard with the answer.
+        if (step == .say || step == .rate)
+          Speaker(
+            key: const ValueKey('mic'),
+            target: line.arabic,
+            done: step == .rate,
+            onHeard: cubit.reveal,
+          ),
+        if (step == .rate && match != null) _Score(match: match),
+        const SizedBox(height: 12),
+        switch (step) {
+          .listen => CupertinoButton.filled(
+            onPressed: cubit.showText,
+            child: Text(Words.showText.str),
+          ),
+          .read => CupertinoButton.filled(
+            onPressed: cubit.hideText,
+            child: Text(Words.hideAndSay.str),
+          ),
+          .say => CupertinoButton(
+            onPressed: cubit.reveal,
+            child: Text(Words.showAnswer.str),
+          ),
+          .rate => _Ratings(onRate: cubit.rate),
+        },
+      ],
+    );
+  }
+}
+
+class _Ratings extends StatelessWidget {
+  final void Function(SpeakRating) onRate;
+
+  const _Ratings({required this.onRate});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.appColors;
+    return Column(
+      children: [
+        Text(Words.howWasIt.str, style: context.textStyles.headline),
+        const SizedBox(height: 10),
+        Row(
+          spacing: 10,
+          children: [
+            for (final (rating, icon, label, color) in [
+              (
+                SpeakRating.hard,
+                CupertinoIcons.arrow_counterclockwise,
+                Words.hard.str,
+                CupertinoColors.systemOrange.resolveFrom(context),
+              ),
+              (
+                SpeakRating.ok,
+                CupertinoIcons.equal,
+                Words.okRating.str,
+                c.primary,
+              ),
+              (
+                SpeakRating.easy,
+                CupertinoIcons.checkmark_alt,
+                Words.easy.str,
+                c.success,
+              ),
+            ])
+              Expanded(
+                child: CupertinoButton(
+                  color: color,
+                  borderRadius: .circular(14),
+                  padding: const .symmetric(vertical: 10, horizontal: 4),
+                  onPressed: () => onRate(rating),
+                  // Icon above the text: three labels fit a small phone.
+                  child: Column(
+                    children: [
+                      Icon(icon, color: CupertinoColors.white, size: 20),
+                      const SizedBox(height: 2),
+                      FittedBox(
+                        fit: .scaleDown,
+                        child: Text(
+                          label,
+                          style: const TextStyle(
+                            color: CupertinoColors.white,
+                            fontWeight: .w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _Finished extends StatelessWidget {
+  final int count;
+
+  const _Finished({required this.count});
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: .stretch,
+    children: [
+      PopIn(
+        child: Icon(
+          CupertinoIcons.checkmark_circle_fill,
+          size: 56,
+          color: context.appColors.success,
+        ),
+      ),
+      const SizedBox(height: 12),
+      Text(
+        Words.roundDone.tr(args: ['$count']),
+        textAlign: .center,
+        style: context.textStyles.headline,
+      ),
+      const SizedBox(height: 16),
+      CupertinoButton.filled(
+        onPressed: context.read<SpeakCubit>().nextRound,
+        child: Text(Words.nextRound.str),
+      ),
+    ],
+  );
 }
 
 /// Green when it passes, orange otherwise, popping in.

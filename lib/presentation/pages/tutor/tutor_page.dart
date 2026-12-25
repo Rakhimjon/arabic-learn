@@ -200,7 +200,7 @@ class _ChatState extends State<_Chat> {
     _input.clear();
   }
 
-  /// Mic: Arabic in Arabic-only mode, else the app language. The words
+  /// Mic: Arabic when talking Arabic, else the app language. The words
   /// heard fill the field and are sent when the speaker stops.
   Future<void> _toggleMic() async {
     if (_listening) return _stt.stop();
@@ -219,7 +219,7 @@ class _ChatState extends State<_Chat> {
       _sttReady = false;
     }
     if (_sttReady != true || !mounted) return;
-    final want = widget.state.arabicOnly ? 'ar' : context.locale.languageCode;
+    final want = widget.state.inArabic ? 'ar' : context.locale.languageCode;
     final locales = await _stt.locales();
     final locale = locales
         .where((l) => l.localeId.toLowerCase().startsWith(want))
@@ -243,20 +243,23 @@ class _ChatState extends State<_Chat> {
     final messages = state.messages.reversed.toList();
     final cubit = context.read<TutorCubit>();
     final lesson = state.lesson;
+    final scene = state.scene;
     return Column(
       children: [
         Padding(
           padding: const .fromLTRB(16, 8, 16, 0),
           child: SizedBox(
             width: double.infinity,
-            child: CupertinoSlidingSegmentedControl<bool>(
-              groupValue: state.arabicOnly,
-              onValueChanged: (v) => cubit.setArabicOnly(v ?? false),
-              children: {
-                false: Text(Words.tutorMyLanguage.str),
-                true: Text(Words.tutorArabicOnly.str),
-              },
-            ),
+            child: scene != null
+                ? _Goal(scene: scene)
+                : CupertinoSlidingSegmentedControl<bool>(
+                    groupValue: state.arabicOnly,
+                    onValueChanged: (v) => cubit.setArabicOnly(v ?? false),
+                    children: {
+                      false: Text(Words.tutorMyLanguage.str),
+                      true: Text(Words.tutorArabicOnly.str),
+                    },
+                  ),
           ),
         ),
         Expanded(
@@ -296,6 +299,26 @@ class _ChatState extends State<_Chat> {
                             ),
                           ),
                         ],
+                        const SizedBox(height: 24),
+                        CupertinoListSection.insetGrouped(
+                          margin: const .only(bottom: 8),
+                          header: SectionHeader(Words.scenes.str),
+                          footer: SectionFooter(Words.scenesFooter.str),
+                          children: [
+                            for (final s in TutorScene.values)
+                              CupertinoListTile(
+                                padding: const .symmetric(
+                                  horizontal: 16,
+                                  vertical: 10,
+                                ),
+                                leading: Icon(s.icon),
+                                title: Text(s.title),
+                                subtitle: Text(s.goalText, maxLines: 2),
+                                trailing: const CupertinoListTileChevron(),
+                                onTap: () => cubit.startScene(s),
+                              ),
+                          ],
+                        ),
                         if (state.online && !state.offlineInstalled) ...[
                           const SizedBox(height: 16),
                           CupertinoButton(
@@ -392,6 +415,64 @@ class _ChatState extends State<_Chat> {
 /// Arabic words with the spaces between them, harakat included.
 final _arabicRuns = RegExp(r'[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*');
 
+/// What the page shows for a role-play; the model has its own English text.
+extension on TutorScene {
+  IconData get icon => switch (this) {
+    .bookshop => CupertinoIcons.book,
+    .directions => CupertinoIcons.map,
+    .newStudent => CupertinoIcons.person_2,
+    .doctor => CupertinoIcons.bandage,
+  };
+
+  String get title => switch (this) {
+    .bookshop => Words.sceneBookshop.str,
+    .directions => Words.sceneDirections.str,
+    .newStudent => Words.sceneNewStudent.str,
+    .doctor => Words.sceneDoctor.str,
+  };
+
+  String get goalText => switch (this) {
+    .bookshop => Words.sceneBookshopGoal.str,
+    .directions => Words.sceneDirectionsGoal.str,
+    .newStudent => Words.sceneNewStudentGoal.str,
+    .doctor => Words.sceneDoctorGoal.str,
+  };
+}
+
+/// The goal of the role-play, always in sight above the chat.
+class _Goal extends StatelessWidget {
+  final TutorScene scene;
+
+  const _Goal({required this.scene});
+
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const .symmetric(horizontal: 14, vertical: 10),
+    decoration: BoxDecoration(
+      color: context.appColors.surface,
+      borderRadius: .circular(14),
+    ),
+    child: Row(
+      spacing: 12,
+      children: [
+        Icon(scene.icon, color: context.appColors.primary),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: .start,
+            children: [
+              Text(scene.title, style: context.textStyles.headline),
+              Text(
+                Words.sceneGoal.tr(args: [scene.goalText]),
+                style: context.textStyles.secondary,
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
 /// The first letter is Arabic.
 final _arabicStart = RegExp(r'^[^A-Za-z\u0600-\u06FF]*[\u0600-\u06FF]');
 
@@ -411,6 +492,14 @@ class _Bubble extends StatelessWidget {
         .allMatches(message.text)
         .map((m) => m[0])
         .join('، ');
+    final paragraphs = switch (message.notice) {
+      TutorNotice.noAnswer => Words.tutorNoAnswer.str,
+      TutorNotice.dailyLimit => Words.tutorDailyLimit.tr(
+        args: ['${TutorCubit.dailyLimit}'],
+      ),
+      // Models sometimes write bold Markdown even when told not to.
+      null => message.text.replaceAll('**', '').trim(),
+    }.split('\n');
     return Align(
       alignment: user
           ? AlignmentDirectional.centerEnd
@@ -431,23 +520,22 @@ class _Bubble extends StatelessWidget {
           crossAxisAlignment: .start,
           mainAxisSize: .min,
           children: [
-            SelectableText(
-              switch (message.notice) {
-                TutorNotice.noAnswer => Words.tutorNoAnswer.str,
-                TutorNotice.dailyLimit => Words.tutorDailyLimit.tr(
-                  args: ['${TutorCubit.dailyLimit}'],
+            // Each paragraph in its own direction: a role-play ends with an
+            // Arabic goodbye and notes in the app language.
+            for (final p in paragraphs)
+              SizedBox(
+                width: paragraphs.length > 1 ? double.infinity : null,
+                child: SelectableText(
+                  p,
+                  // Arabic: full stops belong on the left.
+                  textDirection: _arabicStart.hasMatch(p) ? .rtl : .ltr,
+                  style: context.textStyles.body.copyWith(
+                    color: user ? c.onPrimary : c.textPrimary,
+                    height: 1.7,
+                    fontFamilyFallback: [_arabicFont],
+                  ),
                 ),
-                // Models sometimes write bold Markdown even when told not to.
-                null => message.text.replaceAll('**', '').trim(),
-              },
-              // Arabic-only answers: full stops belong on the left.
-              textDirection: _arabicStart.hasMatch(message.text) ? .rtl : .ltr,
-              style: context.textStyles.body.copyWith(
-                color: user ? c.onPrimary : c.textPrimary,
-                height: 1.7,
-                fontFamilyFallback: [_arabicFont],
               ),
-            ),
             if (!user && arabic.isNotEmpty)
               ListenButton(arabic: arabic, size: 20),
           ],
