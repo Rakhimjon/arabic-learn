@@ -4674,6 +4674,35 @@
         "uzbek": "Uyimdan masjidni ko'raman."
       }
     ],
+    "joins": [
+      {
+        "parts": [
+          "أَتَعَلَّمُ الْعَرَبِيَّةَ.",
+          "أُرِيدُ ذٰلِكَ."
+        ],
+        "arabic": "أُرِيدُ أَنْ أَتَعَلَّمَ الْعَرَبِيَّةَ.",
+        "english": "I want to learn Arabic.",
+        "uzbek": "Arab tilini o'rganmoqchiman."
+      },
+      {
+        "parts": [
+          "ذَهَبْتُ إِلَى الْمَكْتَبَةِ.",
+          "أَقْرَأُ كِتَابًا."
+        ],
+        "arabic": "ذَهَبْتُ إِلَى الْمَكْتَبَةِ لِأَقْرَأَ كِتَابًا.",
+        "english": "I went to the library to read a book.",
+        "uzbek": "Kitob o'qish uchun kutubxonaga bordim."
+      },
+      {
+        "parts": [
+          "نُسَافِرُ غَدًا.",
+          "يُمْكِنُ ذٰلِكَ."
+        ],
+        "arabic": "يُمْكِنُ أَنْ نُسَافِرَ غَدًا.",
+        "english": "We may travel tomorrow.",
+        "uzbek": "Ertaga safarga chiqishimiz mumkin."
+      }
+    ],
     "quiz": [
       {
         "question": "Which sentence is correct?",
@@ -4914,6 +4943,35 @@
         "arabic": "هٰذَا الشَّايُ حُلْوٌ كَالْعَسَلِ.",
         "english": "This tea is sweet like honey.",
         "uzbek": "Bu choy asaldek shirin."
+      }
+    ],
+    "joins": [
+      {
+        "parts": [
+          "اَلضُّيُوفُ يَشْرَبُونَ الْقَهْوَةَ.",
+          "يُرِيدُونَ ذٰلِكَ."
+        ],
+        "arabic": "اَلضُّيُوفُ يُرِيدُونَ أَنْ يَشْرَبُوا الْقَهْوَةَ.",
+        "english": "The guests want to drink coffee.",
+        "uzbek": "Mehmonlar qahva ichmoqchi."
+      },
+      {
+        "parts": [
+          "تَكْتُبِينَ الرِّسَالَةَ يَا مَرْيَمُ.",
+          "هَلْ تُرِيدِينَ ذٰلِكَ؟"
+        ],
+        "arabic": "هَلْ تُرِيدِينَ أَنْ تَكْتُبِي الرِّسَالَةَ يَا مَرْيَمُ؟",
+        "english": "Do you want to write the letter, Maryam?",
+        "uzbek": "Xatni yozmoqchimisan, Maryam?"
+      },
+      {
+        "parts": [
+          "لَا تَتَأَخَّرُونَ غَدًا.",
+          "أَرْجُو ذٰلِكَ."
+        ],
+        "arabic": "أَرْجُو أَلَّا تَتَأَخَّرُوا غَدًا.",
+        "english": "I hope you will not be late tomorrow.",
+        "uzbek": "Umid qilamanki, ertaga kechikmaysizlar."
       }
     ],
     "quiz": [
@@ -5646,6 +5704,35 @@
         "arabic": "جَاءَتِ الطَّالِبَاتُ اللَّاتِي نَجَحْنَ.",
         "english": "The female students who passed came.",
         "uzbek": "Imtihondan o'tgan talaba qizlar keldi."
+      }
+    ],
+    "joins": [
+      {
+        "parts": [
+          "بَدَأَ الدَّرْسُ.",
+          "مَا وَصَلَ خَالِدٌ بَعْدُ."
+        ],
+        "arabic": "بَدَأَ الدَّرْسُ وَلَمَّا يَصِلْ خَالِدٌ.",
+        "english": "The lesson has started and Khalid has not arrived yet.",
+        "uzbek": "Dars boshlandi, Xolid esa hali yetib kelmadi."
+      },
+      {
+        "parts": [
+          "قَرَأْتُ الدَّرْسَ.",
+          "مَا فَهِمْتُ الدَّرْسَ."
+        ],
+        "arabic": "قَرَأْتُ الدَّرْسَ وَلَمْ أَفْهَمْهُ.",
+        "english": "I read the lesson and did not understand it.",
+        "uzbek": "Darsni o'qidim va uni tushunmadim."
+      },
+      {
+        "parts": [
+          "رَجَعَ الطُّلَّابُ مِنَ الْمَدْرَسَةِ.",
+          "مَا كَتَبُوا الْوَاجِبَ بَعْدُ."
+        ],
+        "arabic": "رَجَعَ الطُّلَّابُ مِنَ الْمَدْرَسَةِ وَلَمَّا يَكْتُبُوا الْوَاجِبَ.",
+        "english": "The students came back from school and have not written the homework yet.",
+        "uzbek": "Talabalar maktabdan qaytdi va hali vazifani yozmadi."
       }
     ],
     "quiz": [

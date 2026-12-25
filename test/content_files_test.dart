@@ -52,6 +52,15 @@ void main() {
             problems.add('${l.id}: ${w.arabic} has missing picture $image');
           }
         }
+        for (final j in l.joins) {
+          final words = j.arabic.split(' ').length;
+          if (j.parts.length != 2 ||
+              j.uzbek == null ||
+              words < 3 ||
+              words > 7) {
+            problems.add('${l.id}: "${j.arabic}" is not a sentence to join');
+          }
+        }
         for (final q in l.quiz) {
           if (q.answerIndex < 0 || q.answerIndex >= q.options.length) {
             problems.add('${l.id}: "${q.question}" answer out of range');

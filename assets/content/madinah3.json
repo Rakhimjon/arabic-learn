@@ -3782,6 +3782,35 @@
         "uzbek": "Kecha kelganingda, do'stimni ko'rarding."
       }
     ],
+    "joins": [
+      {
+        "parts": [
+          "مَا أَسْرَعْتَ.",
+          "فَاتَكَ الْقِطَارُ."
+        ],
+        "arabic": "لَوْ أَسْرَعْتَ مَا فَاتَكَ الْقِطَارُ.",
+        "english": "If you had hurried, you would not have missed the train.",
+        "uzbek": "Shoshilganingda, poyezddan qolmas eding."
+      },
+      {
+        "parts": [
+          "مَا سَأَلْتَنِي.",
+          "مَا أَخْبَرْتُكَ."
+        ],
+        "arabic": "لَوْ سَأَلْتَنِي لَأَخْبَرْتُكَ.",
+        "english": "If you had asked me, I would have told you.",
+        "uzbek": "Mendan so'raganingda, senga aytgan bo'lardim."
+      },
+      {
+        "parts": [
+          "مَا عَرَفْتُ رَقْمَ هَاتِفِكَ.",
+          "مَا اتَّصَلْتُ بِكَ."
+        ],
+        "arabic": "لَوْ عَرَفْتُ رَقْمَ هَاتِفِكَ لَاتَّصَلْتُ بِكَ.",
+        "english": "If I had known your phone number, I would have called you.",
+        "uzbek": "Telefon raqamingni bilganimda, senga qo'ng'iroq qilardim."
+      }
+    ],
     "quiz": [
       {
         "question": "What is the case of a ظَرْف?",
@@ -4369,6 +4398,35 @@
         "arabic": "هٰذَا الطَّالِبُ مَكِّيٌّ.",
         "english": "This student is from Makkah.",
         "uzbek": "Bu talaba makkalik."
+      }
+    ],
+    "joins": [
+      {
+        "parts": [
+          "تَعِبْتَ.",
+          "اِسْتَرِحْ قَلِيلًا."
+        ],
+        "arabic": "إِذَا تَعِبْتَ فَاسْتَرِحْ قَلِيلًا.",
+        "english": "If you get tired, rest a little.",
+        "uzbek": "Charchasang, biroz dam ol."
+      },
+      {
+        "parts": [
+          "خَرَجْتَ مِنَ الْغُرْفَةِ.",
+          "لَا تَنْسَ الْمِفْتَاحَ."
+        ],
+        "arabic": "إِذَا خَرَجْتَ مِنَ الْغُرْفَةِ فَلَا تَنْسَ الْمِفْتَاحَ.",
+        "english": "If you leave the room, do not forget the key.",
+        "uzbek": "Xonadan chiqsang, kalitni unutma."
+      },
+      {
+        "parts": [
+          "وَصَلْتُ إِلَى الْبَيْتِ.",
+          "سَأَتَّصِلُ بِكَ."
+        ],
+        "arabic": "إِذَا وَصَلْتُ إِلَى الْبَيْتِ فَسَأَتَّصِلُ بِكَ.",
+        "english": "When I get home, I will call you.",
+        "uzbek": "Uyga yetib borsam, senga qo'ng'iroq qilaman."
       }
     ],
     "quiz": [

@@ -23,6 +23,7 @@ abstract class Words {
   static const String bookPages = 'book_pages';
   static const String bookText = 'book_text';
   static const String buildSentence = 'build_sentence';
+  static const String joinSentences = 'join_sentences';
   static const String cancel = 'cancel';
   static const String cantSpeak = 'cant_speak';
   static const String check = 'check';

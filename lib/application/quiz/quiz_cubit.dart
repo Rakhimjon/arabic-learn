@@ -154,7 +154,8 @@ class QuizCubit extends Cubit<QuizState> {
 }
 
 /// Up to 6 word exercises (meaning, Arabic, listen in turn), the lesson's
-/// grammar questions in the user's language, up to 2 sentences to build,
+/// grammar questions in the user's language, up to 2 sentences to build (or
+/// to join from two short ones),
 /// then one short sentence (or word) to say and one word to write.
 List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
   final words = [...lesson.words]..shuffle(random);
@@ -205,13 +206,16 @@ List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
     for (final e in lesson.examples)
       if (e.arabic.split(' ').length case final n when n >= 3 && n <= 7) e,
   ]..shuffle(random);
-  for (final e in sentences.take(2)) {
+  // Lessons with sentences to join ask those instead.
+  final joins = [...lesson.joins]..shuffle(random);
+  for (final e in (joins.isEmpty ? sentences : joins).take(2)) {
     result.add(
       Exercise(
         kind: .build,
         prompt: e.meaningIn(lang),
         arabic: e.arabic,
         tiles: _shuffledTiles(e.arabic, random),
+        parts: e.parts,
       ),
     );
   }

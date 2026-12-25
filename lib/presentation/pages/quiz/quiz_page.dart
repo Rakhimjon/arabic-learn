@@ -134,6 +134,7 @@ class _Question extends StatelessWidget {
             .arabic => Words.howSay.tr(args: [q.prompt]),
             .listen || .picture => Words.listenPick.str,
             .look => Words.whatMeans.str,
+            .build when q.parts.isNotEmpty => Words.joinSentences.str,
             .build => Words.buildSentence.str,
             .speak => Words.sayAloud.str,
             .write => Words.writeWord.str,
@@ -171,6 +172,11 @@ class _Question extends StatelessWidget {
                 Flexible(child: ArabicText(q.arabic!, size: 40)),
               ],
             ),
+          ),
+        for (final part in q.parts)
+          Padding(
+            padding: const .only(top: 12),
+            child: ArabicText(part, size: 28),
           ),
         const SizedBox(height: 8),
         if (q.kind == .build)

@@ -23,6 +23,9 @@ abstract class LessonModel with _$LessonModel {
     String? explanationUz,
     @Default([]) List<WordModel> words,
     @Default([]) List<ExampleModel> examples,
+
+    /// Sentences made of two short ones (see [ExampleModel.parts]).
+    @Default([]) List<ExampleModel> joins,
     @Default([]) List<QuizQuestionModel> quiz,
   }) = _LessonModel;
 
@@ -69,6 +72,9 @@ abstract class ExampleModel with _$ExampleModel {
     required String arabic,
     required String english,
     String? uzbek,
+
+    /// The two sentences that [arabic] joins; empty for a plain example.
+    @Default([]) List<String> parts,
   }) = _ExampleModel;
 
   const ExampleModel._();

@@ -79,6 +79,21 @@ void main() {
     }
   });
 
+  test('a lesson with sentences to join asks them instead', () {
+    const join = ExampleModel(
+      parts: ['وَصَلْتُ.', 'أَتَّصِلُ بِكَ.'],
+      arabic: 'إِذَا وَصَلْتُ اتَّصَلْتُ بِكَ.',
+      english: 'When I arrive, I will call you.',
+    );
+    final builds = buildExercises(
+      lesson.copyWith(joins: [join]),
+      'en',
+      Random(1),
+    ).where((e) => e.kind == .build);
+    expect(builds.single.arabic, join.arabic);
+    expect(builds.single.parts, join.parts);
+  });
+
   test('grammar question options are shuffled with the answer kept', () {
     for (var seed = 0; seed < 10; seed++) {
       final q = buildExercises(

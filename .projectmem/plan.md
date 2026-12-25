@@ -12,7 +12,7 @@ _Loose thoughts, not yet committed to._
 
 Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, Arabic TTS models). The owner approved the first four and the voice comparison on 2026-12-25, one stage at a time:
 - [x] Stage 1, Speak tab: "Listen and say" and "Say it in Arabic" in rounds of 10, rated Hard / OK / Easy into the review boxes. Left: try the mic on a real iPhone.
-- [ ] Stage 4, join two sentences: 3 examples each for lessons 217, 218, 221, 312, 314 first; the owner checks the Arabic.
+- [ ] Stage 4, join two sentences: built. 15 sentences of our own (lessons 217, 218, 221, 312, 314; field `joins` with `parts`) replace the "put in order" sentences in those lessons. Left: the owner checks the Arabic, then more lessons.
 - [ ] Stage 2, tutor role-play: built (4 scenes with a goal, rules and page tested with scripted answers). Left: one real conversation with Gemini that reaches its goal, on a real iPhone or the live site (reCAPTCHA refuses localhost).
 - Not chosen: one mixed "guided round" button (due words, speaking, one grammar question).
 - [ ] Stage 3, same voice on every device: pre-generate audio for all 7804 unique Arabic strings (168,041 characters) instead of the device voice.

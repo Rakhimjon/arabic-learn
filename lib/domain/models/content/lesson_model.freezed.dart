@@ -19,7 +19,8 @@ mixin _$LessonModel {
  int get id;/// Arabic title, e.g. هٰذَا
  String get title;/// English topic, e.g. "This is…"
  String get topic; String get explanation;/// Uzbek (Latin) topic and explanation; English is shown when missing.
- String? get topicUz; String? get explanationUz; List<WordModel> get words; List<ExampleModel> get examples; List<QuizQuestionModel> get quiz;
+ String? get topicUz; String? get explanationUz; List<WordModel> get words; List<ExampleModel> get examples;/// Sentences made of two short ones (see [ExampleModel.parts]).
+ List<ExampleModel> get joins; List<QuizQuestionModel> get quiz;
 /// Create a copy of LessonModel
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -32,16 +33,16 @@ $LessonModelCopyWith<LessonModel> get copyWith => _$LessonModelCopyWithImpl<Less
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.explanation, explanation) || other.explanation == explanation)&&(identical(other.topicUz, topicUz) || other.topicUz == topicUz)&&(identical(other.explanationUz, explanationUz) || other.explanationUz == explanationUz)&&const DeepCollectionEquality().equals(other.words, words)&&const DeepCollectionEquality().equals(other.examples, examples)&&const DeepCollectionEquality().equals(other.quiz, quiz));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.explanation, explanation) || other.explanation == explanation)&&(identical(other.topicUz, topicUz) || other.topicUz == topicUz)&&(identical(other.explanationUz, explanationUz) || other.explanationUz == explanationUz)&&const DeepCollectionEquality().equals(other.words, words)&&const DeepCollectionEquality().equals(other.examples, examples)&&const DeepCollectionEquality().equals(other.joins, joins)&&const DeepCollectionEquality().equals(other.quiz, quiz));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,topic,explanation,topicUz,explanationUz,const DeepCollectionEquality().hash(words),const DeepCollectionEquality().hash(examples),const DeepCollectionEquality().hash(quiz));
+int get hashCode => Object.hash(runtimeType,id,title,topic,explanation,topicUz,explanationUz,const DeepCollectionEquality().hash(words),const DeepCollectionEquality().hash(examples),const DeepCollectionEquality().hash(joins),const DeepCollectionEquality().hash(quiz));
 
 @override
 String toString() {
-  return 'LessonModel(id: $id, title: $title, topic: $topic, explanation: $explanation, topicUz: $topicUz, explanationUz: $explanationUz, words: $words, examples: $examples, quiz: $quiz)';
+  return 'LessonModel(id: $id, title: $title, topic: $topic, explanation: $explanation, topicUz: $topicUz, explanationUz: $explanationUz, words: $words, examples: $examples, joins: $joins, quiz: $quiz)';
 }
 
 
@@ -52,7 +53,7 @@ abstract mixin class $LessonModelCopyWith<$Res>  {
   factory $LessonModelCopyWith(LessonModel value, $Res Function(LessonModel) _then) = _$LessonModelCopyWithImpl;
 @useResult
 $Res call({
- int id, String title, String topic, String explanation, String? topicUz, String? explanationUz, List<WordModel> words, List<ExampleModel> examples, List<QuizQuestionModel> quiz
+ int id, String title, String topic, String explanation, String? topicUz, String? explanationUz, List<WordModel> words, List<ExampleModel> examples, List<ExampleModel> joins, List<QuizQuestionModel> quiz
 });
 
 
@@ -69,7 +70,7 @@ class _$LessonModelCopyWithImpl<$Res>
 
 /// Create a copy of LessonModel
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? topic = null,Object? explanation = null,Object? topicUz = freezed,Object? explanationUz = freezed,Object? words = null,Object? examples = null,Object? quiz = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? topic = null,Object? explanation = null,Object? topicUz = freezed,Object? explanationUz = freezed,Object? words = null,Object? examples = null,Object? joins = null,Object? quiz = null,}) {
   return _then(_self.copyWith(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -79,6 +80,7 @@ as String,topicUz: freezed == topicUz ? _self.topicUz : topicUz // ignore: cast_
 as String?,explanationUz: freezed == explanationUz ? _self.explanationUz : explanationUz // ignore: cast_nullable_to_non_nullable
 as String?,words: null == words ? _self.words : words // ignore: cast_nullable_to_non_nullable
 as List<WordModel>,examples: null == examples ? _self.examples : examples // ignore: cast_nullable_to_non_nullable
+as List<ExampleModel>,joins: null == joins ? _self.joins : joins // ignore: cast_nullable_to_non_nullable
 as List<ExampleModel>,quiz: null == quiz ? _self.quiz : quiz // ignore: cast_nullable_to_non_nullable
 as List<QuizQuestionModel>,
   ));
@@ -165,10 +167,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String title,  String topic,  String explanation,  String? topicUz,  String? explanationUz,  List<WordModel> words,  List<ExampleModel> examples,  List<QuizQuestionModel> quiz)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String title,  String topic,  String explanation,  String? topicUz,  String? explanationUz,  List<WordModel> words,  List<ExampleModel> examples,  List<ExampleModel> joins,  List<QuizQuestionModel> quiz)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _LessonModel() when $default != null:
-return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz,_that.explanationUz,_that.words,_that.examples,_that.quiz);case _:
+return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz,_that.explanationUz,_that.words,_that.examples,_that.joins,_that.quiz);case _:
   return orElse();
 
 }
@@ -186,10 +188,10 @@ return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String title,  String topic,  String explanation,  String? topicUz,  String? explanationUz,  List<WordModel> words,  List<ExampleModel> examples,  List<QuizQuestionModel> quiz)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String title,  String topic,  String explanation,  String? topicUz,  String? explanationUz,  List<WordModel> words,  List<ExampleModel> examples,  List<ExampleModel> joins,  List<QuizQuestionModel> quiz)  $default,) {final _that = this;
 switch (_that) {
 case _LessonModel():
-return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz,_that.explanationUz,_that.words,_that.examples,_that.quiz);case _:
+return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz,_that.explanationUz,_that.words,_that.examples,_that.joins,_that.quiz);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -206,10 +208,10 @@ return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String title,  String topic,  String explanation,  String? topicUz,  String? explanationUz,  List<WordModel> words,  List<ExampleModel> examples,  List<QuizQuestionModel> quiz)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String title,  String topic,  String explanation,  String? topicUz,  String? explanationUz,  List<WordModel> words,  List<ExampleModel> examples,  List<ExampleModel> joins,  List<QuizQuestionModel> quiz)?  $default,) {final _that = this;
 switch (_that) {
 case _LessonModel() when $default != null:
-return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz,_that.explanationUz,_that.words,_that.examples,_that.quiz);case _:
+return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz,_that.explanationUz,_that.words,_that.examples,_that.joins,_that.quiz);case _:
   return null;
 
 }
@@ -221,7 +223,7 @@ return $default(_that.id,_that.title,_that.topic,_that.explanation,_that.topicUz
 @JsonSerializable()
 
 class _LessonModel extends LessonModel {
-  const _LessonModel({required this.id, required this.title, required this.topic, required this.explanation, this.topicUz, this.explanationUz, final  List<WordModel> words = const [], final  List<ExampleModel> examples = const [], final  List<QuizQuestionModel> quiz = const []}): _words = words,_examples = examples,_quiz = quiz,super._();
+  const _LessonModel({required this.id, required this.title, required this.topic, required this.explanation, this.topicUz, this.explanationUz, final  List<WordModel> words = const [], final  List<ExampleModel> examples = const [], final  List<ExampleModel> joins = const [], final  List<QuizQuestionModel> quiz = const []}): _words = words,_examples = examples,_joins = joins,_quiz = quiz,super._();
   factory _LessonModel.fromJson(Map<String, dynamic> json) => _$LessonModelFromJson(json);
 
 /// Madinah N: N*100+1.., Bayna Yadayk N: N*1000+1..
@@ -248,6 +250,15 @@ class _LessonModel extends LessonModel {
   return EqualUnmodifiableListView(_examples);
 }
 
+/// Sentences made of two short ones (see [ExampleModel.parts]).
+ final  List<ExampleModel> _joins;
+/// Sentences made of two short ones (see [ExampleModel.parts]).
+@override@JsonKey() List<ExampleModel> get joins {
+  if (_joins is EqualUnmodifiableListView) return _joins;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_joins);
+}
+
  final  List<QuizQuestionModel> _quiz;
 @override@JsonKey() List<QuizQuestionModel> get quiz {
   if (_quiz is EqualUnmodifiableListView) return _quiz;
@@ -269,16 +280,16 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.explanation, explanation) || other.explanation == explanation)&&(identical(other.topicUz, topicUz) || other.topicUz == topicUz)&&(identical(other.explanationUz, explanationUz) || other.explanationUz == explanationUz)&&const DeepCollectionEquality().equals(other._words, _words)&&const DeepCollectionEquality().equals(other._examples, _examples)&&const DeepCollectionEquality().equals(other._quiz, _quiz));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LessonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.explanation, explanation) || other.explanation == explanation)&&(identical(other.topicUz, topicUz) || other.topicUz == topicUz)&&(identical(other.explanationUz, explanationUz) || other.explanationUz == explanationUz)&&const DeepCollectionEquality().equals(other._words, _words)&&const DeepCollectionEquality().equals(other._examples, _examples)&&const DeepCollectionEquality().equals(other._joins, _joins)&&const DeepCollectionEquality().equals(other._quiz, _quiz));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,topic,explanation,topicUz,explanationUz,const DeepCollectionEquality().hash(_words),const DeepCollectionEquality().hash(_examples),const DeepCollectionEquality().hash(_quiz));
+int get hashCode => Object.hash(runtimeType,id,title,topic,explanation,topicUz,explanationUz,const DeepCollectionEquality().hash(_words),const DeepCollectionEquality().hash(_examples),const DeepCollectionEquality().hash(_joins),const DeepCollectionEquality().hash(_quiz));
 
 @override
 String toString() {
-  return 'LessonModel(id: $id, title: $title, topic: $topic, explanation: $explanation, topicUz: $topicUz, explanationUz: $explanationUz, words: $words, examples: $examples, quiz: $quiz)';
+  return 'LessonModel(id: $id, title: $title, topic: $topic, explanation: $explanation, topicUz: $topicUz, explanationUz: $explanationUz, words: $words, examples: $examples, joins: $joins, quiz: $quiz)';
 }
 
 
@@ -289,7 +300,7 @@ abstract mixin class _$LessonModelCopyWith<$Res> implements $LessonModelCopyWith
   factory _$LessonModelCopyWith(_LessonModel value, $Res Function(_LessonModel) _then) = __$LessonModelCopyWithImpl;
 @override @useResult
 $Res call({
- int id, String title, String topic, String explanation, String? topicUz, String? explanationUz, List<WordModel> words, List<ExampleModel> examples, List<QuizQuestionModel> quiz
+ int id, String title, String topic, String explanation, String? topicUz, String? explanationUz, List<WordModel> words, List<ExampleModel> examples, List<ExampleModel> joins, List<QuizQuestionModel> quiz
 });
 
 
@@ -306,7 +317,7 @@ class __$LessonModelCopyWithImpl<$Res>
 
 /// Create a copy of LessonModel
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? topic = null,Object? explanation = null,Object? topicUz = freezed,Object? explanationUz = freezed,Object? words = null,Object? examples = null,Object? quiz = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? topic = null,Object? explanation = null,Object? topicUz = freezed,Object? explanationUz = freezed,Object? words = null,Object? examples = null,Object? joins = null,Object? quiz = null,}) {
   return _then(_LessonModel(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -316,6 +327,7 @@ as String,topicUz: freezed == topicUz ? _self.topicUz : topicUz // ignore: cast_
 as String?,explanationUz: freezed == explanationUz ? _self.explanationUz : explanationUz // ignore: cast_nullable_to_non_nullable
 as String?,words: null == words ? _self._words : words // ignore: cast_nullable_to_non_nullable
 as List<WordModel>,examples: null == examples ? _self._examples : examples // ignore: cast_nullable_to_non_nullable
+as List<ExampleModel>,joins: null == joins ? _self._joins : joins // ignore: cast_nullable_to_non_nullable
 as List<ExampleModel>,quiz: null == quiz ? _self._quiz : quiz // ignore: cast_nullable_to_non_nullable
 as List<QuizQuestionModel>,
   ));
@@ -607,7 +619,8 @@ as String?,
 /// @nodoc
 mixin _$ExampleModel {
 
- String get arabic; String get english; String? get uzbek;
+ String get arabic; String get english; String? get uzbek;/// The two sentences that [arabic] joins; empty for a plain example.
+ List<String> get parts;
 /// Create a copy of ExampleModel
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -620,16 +633,16 @@ $ExampleModelCopyWith<ExampleModel> get copyWith => _$ExampleModelCopyWithImpl<E
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExampleModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExampleModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek)&&const DeepCollectionEquality().equals(other.parts, parts));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,arabic,english,uzbek);
+int get hashCode => Object.hash(runtimeType,arabic,english,uzbek,const DeepCollectionEquality().hash(parts));
 
 @override
 String toString() {
-  return 'ExampleModel(arabic: $arabic, english: $english, uzbek: $uzbek)';
+  return 'ExampleModel(arabic: $arabic, english: $english, uzbek: $uzbek, parts: $parts)';
 }
 
 
@@ -640,7 +653,7 @@ abstract mixin class $ExampleModelCopyWith<$Res>  {
   factory $ExampleModelCopyWith(ExampleModel value, $Res Function(ExampleModel) _then) = _$ExampleModelCopyWithImpl;
 @useResult
 $Res call({
- String arabic, String english, String? uzbek
+ String arabic, String english, String? uzbek, List<String> parts
 });
 
 
@@ -657,12 +670,13 @@ class _$ExampleModelCopyWithImpl<$Res>
 
 /// Create a copy of ExampleModel
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,Object? parts = null,}) {
   return _then(_self.copyWith(
 arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
 as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
 as String,uzbek: freezed == uzbek ? _self.uzbek : uzbek // ignore: cast_nullable_to_non_nullable
-as String?,
+as String?,parts: null == parts ? _self.parts : parts // ignore: cast_nullable_to_non_nullable
+as List<String>,
   ));
 }
 
@@ -747,10 +761,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek,  List<String> parts)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ExampleModel() when $default != null:
-return $default(_that.arabic,_that.english,_that.uzbek);case _:
+return $default(_that.arabic,_that.english,_that.uzbek,_that.parts);case _:
   return orElse();
 
 }
@@ -768,10 +782,10 @@ return $default(_that.arabic,_that.english,_that.uzbek);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String arabic,  String english,  String? uzbek,  List<String> parts)  $default,) {final _that = this;
 switch (_that) {
 case _ExampleModel():
-return $default(_that.arabic,_that.english,_that.uzbek);case _:
+return $default(_that.arabic,_that.english,_that.uzbek,_that.parts);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -788,10 +802,10 @@ return $default(_that.arabic,_that.english,_that.uzbek);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String arabic,  String english,  String? uzbek)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String arabic,  String english,  String? uzbek,  List<String> parts)?  $default,) {final _that = this;
 switch (_that) {
 case _ExampleModel() when $default != null:
-return $default(_that.arabic,_that.english,_that.uzbek);case _:
+return $default(_that.arabic,_that.english,_that.uzbek,_that.parts);case _:
   return null;
 
 }
@@ -803,12 +817,21 @@ return $default(_that.arabic,_that.english,_that.uzbek);case _:
 @JsonSerializable()
 
 class _ExampleModel extends ExampleModel {
-  const _ExampleModel({required this.arabic, required this.english, this.uzbek}): super._();
+  const _ExampleModel({required this.arabic, required this.english, this.uzbek, final  List<String> parts = const []}): _parts = parts,super._();
   factory _ExampleModel.fromJson(Map<String, dynamic> json) => _$ExampleModelFromJson(json);
 
 @override final  String arabic;
 @override final  String english;
 @override final  String? uzbek;
+/// The two sentences that [arabic] joins; empty for a plain example.
+ final  List<String> _parts;
+/// The two sentences that [arabic] joins; empty for a plain example.
+@override@JsonKey() List<String> get parts {
+  if (_parts is EqualUnmodifiableListView) return _parts;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_parts);
+}
+
 
 /// Create a copy of ExampleModel
 /// with the given fields replaced by the non-null parameter values.
@@ -823,16 +846,16 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExampleModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExampleModel&&(identical(other.arabic, arabic) || other.arabic == arabic)&&(identical(other.english, english) || other.english == english)&&(identical(other.uzbek, uzbek) || other.uzbek == uzbek)&&const DeepCollectionEquality().equals(other._parts, _parts));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,arabic,english,uzbek);
+int get hashCode => Object.hash(runtimeType,arabic,english,uzbek,const DeepCollectionEquality().hash(_parts));
 
 @override
 String toString() {
-  return 'ExampleModel(arabic: $arabic, english: $english, uzbek: $uzbek)';
+  return 'ExampleModel(arabic: $arabic, english: $english, uzbek: $uzbek, parts: $parts)';
 }
 
 
@@ -843,7 +866,7 @@ abstract mixin class _$ExampleModelCopyWith<$Res> implements $ExampleModelCopyWi
   factory _$ExampleModelCopyWith(_ExampleModel value, $Res Function(_ExampleModel) _then) = __$ExampleModelCopyWithImpl;
 @override @useResult
 $Res call({
- String arabic, String english, String? uzbek
+ String arabic, String english, String? uzbek, List<String> parts
 });
 
 
@@ -860,12 +883,13 @@ class __$ExampleModelCopyWithImpl<$Res>
 
 /// Create a copy of ExampleModel
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? arabic = null,Object? english = null,Object? uzbek = freezed,Object? parts = null,}) {
   return _then(_ExampleModel(
 arabic: null == arabic ? _self.arabic : arabic // ignore: cast_nullable_to_non_nullable
 as String,english: null == english ? _self.english : english // ignore: cast_nullable_to_non_nullable
 as String,uzbek: freezed == uzbek ? _self.uzbek : uzbek // ignore: cast_nullable_to_non_nullable
-as String?,
+as String?,parts: null == parts ? _self._parts : parts // ignore: cast_nullable_to_non_nullable
+as List<String>,
   ));
 }
 

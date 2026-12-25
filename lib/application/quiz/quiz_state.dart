@@ -46,6 +46,9 @@ class Exercise {
   /// Shuffled words of the sentence (build kind).
   final List<String> tiles;
 
+  /// Two sentences to join into [arabic] (build kind); empty otherwise.
+  final List<String> parts;
+
   const Exercise({
     required this.kind,
     this.prompt = '',
@@ -53,6 +56,7 @@ class Exercise {
     this.options = const [],
     this.answerIndex = 0,
     this.tiles = const [],
+    this.parts = const [],
   });
 
   String get answer =>
