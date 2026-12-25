@@ -21,7 +21,7 @@ official free pages; lesson content is our own, in the books' order.
 Changed 2026-12-23 by the owner: for personal use, all 1322 scanned pages of Madinah Books 1–3 are bundled in
 assets/books (46 MB) and open from each lesson ("Kitob sahifalari": text, key, answers).
 - [ ] 1. Remote content: static JSON + SVG on Cloudflare Pages (custom subdomain), app loads it and falls back to bundled assets. Check: app works offline; changing JSON on server changes the app.
-- [ ] 2. Word pictures (9 done: Madinah 1 lesson 1): flat SVG illustrations (one style, 128x128, soft circle background) for concrete nouns, shown in PhraseTile. Check: Madinah 1 lesson 1 shows 9 pictures on iOS, Android, web.
+- [ ] 2. Word pictures (2026-12-25: 200 pictures on 848 words; Bayna 2–4 have only 62): flat SVG illustrations (one style, 128x128, soft circle background) for concrete nouns, shown in PhraseTile. Check: Madinah 1 lesson 1 shows 9 pictures on iOS, Android, web.
 - [ ] 3. Full lessons: longer explanation, Uzbek + English meanings, more examples for every Madinah 1–3 lesson. Check: each lesson has uz text. Done: Madinah 1 (uz + gaps vs Book1.pdf), Bayna 1A (32 lessons, uz). Madinah 2–3 have uz too.
   Madinah 1–3 checked against OCR of all four book PDFs and the books' own topic index; gaps filled, words have plurals.
   Bayna Yadayk 1 (1A + 1B, units 1–16) done: 64 lessons, ids 1001–1064.
@@ -42,13 +42,15 @@ assets/books (46 MB) and open from each lesson ("Kitob sahifalari": text, key, a
 - [x] Review: 10 new words a day, two-way cards (even boxes show the meaning first), 8 boxes up to 120 days, sync keeps the latest answer.
 - [ ] Root families: link words with the same root.
 - [ ] Match pairs and harakah exercises.
-- [ ] Pictures for Madinah 1 lessons 2–23 and Bayna nouns.
+- [ ] Pictures for Bayna 2–4 nouns (119 of their 160 lessons have none), then Madinah 3.
 - [ ] Polish: bigger Arabic text option, VoiceOver labels, dark mode contrast check.
 _Queued, but not started._
 - [x] Videos: show the YouTube lesson from `assets/content/videos.json` on the lesson page (matched by `lessonID`).
-- [ ] Books: a page listing `assets/content/books.json` with links to open them.
-- [ ] Progress: remember finished lessons in the cache and mark them in the lessons list.
-- [ ] Practice: a quiz from lesson phrases (Arabic → meaning, listen → pick).
+- [x] Progress: remember finished lessons in the cache and mark them in the lessons list.
+- [x] Practice: a quiz from lesson phrases (Arabic → meaning, listen → pick).
+- [x] Progress storage: moved from the temporary to the application support directory, old progress kept.
+- [ ] Tutor on the live site: first real run of reCAPTCHA / App Check. Check: a question gets an answer.
+- [ ] Tutor on a real Android phone (App Check rejects the emulator).
 
 ## Someday / maybe
 

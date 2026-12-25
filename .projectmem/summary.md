@@ -1,21 +1,42 @@
 # projectmem - arabic_learn
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-25_
 
 ## Project purpose
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
 
 ## Recent issues
-- No issues logged yet.
+- [DONE] #0001 Progress (scores, review deck, streak) is stored in the temporary directory, so iOS/Android can delete it when storage is low [lib/infrastructure/services/cache/cache_service.dart:14] -> CacheService opens Hive in the application support directory and moves app.hive/secure.hive there once; test/cache_service_test.dart passes and the iOS simulator showed old progress (2/23 lessons, lesson 3) after the move and after a restart [lib/infrastructure/services/cache/cache_service.dart] (fixed)
 
 ## Decisions
-- No decisions logged yet.
+- ...2 earlier decisions not shown (`pjm search`, or `search_events(query)` via MCP)
+- Arabic TTS picks the saved voice, else the best quality one (iOS premium/enhanced, Android very high/high, web Google/Natural); iOS audio category is playback so the silent switch does not mute it; default speed 0.85, long press on listen plays at 0.7x. (recorded 2026-12-16) [lib/infrastructure/services/speech/speech_service.dart]
+- Responsive web layout: at width >= 1024 (context.isDesktop) MainPage shows a 240px left sidebar (Material ListTile: hover, click cursor, keyboard focus) instead of CupertinoTabBar. IosPage centres content in a 720px column (IosPage.maxContentWidth) through SliverPadding, so bars and backgrounds fill the full window; the global 720px box in main.dart is gone. Landscape or wide windows get the inline nav bar instead of the large title. (recorded 2026-12-17) [lib/presentation/pages/main/main_page.dart]
+- Lessons are 4 steps (words, explanation, examples, practice), step saved as step_<id>. Practice is generated from lesson words (meaning/arabic/listen) + JSON quiz (shuffled, Uzbek via questionUz/optionsUz) + up to 2 build-the-sentence. Wrong words go back to review due now. Uzbek fields: topicUz, explanationUz, uzbek on words/examples, shown when locale is uz. (recorded 2026-12-18) [lib/application/quiz/quiz_cubit.dart]
+- Bayna Yadayk 1A = 32 app lessons (ids 1001-1032): each book unit (9 book lessons) becomes 4 app lessons: own dialogue, words 1, grammar, words 2 + numbers. Word pool from the book's per-unit vocabulary index; dialogues and sentences are our own. (recorded 2026-12-18) [assets/content/bayna1.json]
+- Practice ends with a speak exercise (speech_to_text, right when 80% of the target's words are heard; plainArabic drops harakat and letter variants; "Can't speak now" removes the exercise) and a write exercise (trace the faded word on a canvas, or write it in a notebook from memory, then self-check). Tutor answers have a listen button that reads only the Arabic parts. (recorded 2026-12-18) [lib/presentation/pages/quiz/widgets/speak_write.dart]
+- iOS plugins use Swift Package Manager for this project only (pubspec flutter.config.enable-swift-package-manager: true; global flutter config stays off). flutter_gemma, flutter_tts and large_file_handler have no SPM support and still come from CocoaPods. (recorded 2026-12-18) [pubspec.yaml]
+- Firebase sync and Google sign-in now run on web, Android and iOS. iOS app 1:929398579537:ios:21aac41fed72c4e67af370 (bundle uz.arabiclearn.arabicLearn) options live in lib/firebase_options.dart; Info.plist has the reversed client ID and encoded app ID URL schemes. No GoogleService-Info.plist. (recorded 2026-12-18) [lib/firebase_options.dart]
+- Madinah 1 is rebuilt to follow the book lesson by lesson: every word and grammar point from the English KEY (audit in scratchpad book1/audit.json: 432 words, 124 grammar points; old app had 85 words in the right lesson). Lesson ids 1-23 stay the same. Explanations, examples and quizzes are our own writing; no book sentences, dialogues or exercises are copied. (recorded 2026-12-18) [assets/content/madinah1.json]
+- Listening practice (route /lessons/:id/listen) reuses QuizPage/QuizCubit with listening=true: Arabic-only exercises (picture, look, listen, build by ear, speak), auto-play audio, Arabic instructions and feedback. It does not save the lesson score or unlock lessons; missed words still go to review. (recorded 2026-12-21) [lib/application/quiz/quiz_cubit.dart]
+- Madinah 2-3 content was compared with the book scans (rendered with PDFKit, read by 8 read-only agents): 1308 missing words and grammar paragraphs for 62 lessons were added in our own words; no book sentences copied. Tutor now gets the last lesson's title/words in its system prompt, has an Arabic-only mode (answers read aloud) and a mic (speech_to_text). (recorded 2026-12-21) [assets/content/madinah2.json]
+- Words have an optional Arabic `plural` field shown under the word in every language; do not write "(pl. X)" inside the English meaning any more, because Uzbek users never saw it. (recorded 2026-12-23) [lib/domain/models/content/lesson_model.dart]
+- Owner decided on 2026-12-23 to bundle the scanned Madinah book pages (text, key, answers) in the app for personal use; the owner states the author permits downloading and using them. Lessons link to their pages through assets/content/book_pages.json. (recorded 2026-12-23) [assets/books/]
+- One-minute Arabic listening (after ELLLO's One Minute English): 20 own texts in assets/content/minutes.json, ids 9001+ so best scores reuse the score_ keys. Opened from the courses page, not a sixth tab. Device TTS sentence by sentence with a 1 s pause; about 67 words lasts about 60 s at speed 0.85. (recorded 2026-12-23) [lib/presentation/pages/minutes/minute_page.dart]
+- Owner decided on 2026-12-24 that the app teaches the Arabic language only: do not add Quran or religious features. (recorded 2026-12-24)
+- Progress lives in Hive appBox, in the application support directory since 2026-12-25 (CacheService.moveBoxes moves the old boxes from the temporary directory once): score_<lessonId> (best quiz %), step_<lessonId>, deck (arabic -> WordCard, 8 Leitner boxes up to 120 days, 10 new words a day), days (streak), last_lesson. Next lesson opens at 80%. Word pictures are SVGs in assets/images/words named by the optional "image" field. [lib/infrastructure/services/cache/cache_service.dart]
 
 ## Notes
-- New feature: feat: implement daily limit for tutor questions and enhance online/offline functionality [lib/application/tutor/tutor_cubit.dart]
-- New feature: feat: update project summary and Makefile, add new dependencies, and create events log [ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved]
-- New feature: feat: update project summary and events log, add new dependencies
-- New feature: feat: enhance PhraseTile with plural listen button and update documentation [lib/presentation/pages/lesson/widgets/phrase_tile.dart]
+- gotcha: Flutter CupertinoSliverNavigationBar shows the large title only in portrait; in landscape (wide web window) it shows a small middle title and keeps the first one, so IosPage keys the bar by title. (recorded 2026-12-16) [lib/presentation/widgets/ios_page.dart]
+- TTS lab lives in ~/tts-lab (uv venv, Python 3.12). Findings: facebook/mms-tts-ara has no harakat in its vocab (ignores tanween); Piper ar_JO-kareem reads harakat via espeak but uses pausal forms (بَيْتٌ -> bayt); ArTST (MBZUAI) is trained without diacritics, CC-BY-NC. XTTS-v2 needs CPML acceptance. (recorded 2026-12-16) [~/tts-lab]
+- gotcha: flutter_gemma web needs web/cache_api.js and web/opfs_helper.js (not shipped in the pub package; vendored from flutter_gemma@0.12.7 web/). The 2 GB Gemma 4 E2B web model fails in the Claude Chrome profile with QuotaExceededError in both Cache API and OPFS (streaming) modes, although the disk has 140 GB free. (recorded 2026-12-16) [web/index.html]
+- Arabic TTS: Kokoro-82M and Qwen3-TTS have no Arabic (checked model cards 2026-12-17). Chatterbox Multilingual (MIT) supports ar and keeps harakat as tokens; it runs in ~/tts-lab/.venv-cb (needs setuptools<81 for perth's pkg_resources, device passed as a string 'mps'). It takes 15–55 s per line on an M1 Pro, so it is for offline pre-generation only. Output is in ~/tts-lab/compare_chatterbox.m4a. (recorded 2026-12-17) [~/tts-lab/run_chatterbox.py]
+- gotcha: book PDFs in ~/Downloads are scans (no text layer, >100MB so Read refuses). Render pages with PDFKit Swift tool (scratchpad tools/pdftext png). Bayna 1A: book page N = PDF page N+22, unit vocab index at PDF p257-258. res_generator 'continue' key breaks Words (reserved word). (recorded 2026-12-18)
+- gotcha: after adding a web plugin (speech_to_text), flutter build web kept a stale .dart_tool/flutter_build/<hash>/web_plugin_registrant.dart without it (MissingPluginException on web). Delete that .dart_tool/flutter_build/<hash> dir and rebuild. (recorded 2026-12-18) [.dart_tool/flutter_build]
+- gotcha: WordPicture has its own GestureDetector (bounce on tap); inside a tappable button wrap it in IgnorePointer or it swallows the tap. Madinah Book2/3A/3B PDFs are image scans (no text layer, over 100MB), so content cannot be extracted without OCR. (recorded 2026-12-21) [lib/presentation/widgets/word_picture.dart]
+- Madinah 1-3 were checked against OCR of Book1, Book2, Book3A and Book3B and the books' own topic index (Book2 PDF p220-222, Book3B PDF p178-179); 20 grammar gaps and 55 words were added in our own words. Remaining OCR misses are mostly names, exercise terms and OCR errors. (recorded 2026-12-23) [assets/content/madinah3.json]
+- gotcha: .projectmem/events.jsonl was git-ignored until 2026-12-24, so when the local file was lost the summary was rebuilt almost empty. 24 entries were restored on 2026-12-25 from session records; the log is now tracked in git, keep it that way. [.projectmem/events.jsonl]
+- gotcha: after adding Firebase packages, a release web build showed a blank page (PlatformException channel-error firebase_core initializeCore: web plugin not registered). flutter clean + rebuild fixed it. (recorded 2026-12-18) [lib/main.dart]
 
 ## Key files
 - `lib/application/tutor/tutor_cubit.dart`
@@ -33,6 +54,11 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - `.projectmem/summary.md`
 - `lib/presentation/pages/lesson/widgets/phrase_tile.dart`
 - `assets/content/madinah1.json`
+- `LessonModel.id`
+- `CupertinoListSection.insetGrouped`
+- `colors.dart/dark_colors.dart`
+- `0.85`
+- `0.7x`
 
 ## Open questions
 - None logged yet.
