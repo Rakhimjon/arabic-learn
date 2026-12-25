@@ -55,8 +55,10 @@ class SyncService {
       debugPrint('Sync is off, Firebase did not start: $e');
       return;
     }
-    _auth.authStateChanges().listen(_onUser);
+    // Before anything else: a signed-in user opens Firestore at once, and it
+    // would ask for a token from the default provider, which is not set up.
     await _activateAppCheck();
+    _auth.authStateChanges().listen(_onUser);
     _enabled.value = true;
   }
 
