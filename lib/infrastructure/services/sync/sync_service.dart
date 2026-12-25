@@ -55,8 +55,9 @@ class SyncService {
       debugPrint('Sync is off, Firebase did not start: $e');
       return;
     }
-    // Before anything else: a signed-in user opens Firestore at once, and it
-    // would ask for a token from the default provider, which is not set up.
+    // Firebase wants App Check on before its other services. On iOS the SDK
+    // still asks for one DeviceCheck token by itself at start; that "App not
+    // registered" line in the log is harmless.
     await _activateAppCheck();
     _auth.authStateChanges().listen(_onUser);
     _enabled.value = true;
