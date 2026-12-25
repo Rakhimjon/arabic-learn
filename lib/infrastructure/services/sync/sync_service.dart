@@ -62,6 +62,11 @@ class SyncService {
     _enabled.value = true;
   }
 
+  /// Lets the developer's own iPhone and simulator through, where reCAPTCHA
+  /// scores the app as a bot. Comes from .env.local.json (not in git) with
+  /// --dart-define-from-file. It is a secret: never publish a build with it.
+  static const _debugToken = String.fromEnvironment('APP_CHECK_DEBUG_TOKEN');
+
   /// Proves to Google that requests come from this app; the online tutor is
   /// refused without it. Sync works either way.
   Future<void> _activateAppCheck() async {
@@ -72,7 +77,9 @@ class SyncService {
             : ReCaptchaEnterpriseProvider(RecaptchaKeys.web),
         // reCAPTCHA also works for apps installed outside the stores.
         providerAndroid: const AndroidReCaptchaProvider(RecaptchaKeys.android),
-        providerApple: const AppleReCaptchaProvider(RecaptchaKeys.ios),
+        providerApple: _debugToken.isEmpty
+            ? const AppleReCaptchaProvider(RecaptchaKeys.ios)
+            : const AppleDebugProvider(debugToken: _debugToken),
       );
     } catch (e) {
       debugPrint('App Check did not start: $e');
