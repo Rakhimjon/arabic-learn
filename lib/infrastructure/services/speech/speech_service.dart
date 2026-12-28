@@ -82,6 +82,9 @@ class SpeechService {
       .loadString('assets/audio/index.json')
       .then((json) => (jsonDecode(json) as Map).cast());
 
+  var _webLoad = Future<void>.value();
+  var _webPlaylist = false;
+
   /// Grows with every [speak] and [stop], so an older one knows it is over.
   var _run = 0;
 
@@ -173,16 +176,23 @@ class SpeechService {
   /// Speaks [text] at the speed from Settings; [slower] for a second listen.
   /// Completes when the speech ends or is stopped.
   Future<void> speak(String text, {bool slower = false}) async {
+    // Take the turn before any wait: a slow engine must not let an older word
+    // play over the one tapped after it.
+    final run = ++_run;
     await _prepareVoice();
-    await stop();
-    final run = _run;
+    if (run != _run) return;
+    await _silence();
     final recording = (await _recordings)[text];
+    if (run != _run) return;
     if (recording != null) {
       try {
-        await _player.setAsset('assets/audio/$recording.m4a');
+        final asset = 'assets/audio/$recording.m4a';
+        await (kIsWeb ? _loadOnWeb(asset, run) : _player.setAsset(asset));
+        if (run != _run) return;
         // Recordings are slow enough for learners: the default is as recorded.
         await _player.setSpeed(speed / defaultSpeed * (slower ? 0.7 : 1));
-        if (run == _run) await _player.play();
+        if (run != _run) return;
+        await _player.play();
         return;
       } catch (_) {
         // Interrupted by a newer speak, or a broken file: use the voice.
@@ -197,8 +207,33 @@ class SpeechService {
     await Future.any([_tts.speak(text), _stopped.future]);
   }
 
-  Future<void> stop() async {
+  /// just_audio_web 0.4.16 keeps the first playlist it loaded and plays it for
+  /// every later setAsset, so later files are swapped inside that playlist.
+  /// A new player would work too, but Safari may block one that no tap started.
+  /// One load at a time: two at once would mix their files.
+  Future<void> _loadOnWeb(String asset, int run) {
+    final load = _webLoad
+        .then((_) async {
+          if (run != _run) return;
+          if (!_webPlaylist) {
+            _webPlaylist = true;
+            await _player.setAsset(asset);
+          } else {
+            await _player.clearAudioSources();
+            await _player.addAudioSource(AudioSource.asset(asset));
+          }
+        })
+        .timeout(const Duration(seconds: 5));
+    _webLoad = load.catchError((_) {});
+    return load;
+  }
+
+  Future<void> stop() {
     _run++;
+    return _silence();
+  }
+
+  Future<void> _silence() async {
     _stopped.complete();
     _stopped = Completer();
     await _player.pause();

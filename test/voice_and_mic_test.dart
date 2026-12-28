@@ -64,6 +64,33 @@ void main() {
     expect(ended, isTrue);
   });
 
+  testWidgets('a word tapped while the engine is slow replaces the older one', (
+    tester,
+  ) async {
+    final spoken = <Object?>[];
+    messenger.setMockMethodCallHandler(_tts, (call) async {
+      switch (call.method) {
+        case 'getVoices':
+          return [
+            {'name': 'Majed', 'locale': 'ar-SA', 'identifier': 'majed'},
+          ];
+        case 'stop':
+          await Future<void>.delayed(const Duration(milliseconds: 100));
+        case 'speak':
+          final args = call.arguments;
+          spoken.add(args is Map ? args['text'] : args);
+      }
+      return 1;
+    });
+    final speech = SpeechService(_Cache());
+    await tester.runAsync(() async {
+      final first = speech.speak('نص أول');
+      await Future<void>.delayed(const Duration(milliseconds: 30));
+      await Future.wait([first, speech.speak('نص ثان')]);
+    });
+    expect(spoken, ['نص ثان']);
+  });
+
   testWidgets('the second mic button also stops when the mic is done', (
     tester,
   ) async {
