@@ -42,6 +42,7 @@ class LessonsCubit extends Cubit<LessonsState> {
         .where((c) => c.id == courseId)
         .firstOrNull;
     final result = await _content.lessons(courseId);
+    if (isClosed) return;
     result.fold(
       (e) => emit(state.copyWith(loadStatus: .fail(e))),
       (value) => emit(

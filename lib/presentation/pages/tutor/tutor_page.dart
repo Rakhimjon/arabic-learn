@@ -14,6 +14,7 @@ import 'package:arabic_learn/application/tutor/tutor_cubit.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
+import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:arabic_learn/infrastructure/services/tutor/tutor_service.dart';
 import 'package:arabic_learn/presentation/widgets/ios_page.dart';
 import 'package:arabic_learn/presentation/widgets/listen_button.dart';
@@ -205,34 +206,46 @@ class _ChatState extends State<_Chat> {
   Future<void> _toggleMic() async {
     if (_listening) return _stt.stop();
     try {
-      _sttReady ??= await _stt.initialize(
-        onStatus: (s) {
-          if (s == 'done' || s == 'notListening') {
-            if (mounted) setState(() => _listening = false);
-          }
-        },
-        onError: (_) {
-          if (mounted) setState(() => _listening = false);
-        },
-      );
+      _sttReady ??= await _stt.initialize();
     } catch (_) {
       _sttReady = false;
     }
     if (_sttReady != true || !mounted) return;
+    // The mic must not hear the app's own voice.
+    await di<SpeechService>().stop();
+    if (!mounted) return;
+    // The whole app shares one recognizer, and its initialize() keeps only
+    // the first callbacks: take them over on every listen.
+    _stt
+      ..statusListener = (s) {
+        if (s == 'done' || s == 'notListening') _micOff();
+      }
+      ..errorListener = (_) => _micOff();
     final want = widget.state.inArabic ? 'ar' : context.locale.languageCode;
     final locales = await _stt.locales();
+    if (!mounted) return;
     final locale = locales
         .where((l) => l.localeId.toLowerCase().startsWith(want))
         .firstOrNull
         ?.localeId;
     setState(() => _listening = true);
-    await _stt.listen(
-      listenOptions: SpeechListenOptions(localeId: locale),
-      onResult: (r) {
-        _input.text = r.recognizedWords;
-        if (r.finalResult && r.recognizedWords.trim().isNotEmpty) _send();
-      },
-    );
+    try {
+      await _stt.listen(
+        listenOptions: SpeechListenOptions(localeId: locale),
+        onResult: (r) {
+          if (!mounted) return;
+          _input.text = r.recognizedWords;
+          if (r.finalResult && r.recognizedWords.trim().isNotEmpty) _send();
+        },
+      );
+    } catch (e) {
+      debugPrint('speech_to_text: $e');
+      _micOff();
+    }
+  }
+
+  void _micOff() {
+    if (mounted) setState(() => _listening = false);
   }
 
   @override

@@ -12,15 +12,46 @@ import 'package:arabic_learn/common/extensions/mediaquery_extensions.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
+import 'package:arabic_learn/domain/models/progress/progress.dart';
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
-class MainPage extends StatelessWidget {
+class MainPage extends StatefulWidget {
   final StatefulNavigationShell shell;
 
   const MainPage({super.key, required this.shell});
+
+  @override
+  State<MainPage> createState() => _MainPageState();
+}
+
+class _MainPageState extends State<MainPage> {
+  StatefulNavigationShell get shell => widget.shell;
+
+  /// The app can sleep in the background for days.
+  late final AppLifecycleListener _lifecycle;
+  var _day = Progress.dayKey(DateTime.now());
+
+  @override
+  void initState() {
+    super.initState();
+    _lifecycle = AppLifecycleListener(onResume: _onResume);
+  }
+
+  void _onResume() {
+    final today = Progress.dayKey(DateTime.now());
+    if (today == _day) return;
+    _day = today;
+    di<AppCache>().announceNewDay();
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
+  }
 
   @override
   // Rebuilt on every deck change so the review badge stays current.

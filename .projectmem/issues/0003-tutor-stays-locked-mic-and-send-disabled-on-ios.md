@@ -1,0 +1,4 @@
+# #0003 Tutor stays locked (mic and send disabled) on iOS: SpeechService.speak() never completes after stop(), because flutter_tts does not finish the speak call on didCancel; TutorCubit.ask waits for it
+
+- 2026-12-28T04:49:59Z `issue`: Tutor stays locked (mic and send disabled) on iOS: SpeechService.speak() never completes after stop(), because flutter_tts does not finish the speak call on didCancel; TutorCubit.ask waits for it [lib/infrastructure/services/speech/speech_service.dart]
+- 2026-12-28T04:51:47Z `fix`: SpeechService.stop() now completes the running speak(); online tutor answers time out after 30 seconds without a new piece (StreamIterator, because cancelling a hanging async* stream hangs too). Proven by test/voice_and_mic_test.dart and test/tutor_scene_test.dart, not yet on a real iPhone [lib/infrastructure/services/speech/speech_service.dart]

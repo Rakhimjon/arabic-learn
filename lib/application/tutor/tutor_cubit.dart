@@ -10,6 +10,8 @@
 //  simple Arabic and reads each answer aloud.
 //
 
+import 'dart:async';
+
 import 'package:bloc/bloc.dart';
 import 'package:flutter/foundation.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
@@ -35,6 +37,9 @@ class TutorCubit extends Cubit<TutorState> {
 
   /// Online questions a day on one device, to keep the bill predictable.
   static const dailyLimit = 50;
+
+  /// Longest wait for the next piece of an online answer.
+  static const answerTimeout = Duration(seconds: 30);
 
   TutorCubit(
     this._tutor,
@@ -178,6 +183,7 @@ class TutorCubit extends Cubit<TutorState> {
     emit(state.copyWith(messages: history, isAnswering: true));
     var answer = '';
     var notice = TutorNotice.noAnswer;
+    StreamIterator<String>? chunks;
     try {
       final now = DateTime.now();
       if (state.online && _cache.tutorAsked(now) >= dailyLimit) {
@@ -185,10 +191,14 @@ class TutorCubit extends Cubit<TutorState> {
         throw StateError('Daily limit reached');
       }
       if (state.online) await _cache.countTutorQuestion(now);
-      final chunks = state.online ? _tutor.askOnline(q) : _tutor.ask(q);
-      await for (final chunk in chunks) {
+      final online = state.online;
+      chunks = StreamIterator(online ? _tutor.askOnline(q) : _tutor.ask(q));
+      // Only online: a slow phone may think longer than this by itself.
+      while (await (online
+          ? chunks.moveNext().timeout(answerTimeout)
+          : chunks.moveNext())) {
         if (session != _session || isClosed) return;
-        answer += chunk;
+        answer += chunks.current;
         emit(
           state.copyWith(
             messages: [...history, TutorMessage(answer, isUser: false)],
@@ -227,6 +237,9 @@ class TutorCubit extends Cubit<TutorState> {
           state.copyWith(messages: [...history, TutorMessage.notice(notice)]),
         );
       }
+    } finally {
+      // Not awaited: cancelling a hanging stream hangs too.
+      unawaited(chunks?.cancel());
     }
     if (session != _session || isClosed) return;
     emit(state.copyWith(isAnswering: false));

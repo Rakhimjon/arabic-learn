@@ -8,6 +8,8 @@
 //  and what is read aloud.
 //
 
+import 'dart:async';
+
 import 'package:arabic_learn/application/tutor/tutor_cubit.dart';
 import 'package:arabic_learn/domain/facades/content_facade.dart';
 import 'package:arabic_learn/domain/models/content/lesson_model.dart';
@@ -31,12 +33,20 @@ class _Tutor extends Fake implements TutorService {
   final asked = <String>[];
   var answer = 'أَهْلًا!';
 
+  /// The network hangs: no answer and no error.
+  var silent = false;
+
+  Stream<String> _never() async* {
+    await Completer<void>().future;
+  }
+
   @override
   void startOnline(String instructions) => rules = instructions;
 
   @override
   Stream<String> askOnline(String question) {
     asked.add(question);
+    if (silent) return _never();
     return Stream.value(answer);
   }
 
@@ -133,5 +143,15 @@ void main() {
   test('a normal chat in the app language is not read aloud', () async {
     await cubit.ask('Salom');
     expect(speech.spoken, isEmpty);
+  });
+
+  testWidgets('a hanging network ends in a notice, not a locked chat', (
+    tester,
+  ) async {
+    tutor.silent = true;
+    cubit.ask('Salom');
+    await tester.pump(TutorCubit.answerTimeout + const Duration(seconds: 1));
+    expect(cubit.state.messages.last.notice, TutorNotice.noAnswer);
+    expect(cubit.state.isAnswering, isFalse);
   });
 }

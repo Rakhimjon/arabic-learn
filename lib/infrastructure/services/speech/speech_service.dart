@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -83,6 +84,9 @@ class SpeechService {
 
   /// Grows with every [speak] and [stop], so an older one knows it is over.
   var _run = 0;
+
+  /// Completed by [stop]: iOS and browsers never answer a cut off speak.
+  var _stopped = Completer<void>();
   var _ready = false;
   var _waitedForVoices = false;
   List<ArabicVoice>? _voices;
@@ -189,11 +193,14 @@ class SpeechService {
     // a new speak() without a word.
     if (kIsWeb) await Future.delayed(const Duration(milliseconds: 80));
     await _tts.setSpeechRate(_normalRate * speed * (slower ? 0.7 : 1));
-    if (run == _run) await _tts.speak(text);
+    if (run != _run) return;
+    await Future.any([_tts.speak(text), _stopped.future]);
   }
 
   Future<void> stop() async {
     _run++;
+    _stopped.complete();
+    _stopped = Completer();
     await _player.pause();
     await _tts.stop();
   }

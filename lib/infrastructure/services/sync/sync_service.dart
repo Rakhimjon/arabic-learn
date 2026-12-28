@@ -110,7 +110,15 @@ class SyncService {
     }
     final user = currentUser;
     _onUser(null);
-    if (user != null) await _doc(user).delete();
+    // Not awaited: offline it finishes only when the internet is back.
+    // Firestore keeps the deletion and applies it here at once.
+    if (user != null) {
+      unawaited(
+        _doc(user).delete().catchError(
+          (Object e) => debugPrint('Progress was not deleted online: $e'),
+        ),
+      );
+    }
     await _cache.resetProgress();
     _onUser(user);
   }

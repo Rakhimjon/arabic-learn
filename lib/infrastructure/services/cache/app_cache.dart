@@ -130,6 +130,11 @@ class AppCache {
     'count': tutorAsked(now) + 1,
   });
 
+  /// Words fall due at midnight without a change to the deck. Saving it again
+  /// makes the review tab, its badge and the streak look at the new day.
+  Future<void> announceNewDay() =>
+      _putDeck({for (final c in deck) c.arabic: c});
+
   /// Emits whenever the deck changes (tab badge).
   Stream<void> get deckChanges => _box.watch(key: 'deck');
 

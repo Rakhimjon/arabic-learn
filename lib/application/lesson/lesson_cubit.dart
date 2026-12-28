@@ -49,6 +49,7 @@ class LessonCubit extends Cubit<LessonState> {
     final result = await _content.lesson(lessonId);
     // A missing video must not fail the lesson: treat errors as "no video".
     final video = (await _content.video(lessonId)).fold((_) => null, (v) => v);
+    if (isClosed) return;
     result.fold(
       (e) => emit(state.copyWith(loadStatus: .fail(e))),
       (value) => emit(

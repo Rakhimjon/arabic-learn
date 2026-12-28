@@ -40,6 +40,7 @@ class QuizCubit extends Cubit<QuizState> {
     emit(state.copyWith(loadStatus: .loading()));
     if (listening && _pictures.isEmpty) _pictures = await _pictureNames();
     final result = await _content.lesson(lessonId);
+    if (isClosed) return;
     result.fold(
       (e) => emit(state.copyWith(loadStatus: .fail(e))),
       (value) => emit(
@@ -168,8 +169,7 @@ List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
   if (words.length >= 2) {
     for (var i = 0; i < min(6, words.length); i++) {
       final word = words[i];
-      final others = [...lesson.words.where((w) => w.arabic != word.arabic)]
-        ..shuffle(random);
+      final others = _wrongWords(word, lesson.words, lang, random);
       final choices = [word, ...others.take(3)]..shuffle(random);
       final kind = kinds[i % kinds.length];
       final showMeaning = kind == .meaning;
@@ -243,6 +243,21 @@ List<Exercise> buildExercises(LessonModel lesson, String lang, Random random) {
   return result;
 }
 
+/// Words to offer next to [word], shuffled. Never two with one meaning: both
+/// could be right, and some are one word in two spellings (مِئَتَانِ, مِائَتَانِ).
+List<WordModel> _wrongWords(
+  WordModel word,
+  List<WordModel> words,
+  String lang,
+  Random random,
+) {
+  final seen = {word.meaningIn(lang)};
+  return [
+    for (final w in [...words]..shuffle(random))
+      if (seen.add(w.meaningIn(lang))) w,
+  ];
+}
+
 /// Words of [sentence], shuffled until the order changes, so the answer is
 /// never given away.
 List<String> _shuffledTiles(String sentence, Random random) {
@@ -287,8 +302,15 @@ List<Exercise> buildListening(
       );
     } else {
       // Words with the same picture would make two right answers.
-      final others = [...lesson.words.where((w) => w.image != image)]
-        ..shuffle(random);
+      final others = _wrongWords(
+        word,
+        [
+          for (final w in lesson.words)
+            if (w.image != image) w,
+        ],
+        'en',
+        random,
+      );
       if (others.isEmpty) continue;
       final choices = [word, ...others.take(3)]..shuffle(random);
       result.add(
@@ -316,10 +338,11 @@ List<Exercise> buildListening(
   final words = [for (final w in lesson.words) w.arabic];
   final plain = [
     for (final w in lesson.words)
-      if (w.image == null) w.arabic,
+      if (w.image == null) w,
   ]..shuffle(random);
-  for (final a in plain.take(max(2, 6 - result.length))) {
-    result.add(listen(a, words));
+  for (final word in plain.take(max(2, 6 - result.length))) {
+    final others = _wrongWords(word, lesson.words, 'en', random);
+    result.add(listen(word.arabic, [for (final w in others) w.arabic]));
   }
   final sentences = [for (final e in lesson.examples) e.arabic];
   if (sentences.length >= 2) {

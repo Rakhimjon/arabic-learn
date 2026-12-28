@@ -12,6 +12,8 @@
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
+import 'package:arabic_learn/di.dart';
+import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:speech_to_text/speech_to_text.dart';
@@ -60,10 +62,7 @@ class _SpeakerState extends State<Speaker> {
   Future<void> _init() async {
     var ok = false;
     try {
-      ok = await _stt.initialize(
-        onStatus: _onStatus,
-        onError: (_) => _finish(),
-      );
+      ok = await _stt.initialize();
       if (ok) {
         final locales = await _stt.locales();
         _locale = locales
@@ -95,6 +94,14 @@ class _SpeakerState extends State<Speaker> {
 
   Future<void> _listen() async {
     if (_stt.isListening) return _stt.stop();
+    // The mic must not hear the app's own voice.
+    await di<SpeechService>().stop();
+    if (!mounted) return;
+    // The whole app shares one recognizer, and its initialize() keeps only
+    // the first callbacks: take them over on every listen.
+    _stt
+      ..statusListener = _onStatus
+      ..errorListener = (_) => _finish();
     setState(() {
       _heard = '';
       _scored = false;
@@ -106,11 +113,12 @@ class _SpeakerState extends State<Speaker> {
         pauseFor: const Duration(seconds: 3),
       ),
       onResult: (r) {
+        if (!mounted) return;
         setState(() => _heard = r.recognizedWords);
         if (r.finalResult) _finish();
       },
     );
-    setState(() {});
+    if (mounted) setState(() {});
   }
 
   @override

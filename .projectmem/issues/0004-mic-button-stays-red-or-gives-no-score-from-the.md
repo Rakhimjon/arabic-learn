@@ -1,0 +1,4 @@
+# #0004 Mic button stays red or gives no score from the second mic screen on: SpeechToText is one shared object and initialize() keeps the first screen's onStatus/onError; the mic also hears the app's own voice, and setState runs after dispose
+
+- 2026-12-28T04:50:01Z `issue`: Mic button stays red or gives no score from the second mic screen on: SpeechToText is one shared object and initialize() keeps the first screen's onStatus/onError; the mic also hears the app's own voice, and setState runs after dispose [lib/presentation/pages/quiz/widgets/speak_write.dart]
+- 2026-12-28T04:51:50Z `fix`: Speaker and the tutor chat set statusListener/errorListener on every listen, stop the app's voice before the mic opens, and check mounted after waits. The Speaker is proven by test/voice_and_mic_test.dart; the tutor chat has the same change without its own test [lib/presentation/pages/quiz/widgets/speak_write.dart]

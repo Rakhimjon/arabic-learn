@@ -7,6 +7,8 @@
 //  Practice exercises made from a lesson: language, answers and sentence tiles.
 //
 
+import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart';
@@ -162,5 +164,54 @@ void main() {
       }
     }
     expect(buildListening(lesson.copyWith(words: []), [], Random(1)), isEmpty);
+  });
+
+  test('no question of any lesson has two right answers', () {
+    final courses = Directory('assets/content')
+        .listSync()
+        .whereType<File>()
+        .where((f) => RegExp(r'(madinah|bayna)\d').hasMatch(f.path));
+    expect(courses, isNotEmpty);
+    for (final file in courses) {
+      final lessons = (jsonDecode(file.readAsStringSync()) as List)
+          .cast<Map<String, dynamic>>()
+          .map(LessonModel.fromJson);
+      for (final lesson in lessons) {
+        for (final lang in ['uz', 'en']) {
+          for (var seed = 0; seed < 10; seed++) {
+            final picks = [
+              ...buildExercises(lesson, lang, Random(seed)),
+              ...buildListening(lesson, const [], Random(seed)),
+            ];
+            for (final e in picks) {
+              if (!{
+                ExerciseKind.meaning,
+                ExerciseKind.arabic,
+                ExerciseKind.listen,
+                ExerciseKind.look,
+              }.contains(e.kind)) {
+                continue;
+              }
+              final meanings = [
+                for (final o in e.options)
+                  lesson.words
+                          .where((w) => w.arabic == o)
+                          .firstOrNull
+                          ?.meaningIn(
+                            e.prompt.isEmpty || e.kind == .look ? 'en' : lang,
+                          ) ??
+                      o,
+              ];
+              expect(
+                meanings.toSet().length,
+                e.options.length,
+                reason: '${lesson.id} $lang ${e.kind.name}: ${e.options}',
+              );
+              expect(e.options.length, greaterThan(1));
+            }
+          }
+        }
+      }
+    }
   });
 }

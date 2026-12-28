@@ -1,14 +1,20 @@
 # projectmem - arabic_learn
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-28_
 
 ## Project purpose
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
 
 ## Recent issues
+- [OPEN] #0005 Reset progress never finishes when signed in and offline: Firestore delete() waits for the server, so local progress stays and sync is off until restart [lib/infrastructure/services/sync/sync_service.dart] (open)
+  - Partial attempt: resetProgress() no longer waits for the Firestore delete, so it finishes offline. No test yet: needs a signed-in device in airplane mode [lib/infrastructure/services/sync/sync_service.dart]
 - [OPEN] #0002 Online tutor gives no answer on a real iPhone SE (release build, iOS 27.2.1): the chat shows "Javob kelmadi. Internetni tekshirib, qayta so'rang". Same message for any Gemini error, so the real cause is hidden. [lib/application/tutor/tutor_cubit.dart] (open)
   - Partial attempt: Found the cause of the silent tutor on iPhone: exchangeRecaptchaEnterpriseToken returns 403 "App attestation failed". reCAPTCHA scored today's request 0.1 (0.9 on 24 Dec), the App Check threshold is 0.5 by default. Same 403 in the simulator. Moved _activateAppCheck() before the auth listener, because Firestore asked for a DeviceCheck token first (400 App not registered); that is a separate bug and does not raise the score. [lib/infrastructure/services/sync/sync_service.dart]
   - Partial attempt: Debug token from .env.local.json (git-ignored, --dart-define-from-file) makes Gemini answer: two role-plays reached their goal in the iOS simulator. Installed on the iPhone SE, not confirmed there yet. The start-up DeviceCheck 400 comes from the SDK's own token refresher, not from our order of calls. [lib/infrastructure/services/sync/sync_service.dart]
+- [DONE] #0007 Review, its badge and the streak keep yesterday's state when the app stays open in the background overnight: they reload only when the deck changes, so due words do not show up [lib/presentation/pages/main/main_page.dart] -> MainPage listens for app resume and, on a new day, AppCache.announceNewDay() saves the deck again so review, badge and streak reload. test/new_day_test.dart proves the reload; the resume after midnight itself was not tried on a device [lib/presentation/pages/main/main_page.dart] (fixed)
+- [DONE] #0006 Quiz shows two right answers when two words of a lesson share a meaning (e.g. lesson 303 o'g'ri, 224 two hundred): the other one is marked wrong [lib/application/quiz/quiz_cubit.dart] -> _wrongWords() never offers two words with the same meaning; the test in quiz_exercises_test.dart builds the practice of every lesson in uz and en with 10 seeds and finds no double answer [lib/application/quiz/quiz_cubit.dart] (fixed)
+- [DONE] #0004 Mic button stays red or gives no score from the second mic screen on: SpeechToText is one shared object and initialize() keeps the first screen's onStatus/onError; the mic also hears the app's own voice, and setState runs after dispose [lib/presentation/pages/quiz/widgets/speak_write.dart] -> Speaker and the tutor chat set statusListener/errorListener on every listen, stop the app's voice before the mic opens, and check mounted after waits. The Speaker is proven by test/voice_and_mic_test.dart; the tutor chat has the same change without its own test [lib/presentation/pages/quiz/widgets/speak_write.dart] (fixed)
+- [DONE] #0003 Tutor stays locked (mic and send disabled) on iOS: SpeechService.speak() never completes after stop(), because flutter_tts does not finish the speak call on didCancel; TutorCubit.ask waits for it [lib/infrastructure/services/speech/speech_service.dart] -> SpeechService.stop() now completes the running speak(); online tutor answers time out after 30 seconds without a new piece (StreamIterator, because cancelling a hanging async* stream hangs too). Proven by test/voice_and_mic_test.dart and test/tutor_scene_test.dart, not yet on a real iPhone [lib/infrastructure/services/speech/speech_service.dart] (fixed)
 - [DONE] #0001 Progress (scores, review deck, streak) is stored in the temporary directory, so iOS/Android can delete it when storage is low [lib/infrastructure/services/cache/cache_service.dart:14] -> CacheService opens Hive in the application support directory and moves app.hive/secure.hive there once; test/cache_service_test.dart passes and the iOS simulator showed old progress (2/23 lessons, lesson 3) after the move and after a restart [lib/infrastructure/services/cache/cache_service.dart] (fixed)
 
 ## Decisions
@@ -30,7 +36,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Join-two-sentences exercise reuses the sentence builder (ExerciseKind.build): LessonModel.joins holds ExampleModels with two `parts`. A lesson with joins asks up to 2 of them instead of the "put in order" sentences, so practice keeps its length. Sentences are our own, 3 to 7 words, with one clear word order. [lib/application/quiz/quiz_cubit.dart]
 
 ## Notes
-- gotcha: a local release web build cannot reach the online tutor (app-check/recaptcha-error on 127.0.0.1). To check the tutor page locally, build a temporary entry point with a scripted TutorService; to check Gemini itself, use a real iPhone, the live site or a debug token the owner allows. [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: document issue #0002 regarding silent online tutor on iPhone and update sync service initialization [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: add .env.local.json to .gitignore and document debug token for app check [lib/infrastructure/services/sync/sync_service.dart]
 - gotcha: Flutter 3.47.0 iOS builds fail at random with "No Xcode build settings have been found" / "Could not resolve package dependencies ... .packages/<plugin> doesn't exist": generatePluginsSwiftPackage deletes ios/Flutter/ephemeral/Packages/.packages on every build while xcodebuild reads it. Not our code. flutter build ... -v shows the real error. [ios/Flutter/ephemeral]
@@ -40,6 +45,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - New feature: Add new audio files and index for Arabic vocabulary [lib/infrastructure/services/speech/speech_service.dart]
 - ~/tts-lab/make_audio.py now sends up to 30 texts in one Gemini TTS request with <long pause> between them, cuts the recording at the pauses (cut.py, self-check: python3 cut.py) and lets another Gemini model write what it hears. Documented limit: 16,384 output tokens a request (about 11 minutes). Not yet tried with a real batch: the daily limit was used up on 2026-12-25. First run: python3 ~/tts-lab/make_audio.py madinah1 1 [~/tts-lab/make_audio.py]
 - New feature: feat: add functionality for joining sentences in lessons [lib/application/quiz/quiz_cubit.dart]
+- gotcha: speech_to_text is one shared object; initialize() ignores onStatus/onError after the first success. Set statusListener and errorListener before every listen() [speech_to_text]
 
 ## Key files
 - `lib/application/tutor/tutor_cubit.dart`
