@@ -54,6 +54,7 @@
   "listening_practice_desc": "Faqat arabcha, tarjimasiz",
   "locked": "Avval oldingi darsning testidan o'ting.",
   "match_percent": "{}% to'g'ri",
+  "mic_failed": "Ovoz eshitilmadi. Qayta urinib ko'ring; quloqchin taqqan bo'lsangiz, usiz sinab ko'ring.",
   "mic_unavailable": "Bu yerda nutqni aniqlash ishlamayapti. Sozlamalarda mikrofonga ruxsat bering yoki o'tkazib yuboring.",
   "minute_arabic": "1 daqiqada arabcha",
   "minute_arabic_desc": "Qisqa matnni tinglang, o'qing, savollarga javob bering",

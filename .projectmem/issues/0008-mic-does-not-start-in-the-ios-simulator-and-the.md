@@ -1,0 +1,4 @@
+# #0008 Mic does not start in the iOS simulator and the learner gets no message: speech_to_text 7.5.0 "Format mismatch: input hw 44100 Hz, client format 48000 Hz". A Bluetooth headset was the Mac's audio device (suspected, not confirmed); not tried on a real iPhone
+
+- 2026-12-28T06:08:14Z `issue`: Mic does not start in the iOS simulator and the learner gets no message: speech_to_text 7.5.0 "Format mismatch: input hw 44100 Hz, client format 48000 Hz". A Bluetooth headset was the Mac's audio device (suspected, not confirmed); not tried on a real iPhone [lib/presentation/pages/quiz/widgets/speak_write.dart]
+- 2026-12-28T06:13:24Z `attempt`: Speaker now shows mic_failed when a try ends in an error with nothing heard; proven in test/voice_and_mic_test.dart. Why the mic does not start in the simulator is still open [lib/presentation/pages/quiz/widgets/speak_write.dart] (partial)

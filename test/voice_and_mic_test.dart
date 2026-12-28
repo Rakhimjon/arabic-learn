@@ -8,6 +8,7 @@
 //  every new mic button hears when the recognizer is done.
 //
 
+import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
@@ -112,6 +113,19 @@ void main() {
     }
     // Otherwise the mic hears the app's own voice.
     expect(speech.stops, 2);
+
+    // The mic did not start: say so, until the next try.
+    await tester.tap(find.byType(AnimatedContainer));
+    await tester.pump();
+    await send(
+      'notifyError',
+      '{"errorMsg":"error_listen_failed","permanent":true}',
+    );
+    await tester.pump();
+    expect(find.text(Words.micFailed), findsOneWidget);
+    await tester.tap(find.byType(AnimatedContainer));
+    await tester.pump();
+    expect(find.text(Words.micFailed), findsNothing);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 15));
   });

@@ -6,6 +6,8 @@ _Last updated: 2026-12-28_
 Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architecture asosida.
 
 ## Recent issues
+- [OPEN] #0008 Mic does not start in the iOS simulator and the learner gets no message: speech_to_text 7.5.0 "Format mismatch: input hw 44100 Hz, client format 48000 Hz". A Bluetooth headset was the Mac's audio device (suspected, not confirmed); not tried on a real iPhone [lib/presentation/pages/quiz/widgets/speak_write.dart] (open)
+  - Partial attempt: Speaker now shows mic_failed when a try ends in an error with nothing heard; proven in test/voice_and_mic_test.dart. Why the mic does not start in the simulator is still open [lib/presentation/pages/quiz/widgets/speak_write.dart]
 - [OPEN] #0005 Reset progress never finishes when signed in and offline: Firestore delete() waits for the server, so local progress stays and sync is off until restart [lib/infrastructure/services/sync/sync_service.dart] (open)
   - Partial attempt: resetProgress() no longer waits for the Firestore delete, so it finishes offline. No test yet: needs a signed-in device in airplane mode [lib/infrastructure/services/sync/sync_service.dart]
 - [OPEN] #0002 Online tutor gives no answer on a real iPhone SE (release build, iOS 27.2.1): the chat shows "Javob kelmadi. Internetni tekshirib, qayta so'rang". Same message for any Gemini error, so the real cause is hidden. [lib/application/tutor/tutor_cubit.dart] (open)
@@ -36,7 +38,6 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - Join-two-sentences exercise reuses the sentence builder (ExerciseKind.build): LessonModel.joins holds ExampleModels with two `parts`. A lesson with joins asks up to 2 of them instead of the "put in order" sentences, so practice keeps its length. Sentences are our own, 3 to 7 words, with one clear word order. [lib/application/quiz/quiz_cubit.dart]
 
 ## Notes
-- New feature: feat: document issue #0002 regarding silent online tutor on iPhone and update sync service initialization [lib/infrastructure/services/sync/sync_service.dart]
 - New feature: feat: add .env.local.json to .gitignore and document debug token for app check [lib/infrastructure/services/sync/sync_service.dart]
 - gotcha: Flutter 3.47.0 iOS builds fail at random with "No Xcode build settings have been found" / "Could not resolve package dependencies ... .packages/<plugin> doesn't exist": generatePluginsSwiftPackage deletes ios/Flutter/ephemeral/Packages/.packages on every build while xcodebuild reads it. Not our code. flutter build ... -v shows the real error. [ios/Flutter/ephemeral]
 - gotcha: the real trigger of the random iOS build failure was VS Code's Dart extension running flutter pub get mid-build; .vscode/settings.json turns it off. Run the iPhone build with: flutter run --release --dart-define-from-file=.env.local.json (without the file the tutor gets 403). Local Flutter 3.47 rewrites pubspec.lock; do not commit that, Vercel uses 3.50.2 with --enforce-lockfile. [.vscode/settings.json]
@@ -46,6 +47,7 @@ Production-ready Flutter template - DDD (Domain-Driven Design) va Clean Architec
 - ~/tts-lab/make_audio.py now sends up to 30 texts in one Gemini TTS request with <long pause> between them, cuts the recording at the pauses (cut.py, self-check: python3 cut.py) and lets another Gemini model write what it hears. Documented limit: 16,384 output tokens a request (about 11 minutes). Not yet tried with a real batch: the daily limit was used up on 2026-12-25. First run: python3 ~/tts-lab/make_audio.py madinah1 1 [~/tts-lab/make_audio.py]
 - New feature: feat: add functionality for joining sentences in lessons [lib/application/quiz/quiz_cubit.dart]
 - gotcha: speech_to_text is one shared object; initialize() ignores onStatus/onError after the first success. Set statusListener and errorListener before every listen() [speech_to_text]
+- New feature: feat: update project summary with recent issues and fixes [lib/application/lesson/lesson_cubit.dart]
 
 ## Key files
 - `lib/application/tutor/tutor_cubit.dart`

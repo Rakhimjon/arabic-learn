@@ -50,6 +50,9 @@ class _SpeakerState extends State<Speaker> {
   final _stt = SpeechToText();
   var _heard = '';
   var _scored = false;
+
+  /// The last try ended with nothing heard, or the mic did not start.
+  var _failed = false;
   bool? _available;
   String? _locale;
 
@@ -82,6 +85,11 @@ class _SpeakerState extends State<Speaker> {
     if (mounted) setState(() {});
   }
 
+  void _onError() {
+    _failed = _heard.isEmpty;
+    _finish();
+  }
+
   /// Scores once, when the recognizer stops with something heard.
   void _finish() {
     if (!mounted || widget.done || _scored || _heard.isEmpty) {
@@ -101,23 +109,29 @@ class _SpeakerState extends State<Speaker> {
     // the first callbacks: take them over on every listen.
     _stt
       ..statusListener = _onStatus
-      ..errorListener = (_) => _finish();
+      ..errorListener = (_) => _onError();
     setState(() {
       _heard = '';
       _scored = false;
+      _failed = false;
     });
-    await _stt.listen(
-      listenOptions: SpeechListenOptions(
-        localeId: _locale ?? 'ar-SA',
-        listenFor: const Duration(seconds: 10),
-        pauseFor: const Duration(seconds: 3),
-      ),
-      onResult: (r) {
-        if (!mounted) return;
-        setState(() => _heard = r.recognizedWords);
-        if (r.finalResult) _finish();
-      },
-    );
+    try {
+      await _stt.listen(
+        listenOptions: SpeechListenOptions(
+          localeId: _locale ?? 'ar-SA',
+          listenFor: const Duration(seconds: 10),
+          pauseFor: const Duration(seconds: 3),
+        ),
+        onResult: (r) {
+          if (!mounted) return;
+          setState(() => _heard = r.recognizedWords);
+          if (r.finalResult) _finish();
+        },
+      );
+    } catch (e) {
+      debugPrint('speech_to_text: $e');
+      _onError();
+    }
     if (mounted) setState(() {});
   }
 
@@ -165,7 +179,11 @@ class _SpeakerState extends State<Speaker> {
             ),
           ),
           Text(
-            listening ? Words.listening.str : Words.tapToSpeak.str,
+            listening
+                ? Words.listening.str
+                : _failed
+                ? Words.micFailed.str
+                : Words.tapToSpeak.str,
             textAlign: .center,
             style: context.textStyles.secondary,
           ),

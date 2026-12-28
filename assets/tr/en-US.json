@@ -54,6 +54,7 @@
   "listening_practice_desc": "Arabic only, no translation",
   "locked": "Pass the previous lesson quiz first.",
   "match_percent": "{}% right",
+  "mic_failed": "Nothing was heard. Try again; if you use headphones, try without them.",
   "mic_unavailable": "Speech recognition is not available here. Allow the microphone in Settings, or skip.",
   "minute_arabic": "One-minute Arabic",
   "minute_arabic_desc": "Listen to a short text, read it, answer questions",

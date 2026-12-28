@@ -23,7 +23,6 @@ abstract class Words {
   static const String bookPages = 'book_pages';
   static const String bookText = 'book_text';
   static const String buildSentence = 'build_sentence';
-  static const String joinSentences = 'join_sentences';
   static const String cancel = 'cancel';
   static const String cantSpeak = 'cant_speak';
   static const String check = 'check';
@@ -50,6 +49,7 @@ abstract class Words {
   static const String howSay = 'how_say';
   static const String howWasIt = 'how_was_it';
   static const String inNotebook = 'in_notebook';
+  static const String joinSentences = 'join_sentences';
   static const String knewIt = 'knew_it';
   static const String language = 'language';
   static const String learnArabic = 'learn_arabic';
@@ -65,6 +65,7 @@ abstract class Words {
   static const String locked = 'locked';
   static const String matchPercent = 'match_percent';
   static const String micUnavailable = 'mic_unavailable';
+  static const String micFailed = 'mic_failed';
   static const String minuteArabic = 'minute_arabic';
   static const String minuteArabicDesc = 'minute_arabic_desc';
   static const String minuteHint = 'minute_hint';
