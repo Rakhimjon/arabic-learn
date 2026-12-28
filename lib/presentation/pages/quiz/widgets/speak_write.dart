@@ -9,6 +9,8 @@
 //  on screen, or write it in a notebook from memory, then compare.
 //
 
+import 'dart:async';
+
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
@@ -49,10 +51,15 @@ class Speaker extends StatefulWidget {
 class _SpeakerState extends State<Speaker> {
   final _stt = SpeechToText();
   var _heard = '';
-  var _scored = false;
 
-  /// The last try ended with nothing heard, or the mic did not start.
-  var _failed = false;
+  /// From the tap on the mic until the try is scored or has failed.
+  var _active = false;
+
+  /// The mic is off, the recognizer may still send its last words.
+  Timer? _ending;
+
+  /// Why the last try gave nothing, null when it did.
+  String? _problem;
   bool? _available;
   String? _locale;
 
@@ -81,70 +88,119 @@ class _SpeakerState extends State<Speaker> {
   }
 
   void _onStatus(String status) {
-    if (status == SpeechToText.doneStatus) _finish();
-    if (mounted) setState(() {});
-  }
-
-  void _onError() {
-    _failed = _heard.isEmpty;
-    _finish();
-  }
-
-  /// Scores once, when the recognizer stops with something heard.
-  void _finish() {
-    if (!mounted || widget.done || _scored || _heard.isEmpty) {
-      if (mounted) setState(() {});
-      return;
+    if (!mounted) return;
+    if (status == SpeechToText.doneStatus) {
+      _finish();
+    } else if (status == SpeechToText.notListeningStatus) {
+      _end();
     }
-    _scored = true;
-    widget.onHeard(speechMatch(widget.target, _heard));
+    setState(() {});
+  }
+
+  /// Browsers never send a final result, and the package waits two seconds
+  /// for it: score what was heard soon after the mic goes off.
+  void _end() {
+    if (!_active) return;
+    // With nothing heard yet, a slow phone may still be working on it.
+    final wait = Duration(milliseconds: _heard.isEmpty ? 2000 : 600);
+    _ending ??= Timer(wait, _finish);
+  }
+
+  /// Ends the try once: scores what was heard, or says that nothing was.
+  void _finish([String? problem]) {
+    if (!mounted || !_active) return;
+    _release();
+    setState(() {
+      _problem = _heard.isEmpty ? problem ?? Words.micFailed.str : null;
+    });
+    if (_heard.isNotEmpty && !widget.done) {
+      widget.onHeard(speechMatch(widget.target, _heard));
+    }
+  }
+
+  /// Turns the mic off, only when this button turned it on: the recognizer is
+  /// shared, and the next line's button may be using it already.
+  void _release() {
+    if (!_active) return;
+    _active = false;
+    _ending?.cancel();
+    _ending = null;
+    _stt.cancel();
+  }
+
+  void _onWords(String words) {
+    if (!mounted || !_active || words.isEmpty) return;
+    final first = _heard.isEmpty;
+    setState(() => _heard = words);
+    // All of it was said: no need to wait for silence.
+    if (speechMatch(widget.target, words) == 1) return _finish();
+    // Time to remember before the first word, a short pause after it.
+    if (first && _stt.isListening) {
+      _stt.changePauseFor(const Duration(seconds: 2));
+    }
   }
 
   Future<void> _listen() async {
-    if (_stt.isListening) return _stt.stop();
+    if (_active) {
+      if (!_stt.isListening) return;
+      await _stt.stop();
+      if (mounted) setState(_end);
+      return;
+    }
+    _active = true;
     // The mic must not hear the app's own voice.
     await di<SpeechService>().stop();
-    if (!mounted) return;
+    if (!mounted || !_active) return;
     // The whole app shares one recognizer, and its initialize() keeps only
     // the first callbacks: take them over on every listen.
     _stt
       ..statusListener = _onStatus
-      ..errorListener = (_) => _onError();
+      ..errorListener = (e) {
+        // The browser asks for the mic only now, and may be refused.
+        _finish(
+          e.errorMsg.contains('not-allowed') ? Words.micUnavailable.str : null,
+        );
+      };
     setState(() {
       _heard = '';
-      _scored = false;
-      _failed = false;
+      _problem = null;
     });
     try {
       await _stt.listen(
         listenOptions: SpeechListenOptions(
           localeId: _locale ?? 'ar-SA',
-          listenFor: const Duration(seconds: 10),
-          pauseFor: const Duration(seconds: 3),
+          listenFor: const Duration(seconds: 20),
+          pauseFor: const Duration(seconds: 7),
         ),
         onResult: (r) {
-          if (!mounted) return;
-          setState(() => _heard = r.recognizedWords);
+          _onWords(r.recognizedWords);
           if (r.finalResult) _finish();
         },
       );
     } catch (e) {
       debugPrint('speech_to_text: $e');
-      _onError();
+      _finish();
     }
     if (mounted) setState(() {});
   }
 
   @override
+  void didUpdateWidget(Speaker old) {
+    super.didUpdateWidget(old);
+    // The answer was shown or skipped while the mic was on.
+    if (widget.done) _release();
+  }
+
+  @override
   void dispose() {
-    _stt.cancel();
+    _release();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
     final c = context.appColors;
-    final listening = _stt.isListening;
+    final listening = _active && (_stt.isListening || _ending != null);
     return Column(
       crossAxisAlignment: .stretch,
       children: [
@@ -179,11 +235,7 @@ class _SpeakerState extends State<Speaker> {
             ),
           ),
           Text(
-            listening
-                ? Words.listening.str
-                : _failed
-                ? Words.micFailed.str
-                : Words.tapToSpeak.str,
+            listening ? Words.listening.str : _problem ?? Words.tapToSpeak.str,
             textAlign: .center,
             style: context.textStyles.secondary,
           ),
@@ -195,7 +247,7 @@ class _SpeakerState extends State<Speaker> {
             textAlign: .center,
             style: context.textStyles.secondary,
           ),
-          ArabicText(_heard, size: 26),
+          Center(child: ArabicText(_heard, size: 26)),
         ],
         if (!widget.done && widget.onSkip != null)
           CupertinoButton(

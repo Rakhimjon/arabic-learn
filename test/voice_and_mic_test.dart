@@ -156,4 +156,84 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 15));
   });
+
+  group('one try at the mic', () {
+    late List<String> calls;
+    late List<double> scores;
+
+    Future<void> send(String method, String argument) =>
+        messenger.handlePlatformMessage(
+          _stt.name,
+          _stt.codec.encodeMethodCall(MethodCall(method, argument)),
+          (_) {},
+        );
+    Future<void> hear(String words) => send(
+      'textRecognition',
+      '{"alternates":[{"recognizedWords":"$words","confidence":0.9}],'
+          '"resultType":0}',
+    );
+    Widget speaker({bool done = false}) => MaterialApp(
+      home: Scaffold(
+        body: Speaker(target: 'هٰذَا بَيْتٌ', done: done, onHeard: scores.add),
+      ),
+    );
+    Future<void> start(WidgetTester tester) async {
+      calls = [];
+      scores = [];
+      di.registerSingleton<SpeechService>(_Speech());
+      addTearDown(di.reset);
+      messenger.setMockMethodCallHandler(_stt, (call) async {
+        calls.add(call.method);
+        return call.method == 'locales' ? ['ar-SA:Arabic'] : true;
+      });
+      await tester.pumpWidget(speaker());
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(AnimatedContainer));
+      await tester.pump();
+      await send('notifyStatus', 'listening');
+      await tester.pump();
+    }
+
+    testWidgets('all words heard: scored at once, mic off', (tester) async {
+      await start(tester);
+      await hear('هذا');
+      expect(scores, isEmpty);
+      await hear('هذا بيت');
+      expect(scores, [1]);
+      expect(calls.last, 'cancel');
+      await send('notifyStatus', 'done');
+      await tester.pump(const Duration(seconds: 3));
+      expect(scores, [1], reason: 'scored once');
+    });
+
+    testWidgets('a part heard: scored soon after the mic goes off', (
+      tester,
+    ) async {
+      await start(tester);
+      await hear('هذا');
+      // A browser: no final result ever comes.
+      await send('notifyStatus', 'notListening');
+      await tester.pump(const Duration(milliseconds: 700));
+      expect(scores, [0.5]);
+      await tester.pump(const Duration(seconds: 3));
+      expect(scores, [0.5]);
+    });
+
+    testWidgets('nothing heard: says so', (tester) async {
+      await start(tester);
+      await send('notifyStatus', 'notListening');
+      await tester.pump(const Duration(milliseconds: 2100));
+      expect(find.text(Words.micFailed), findsOneWidget);
+      expect(scores, isEmpty);
+    });
+
+    testWidgets('the answer is shown: the mic goes off', (tester) async {
+      await start(tester);
+      await tester.pumpWidget(speaker(done: true));
+      expect(calls.last, 'cancel');
+      await hear('هذا بيت');
+      await tester.pump(const Duration(seconds: 3));
+      expect(scores, isEmpty);
+    });
+  });
 }

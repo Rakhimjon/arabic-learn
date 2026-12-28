@@ -120,6 +120,13 @@ void main() {
     expect(speechMatch('أَنَا', 'انا'), 1);
     expect(speechMatch('هٰذَا بَيْتٌ كَبِيرٌ', 'هذا بيت'), closeTo(0.67, 0.01));
     expect(speechMatch('بَيْتٌ', ''), 0);
+    // The tanwin was said, and written as a letter.
+    expect(speechMatch('كِتَابٌ', 'كتابن'), 1);
+    expect(speechMatch('مَدْرَسَةٌ', 'مدرستن'), 1);
+    expect(speechMatch('عَبْدُ اللّٰهِ', 'عبدالله'), 1);
+    // Another word stays wrong: masculine for feminine, plural for one.
+    expect(speechMatch('مَدْرَسَةٌ', 'مدرس'), 0);
+    expect(speechMatch('مُدَرِّسٌ', 'مدرسون'), 0);
   });
 
   test('listening is Arabic only, with pictures and the right answers', () {

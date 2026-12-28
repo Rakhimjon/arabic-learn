@@ -393,8 +393,25 @@ String plainArabic(String text) => text
 /// Share of the target's words heard, 0 to 1. Recognizers drop harakat,
 /// so only the letters are compared.
 double speechMatch(String target, String heard) {
-  final want = plainArabic(target).split(' ');
-  final got = plainArabic(heard).split(' ').toSet();
-  if (want.first.isEmpty) return 0;
-  return want.where(got.contains).length / want.length;
+  final want = [
+    for (final word in target.split(RegExp(r'\s+')))
+      if (plainArabic(word) case final plain when plain.isNotEmpty)
+        // A spoken tanwin may be written as a letter: كتابن or كتابا.
+        if (RegExp('[\u064B-\u064D]').hasMatch(word))
+          {
+            plain,
+            '$plainن',
+            '$plainا',
+            if (plain.endsWith('ه'))
+              '${plain.substring(0, plain.length - 1)}تن',
+          }
+        else
+          {plain},
+  ];
+  if (want.isEmpty) return 0;
+  final said = plainArabic(heard);
+  // Recognizers split and join words their own way.
+  if (said.replaceAll(' ', '') == want.map((w) => w.first).join()) return 1;
+  final got = said.split(' ').toSet();
+  return want.where((w) => w.any(got.contains)).length / want.length;
 }
