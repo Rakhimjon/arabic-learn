@@ -24,8 +24,8 @@ Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, A
 Speaking and writing, agreed with the owner on 2026-12-29, one at a time in this order:
 - [x] Notebook task at the end of a lesson, on paper: 5 words copied and written from memory, 3 sentences by ear, 2 sentences of your own; each time goes on to the next words. Built 2026-12-29, tried on the web build. Left: try it on the iPhone.
 - [x] Hear yourself: record your own voice and play it after the Gemini recording, to compare. Built 2026-12-29 in the Speak tab, next to the rating (package record); tried on the web build with a fake microphone. Left: try it on the iPhone, also with headphones and right after the speech check.
-- [ ] Type in Arabic (web first, then phones): dictation and words typed on a keyboard, checked by the app. Many learners have no Arabic layout, so the page shows its own keys. Paper stays the main way to write.
-- [ ] Swap the word: hear a sentence, see another picture, say the new sentence.
+- [x] Type in Arabic: 5 words and 3 sentences of a lesson typed with the page's own keys or a computer's keyboard (by key position, no Arabic layout needed), checked letter by letter without vowel marks. Paper stays the main way to write. Built 2026-12-29, tried on the web build at desktop and phone size. Left: try it on the iPhone.
+- [x] Swap the word, built 2026-12-29 as a question in the Speak tab: hear "Is this a book?", see a picture, answer "No, this is a pen". Words come from the review deck, 76 hand-picked things with their gender (picture_questions.dart). Left: an Arabic speaker checks the gender list; the sentences use the device voice.
 - [ ] About 78 of the 436 words of Madinah 1 are in no example sentence: write examples, an Arabic speaker checks them.
 
 ## Active plans
@@ -71,6 +71,10 @@ _Queued, but not started._
 - [ ] Tutor on a real Android phone (App Check rejects the emulator).
 
 ## Someday / maybe
+
+Owner's idea, 2026-12-29: learn Arabic with the app first, then share it, then a paid Pro version.
+- [ ] Admin panel as a separate web app (FastAPI, Postgres), in its own private repository: an Arabic speaker checks lessons and audio, the owner edits texts, sounds and pictures. It publishes static files that the app reads, so lessons work when the server is down. Sign-in and progress stay in Firebase.
+- [ ] Pro after that. Before sharing the app: remove the Madinah book scans from the app and the public repository's history, or get permission.
 
 ## Shipped
 _Move completed plans here so the top stays about the future._

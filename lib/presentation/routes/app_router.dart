@@ -14,6 +14,7 @@ import '../pages/review/review_page.dart';
 import '../pages/settings/settings_page.dart';
 import '../pages/speak/speak_page.dart';
 import '../pages/tutor/tutor_page.dart';
+import '../pages/typing/typing_page.dart';
 import 'routes_path.dart';
 
 /// Root navigator key: helpers outside the widget tree (toast, dialogs)
@@ -83,6 +84,14 @@ final router = GoRouter(
                   pageBuilder: (_, state) => CupertinoPage(
                     fullscreenDialog: true,
                     child: NotebookPage(lessonId: _lessonId(state)),
+                  ),
+                ),
+                GoRoute(
+                  path: 'typing',
+                  parentNavigatorKey: rootNavigatorKey,
+                  pageBuilder: (_, state) => CupertinoPage(
+                    fullscreenDialog: true,
+                    child: TypingPage(lessonId: _lessonId(state)),
                   ),
                 ),
                 GoRoute(

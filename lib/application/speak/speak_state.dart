@@ -1,7 +1,14 @@
 part of 'speak_cubit.dart';
 
-/// One thing to say. Only words have a card in the review deck.
-typedef SpeakLine = ({String arabic, String meaning, bool isWord});
+/// One thing to say. Only words have a card in the review deck. [question]
+/// and [image] are there when it answers a question about a picture.
+typedef SpeakLine = ({
+  String arabic,
+  String meaning,
+  bool isWord,
+  String? question,
+  String? image,
+});
 
 enum SpeakMode {
   /// Listen without the text, read along, then say it from memory.
@@ -9,6 +16,9 @@ enum SpeakMode {
 
   /// Only the meaning is shown: say it in Arabic.
   fromMeaning,
+
+  /// Answer a question about a picture.
+  answer,
 }
 
 enum SpeakStep { listen, read, say, rate }
@@ -25,6 +35,9 @@ abstract class SpeakState with _$SpeakState {
     /// Lesson number inside its course.
     int? number,
     @Default(SpeakMode.byEar) SpeakMode mode,
+
+    /// Enough known words with a picture to ask about.
+    @Default(false) bool canAnswer,
 
     /// This round's lines; one rated hard is added again at the end.
     @Default([]) List<SpeakLine> queue,

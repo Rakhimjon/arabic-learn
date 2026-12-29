@@ -22,4 +22,6 @@ abstract final class RoutesPath {
   static String listenOf(int lessonId) => '/lessons/$lessonId/listen';
 
   static String notebookOf(int lessonId) => '/lessons/$lessonId/notebook';
+
+  static String typingOf(int lessonId) => '/lessons/$lessonId/typing';
 }

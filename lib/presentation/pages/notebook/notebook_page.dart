@@ -65,7 +65,10 @@ class NotebookPage extends StatelessWidget {
                         borderRadius: .circular(18),
                       ),
                       child: switch (state.task) {
-                        null => _Finished(missed: state.missed),
+                        null => WritingFinished(
+                          title: Words.notebookFinished.str,
+                          missed: state.missed,
+                        ),
                         final task => _Task(task: task, step: state.step),
                       },
                     ),
@@ -182,11 +185,14 @@ class _Task extends StatelessWidget {
   }
 }
 
-class _Finished extends StatelessWidget {
+/// End of a writing round, on paper or on the keyboard.
+class WritingFinished extends StatelessWidget {
+  final String title;
+
   /// Words written wrong at least once.
   final Set<String> missed;
 
-  const _Finished({required this.missed});
+  const WritingFinished({super.key, required this.title, required this.missed});
 
   @override
   Widget build(BuildContext context) => Column(
@@ -200,11 +206,7 @@ class _Finished extends StatelessWidget {
         ),
       ),
       const SizedBox(height: 12),
-      Text(
-        Words.notebookFinished.str,
-        textAlign: .center,
-        style: context.textStyles.headline,
-      ),
+      Text(title, textAlign: .center, style: context.textStyles.headline),
       if (missed.isNotEmpty) ...[
         const SizedBox(height: 16),
         Text(

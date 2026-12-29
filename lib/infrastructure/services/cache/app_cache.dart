@@ -87,7 +87,8 @@ class AppCache {
   Future<void> setLastLesson(int lessonId) => _box.put('last_lesson', lessonId);
 
   /// Adds only words not in the deck yet, so their boxes are kept.
-  /// Cards saved before Uzbek meanings existed get theirs filled in.
+  /// Cards saved before Uzbek meanings existed get theirs filled in, and a
+  /// picture corrected in the lesson is corrected on the card.
   Future<void> addToDeck(List<WordCard> cards) {
     final current = {for (final c in deck) c.arabic: c};
     final changed = <String, WordCard>{
@@ -95,7 +96,10 @@ class AppCache {
         if (!current.containsKey(c.arabic))
           c.arabic: c
         else if (current[c.arabic]!.meaningUz == null && c.meaningUz != null)
-          c.arabic: current[c.arabic]!.withMeaningUz(c.meaningUz),
+          c.arabic: current[c.arabic]!.withMeaningUz(c.meaningUz)
+        else if (current[c.arabic]!.lessonId == c.lessonId &&
+            current[c.arabic]!.image != c.image)
+          c.arabic: current[c.arabic]!.withImage(c.image),
     };
     if (changed.isEmpty) return Future.value();
     return _putDeck({...current, ...changed});
@@ -127,6 +131,14 @@ class AppCache {
     await _box.put('notebook_$lessonId', notebookTimes(lessonId) + 1);
   }
 
+  /// How many times a lesson's typing task was finished on this device.
+  int typingTimes(int lessonId) => _box.get('typing_$lessonId') ?? 0;
+
+  Future<void> countTyping(int lessonId) async {
+    await markActiveToday();
+    await _box.put('typing_$lessonId', typingTimes(lessonId) + 1);
+  }
+
   /// Online tutor questions asked today, for the daily limit.
   int tutorAsked(DateTime now) {
     final saved = _box.get('tutor_asked') as Map?;
@@ -152,7 +164,8 @@ class AppCache {
         const {'deck', 'days', 'last_lesson'}.contains(e.key) ||
         '${e.key}'.startsWith('score_') ||
         '${e.key}'.startsWith('step_') ||
-        '${e.key}'.startsWith('notebook_'),
+        '${e.key}'.startsWith('notebook_') ||
+        '${e.key}'.startsWith('typing_'),
   );
 
   /// Deletes quiz scores and flashcards; theme and language stay.
@@ -165,7 +178,8 @@ class AppCache {
       (k) =>
           '$k'.startsWith('score_') ||
           '$k'.startsWith('step_') ||
-          '$k'.startsWith('notebook_'),
+          '$k'.startsWith('notebook_') ||
+          '$k'.startsWith('typing_'),
     ),
   ]);
 

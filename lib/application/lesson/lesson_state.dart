@@ -13,6 +13,9 @@ abstract class LessonState with _$LessonState {
     /// How many times the notebook task was finished.
     @Default(0) int notebookTimes,
 
+    /// How many times the typing task was finished.
+    @Default(0) int typingTimes,
+
     /// Open step: words, explanation, examples, practice.
     @Default(0) int step,
   }) = _Initial;

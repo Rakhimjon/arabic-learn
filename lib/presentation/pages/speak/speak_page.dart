@@ -23,6 +23,7 @@ import '../../widgets/arabic_text.dart';
 import '../../widgets/ios_page.dart';
 import '../../widgets/listen_button.dart';
 import '../../widgets/motion.dart';
+import '../../widgets/word_picture.dart';
 import '../quiz/widgets/speak_write.dart';
 import '../tutor/tutor_page.dart' show LinearProgressBar;
 import 'widgets/hear_yourself.dart';
@@ -97,11 +98,14 @@ class _Round extends StatelessWidget {
           children: {
             SpeakMode.byEar: Text(Words.speakByEar.str),
             SpeakMode.fromMeaning: Text(Words.speakFromMeaning.str),
+            if (state.canAnswer) SpeakMode.answer: Text(Words.speakAnswer.str),
           },
         ),
         const SizedBox(height: 16),
         Text(
-          Words.speakFromLesson.tr(args: ['${state.number}']),
+          state.mode == .answer
+              ? Words.speakFromKnown.str
+              : Words.speakFromLesson.tr(args: ['${state.number}']),
           style: context.textStyles.secondary,
         ),
         const SizedBox(height: 6),
@@ -156,6 +160,7 @@ class _Line extends StatelessWidget {
             .listen => Words.speakHintListen.str,
             .read => Words.speakHintRead.str,
             .say when state.mode == .byEar => Words.speakHintSay.str,
+            .say when state.mode == .answer => Words.speakHintAnswer.str,
             .say => Words.speakHintMeaning.str,
             .rate => Words.speakHintRate.str,
           },
@@ -163,6 +168,18 @@ class _Line extends StatelessWidget {
           style: context.textStyles.secondary,
         ),
         const SizedBox(height: 12),
+        if (line.question case final question?) ...[
+          Row(
+            mainAxisAlignment: .center,
+            children: [
+              ListenButton(arabic: question),
+              Flexible(child: ArabicText(question, size: 28)),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Center(child: WordPicture(line.image!, size: 110)),
+          const SizedBox(height: 8),
+        ],
         if (step == .read || step == .rate)
           Center(child: ArabicText(line.arabic, size: 40)),
         if (step != .listen) ...[

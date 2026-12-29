@@ -8,6 +8,8 @@
 //  in short rounds, then rate yourself. The rating feeds the review deck.
 //
 
+import 'dart:math';
+
 import 'package:bloc/bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:injectable/injectable.dart';
@@ -16,6 +18,7 @@ import '../../domain/facades/content_facade.dart';
 import '../../domain/models/content/lesson_model.dart';
 import '../../infrastructure/services/cache/app_cache.dart';
 import '../var_status.dart';
+import 'picture_questions.dart';
 
 part 'speak_cubit.freezed.dart';
 part 'speak_state.dart';
@@ -40,7 +43,11 @@ class SpeakCubit extends Cubit<SpeakState> {
   /// Loads the last opened lesson; the same lesson keeps its round.
   Future<void> load(String lang) async {
     final id = _cache.lastLessonId ?? 1;
-    if (id == _lessonId && lang == _lang) return;
+    if (id == _lessonId && lang == _lang) {
+      // Opening the lesson may have added words since.
+      emit(state.copyWith(canAnswer: _questions().isNotEmpty));
+      return;
+    }
     _lessonId = id;
     _lang = lang;
     emit(state.copyWith(loadStatus: .loading()));
@@ -55,7 +62,15 @@ class SpeakCubit extends Cubit<SpeakState> {
       (lesson) {
         _lines = linesOf(lesson, lang);
         _from = 0;
-        emit(state.copyWith(loadStatus: .success(), number: lesson.number));
+        final canAnswer = _questions().isNotEmpty;
+        emit(
+          state.copyWith(
+            loadStatus: .success(),
+            number: lesson.number,
+            canAnswer: canAnswer,
+            mode: state.mode == .answer && !canAnswer ? .byEar : state.mode,
+          ),
+        );
         _startRound();
       },
     );
@@ -64,10 +79,26 @@ class SpeakCubit extends Cubit<SpeakState> {
   /// Words first, then the sentences that use them.
   static List<SpeakLine> linesOf(LessonModel lesson, String lang) => [
     for (final w in lesson.words)
-      (arabic: w.arabic, meaning: w.meaningIn(lang), isWord: true),
+      (
+        arabic: w.arabic,
+        meaning: w.meaningIn(lang),
+        isWord: true,
+        question: null,
+        image: null,
+      ),
     for (final e in lesson.examples)
-      (arabic: e.arabic, meaning: e.meaningIn(lang), isWord: false),
+      (
+        arabic: e.arabic,
+        meaning: e.meaningIn(lang),
+        isWord: false,
+        question: null,
+        image: null,
+      ),
   ];
+
+  /// New questions each time, about every word met so far.
+  List<SpeakLine> _questions() =>
+      pictureQuestions(_cache.deck, _lessonId!, _lang!, Random());
 
   /// Starts the same lines again in the other mode.
   void setMode(SpeakMode mode) {
@@ -78,7 +109,9 @@ class SpeakCubit extends Cubit<SpeakState> {
 
   void _startRound() => emit(
     state.copyWith(
-      queue: _lines.skip(_from).take(roundSize).toList(),
+      queue: state.mode == .answer
+          ? _questions().take(roundSize).toList()
+          : _lines.skip(_from).take(roundSize).toList(),
       index: 0,
       step: _firstStep,
       match: null,
@@ -89,6 +122,7 @@ class SpeakCubit extends Cubit<SpeakState> {
 
   /// Next lines of the lesson; after the last ones, from the start.
   void nextRound() {
+    if (state.mode == .answer) return _startRound();
     _from += roundSize;
     if (_from >= _lines.length) _from = 0;
     _startRound();

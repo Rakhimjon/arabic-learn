@@ -78,6 +78,18 @@ class WordCard {
   WordCard withMeaningUz(String? value) =>
       _copy(box: box, due: due, meaningUz: value);
 
+  /// Built in full: null must be able to take a wrong picture away.
+  WordCard withImage(String? value) => WordCard(
+    arabic: arabic,
+    meaning: meaning,
+    meaningUz: meaningUz,
+    image: value,
+    lessonId: lessonId,
+    box: box,
+    due: due,
+    answeredAt: answeredAt,
+  );
+
   WordCard _copy({
     required int box,
     required DateTime due,

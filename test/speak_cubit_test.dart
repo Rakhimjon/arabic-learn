@@ -7,8 +7,11 @@
 //  The Speak tab: its steps, rounds, and what a rating does to the deck.
 //
 
+import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
+import 'package:arabic_learn/application/speak/picture_questions.dart';
 import 'package:arabic_learn/application/speak/speak_cubit.dart';
 import 'package:arabic_learn/domain/facades/content_facade.dart';
 import 'package:arabic_learn/domain/models/content/lesson_model.dart';
@@ -87,7 +90,8 @@ void main() {
   }
 
   test('by ear: listen, read, say from memory, rate', () async {
-    expect(cubit.state.line, (arabic: 'w0', meaning: 'uz0', isWord: true));
+    expect(cubit.state.line!.arabic, 'w0');
+    expect(cubit.state.line!.meaning, 'uz0');
     expect(cubit.state.step, SpeakStep.listen);
     cubit.reveal(1);
     await cubit.rate(.easy);
@@ -167,6 +171,105 @@ void main() {
     await cubit.load('uz');
     expect(cubit.state.index, 0);
     expect(cubit.state.number, 2);
+  });
+
+  test('questions about pictures use the right form and are taught', () async {
+    WordCard thing(String arabic) => WordCard(
+      arabic: arabic,
+      meaning: arabic,
+      image: 'x',
+      lessonId: 1,
+      due: DateTime(2026),
+    );
+    final deck = [
+      for (final a in [...masculineThings, ...feminineThings]) thing(a),
+      thing('طَبِيبٌ'),
+    ];
+    for (final (lesson, forms) in [
+      (1, {'هٰذَا'}),
+      (2, {'هٰذَا', 'ذٰلِكَ'}),
+      (6, {'هٰذَا', 'هٰذِهِ'}),
+      (7, {'هٰذَا', 'هٰذِهِ', 'ذٰلِكَ', 'تِلْكَ'}),
+      (1010, {'هٰذَا', 'هٰذِهِ'}),
+    ]) {
+      final used = <String>{};
+      for (final q in pictureQuestions(deck, lesson, 'en', Random(1))) {
+        final [yesNo, pointer, word] = q.arabic.replaceAll('.', '').split(' ');
+        final [asks, askedWord] = q.question!.replaceAll('؟', '').split(' ');
+        for (final (p, w) in [
+          (pointer, word),
+          (asks.substring(2), askedWord),
+        ]) {
+          used.add(p);
+          expect(
+            {'هٰذِهِ', 'تِلْكَ'}.contains(p),
+            feminineThings.contains(w),
+            reason: '$p $w',
+          );
+        }
+        expect(yesNo, word == askedWord ? 'نَعَمْ،' : 'لَا،');
+        expect(word, q.meaning);
+        expect(word, isNot('طَبِيبٌ'));
+      }
+      expect(used, forms, reason: 'lesson $lesson');
+    }
+    expect(
+      pictureQuestions(deck.take(3).toList(), 1, 'en', Random(1)),
+      isEmpty,
+    );
+  });
+
+  test('every word asked about is in a lesson, with a picture', () {
+    final pictured = {
+      for (final file in Directory('assets/content').listSync())
+        if (RegExp(r'(madinah|bayna)\d\.json$').hasMatch(file.path))
+          for (final lesson
+              in jsonDecode(File(file.path).readAsStringSync()) as List)
+            for (final w in lesson['words'] as List)
+              if (w['image'] != null) w['arabic'],
+    };
+    expect(pictured, containsAll(masculineThings));
+    expect(pictured, containsAll(feminineThings));
+    expect(masculineThings.intersection(feminineThings), isEmpty);
+  });
+
+  test('the question mode opens once enough words are known', () async {
+    expect(cubit.state.canAnswer, isFalse);
+    await cache.addToDeck([
+      for (final a in masculineThings.take(5))
+        WordCard(
+          arabic: a,
+          meaning: a,
+          image: 'x',
+          lessonId: 1,
+          due: DateTime.now(),
+        ),
+    ]);
+    await cubit.load('uz');
+    expect(cubit.state.canAnswer, isTrue);
+    cubit.setMode(.answer);
+    expect(cubit.state.queue.length, 5);
+    expect(cubit.state.step, SpeakStep.say);
+    final deck = cache.deck.length;
+    cubit.reveal();
+    await cubit.rate(.easy);
+    expect(cache.deck.length, deck);
+  });
+
+  test('a picture corrected in the lesson is corrected on the card', () async {
+    WordCard leg(String? image) => WordCard(
+      arabic: 'رِجْلٌ',
+      meaning: 'a leg',
+      meaningUz: 'oyoq',
+      image: image,
+      lessonId: 6,
+      box: 3,
+      due: DateTime(2027),
+    );
+    await cache.addToDeck([leg('man')]);
+    await cache.addToDeck([leg(null)]);
+    expect(card('رِجْلٌ').image, isNull);
+    expect(card('رِجْلٌ').box, 3);
   });
 
   test('a lesson that failed to load can be tried again', () async {

@@ -30,6 +30,7 @@ class LessonCubit extends Cubit<LessonState> {
         state.copyWith(
           bestScore: _cache.lessonScore(id),
           notebookTimes: _cache.notebookTimes(id),
+          typingTimes: _cache.typingTimes(id),
         ),
       );
     });
@@ -65,6 +66,7 @@ class LessonCubit extends Cubit<LessonState> {
           video: video,
           bestScore: _cache.lessonScore(value.id),
           notebookTimes: _cache.notebookTimes(value.id),
+          typingTimes: _cache.typingTimes(value.id),
           step: _cache.lessonStep(value.id),
         ),
       ),

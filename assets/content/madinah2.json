@@ -1158,8 +1158,7 @@
       {
         "arabic": "رَأَى",
         "english": "he saw",
-        "uzbek": "u ko'rdi",
-        "image": "saw"
+        "uzbek": "u ko'rdi"
       },
       {
         "arabic": "خُبْزٌ",
@@ -1790,8 +1789,7 @@
       {
         "arabic": "رَأَيْتُمُوهُ",
         "english": "you (all) saw him",
-        "uzbek": "siz uni ko'rdingiz",
-        "image": "saw"
+        "uzbek": "siz uni ko'rdingiz"
       },
       {
         "arabic": "لَعِبَ",
@@ -2264,20 +2262,17 @@
       {
         "arabic": "رَأَيْتُكَ",
         "english": "I saw you (a man)",
-        "uzbek": "seni ko'rdim (erkak)",
-        "image": "saw"
+        "uzbek": "seni ko'rdim (erkak)"
       },
       {
         "arabic": "رَأَيْتُكِ",
         "english": "I saw you (a woman)",
-        "uzbek": "seni ko'rdim (ayol)",
-        "image": "saw"
+        "uzbek": "seni ko'rdim (ayol)"
       },
       {
         "arabic": "رَأَيْتُهُ",
         "english": "I saw him",
-        "uzbek": "uni ko'rdim",
-        "image": "saw"
+        "uzbek": "uni ko'rdim"
       },
       {
         "arabic": "سَمَاءٌ",
@@ -4506,8 +4501,7 @@
       {
         "arabic": "أَرَى",
         "english": "I see",
-        "uzbek": "ko'raman",
-        "image": "saw"
+        "uzbek": "ko'raman"
       },
       {
         "arabic": "اَلرَّبِيعُ",
@@ -7386,8 +7380,7 @@
       {
         "arabic": "رَأَى يَرَى",
         "english": "to see",
-        "uzbek": "ko'rmoq",
-        "image": "saw"
+        "uzbek": "ko'rmoq"
       },
       {
         "arabic": "بَكَى يَبْكِي",
@@ -8017,8 +8010,7 @@
       {
         "arabic": "رَأَيْتُهُمَا",
         "english": "I saw them both",
-        "uzbek": "ikkisini ko'rdim",
-        "image": "saw"
+        "uzbek": "ikkisini ko'rdim"
       },
       {
         "arabic": "كِتَابُكُمَا",

@@ -21,6 +21,7 @@ import 'package:arabic_learn/application/review/review_cubit.dart' as _i521;
 import 'package:arabic_learn/application/speak/speak_cubit.dart' as _i511;
 import 'package:arabic_learn/application/theme/theme_cubit.dart' as _i113;
 import 'package:arabic_learn/application/tutor/tutor_cubit.dart' as _i945;
+import 'package:arabic_learn/application/typing/typing_cubit.dart' as _i35;
 import 'package:arabic_learn/domain/facades/content_facade.dart' as _i369;
 import 'package:arabic_learn/infrastructure/repositories/content_repository.dart'
     as _i685;
@@ -70,6 +71,9 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.factory<_i511.SpeakCubit>(
       () => _i511.SpeakCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
+    );
+    gh.factory<_i35.TypingCubit>(
+      () => _i35.TypingCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
     );
     gh.singleton<_i826.SpeechService>(
       () => _i826.SpeechService(gh<_i490.AppCache>()),

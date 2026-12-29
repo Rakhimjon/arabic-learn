@@ -15,7 +15,8 @@ T _$identity<T>(T value) => value;
 mixin _$SpeakState {
 
  VarStatus get loadStatus;/// Lesson number inside its course.
- int? get number; SpeakMode get mode;/// This round's lines; one rated hard is added again at the end.
+ int? get number; SpeakMode get mode;/// Enough known words with a picture to ask about.
+ bool get canAnswer;/// This round's lines; one rated hard is added again at the end.
  List<SpeakLine> get queue; int get index; SpeakStep get step;/// Share of the words heard, 0 to 1; null when the mic was not used.
  double? get match;
 /// Create a copy of SpeakState
@@ -28,16 +29,16 @@ $SpeakStateCopyWith<SpeakState> get copyWith => _$SpeakStateCopyWithImpl<SpeakSt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SpeakState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.number, number) || other.number == number)&&(identical(other.mode, mode) || other.mode == mode)&&const DeepCollectionEquality().equals(other.queue, queue)&&(identical(other.index, index) || other.index == index)&&(identical(other.step, step) || other.step == step)&&(identical(other.match, match) || other.match == match));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SpeakState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.number, number) || other.number == number)&&(identical(other.mode, mode) || other.mode == mode)&&(identical(other.canAnswer, canAnswer) || other.canAnswer == canAnswer)&&const DeepCollectionEquality().equals(other.queue, queue)&&(identical(other.index, index) || other.index == index)&&(identical(other.step, step) || other.step == step)&&(identical(other.match, match) || other.match == match));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,number,mode,const DeepCollectionEquality().hash(queue),index,step,match);
+int get hashCode => Object.hash(runtimeType,loadStatus,number,mode,canAnswer,const DeepCollectionEquality().hash(queue),index,step,match);
 
 @override
 String toString() {
-  return 'SpeakState(loadStatus: $loadStatus, number: $number, mode: $mode, queue: $queue, index: $index, step: $step, match: $match)';
+  return 'SpeakState(loadStatus: $loadStatus, number: $number, mode: $mode, canAnswer: $canAnswer, queue: $queue, index: $index, step: $step, match: $match)';
 }
 
 
@@ -48,7 +49,7 @@ abstract mixin class $SpeakStateCopyWith<$Res>  {
   factory $SpeakStateCopyWith(SpeakState value, $Res Function(SpeakState) _then) = _$SpeakStateCopyWithImpl;
 @useResult
 $Res call({
- VarStatus loadStatus, int? number, SpeakMode mode, List<SpeakLine> queue, int index, SpeakStep step, double? match
+ VarStatus loadStatus, int? number, SpeakMode mode, bool canAnswer, List<SpeakLine> queue, int index, SpeakStep step, double? match
 });
 
 
@@ -65,12 +66,13 @@ class _$SpeakStateCopyWithImpl<$Res>
 
 /// Create a copy of SpeakState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? number = freezed,Object? mode = null,Object? queue = null,Object? index = null,Object? step = null,Object? match = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? number = freezed,Object? mode = null,Object? canAnswer = null,Object? queue = null,Object? index = null,Object? step = null,Object? match = freezed,}) {
   return _then(_self.copyWith(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,number: freezed == number ? _self.number : number // ignore: cast_nullable_to_non_nullable
 as int?,mode: null == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
-as SpeakMode,queue: null == queue ? _self.queue : queue // ignore: cast_nullable_to_non_nullable
+as SpeakMode,canAnswer: null == canAnswer ? _self.canAnswer : canAnswer // ignore: cast_nullable_to_non_nullable
+as bool,queue: null == queue ? _self.queue : queue // ignore: cast_nullable_to_non_nullable
 as List<SpeakLine>,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
 as int,step: null == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
 as SpeakStep,match: freezed == match ? _self.match : match // ignore: cast_nullable_to_non_nullable
@@ -159,10 +161,10 @@ return initial(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  int? number,  SpeakMode mode,  List<SpeakLine> queue,  int index,  SpeakStep step,  double? match)?  initial,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  int? number,  SpeakMode mode,  bool canAnswer,  List<SpeakLine> queue,  int index,  SpeakStep step,  double? match)?  initial,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.number,_that.mode,_that.queue,_that.index,_that.step,_that.match);case _:
+return initial(_that.loadStatus,_that.number,_that.mode,_that.canAnswer,_that.queue,_that.index,_that.step,_that.match);case _:
   return orElse();
 
 }
@@ -180,10 +182,10 @@ return initial(_that.loadStatus,_that.number,_that.mode,_that.queue,_that.index,
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  int? number,  SpeakMode mode,  List<SpeakLine> queue,  int index,  SpeakStep step,  double? match)  initial,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  int? number,  SpeakMode mode,  bool canAnswer,  List<SpeakLine> queue,  int index,  SpeakStep step,  double? match)  initial,}) {final _that = this;
 switch (_that) {
 case _Initial():
-return initial(_that.loadStatus,_that.number,_that.mode,_that.queue,_that.index,_that.step,_that.match);case _:
+return initial(_that.loadStatus,_that.number,_that.mode,_that.canAnswer,_that.queue,_that.index,_that.step,_that.match);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -200,10 +202,10 @@ return initial(_that.loadStatus,_that.number,_that.mode,_that.queue,_that.index,
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  int? number,  SpeakMode mode,  List<SpeakLine> queue,  int index,  SpeakStep step,  double? match)?  initial,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  int? number,  SpeakMode mode,  bool canAnswer,  List<SpeakLine> queue,  int index,  SpeakStep step,  double? match)?  initial,}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.number,_that.mode,_that.queue,_that.index,_that.step,_that.match);case _:
+return initial(_that.loadStatus,_that.number,_that.mode,_that.canAnswer,_that.queue,_that.index,_that.step,_that.match);case _:
   return null;
 
 }
@@ -215,13 +217,15 @@ return initial(_that.loadStatus,_that.number,_that.mode,_that.queue,_that.index,
 
 
 class _Initial extends SpeakState {
-  const _Initial({this.loadStatus = const VarStatus(), this.number, this.mode = SpeakMode.byEar, final  List<SpeakLine> queue = const [], this.index = 0, this.step = SpeakStep.listen, this.match}): _queue = queue,super._();
+  const _Initial({this.loadStatus = const VarStatus(), this.number, this.mode = SpeakMode.byEar, this.canAnswer = false, final  List<SpeakLine> queue = const [], this.index = 0, this.step = SpeakStep.listen, this.match}): _queue = queue,super._();
   
 
 @override@JsonKey() final  VarStatus loadStatus;
 /// Lesson number inside its course.
 @override final  int? number;
 @override@JsonKey() final  SpeakMode mode;
+/// Enough known words with a picture to ask about.
+@override@JsonKey() final  bool canAnswer;
 /// This round's lines; one rated hard is added again at the end.
  final  List<SpeakLine> _queue;
 /// This round's lines; one rated hard is added again at the end.
@@ -246,16 +250,16 @@ _$InitialCopyWith<_Initial> get copyWith => __$InitialCopyWithImpl<_Initial>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.number, number) || other.number == number)&&(identical(other.mode, mode) || other.mode == mode)&&const DeepCollectionEquality().equals(other._queue, _queue)&&(identical(other.index, index) || other.index == index)&&(identical(other.step, step) || other.step == step)&&(identical(other.match, match) || other.match == match));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.number, number) || other.number == number)&&(identical(other.mode, mode) || other.mode == mode)&&(identical(other.canAnswer, canAnswer) || other.canAnswer == canAnswer)&&const DeepCollectionEquality().equals(other._queue, _queue)&&(identical(other.index, index) || other.index == index)&&(identical(other.step, step) || other.step == step)&&(identical(other.match, match) || other.match == match));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,number,mode,const DeepCollectionEquality().hash(_queue),index,step,match);
+int get hashCode => Object.hash(runtimeType,loadStatus,number,mode,canAnswer,const DeepCollectionEquality().hash(_queue),index,step,match);
 
 @override
 String toString() {
-  return 'SpeakState.initial(loadStatus: $loadStatus, number: $number, mode: $mode, queue: $queue, index: $index, step: $step, match: $match)';
+  return 'SpeakState.initial(loadStatus: $loadStatus, number: $number, mode: $mode, canAnswer: $canAnswer, queue: $queue, index: $index, step: $step, match: $match)';
 }
 
 
@@ -266,7 +270,7 @@ abstract mixin class _$InitialCopyWith<$Res> implements $SpeakStateCopyWith<$Res
   factory _$InitialCopyWith(_Initial value, $Res Function(_Initial) _then) = __$InitialCopyWithImpl;
 @override @useResult
 $Res call({
- VarStatus loadStatus, int? number, SpeakMode mode, List<SpeakLine> queue, int index, SpeakStep step, double? match
+ VarStatus loadStatus, int? number, SpeakMode mode, bool canAnswer, List<SpeakLine> queue, int index, SpeakStep step, double? match
 });
 
 
@@ -283,12 +287,13 @@ class __$InitialCopyWithImpl<$Res>
 
 /// Create a copy of SpeakState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? number = freezed,Object? mode = null,Object? queue = null,Object? index = null,Object? step = null,Object? match = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? number = freezed,Object? mode = null,Object? canAnswer = null,Object? queue = null,Object? index = null,Object? step = null,Object? match = freezed,}) {
   return _then(_Initial(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,number: freezed == number ? _self.number : number // ignore: cast_nullable_to_non_nullable
 as int?,mode: null == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
-as SpeakMode,queue: null == queue ? _self._queue : queue // ignore: cast_nullable_to_non_nullable
+as SpeakMode,canAnswer: null == canAnswer ? _self.canAnswer : canAnswer // ignore: cast_nullable_to_non_nullable
+as bool,queue: null == queue ? _self._queue : queue // ignore: cast_nullable_to_non_nullable
 as List<SpeakLine>,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
 as int,step: null == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
 as SpeakStep,match: freezed == match ? _self.match : match // ignore: cast_nullable_to_non_nullable

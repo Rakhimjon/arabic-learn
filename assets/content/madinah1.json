@@ -1454,8 +1454,7 @@
         "arabic": "رِجْلٌ",
         "plural": "أَرْجُلٌ",
         "english": "a leg, the foot",
-        "uzbek": "oyoq",
-        "image": "man"
+        "uzbek": "oyoq"
       },
       {
         "arabic": "سَرِيعٌ",
@@ -4897,8 +4896,7 @@
       {
         "arabic": "رَأَيْتُ",
         "english": "I saw",
-        "uzbek": "ko'rdim",
-        "image": "saw"
+        "uzbek": "ko'rdim"
       }
     ],
     "examples": [
