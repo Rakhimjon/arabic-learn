@@ -25,6 +25,7 @@ import '../../widgets/listen_button.dart';
 import '../../widgets/motion.dart';
 import '../quiz/widgets/speak_write.dart';
 import '../tutor/tutor_page.dart' show LinearProgressBar;
+import 'widgets/hear_yourself.dart';
 
 class SpeakPage extends StatefulWidget {
   const SpeakPage({super.key});
@@ -192,6 +193,10 @@ class _Line extends StatelessWidget {
           ),
         if (step == .rate && match != null) _Score(match: match),
         const SizedBox(height: 12),
+        if (step == .rate) ...[
+          HearYourself(arabic: line.arabic),
+          const SizedBox(height: 20),
+        ],
         switch (step) {
           .listen => CupertinoButton.filled(
             onPressed: cubit.showText,

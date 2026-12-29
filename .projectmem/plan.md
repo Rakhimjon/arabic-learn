@@ -23,7 +23,7 @@ Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, A
 
 Speaking and writing, agreed with the owner on 2026-12-29, one at a time in this order:
 - [x] Notebook task at the end of a lesson, on paper: 5 words copied and written from memory, 3 sentences by ear, 2 sentences of your own; each time goes on to the next words. Built 2026-12-29, tried on the web build. Left: try it on the iPhone.
-- [ ] Hear yourself: record your own voice and play it after the Gemini recording, to compare.
+- [x] Hear yourself: record your own voice and play it after the Gemini recording, to compare. Built 2026-12-29 in the Speak tab, next to the rating (package record); tried on the web build with a fake microphone. Left: try it on the iPhone, also with headphones and right after the speech check.
 - [ ] Type in Arabic (web first, then phones): dictation and words typed on a keyboard, checked by the app. Many learners have no Arabic layout, so the page shows its own keys. Paper stays the main way to write.
 - [ ] Swap the word: hear a sentence, see another picture, say the new sentence.
 - [ ] About 78 of the 436 words of Madinah 1 are in no example sentence: write examples, an Arabic speaker checks them.

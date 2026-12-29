@@ -186,8 +186,7 @@ class SpeechService {
     if (run != _run) return;
     if (recording != null) {
       try {
-        final asset = 'assets/audio/$recording.m4a';
-        await (kIsWeb ? _loadOnWeb(asset, run) : _player.setAsset(asset));
+        await _load(AudioSource.asset('assets/audio/$recording.m4a'), run);
         if (run != _run) return;
         // Recordings are slow enough for learners: the default is as recorded.
         await _player.setSpeed(speed / defaultSpeed * (slower ? 0.7 : 1));
@@ -207,20 +206,48 @@ class SpeechService {
     await Future.any([_tts.speak(text), _stopped.future]);
   }
 
+  /// Speaks [text], then plays the learner's own [recording] of it: a file, or
+  /// a blob URL on the web. Anything played meanwhile ends it.
+  Future<void> compare(String text, String recording) async {
+    final model = speak(text);
+    final run = _run;
+    await model;
+    if (run != _run) return;
+    // The player still counts as playing after the model has ended.
+    await _silence();
+    if (run != _run) return;
+    try {
+      await _load(
+        AudioSource.uri(kIsWeb ? Uri.parse(recording) : Uri.file(recording)),
+        run,
+      );
+      if (run != _run) return;
+      await _player.setSpeed(1);
+      if (run != _run) return;
+      await _player.play();
+    } catch (_) {
+      // Interrupted by a newer speak, or a broken recording.
+      if (run == _run) rethrow;
+    }
+  }
+
+  Future<void> _load(AudioSource source, int run) =>
+      kIsWeb ? _loadOnWeb(source, run) : _player.setAudioSource(source);
+
   /// just_audio_web 0.4.16 keeps the first playlist it loaded and plays it for
-  /// every later setAsset, so later files are swapped inside that playlist.
+  /// every later source, so later files are swapped inside that playlist.
   /// A new player would work too, but Safari may block one that no tap started.
   /// One load at a time: two at once would mix their files.
-  Future<void> _loadOnWeb(String asset, int run) {
+  Future<void> _loadOnWeb(AudioSource source, int run) {
     final load = _webLoad
         .then((_) async {
           if (run != _run) return;
           if (!_webPlaylist) {
             _webPlaylist = true;
-            await _player.setAsset(asset);
+            await _player.setAudioSource(source);
           } else {
             await _player.clearAudioSources();
-            await _player.addAudioSource(AudioSource.asset(asset));
+            await _player.addAudioSource(source);
           }
         })
         .timeout(const Duration(seconds: 5));

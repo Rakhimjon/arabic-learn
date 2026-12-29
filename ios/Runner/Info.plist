@@ -29,7 +29,7 @@
 		</dict>
 	</array>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Speaking practice listens while you say the Arabic word.</string>
+	<string>Speaking practice listens while you say the Arabic word, and can record you so that you compare your voice with the model.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
 	<string>Speaking practice checks how you said the Arabic word.</string>
 	<key>CFBundleName</key>

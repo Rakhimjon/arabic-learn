@@ -13,6 +13,7 @@ import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:arabic_learn/presentation/pages/quiz/widgets/speak_write.dart';
+import 'package:arabic_learn/presentation/pages/speak/widgets/hear_yourself.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -31,10 +32,18 @@ class _Speech extends Fake implements SpeechService {
 
   @override
   Future<void> stop() async => stops++;
+
+  final compared = <(String, String)>[];
+
+  @override
+  Future<void> compare(String text, String recording) async =>
+      compared.add((text, recording));
 }
 
 const _tts = MethodChannel('flutter_tts');
 const _stt = MethodChannel('plugin.csdcorp.com/speech_to_text');
+const _record = MethodChannel('com.llfbandit.record/messages');
+const _paths = MethodChannel('plugins.flutter.io/path_provider');
 
 void main() {
   final messenger =
@@ -155,6 +164,75 @@ void main() {
     expect(find.text(Words.micFailed), findsNothing);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 15));
+  });
+
+  group('hear yourself', () {
+    late List<String> calls;
+    late _Speech speech;
+
+    Future<void> open(WidgetTester tester, {bool allowed = true}) async {
+      calls = [];
+      di.registerSingleton<SpeechService>(speech = _Speech());
+      addTearDown(di.reset);
+      messenger
+        ..setMockMethodCallHandler(_paths, (_) async => '/tmp')
+        ..setMockMethodCallHandler(_record, (call) async {
+          calls.add(call.method);
+          return switch (call.method) {
+            'hasPermission' => allowed,
+            'isRecording' =>
+              calls.contains('start') &&
+                  !calls.contains('stop') &&
+                  !calls.contains('cancel'),
+            'stop' => '/tmp/hear_yourself.wav',
+            _ => null,
+          };
+        });
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(body: HearYourself(arabic: 'بيت')),
+        ),
+      );
+      await tester.tap(find.text(Words.recordMe));
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('records, then plays the model and the recording', (
+      tester,
+    ) async {
+      await open(tester);
+      expect(speech.stops, 1, reason: 'the mic hears the app itself');
+      expect(calls, contains('start'));
+      expect(speech.compared, isEmpty);
+      await tester.tap(find.text(Words.recordStop));
+      await tester.pumpAndSettle();
+      expect(speech.compared, [('بيت', '/tmp/hear_yourself.wav')]);
+      await tester.tap(find.text(Words.hearBoth));
+      expect(speech.compared.length, 2);
+      expect(find.text(Words.recordAgain), findsOneWidget);
+    });
+
+    testWidgets('a forgotten recording stops by itself', (tester) async {
+      await open(tester);
+      await tester.pump(const Duration(seconds: 21));
+      await tester.pumpAndSettle();
+      expect(calls, contains('stop'));
+      expect(speech.compared.length, 1);
+    });
+
+    testWidgets('leaving the page turns the mic off', (tester) async {
+      await open(tester);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pumpAndSettle();
+      expect(calls, contains('cancel'));
+      expect(speech.compared, isEmpty);
+    });
+
+    testWidgets('no permission: says so', (tester) async {
+      await open(tester, allowed: false);
+      expect(calls, isNot(contains('start')));
+      expect(find.text(Words.micUnavailable), findsOneWidget);
+    });
   });
 
   group('one try at the mic', () {

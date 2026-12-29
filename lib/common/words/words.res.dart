@@ -45,6 +45,7 @@ abstract class Words {
   static const String finishLesson = 'finish_lesson';
   static const String happenError = 'happen_error';
   static const String hard = 'hard';
+  static const String hearBoth = 'hear_both';
   static const String hideAndSay = 'hide_and_say';
   static const String howSay = 'how_say';
   static const String howWasIt = 'how_was_it';
@@ -109,6 +110,11 @@ abstract class Words {
   static const String questionOf = 'question_of';
   static const String questions = 'questions';
   static const String quiz = 'quiz';
+  static const String recordAgain = 'record_again';
+  static const String recordHint = 'record_hint';
+  static const String recordHintSay = 'record_hint_say';
+  static const String recordMe = 'record_me';
+  static const String recordStop = 'record_stop';
   static const String reset = 'reset';
   static const String resetConfirm = 'reset_confirm';
   static const String resetDesc = 'reset_desc';
