@@ -21,6 +21,13 @@ Research 2026-12-25 (speakdrills.com drills, eunicelabs.com voice fine-tuning, A
   Owner's idea, 2026-12-25: make audio every day within the free limit and let the app play it from a cache. Order: lesson 1 by hand on 2026-12-26; if the cuts are clean, a daily job on the owner's Mac (ask first); once there is too much audio to bundle, host the files and let the app download and cache them on first play (just_audio has LockCachingAudioSource). The app itself must not call Gemini TTS: the 10 requests a day are shared by all users.
   Fine-tuning a voice only makes sense later, with a native speaker's consent and 10–25 minutes of recordings.
 
+Speaking and writing, agreed with the owner on 2026-12-29, one at a time in this order:
+- [x] Notebook task at the end of a lesson, on paper: 5 words copied and written from memory, 3 sentences by ear, 2 sentences of your own; each time goes on to the next words. Built 2026-12-29, tried on the web build. Left: try it on the iPhone.
+- [ ] Hear yourself: record your own voice and play it after the Gemini recording, to compare.
+- [ ] Type in Arabic (web first, then phones): dictation and words typed on a keyboard, checked by the app. Many learners have no Arabic layout, so the page shows its own keys. Paper stays the main way to write.
+- [ ] Swap the word: hear a sentence, see another picture, say the new sentence.
+- [ ] About 78 of the 436 words of Madinah 1 are in no example sentence: write examples, an Arabic speaker checks them.
+
 ## Active plans
 _What we're working toward now. Use `- [ ]` / `- [x]` checklists._
 

@@ -15,6 +15,7 @@ import 'package:arabic_learn/application/device_info/device_info_cubit.dart'
     as _i870;
 import 'package:arabic_learn/application/lesson/lesson_cubit.dart' as _i101;
 import 'package:arabic_learn/application/lessons/lessons_cubit.dart' as _i321;
+import 'package:arabic_learn/application/notebook/notebook_cubit.dart' as _i292;
 import 'package:arabic_learn/application/quiz/quiz_cubit.dart' as _i68;
 import 'package:arabic_learn/application/review/review_cubit.dart' as _i521;
 import 'package:arabic_learn/application/speak/speak_cubit.dart' as _i511;
@@ -59,6 +60,10 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.factory<_i321.LessonsCubit>(
       () => _i321.LessonsCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
+    );
+    gh.factory<_i292.NotebookCubit>(
+      () =>
+          _i292.NotebookCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),
     );
     gh.factory<_i68.QuizCubit>(
       () => _i68.QuizCubit(gh<_i369.ContentFacade>(), gh<_i490.AppCache>()),

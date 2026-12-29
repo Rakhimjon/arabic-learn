@@ -269,6 +269,19 @@ class _Practice extends StatelessWidget {
             trailing: const CupertinoListTileChevron(),
             onTap: () => context.push(RoutesPath.listenOf(lesson.id)),
           ),
+        if (lesson.words.isNotEmpty)
+          CupertinoListTile(
+            leading: const Icon(CupertinoIcons.pencil_outline),
+            title: Text(Words.notebookTask.str),
+            subtitle: Text(Words.notebookTaskDesc.str),
+            additionalInfo: state.notebookTimes == 0
+                ? null
+                : Text(
+                    Words.notebookTimes.tr(args: ['${state.notebookTimes}']),
+                  ),
+            trailing: const CupertinoListTileChevron(),
+            onTap: () => context.push(RoutesPath.notebookOf(lesson.id)),
+          ),
       ],
     );
   }

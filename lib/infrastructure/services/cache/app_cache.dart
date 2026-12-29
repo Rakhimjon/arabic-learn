@@ -119,6 +119,14 @@ class AppCache {
   Future<void> saveLessonStep(int lessonId, int step) =>
       _box.put('step_$lessonId', step);
 
+  /// How many times a lesson's notebook task was finished on this device.
+  int notebookTimes(int lessonId) => _box.get('notebook_$lessonId') ?? 0;
+
+  Future<void> countNotebook(int lessonId) async {
+    await markActiveToday();
+    await _box.put('notebook_$lessonId', notebookTimes(lessonId) + 1);
+  }
+
   /// Online tutor questions asked today, for the daily limit.
   int tutorAsked(DateTime now) {
     final saved = _box.get('tutor_asked') as Map?;
@@ -143,7 +151,8 @@ class AppCache {
     (e) =>
         const {'deck', 'days', 'last_lesson'}.contains(e.key) ||
         '${e.key}'.startsWith('score_') ||
-        '${e.key}'.startsWith('step_'),
+        '${e.key}'.startsWith('step_') ||
+        '${e.key}'.startsWith('notebook_'),
   );
 
   /// Deletes quiz scores and flashcards; theme and language stay.
@@ -153,7 +162,10 @@ class AppCache {
     'days',
     'last_lesson',
     ..._box.keys.where(
-      (k) => '$k'.startsWith('score_') || '$k'.startsWith('step_'),
+      (k) =>
+          '$k'.startsWith('score_') ||
+          '$k'.startsWith('step_') ||
+          '$k'.startsWith('notebook_'),
     ),
   ]);
 

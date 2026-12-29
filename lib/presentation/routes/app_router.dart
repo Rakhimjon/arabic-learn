@@ -8,6 +8,7 @@ import '../pages/lessons/lessons_page.dart';
 import '../pages/main/main_page.dart';
 import '../pages/minutes/minute_page.dart';
 import '../pages/minutes/minutes_page.dart';
+import '../pages/notebook/notebook_page.dart';
 import '../pages/quiz/quiz_page.dart';
 import '../pages/review/review_page.dart';
 import '../pages/settings/settings_page.dart';
@@ -74,6 +75,14 @@ final router = GoRouter(
                   pageBuilder: (_, state) => CupertinoPage(
                     fullscreenDialog: true,
                     child: BookPage(lessonId: _lessonId(state)),
+                  ),
+                ),
+                GoRoute(
+                  path: 'notebook',
+                  parentNavigatorKey: rootNavigatorKey,
+                  pageBuilder: (_, state) => CupertinoPage(
+                    fullscreenDialog: true,
+                    child: NotebookPage(lessonId: _lessonId(state)),
                   ),
                 ),
                 GoRoute(

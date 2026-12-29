@@ -25,7 +25,13 @@ class LessonCubit extends Cubit<LessonState> {
   LessonCubit(this._content, this._cache) : super(const .initial()) {
     _sub = _cache.progressChanges.listen((_) {
       final id = state.lesson?.id;
-      if (id != null) emit(state.copyWith(bestScore: _cache.lessonScore(id)));
+      if (id == null) return;
+      emit(
+        state.copyWith(
+          bestScore: _cache.lessonScore(id),
+          notebookTimes: _cache.notebookTimes(id),
+        ),
+      );
     });
   }
 
@@ -58,6 +64,7 @@ class LessonCubit extends Cubit<LessonState> {
           lesson: value,
           video: video,
           bestScore: _cache.lessonScore(value.id),
+          notebookTimes: _cache.notebookTimes(value.id),
           step: _cache.lessonStep(value.id),
         ),
       ),

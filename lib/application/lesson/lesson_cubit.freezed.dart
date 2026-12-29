@@ -15,7 +15,8 @@ T _$identity<T>(T value) => value;
 mixin _$LessonState {
 
  VarStatus get loadStatus; LessonModel? get lesson; VideoModel? get video;/// Best quiz percent; null when never taken.
- int? get bestScore;/// Open step: words, explanation, examples, practice.
+ int? get bestScore;/// How many times the notebook task was finished.
+ int get notebookTimes;/// Open step: words, explanation, examples, practice.
  int get step;
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
@@ -27,16 +28,16 @@ $LessonStateCopyWith<LessonState> get copyWith => _$LessonStateCopyWithImpl<Less
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.video, video) || other.video == video)&&(identical(other.bestScore, bestScore) || other.bestScore == bestScore)&&(identical(other.step, step) || other.step == step));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LessonState&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.video, video) || other.video == video)&&(identical(other.bestScore, bestScore) || other.bestScore == bestScore)&&(identical(other.notebookTimes, notebookTimes) || other.notebookTimes == notebookTimes)&&(identical(other.step, step) || other.step == step));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,lesson,video,bestScore,step);
+int get hashCode => Object.hash(runtimeType,loadStatus,lesson,video,bestScore,notebookTimes,step);
 
 @override
 String toString() {
-  return 'LessonState(loadStatus: $loadStatus, lesson: $lesson, video: $video, bestScore: $bestScore, step: $step)';
+  return 'LessonState(loadStatus: $loadStatus, lesson: $lesson, video: $video, bestScore: $bestScore, notebookTimes: $notebookTimes, step: $step)';
 }
 
 
@@ -47,7 +48,7 @@ abstract mixin class $LessonStateCopyWith<$Res>  {
   factory $LessonStateCopyWith(LessonState value, $Res Function(LessonState) _then) = _$LessonStateCopyWithImpl;
 @useResult
 $Res call({
- VarStatus loadStatus, LessonModel? lesson, VideoModel? video, int? bestScore, int step
+ VarStatus loadStatus, LessonModel? lesson, VideoModel? video, int? bestScore, int notebookTimes, int step
 });
 
 
@@ -64,13 +65,14 @@ class _$LessonStateCopyWithImpl<$Res>
 
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? video = freezed,Object? bestScore = freezed,Object? step = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? video = freezed,Object? bestScore = freezed,Object? notebookTimes = null,Object? step = null,}) {
   return _then(_self.copyWith(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
 as LessonModel?,video: freezed == video ? _self.video : video // ignore: cast_nullable_to_non_nullable
 as VideoModel?,bestScore: freezed == bestScore ? _self.bestScore : bestScore // ignore: cast_nullable_to_non_nullable
-as int?,step: null == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
+as int?,notebookTimes: null == notebookTimes ? _self.notebookTimes : notebookTimes // ignore: cast_nullable_to_non_nullable
+as int,step: null == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
 as int,
   ));
 }
@@ -180,10 +182,10 @@ return initial(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video,  int? bestScore,  int step)?  initial,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video,  int? bestScore,  int notebookTimes,  int step)?  initial,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.step);case _:
+return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.notebookTimes,_that.step);case _:
   return orElse();
 
 }
@@ -201,10 +203,10 @@ return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.s
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video,  int? bestScore,  int step)  initial,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video,  int? bestScore,  int notebookTimes,  int step)  initial,}) {final _that = this;
 switch (_that) {
 case _Initial():
-return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.step);case _:
+return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.notebookTimes,_that.step);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -221,10 +223,10 @@ return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.s
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video,  int? bestScore,  int step)?  initial,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( VarStatus loadStatus,  LessonModel? lesson,  VideoModel? video,  int? bestScore,  int notebookTimes,  int step)?  initial,}) {final _that = this;
 switch (_that) {
 case _Initial() when initial != null:
-return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.step);case _:
+return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.notebookTimes,_that.step);case _:
   return null;
 
 }
@@ -236,7 +238,7 @@ return initial(_that.loadStatus,_that.lesson,_that.video,_that.bestScore,_that.s
 
 
 class _Initial implements LessonState {
-  const _Initial({this.loadStatus = const VarStatus(), this.lesson, this.video, this.bestScore, this.step = 0});
+  const _Initial({this.loadStatus = const VarStatus(), this.lesson, this.video, this.bestScore, this.notebookTimes = 0, this.step = 0});
   
 
 @override@JsonKey() final  VarStatus loadStatus;
@@ -244,6 +246,8 @@ class _Initial implements LessonState {
 @override final  VideoModel? video;
 /// Best quiz percent; null when never taken.
 @override final  int? bestScore;
+/// How many times the notebook task was finished.
+@override@JsonKey() final  int notebookTimes;
 /// Open step: words, explanation, examples, practice.
 @override@JsonKey() final  int step;
 
@@ -257,16 +261,16 @@ _$InitialCopyWith<_Initial> get copyWith => __$InitialCopyWithImpl<_Initial>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.video, video) || other.video == video)&&(identical(other.bestScore, bestScore) || other.bestScore == bestScore)&&(identical(other.step, step) || other.step == step));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial&&(identical(other.loadStatus, loadStatus) || other.loadStatus == loadStatus)&&(identical(other.lesson, lesson) || other.lesson == lesson)&&(identical(other.video, video) || other.video == video)&&(identical(other.bestScore, bestScore) || other.bestScore == bestScore)&&(identical(other.notebookTimes, notebookTimes) || other.notebookTimes == notebookTimes)&&(identical(other.step, step) || other.step == step));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,loadStatus,lesson,video,bestScore,step);
+int get hashCode => Object.hash(runtimeType,loadStatus,lesson,video,bestScore,notebookTimes,step);
 
 @override
 String toString() {
-  return 'LessonState.initial(loadStatus: $loadStatus, lesson: $lesson, video: $video, bestScore: $bestScore, step: $step)';
+  return 'LessonState.initial(loadStatus: $loadStatus, lesson: $lesson, video: $video, bestScore: $bestScore, notebookTimes: $notebookTimes, step: $step)';
 }
 
 
@@ -277,7 +281,7 @@ abstract mixin class _$InitialCopyWith<$Res> implements $LessonStateCopyWith<$Re
   factory _$InitialCopyWith(_Initial value, $Res Function(_Initial) _then) = __$InitialCopyWithImpl;
 @override @useResult
 $Res call({
- VarStatus loadStatus, LessonModel? lesson, VideoModel? video, int? bestScore, int step
+ VarStatus loadStatus, LessonModel? lesson, VideoModel? video, int? bestScore, int notebookTimes, int step
 });
 
 
@@ -294,13 +298,14 @@ class __$InitialCopyWithImpl<$Res>
 
 /// Create a copy of LessonState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? video = freezed,Object? bestScore = freezed,Object? step = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loadStatus = null,Object? lesson = freezed,Object? video = freezed,Object? bestScore = freezed,Object? notebookTimes = null,Object? step = null,}) {
   return _then(_Initial(
 loadStatus: null == loadStatus ? _self.loadStatus : loadStatus // ignore: cast_nullable_to_non_nullable
 as VarStatus,lesson: freezed == lesson ? _self.lesson : lesson // ignore: cast_nullable_to_non_nullable
 as LessonModel?,video: freezed == video ? _self.video : video // ignore: cast_nullable_to_non_nullable
 as VideoModel?,bestScore: freezed == bestScore ? _self.bestScore : bestScore // ignore: cast_nullable_to_non_nullable
-as int?,step: null == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
+as int?,notebookTimes: null == notebookTimes ? _self.notebookTimes : notebookTimes // ignore: cast_nullable_to_non_nullable
+as int,step: null == step ? _self.step : step // ignore: cast_nullable_to_non_nullable
 as int,
   ));
 }
