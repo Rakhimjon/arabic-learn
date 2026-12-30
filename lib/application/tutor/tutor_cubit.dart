@@ -207,6 +207,10 @@ class TutorCubit extends Cubit<TutorState> {
       }
       if (session != _session || isClosed) return;
       if (answer.isEmpty) throw StateError('Empty answer');
+      // A role-play's first line is sent by the app, not by the learner.
+      if (state.scene == null || history.length > 1) {
+        await _cache.logToday(.tutor);
+      }
       // Answers in Arabic are meant to be heard, like a teacher talking.
       // The notes after a role-play are not: they also quote the mistakes.
       final spoken = answer

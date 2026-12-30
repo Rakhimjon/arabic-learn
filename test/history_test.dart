@@ -28,8 +28,9 @@ import 'package:arabic_learn/infrastructure/services/cache/cache_service.dart';
 import 'package:arabic_learn/presentation/pages/history/history_page.dart';
 import 'package:dartz/dartz.dart' show Either, left, right;
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart' show Builder, MaterialApp;
+import 'package:flutter/material.dart' show Builder, MaterialApp, Text;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
 import 'package:hive_ce/hive.dart';
 
 class _Service extends Fake implements CacheService {
@@ -134,6 +135,22 @@ void main() {
     expect([for (final d in days) d.items.length], [0, 1, 0]);
   });
 
+  test('only the newest result of a lesson asks to repeat it', () {
+    final days = historyOf([], {
+      '20270103': {'quiz_1': 100, 'quiz_2': 79, 'review': 3},
+      '20270102': {'quiz_1': 60, 'quiz_2': 90, 'listening_1': 50},
+      '20270101': {'listening_1': 40},
+    });
+    expect(
+      [
+        for (final (i, day) in days.indexed)
+          for (final item in day.items)
+            if (needsRepeat(days, i, item)) (i, item.kind, item.lessonId),
+      ],
+      [(0, HistoryKind.quiz, 2), (1, HistoryKind.listening, 1)],
+    );
+  });
+
   test('history comes over from another device, and reset clears it', () async {
     await cache.logToday(.review);
     await cache.importProgress(
@@ -217,10 +234,22 @@ void main() {
             'typing_1': 1,
             'review': 12,
             'speak': 10,
+            'tutor': 4,
           },
         },
       }),
     );
+    final router = GoRouter(
+      routes: [
+        GoRoute(path: '/', builder: (_, _) => const HistoryPage()),
+        for (final page in ['lessons', 'minutes'])
+          GoRoute(
+            path: '/$page/:id',
+            builder: (_, state) => Text(state.uri.path),
+          ),
+      ],
+    );
+    addTearDown(router.dispose);
     await tester.pumpWidget(
       EasyLocalization(
         path: 'assets/tr',
@@ -229,12 +258,12 @@ void main() {
         saveLocale: false,
         assetLoader: const _Texts(),
         child: Builder(
-          builder: (context) => MaterialApp(
+          builder: (context) => MaterialApp.router(
             theme: AppTheme.theme(.light),
             localizationsDelegates: context.localizationDelegates,
             supportedLocales: context.supportedLocales,
             locale: context.locale,
-            home: const HistoryPage(),
+            routerConfig: router,
           ),
         ),
       ),
@@ -254,9 +283,21 @@ void main() {
       '2 marta',
       '12 ta karta',
       '10 marta',
+      '4 marta',
+      'Qayta ishlang',
       'Bu kuni mashq qilgansiz',
     ]) {
       expect(find.text(text), findsOneWidget, reason: text);
+    }
+    for (final (row, page) in [
+      ('Madinah Book 2 · 3-dars', '/lessons/203'),
+      ('Men kimman?', '/minutes/9001'),
+    ]) {
+      await tester.tap(find.text(row));
+      await tester.pumpAndSettle();
+      expect(find.text(page), findsOneWidget);
+      router.pop();
+      await tester.pumpAndSettle();
     }
   });
 }

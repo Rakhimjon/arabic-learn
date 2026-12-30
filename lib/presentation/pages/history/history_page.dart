@@ -18,7 +18,9 @@ import 'package:arabic_learn/domain/models/progress/history.dart';
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../routes/routes_path.dart';
 import '../../widgets/ios_page.dart';
 
 class HistoryPage extends StatefulWidget {
@@ -74,7 +76,7 @@ class _HistoryPageState extends State<HistoryPage> {
             }
             return SliverList.builder(
               itemCount: days.length,
-              itemBuilder: (context, i) => _day(context, days[i]),
+              itemBuilder: (context, i) => _day(context, days, i),
             );
           },
         ),
@@ -82,22 +84,25 @@ class _HistoryPageState extends State<HistoryPage> {
     );
   }
 
-  Widget _day(BuildContext context, HistoryDay day) =>
+  Widget _day(BuildContext context, List<HistoryDay> days, int i) =>
       CupertinoListSection.insetGrouped(
         header: SectionHeader(
-          DateFormat.yMMMMEEEEd(context.locale.languageCode).format(day.day),
+          DateFormat.yMMMMEEEEd(
+            context.locale.languageCode,
+          ).format(days[i].day),
         ),
         children: [
-          if (day.items.isEmpty)
+          if (days[i].items.isEmpty)
             CupertinoListTile(
               leading: const Icon(CupertinoIcons.checkmark_circle),
               title: Text(Words.historyPractised.str),
             ),
-          for (final item in day.items) _row(context, item),
+          for (final item in days[i].items)
+            _row(context, item, repeat: needsRepeat(days, i, item)),
         ],
       );
 
-  Widget _row(BuildContext context, HistoryItem item) {
+  Widget _row(BuildContext context, HistoryItem item, {required bool repeat}) {
     final text = _texts.where((t) => t.id == item.lessonId).firstOrNull;
     final (icon, title) = switch (item.kind) {
       .quiz when text != null => (
@@ -110,6 +115,7 @@ class _HistoryPageState extends State<HistoryPage> {
       .typing => (CupertinoIcons.keyboard, Words.typingTask),
       .review => (CupertinoIcons.rectangle_on_rectangle_angled, Words.review),
       .speak => (CupertinoIcons.mic, Words.speak),
+      .tutor => (CupertinoIcons.chat_bubble_2, Words.tutor),
     };
     final place =
         text?.topicIn(context.locale.languageCode) ?? _lesson(item.lessonId);
@@ -117,12 +123,32 @@ class _HistoryPageState extends State<HistoryPage> {
       leading: Icon(icon),
       title: Text(title.str),
       subtitle: place == null ? null : Text(place),
-      additionalInfo: Text(
-        item.kind.isPercent
-            ? '${item.value}%'
-            : (item.kind == .review ? Words.historyCards : Words.notebookTimes)
-                  .tr(args: ['${item.value}']),
+      additionalInfo: Column(
+        crossAxisAlignment: .end,
+        children: [
+          Text(
+            item.kind.isPercent
+                ? '${item.value}%'
+                : (item.kind == .review
+                          ? Words.historyCards
+                          : Words.notebookTimes)
+                      .tr(args: ['${item.value}']),
+          ),
+          if (repeat)
+            Text(
+              Words.historyRepeat.str,
+              style: TextStyle(fontSize: 12, color: context.appColors.error),
+            ),
+        ],
       ),
+      trailing: place == null ? null : const CupertinoListTileChevron(),
+      onTap: place == null
+          ? null
+          : () => context.push(
+              text == null
+                  ? RoutesPath.lessonOf(item.lessonId!)
+                  : RoutesPath.minuteOf(text.id),
+            ),
     );
   }
 

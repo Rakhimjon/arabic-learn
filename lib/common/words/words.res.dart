@@ -54,6 +54,7 @@ abstract class Words {
   static const String historyEmpty = 'history_empty';
   static const String historyEmptyDesc = 'history_empty_desc';
   static const String historyPractised = 'history_practised';
+  static const String historyRepeat = 'history_repeat';
   static const String howSay = 'how_say';
   static const String howWasIt = 'how_was_it';
   static const String inNotebook = 'in_notebook';

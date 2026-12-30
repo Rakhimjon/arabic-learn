@@ -7,6 +7,8 @@
 //  What the learner did on each day, read from the daily logs.
 //
 
+import 'progress.dart';
+
 /// The names are saved in the logs: do not rename them.
 enum HistoryKind {
   quiz,
@@ -14,7 +16,8 @@ enum HistoryKind {
   notebook,
   typing,
   review,
-  speak;
+  speak,
+  tutor;
 
   /// Key in a day's log: "quiz_3" for a lesson, "review" without one.
   String key([int? lessonId]) => lessonId == null ? name : '${name}_$lessonId';
@@ -40,6 +43,16 @@ List<HistoryDay> historyOf(Iterable<int> days, Map<String, Map> logs) => [
       items: _itemsOf(logs['$key'] ?? const {}),
     ),
 ];
+
+/// Whether [item] of day number [day] in [days] is below the pass mark and
+/// still the newest result there: a later try replaces it.
+bool needsRepeat(List<HistoryDay> days, int day, HistoryItem item) =>
+    item.kind.isPercent &&
+    !Progress.passed(item.value) &&
+    !days
+        .take(day)
+        .expand((d) => d.items)
+        .any((i) => i.kind == item.kind && i.lessonId == item.lessonId);
 
 List<HistoryItem> _itemsOf(Map log) => [
   for (final kind in HistoryKind.values)

@@ -13,6 +13,7 @@ import 'dart:async';
 import 'package:arabic_learn/application/tutor/tutor_cubit.dart';
 import 'package:arabic_learn/domain/facades/content_facade.dart';
 import 'package:arabic_learn/domain/models/content/lesson_model.dart';
+import 'package:arabic_learn/domain/models/progress/history.dart';
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:arabic_learn/infrastructure/services/sync/sync_service.dart';
@@ -61,6 +62,15 @@ class _Content extends Fake implements ContentFacade {
 }
 
 class _Cache extends Fake implements AppCache {
+  final logged = <HistoryKind>[];
+
+  @override
+  Future<void> logToday(
+    HistoryKind kind, {
+    int? lessonId,
+    int? percent,
+  }) async => logged.add(kind);
+
   @override
   int? get lastLessonId => 1;
 
@@ -94,11 +104,13 @@ void main() {
   late _Tutor tutor;
   late _Speech speech;
   late TutorCubit cubit;
+  late _Cache cache;
 
   setUp(() async {
     tutor = _Tutor();
     speech = _Speech();
-    cubit = TutorCubit(tutor, _Content(), _Cache(), speech, _Sync());
+    cache = _Cache();
+    cubit = TutorCubit(tutor, _Content(), cache, speech, _Sync());
     await cubit.init('Uzbek');
   });
 
@@ -143,6 +155,18 @@ void main() {
   test('a normal chat in the app language is not read aloud', () async {
     await cubit.ask('Salom');
     expect(speech.spoken, isEmpty);
+  });
+
+  test('the history counts answered questions of the learner', () async {
+    await cubit.startScene(.bookshop);
+    expect(cache.logged, isEmpty, reason: 'the app sent the greeting');
+    await cubit.ask('بِكَمْ هٰذَا؟');
+    await cubit.newChat();
+    await cubit.ask('Salom');
+    expect(cache.logged, [HistoryKind.tutor, HistoryKind.tutor]);
+    tutor.answer = '';
+    await cubit.ask('Salom');
+    expect(cache.logged, hasLength(2));
   });
 
   testWidgets('a hanging network ends in a notice, not a locked chat', (
