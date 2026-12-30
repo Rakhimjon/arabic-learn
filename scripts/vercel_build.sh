@@ -3,7 +3,7 @@
 # Keep FLUTTER_VERSION equal to the version used for development.
 set -euo pipefail
 
-FLUTTER_VERSION="3.50.2"
+FLUTTER_VERSION="3.47.0"
 FLUTTER_DIR="${FLUTTER_DIR:-$HOME/flutter}"
 
 if [ ! -x "$FLUTTER_DIR/bin/flutter" ]; then
