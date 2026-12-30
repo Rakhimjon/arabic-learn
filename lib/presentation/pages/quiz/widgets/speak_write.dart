@@ -230,6 +230,7 @@ class _SpeakerState extends State<Speaker> {
                       : CupertinoIcons.mic_fill,
                   size: 40,
                   color: listening ? c.error : c.primary,
+                  semanticLabel: listening ? Words.stop.str : Words.speak.str,
                 ),
               ),
             ),

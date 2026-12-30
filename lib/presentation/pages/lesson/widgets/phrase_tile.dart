@@ -24,43 +24,47 @@ class PhraseTile extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: const .fromLTRB(8, 6, 16, 6),
-    child: Row(
-      children: [
-        ListenButton(arabic: arabic),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: .end,
-            children: [
-              ArabicText(arabic, size: 26),
-              if (plural != null)
-                Wrap(
-                  spacing: 6,
-                  crossAxisAlignment: .center,
-                  alignment: .end,
-                  children: [
-                    ListenButton(arabic: plural!, size: 18),
-                    Text(
-                      Words.plural.str,
-                      style: context.textStyles.secondary,
-                    ),
-                    ArabicText(plural!, size: 20),
-                  ],
+  // One element per word for a screen reader, not the whole list as one.
+  Widget build(BuildContext context) => Semantics(
+    container: true,
+    child: Padding(
+      padding: const .fromLTRB(8, 6, 16, 6),
+      child: Row(
+        children: [
+          ListenButton(arabic: arabic),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: .end,
+              children: [
+                ArabicText(arabic, size: 26),
+                if (plural != null)
+                  Wrap(
+                    spacing: 6,
+                    crossAxisAlignment: .center,
+                    alignment: .end,
+                    children: [
+                      ListenButton(arabic: plural!, size: 18),
+                      Text(
+                        Words.plural.str,
+                        style: context.textStyles.secondary,
+                      ),
+                      ArabicText(plural!, size: 20),
+                    ],
+                  ),
+                Text(
+                  meaning,
+                  textAlign: .right,
+                  style: context.textStyles.secondary,
                 ),
-              Text(
-                meaning,
-                textAlign: .right,
-                style: context.textStyles.secondary,
-              ),
-            ],
+              ],
+            ),
           ),
-        ),
-        if (image != null) ...[
-          const SizedBox(width: 12),
-          WordPicture(image!, size: 52),
+          if (image != null) ...[
+            const SizedBox(width: 12),
+            WordPicture(image!, size: 52),
+          ],
         ],
-      ],
+      ),
     ),
   );
 }

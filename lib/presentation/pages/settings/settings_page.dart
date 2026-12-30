@@ -137,25 +137,28 @@ class _Segmented<T extends Object> extends StatelessWidget {
     padding: const .symmetric(horizontal: 16, vertical: 10),
     child: SizedBox(
       width: double.infinity,
-      child: CupertinoSlidingSegmentedControl<T>(
-        groupValue: value,
-        onValueChanged: (v) => v == null ? null : onChanged(v),
-        children: {
-          for (final e in items.entries)
-            e.key: Padding(
-              padding: const .symmetric(vertical: 6),
-              child: Row(
-                mainAxisAlignment: .center,
-                children: [
-                  if (e.value.$1 != null) ...[
-                    Icon(e.value.$1, size: 16),
-                    const SizedBox(width: 4),
+      // One size for every text setting, as on iOS.
+      child: MediaQuery.withNoTextScaling(
+        child: CupertinoSlidingSegmentedControl<T>(
+          groupValue: value,
+          onValueChanged: (v) => v == null ? null : onChanged(v),
+          children: {
+            for (final e in items.entries)
+              e.key: Padding(
+                padding: const .symmetric(vertical: 6),
+                child: Row(
+                  mainAxisAlignment: .center,
+                  children: [
+                    if (e.value.$1 != null) ...[
+                      Icon(e.value.$1, size: 16),
+                      const SizedBox(width: 4),
+                    ],
+                    Flexible(child: Text(e.value.$2, overflow: .ellipsis)),
                   ],
-                  Flexible(child: Text(e.value.$2, overflow: .ellipsis)),
-                ],
+                ),
               ),
-            ),
-        },
+          },
+        ),
       ),
     ),
   );

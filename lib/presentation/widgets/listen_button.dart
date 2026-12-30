@@ -10,17 +10,19 @@ class ListenButton extends StatelessWidget {
   const ListenButton({super.key, required this.arabic, this.size = 24});
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    label: Words.listen.str,
-    button: true,
-    // Tap: normal speed. Press and hold: slower, to catch every sound.
-    child: GestureDetector(
-      onLongPress: () => _listen(context, slower: true),
-      child: CupertinoButton(
-        padding: const .all(8),
-        minimumSize: const Size.square(44),
-        onPressed: () => _listen(context),
-        child: Icon(CupertinoIcons.speaker_2_fill, size: size),
+  // Tap: normal speed. Press and hold: slower, to catch every sound.
+  Widget build(BuildContext context) => GestureDetector(
+    onLongPress: () => _listen(context, slower: true),
+    child: CupertinoButton(
+      padding: const .all(8),
+      minimumSize: const Size.square(44),
+      onPressed: () => _listen(context),
+      // The label goes on the icon: around the button it would be a separate
+      // element, and the part that reacts to a tap would have no name.
+      child: Icon(
+        CupertinoIcons.speaker_2_fill,
+        size: size,
+        semanticLabel: '${Words.listen.str}: $arabic',
       ),
     ),
   );

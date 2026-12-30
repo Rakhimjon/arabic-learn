@@ -82,7 +82,11 @@ class IosPage extends StatelessWidget {
                 // In landscape Flutter keeps the first title as the middle one;
                 // a new key rebuilds the bar when the title arrives after loading.
                 key: ValueKey(title),
-                largeTitle: Text(title),
+                // Large text: a long title gets smaller instead of being cut.
+                largeTitle: Padding(
+                  padding: const EdgeInsetsDirectional.only(end: 16),
+                  child: FittedBox(fit: .scaleDown, child: Text(title)),
+                ),
                 leading: leading,
                 trailing: trailing,
               )

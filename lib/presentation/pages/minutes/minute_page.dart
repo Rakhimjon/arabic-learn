@@ -9,6 +9,7 @@
 //
 
 import 'package:arabic_learn/application/var_status.dart';
+import 'package:arabic_learn/common/extensions/mediaquery_extensions.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
@@ -19,6 +20,7 @@ import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
 import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/semantics.dart';
 
 import '../../widgets/arabic_text.dart';
 import '../../widgets/ios_page.dart';
@@ -123,6 +125,18 @@ class _MinutePageState extends State<MinutePage> {
     if (_picked.containsKey(question)) return;
     setState(() => _picked[question] = option);
     final quiz = _text!.quiz;
+    final q = quiz[question];
+    final options = context.locale.languageCode == 'uz'
+        ? q.optionsUz!
+        : q.options;
+    // The result shows only as an icon: say it to a screen reader user.
+    SemanticsService.sendAnnouncement(
+      View.of(context),
+      option == q.answerIndex
+          ? Words.correct.str
+          : Words.rightAnswerIs.tr(args: [options[q.answerIndex]]),
+      .ltr,
+    );
     if (_picked.length < quiz.length) return;
     final right = _picked.entries
         .where((e) => quiz[e.key].answerIndex == e.value)
@@ -167,6 +181,37 @@ class _MinutePageState extends State<MinutePage> {
 
   Widget _player(MinuteModel text) {
     final line = _line;
+    final play = CupertinoButton.filled(
+      onPressed: line == null ? _play : _stop,
+      child: Row(
+        mainAxisAlignment: .center,
+        children: [
+          Icon(
+            line == null ? CupertinoIcons.play_fill : CupertinoIcons.stop_fill,
+          ),
+          const SizedBox(width: 8),
+          Flexible(
+            child: Text(line == null ? Words.listen.str : Words.stop.str),
+          ),
+        ],
+      ),
+    );
+    // Merged: the switch takes its name from the text.
+    final slow = MergeSemantics(
+      child: Row(
+        mainAxisAlignment: .center,
+        mainAxisSize: .min,
+        children: [
+          Text(Words.slow.str),
+          const SizedBox(width: 6),
+          // Takes effect from the next sentence.
+          CupertinoSwitch(
+            value: _slow,
+            onChanged: (v) => setState(() => _slow = v),
+          ),
+        ],
+      ),
+    );
     return CupertinoListSection.insetGrouped(
       footer: SectionFooter(Words.minuteHint.str),
       children: [
@@ -189,37 +234,19 @@ class _MinutePageState extends State<MinutePage> {
                 ),
               ),
               const SizedBox(height: 12),
-              Row(
-                children: [
-                  Expanded(
-                    child: CupertinoButton.filled(
-                      onPressed: line == null ? _play : _stop,
-                      child: Row(
-                        mainAxisAlignment: .center,
-                        children: [
-                          Icon(
-                            line == null
-                                ? CupertinoIcons.play_fill
-                                : CupertinoIcons.stop_fill,
-                          ),
-                          const SizedBox(width: 8),
-                          Text(
-                            line == null ? Words.listen.str : Words.stop.str,
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 16),
-                  Text(Words.slow.str),
-                  const SizedBox(width: 6),
-                  // Takes effect from the next sentence.
-                  CupertinoSwitch(
-                    value: _slow,
-                    onChanged: (v) => setState(() => _slow = v),
-                  ),
-                ],
-              ),
+              // Large text: one under the other.
+              if (context.isLargeText) ...[
+                play,
+                const SizedBox(height: 12),
+                slow,
+              ] else
+                Row(
+                  children: [
+                    Expanded(child: play),
+                    const SizedBox(width: 16),
+                    slow,
+                  ],
+                ),
               const SizedBox(height: 16),
               CupertinoSlidingSegmentedControl<_Show>(
                 groupValue: _show,
@@ -294,18 +321,20 @@ class _Question extends StatelessWidget {
       children: [
         for (final (i, option) in options.indexed)
           CupertinoListTile(
-            title: Text(option),
+            title: Text(option, maxLines: 4),
             trailing: picked == null
                 ? null
                 : i == question.answerIndex
                 ? Icon(
                     CupertinoIcons.checkmark_circle_fill,
                     color: context.appColors.success,
+                    semanticLabel: Words.correct.str,
                   )
                 : i == picked
                 ? Icon(
                     CupertinoIcons.xmark_circle_fill,
                     color: context.appColors.error,
+                    semanticLabel: Words.wrong.str,
                   )
                 : null,
             onTap: picked == null ? () => onPick(i) : null,

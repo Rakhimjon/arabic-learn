@@ -43,7 +43,10 @@ class TutorPage extends StatelessWidget {
                 ? CupertinoButton(
                     padding: .zero,
                     onPressed: context.read<TutorCubit>().newChat,
-                    child: const Icon(CupertinoIcons.square_pencil),
+                    child: Icon(
+                      CupertinoIcons.square_pencil,
+                      semanticLabel: Words.newChat.str,
+                    ),
                   )
                 : null,
           ),
@@ -78,7 +81,7 @@ class _Setup extends StatelessWidget {
     final cubit = context.read<TutorCubit>();
     final c = context.appColors;
     return Center(
-      child: Padding(
+      child: SingleChildScrollView(
         padding: const .all(32),
         child: Column(
           mainAxisSize: .min,
@@ -325,8 +328,8 @@ class _ChatState extends State<_Chat> {
                                   vertical: 10,
                                 ),
                                 leading: Icon(s.icon),
-                                title: Text(s.title),
-                                subtitle: Text(s.goalText, maxLines: 2),
+                                title: Text(s.title, maxLines: 3),
+                                subtitle: Text(s.goalText, maxLines: 6),
                                 trailing: const CupertinoListTileChevron(),
                                 onTap: () => cubit.startScene(s),
                               ),
@@ -368,20 +371,19 @@ class _ChatState extends State<_Chat> {
           child: Row(
             crossAxisAlignment: .end,
             children: [
-              Semantics(
-                label: Words.tutorSpeak.str,
-                button: true,
-                child: CupertinoButton(
-                  padding: const .only(right: 6, bottom: 2),
-                  minimumSize: const Size(36, 36),
-                  onPressed: state.isAnswering ? null : _toggleMic,
-                  child: Icon(
-                    _listening
-                        ? CupertinoIcons.mic_circle_fill
-                        : CupertinoIcons.mic,
-                    size: 30,
-                    color: _listening ? c.error : c.primary,
-                  ),
+              CupertinoButton(
+                padding: const .only(right: 6, bottom: 2),
+                minimumSize: const Size(36, 36),
+                onPressed: state.isAnswering ? null : _toggleMic,
+                child: Icon(
+                  _listening
+                      ? CupertinoIcons.mic_circle_fill
+                      : CupertinoIcons.mic,
+                  size: 30,
+                  color: _listening ? c.error : c.primary,
+                  semanticLabel: _listening
+                      ? Words.stop.str
+                      : Words.tutorSpeak.str,
                 ),
               ),
               Expanded(
@@ -411,6 +413,7 @@ class _ChatState extends State<_Chat> {
                   CupertinoIcons.arrow_up_circle_fill,
                   size: 34,
                   color: state.isAnswering ? c.border : c.primary,
+                  semanticLabel: Words.send.str,
                 ),
               ),
             ],

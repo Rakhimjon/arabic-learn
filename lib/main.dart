@@ -72,6 +72,7 @@ class MyApp extends StatelessWidget {
       routerConfig: router,
       builder: (context, child) => GestureDetector(
         // hide keyboard
+        excludeFromSemantics: true,
         onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
         behavior: HitTestBehavior.translucent,
         // Full window; IosPage keeps the content itself to a readable width.

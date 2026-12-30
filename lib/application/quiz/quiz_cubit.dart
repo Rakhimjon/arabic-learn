@@ -10,6 +10,7 @@
 //  Listening mode is Arabic only: hear and pick, no translation.
 //
 
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:bloc/bloc.dart';
@@ -36,9 +37,19 @@ class QuizCubit extends Cubit<QuizState> {
   /// All word picture names, for wrong picture options in listening mode.
   var _pictures = const <String>[];
 
+  /// What each picture shows, in Uzbek.
+  var _picturesUz = const <String, String>{};
+
   Future<void> load(int lessonId, String lang, {bool listening = false}) async {
     emit(state.copyWith(loadStatus: .loading()));
-    if (listening && _pictures.isEmpty) _pictures = await _pictureNames();
+    if (listening && _pictures.isEmpty) {
+      _pictures = await _pictureNames();
+      _picturesUz = Map.from(
+        jsonDecode(
+          await rootBundle.loadString('assets/content/pictures_uz.json'),
+        ),
+      );
+    }
     final result = await _content.lesson(lessonId);
     if (isClosed) return;
     result.fold(
@@ -68,6 +79,11 @@ class QuizCubit extends Cubit<QuizState> {
           a.substring(folder.length, a.length - 4),
     ];
   }
+
+  /// Name of a picture for a screen reader; the file names are English.
+  String pictureLabel(String picture, String lang) =>
+      (lang == 'uz' ? _picturesUz[picture] : null) ??
+      picture.replaceAll('_', ' ');
 
   void answer(int option) {
     final q = state.question;

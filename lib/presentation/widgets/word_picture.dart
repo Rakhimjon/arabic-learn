@@ -28,6 +28,8 @@ class _WordPictureState extends State<WordPicture> {
 
   @override
   Widget build(BuildContext context) => GestureDetector(
+    // Only a bounce: a screen reader would find a button without a name.
+    excludeFromSemantics: true,
     onTap: () => setState(() => _taps++),
     child: PopIn(
       // A new key on each tap plays the pop again.

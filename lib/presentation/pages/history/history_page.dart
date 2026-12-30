@@ -121,8 +121,8 @@ class _HistoryPageState extends State<HistoryPage> {
         text?.topicIn(context.locale.languageCode) ?? _lesson(item.lessonId);
     return CupertinoListTile(
       leading: Icon(icon),
-      title: Text(title.str),
-      subtitle: place == null ? null : Text(place),
+      title: Text(title.str, maxLines: 3),
+      subtitle: place == null ? null : Text(place, maxLines: 3),
       additionalInfo: Column(
         crossAxisAlignment: .end,
         children: [

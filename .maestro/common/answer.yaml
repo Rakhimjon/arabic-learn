@@ -1,0 +1,51 @@
+# Answers the quiz question on screen correctly and goes to the next one.
+appId: uz.arabiclearn.arabicLearn
+---
+- copyTextFrom: "[0-9]+ / [0-9]+\n.*"
+- runScript: lesson1.js
+- runFlow:
+    when:
+      true: ${output.kind == 'listen'}
+    commands:
+      # The button says which word it plays.
+      - copyTextFrom: "Tinglash: .*"
+      - tapOn: "${maestro.copiedText.replace('Tinglash: ', '')}"
+- runFlow:
+    when:
+      true: ${output.kind == 'pick'}
+    commands:
+      - tapOn: ${output.answer}
+- runFlow:
+    when:
+      true: ${output.kind == 'build'}
+    commands:
+      - evalScript: ${output.tile = 0}
+      - repeat:
+          while:
+            true: ${output.tile < output.tiles.length}
+          commands:
+            - tapOn: ${output.tiles[output.tile]}
+            - evalScript: ${output.tile = output.tile + 1}
+      - tapOn: "Tekshirish"
+- runFlow:
+    when:
+      true: ${output.kind == 'write'}
+    commands:
+      - scrollUntilVisible:
+          element: "Solishtirish"
+      - tapOn: "Solishtirish"
+      - tapOn: "To'g'ri yozdim"
+# A test cannot speak: this drops the question.
+- runFlow:
+    when:
+      true: ${output.kind == 'speak'}
+    commands:
+      - tapOn: "Hozir gapira olmayman"
+- runFlow:
+    when:
+      true: ${output.kind != 'speak'}
+    commands:
+      - scrollUntilVisible:
+          element: "Keyingisi|Natijani ko'rish"
+      - assertVisible: ".*To'g'ri!.*"
+      - tapOn: "Keyingisi|Natijani ko'rish"

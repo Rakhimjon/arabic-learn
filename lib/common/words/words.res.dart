@@ -144,6 +144,7 @@ abstract class Words {
   static const String scenes = 'scenes';
   static const String scenesFooter = 'scenes_footer';
   static const String seeScore = 'see_score';
+  static const String send = 'send';
   static const String settings = 'settings';
   static const String showAnswer = 'show_answer';
   static const String showText = 'show_text';
@@ -217,6 +218,7 @@ abstract class Words {
   static const String watchVideo = 'watch_video';
   static const String whatMeans = 'what_means';
   static const String writeWord = 'write_word';
+  static const String wrong = 'wrong';
   static const String wroteRight = 'wrote_right';
   static const String wroteWrong = 'wrote_wrong';
   static const String yes = 'yes';

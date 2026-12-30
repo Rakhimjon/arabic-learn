@@ -27,6 +27,9 @@ extension MediaQueryExtensions on BuildContext {
       MediaQuery.of(this).size.width >= 768 &&
       MediaQuery.of(this).size.width < 1024;
 
+  /// The learner chose a large text size on the phone.
+  bool get isLargeText => MediaQuery.textScalerOf(this).scale(10) > 13;
+
   bool get isDesktop => MediaQuery.of(this).size.width >= 1024;
 
   Orientation get orientation => MediaQuery.of(this).orientation;

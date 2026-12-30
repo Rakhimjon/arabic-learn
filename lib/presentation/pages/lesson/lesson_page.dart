@@ -71,26 +71,27 @@ class _Steps extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
     padding: const .fromLTRB(16, 4, 16, 0),
-    child: CupertinoSlidingSegmentedControl<int>(
-      groupValue: step,
-      onValueChanged: (v) => _go(context, v!),
-      children: {
-        for (final (i, key) in [
-          Words.newWords,
-          Words.explanation,
-          Words.examples,
-          Words.practice,
-        ].indexed)
-          i: Padding(
-            padding: const .symmetric(vertical: 6),
-            child: Text(
-              key.str,
-              maxLines: 1,
-              overflow: .ellipsis,
-              style: const TextStyle(fontSize: 13),
+    // One size for every text setting, as on iOS; a long name shrinks to fit.
+    child: MediaQuery.withNoTextScaling(
+      child: CupertinoSlidingSegmentedControl<int>(
+        groupValue: step,
+        onValueChanged: (v) => _go(context, v!),
+        children: {
+          for (final (i, key) in [
+            Words.newWords,
+            Words.explanation,
+            Words.examples,
+            Words.practice,
+          ].indexed)
+            i: Padding(
+              padding: const .symmetric(horizontal: 2, vertical: 6),
+              child: FittedBox(
+                fit: .scaleDown,
+                child: Text(key.str, style: const TextStyle(fontSize: 13)),
+              ),
             ),
-          ),
-      },
+        },
+      ),
     ),
   );
 }
@@ -220,11 +221,15 @@ class _Header extends StatelessWidget {
         ),
       ),
       if (lesson.hasBookPages)
-        CupertinoListTile(
-          leading: const Icon(CupertinoIcons.book),
-          title: Text(Words.bookPages.str),
-          trailing: const CupertinoListTileChevron(),
-          onTap: () => context.push(RoutesPath.bookOf(lesson.id)),
+        // Its own element for a screen reader, apart from the title above.
+        Semantics(
+          container: true,
+          child: CupertinoListTile(
+            leading: const Icon(CupertinoIcons.book),
+            title: Text(Words.bookPages.str, maxLines: 3),
+            trailing: const CupertinoListTileChevron(),
+            onTap: () => context.push(RoutesPath.bookOf(lesson.id)),
+          ),
         ),
     ],
   );
@@ -245,17 +250,19 @@ class _Practice extends StatelessWidget {
       children: [
         if (video != null)
           CupertinoListTile(
+            padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
             leading: const Icon(CupertinoIcons.play_rectangle_fill),
-            title: Text(Words.watchVideo.str),
+            title: Text(Words.watchVideo.str, maxLines: 3),
             subtitle: Text(video.teacher),
             trailing: const CupertinoListTileChevron(),
             onTap: () => launchUrl(video.watchUrl),
           ),
         if (lesson.quiz.isNotEmpty || lesson.words.length >= 2)
           CupertinoListTile(
+            padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
             leading: const Icon(CupertinoIcons.checkmark_seal_fill),
-            title: Text(Words.startQuiz.str),
-            additionalInfo: state.bestScore == null
+            title: Text(Words.startQuiz.str, maxLines: 3),
+            subtitle: state.bestScore == null
                 ? null
                 : Text(Words.bestScore.tr(args: ['${state.bestScore}'])),
             trailing: const CupertinoListTileChevron(),
@@ -263,17 +270,19 @@ class _Practice extends StatelessWidget {
           ),
         if (lesson.words.length >= 2)
           CupertinoListTile(
+            padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
             leading: const Icon(CupertinoIcons.ear),
-            title: Text(Words.listeningPractice.str),
-            subtitle: Text(Words.listeningPracticeDesc.str),
+            title: Text(Words.listeningPractice.str, maxLines: 3),
+            subtitle: Text(Words.listeningPracticeDesc.str, maxLines: 3),
             trailing: const CupertinoListTileChevron(),
             onTap: () => context.push(RoutesPath.listenOf(lesson.id)),
           ),
         if (lesson.words.isNotEmpty)
           CupertinoListTile(
+            padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
             leading: const Icon(CupertinoIcons.pencil_outline),
-            title: Text(Words.notebookTask.str),
-            subtitle: Text(Words.notebookTaskDesc.str),
+            title: Text(Words.notebookTask.str, maxLines: 3),
+            subtitle: Text(Words.notebookTaskDesc.str, maxLines: 3),
             additionalInfo: state.notebookTimes == 0
                 ? null
                 : Text(
@@ -284,9 +293,10 @@ class _Practice extends StatelessWidget {
           ),
         if (lesson.words.isNotEmpty)
           CupertinoListTile(
+            padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
             leading: const Icon(CupertinoIcons.keyboard),
-            title: Text(Words.typingTask.str),
-            subtitle: Text(Words.typingTaskDesc.str),
+            title: Text(Words.typingTask.str, maxLines: 3),
+            subtitle: Text(Words.typingTaskDesc.str, maxLines: 3),
             additionalInfo: state.typingTimes == 0
                 ? null
                 : Text(Words.notebookTimes.tr(args: ['${state.typingTimes}'])),

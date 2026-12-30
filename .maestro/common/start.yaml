@@ -1,0 +1,11 @@
+# A fresh app, in Uzbek (its first language), with the microphone allowed.
+appId: uz.arabiclearn.arabicLearn
+---
+- launchApp:
+    clearState: true
+    permissions:
+      microphone: allow
+      speech: allow
+- extendedWaitUntil:
+    visible: "Arab tilini o'rganing"
+    timeout: 60000

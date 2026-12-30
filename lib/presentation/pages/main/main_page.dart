@@ -73,19 +73,22 @@ class _MainPageState extends State<MainPage> {
       }
       return Scaffold(
         body: shell,
-        bottomNavigationBar: CupertinoTabBar(
-          currentIndex: shell.currentIndex,
-          activeColor: context.appColors.primary,
-          backgroundColor: context.appColors.surface.withValues(alpha: 0.92),
-          onTap: _go,
-          items: [
-            for (final t in tabs)
-              BottomNavigationBarItem(
-                icon: t.icon,
-                activeIcon: t.activeIcon,
-                label: t.label,
-              ),
-          ],
+        // Tab names keep their size, as on iOS: larger ones cover the icons.
+        bottomNavigationBar: MediaQuery.withNoTextScaling(
+          child: CupertinoTabBar(
+            currentIndex: shell.currentIndex,
+            activeColor: context.appColors.primary,
+            backgroundColor: context.appColors.surface.withValues(alpha: 0.92),
+            onTap: _go,
+            items: [
+              for (final t in tabs)
+                BottomNavigationBarItem(
+                  icon: t.icon,
+                  activeIcon: t.activeIcon,
+                  label: t.label,
+                ),
+            ],
+          ),
         ),
       );
     },

@@ -71,7 +71,7 @@ class _MinutesPageState extends State<MinutesPage> {
                     for (final t in _texts.where((t) => t.level == level))
                       CupertinoListTile(
                         padding: const .symmetric(horizontal: 16, vertical: 8),
-                        title: Text(t.topicIn(lang)),
+                        title: Text(t.topicIn(lang), maxLines: 3),
                         subtitle: Text(
                           t.title,
                           style: context.textStyles.arabic(size: 18),

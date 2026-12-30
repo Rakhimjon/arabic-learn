@@ -1,0 +1,16 @@
+# Every tab opens.
+appId: uz.arabiclearn.arabicLearn
+---
+- runFlow: common/start.yaml
+- assertVisible: "Madinah Book 1.*"
+- tapOn: "Takrorlash"
+- assertVisible: "Hali so'z yo'q.*"
+- tapOn: "Gapirish"
+- assertVisible: "Eshitib ayting"
+- tapOn: "Ustoz"
+# The online tutor needs a real phone; the page itself must open.
+- extendedWaitUntil:
+    visible: ".*(Rolli suhbat|ROLLI SUHBAT|Ustozni yuklab olish|ishga tushirib bo'lmadi).*"
+    timeout: 60000
+- tapOn: "Sozlamalar"
+- assertVisible: "KO'RINISH"

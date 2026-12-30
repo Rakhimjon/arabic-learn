@@ -150,7 +150,16 @@ class _Question extends StatelessWidget {
         if (q.kind == .look)
           Padding(
             padding: const .symmetric(vertical: 16),
-            child: Center(child: WordPicture(q.prompt, size: 140)),
+            child: Center(
+              child: Semantics(
+                image: true,
+                label: cubit.pictureLabel(
+                  q.prompt,
+                  context.locale.languageCode,
+                ),
+                child: WordPicture(q.prompt, size: 140),
+              ),
+            ),
           )
         else if (q.kind == .listen ||
             q.kind == .picture ||
@@ -309,8 +318,14 @@ class _PictureOptions extends StatelessWidget {
                   ),
                   // The picture's own tap (bounce) must not eat the answer.
                   child: IgnorePointer(
-                    child: SizedBox.expand(
-                      child: FittedBox(child: WordPicture(q.options[i])),
+                    child: Semantics(
+                      label: context.read<QuizCubit>().pictureLabel(
+                        q.options[i],
+                        context.locale.languageCode,
+                      ),
+                      child: SizedBox.expand(
+                        child: FittedBox(child: WordPicture(q.options[i])),
+                      ),
                     ),
                   ),
                 ),

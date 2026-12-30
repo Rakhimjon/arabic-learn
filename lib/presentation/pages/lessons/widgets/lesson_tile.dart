@@ -1,3 +1,4 @@
+import 'package:arabic_learn/common/extensions/mediaquery_extensions.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/domain/models/content/lesson_model.dart';
@@ -30,6 +31,12 @@ class LessonTile extends StatelessWidget {
     final colors = context.appColors;
     final passed = Progress.passed(score);
     final stars = Progress.stars(score);
+    // Large text leaves no room side by side: the Arabic goes under the topic.
+    final stacked = context.isLargeText;
+    final arabic = DefaultTextStyle.merge(
+      maxLines: 4,
+      child: ArabicText(lesson.title, size: 22),
+    );
     return Opacity(
       opacity: isOpen ? 1 : 0.45,
       child: CupertinoListTile(
@@ -50,13 +57,26 @@ class LessonTile extends StatelessWidget {
                     color: passed ? colors.onSuccess : colors.textPrimary,
                   ),
                 )
-              : Icon(CupertinoIcons.lock_fill, size: 15, color: colors.hint),
+              : Icon(
+                  CupertinoIcons.lock_fill,
+                  size: 15,
+                  color: colors.hint,
+                  semanticLabel: Words.locked.str,
+                ),
         ),
-        title: Text(
-          lesson.topicIn(context.locale.languageCode),
-          style: context.textStyles.headline,
+        title: Column(
+          crossAxisAlignment: .start,
+          children: [
+            Text(
+              lesson.topicIn(context.locale.languageCode),
+              maxLines: 4,
+              style: context.textStyles.headline,
+            ),
+            if (stacked) arabic,
+          ],
         ),
-        subtitle: Row(
+        subtitle: Wrap(
+          crossAxisAlignment: .center,
           children: [
             Text(Words.lessonNumber.tr(args: ['${lesson.number}'])),
             if (score != null) ...[
@@ -68,11 +88,22 @@ class LessonTile extends StatelessWidget {
                   color: i < stars
                       ? CupertinoColors.systemYellow
                       : colors.disabled,
+                  // Once for the three stars.
+                  semanticLabel: i == 0
+                      ? Words.bestScore.tr(args: ['$score'])
+                      : null,
                 ),
             ],
           ],
         ),
-        additionalInfo: ArabicText(lesson.title, size: 22),
+        additionalInfo: stacked
+            ? null
+            : ConstrainedBox(
+                constraints: BoxConstraints(
+                  maxWidth: MediaQuery.sizeOf(context).width * 0.35,
+                ),
+                child: arabic,
+              ),
         trailing: const CupertinoListTileChevron(),
         onTap: isOpen ? onTap : () => _showLocked(context),
       ),

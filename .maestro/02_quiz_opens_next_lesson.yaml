@@ -1,0 +1,19 @@
+# Lesson 2 is locked until the quiz of lesson 1 is passed.
+appId: uz.arabiclearn.arabicLearn
+---
+- runFlow: common/start.yaml
+- tapOn: "Madinah Book 1\n.*"
+- tapOn: ".*Anavi….*"
+- assertVisible: "Avval oldingi darsning testidan o'ting."
+- tapOn: "OK"
+- tapOn: ".*Bu….*1-dars.*"
+- tapOn: "Mashq"
+- tapOn: "Testni boshlash.*"
+- repeat:
+    while:
+      notVisible: "Tayyor"
+    commands:
+      - runFlow: common/answer.yaml
+- assertVisible: ".*100%.*Barakalla! Keyingi dars ochildi.*"
+- tapOn: "Tayyor"
+- assertVisible: "Testni boshlash.*Eng yaxshi: 100%.*"

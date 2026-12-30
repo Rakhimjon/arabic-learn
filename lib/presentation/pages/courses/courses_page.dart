@@ -41,16 +41,18 @@ class CoursesPage extends StatelessWidget {
             child: CupertinoListSection.insetGrouped(
               children: [
                 CupertinoListTile(
+                  padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
                   leading: const Icon(CupertinoIcons.headphones),
-                  title: Text(Words.minuteArabic.str),
-                  subtitle: Text(Words.minuteArabicDesc.str),
+                  title: Text(Words.minuteArabic.str, maxLines: 4),
+                  subtitle: Text(Words.minuteArabicDesc.str, maxLines: 4),
                   trailing: const CupertinoListTileChevron(),
                   onTap: () => context.push(RoutesPath.minutes),
                 ),
                 CupertinoListTile(
+                  padding: const EdgeInsetsDirectional.fromSTEB(20, 6, 14, 6),
                   leading: const Icon(CupertinoIcons.calendar),
-                  title: Text(Words.history.str),
-                  subtitle: Text(Words.historyDesc.str),
+                  title: Text(Words.history.str, maxLines: 4),
+                  subtitle: Text(Words.historyDesc.str, maxLines: 4),
                   trailing: const CupertinoListTileChevron(),
                   onTap: () => context.push(RoutesPath.history),
                 ),
@@ -115,10 +117,12 @@ class _ContinueCard extends StatelessWidget {
           ),
           title: Text(
             lesson.topicIn(context.locale.languageCode),
+            maxLines: 4,
             style: context.textStyles.headline,
           ),
           subtitle: Text(
             '${state.nextCourse!.title} · ${Words.lessonNumber.tr(args: ['${lesson.number}'])}',
+            maxLines: 3,
           ),
           trailing: const CupertinoListTileChevron(),
           onTap: () => context.push(RoutesPath.lessonOf(lesson.id)),
