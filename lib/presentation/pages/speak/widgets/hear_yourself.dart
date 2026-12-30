@@ -30,6 +30,8 @@ class HearYourself extends StatefulWidget {
 }
 
 class _HearYourselfState extends State<HearYourself> {
+  final _speech = di<SpeechService>();
+
   /// Longer than any line; stops a recording that was forgotten.
   static const _limit = Duration(seconds: 20);
 
@@ -57,14 +59,17 @@ class _HearYourselfState extends State<HearYourself> {
       debugPrint('record: $e');
       _recording = false;
       _problem = Words.micFailed.str;
+      await _releaseSession();
     }
+    _speech.micOn = _recording;
     _busy = false;
     if (mounted) setState(() {});
   }
 
   Future<void> _start() async {
     // The mic must not hear the app's own voice.
-    await di<SpeechService>().stop();
+    _speech.micOn = true;
+    await _speech.stop();
     if (!mounted) return;
     final recorder = _recorder ??= AudioRecorder();
     if (!await recorder.hasPermission()) {
@@ -92,6 +97,7 @@ class _HearYourselfState extends State<HearYourself> {
     _recording = false;
     _mine = await _recorder!.stop();
     await _releaseSession();
+    _speech.micOn = false;
     if (mounted) unawaited(_compare());
   }
 
@@ -104,7 +110,7 @@ class _HearYourselfState extends State<HearYourself> {
     final mine = _mine;
     if (mine == null) return;
     try {
-      await di<SpeechService>().compare(widget.arabic, mine);
+      await _speech.compare(widget.arabic, mine);
     } catch (e) {
       debugPrint('compare: $e');
       if (mounted) setState(() => _problem = Words.micFailed.str);
@@ -124,6 +130,7 @@ class _HearYourselfState extends State<HearYourself> {
   @override
   void dispose() {
     _timer?.cancel();
+    if (_recording) _speech.micOn = false;
     // While the mic is turned on, _start sees the page is gone and closes it.
     if (!_busy) unawaited(_close());
     super.dispose();

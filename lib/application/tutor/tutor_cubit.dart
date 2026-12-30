@@ -41,6 +41,9 @@ class TutorCubit extends Cubit<TutorState> {
   /// Longest wait for the next piece of an online answer.
   static const answerTimeout = Duration(seconds: 30);
 
+  /// The tutor tab is open: a late answer is not read aloud in another one.
+  var isShown = true;
+
   TutorCubit(
     this._tutor,
     this._content,
@@ -218,7 +221,10 @@ class TutorCubit extends Cubit<TutorState> {
           .where((line) => !line.contains(_latin))
           .join('\n')
           .trim();
-      if (state.inArabic && spoken.isNotEmpty && await _speech.prepare()) {
+      if (isShown &&
+          state.inArabic &&
+          spoken.isNotEmpty &&
+          await _speech.prepare()) {
         await _speech.speak(spoken);
       }
     } catch (e) {

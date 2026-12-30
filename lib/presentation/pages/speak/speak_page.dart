@@ -13,6 +13,7 @@ import 'package:arabic_learn/application/speak/speak_cubit.dart';
 import 'package:arabic_learn/common/theme/core/functions.dart';
 import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
+import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -65,7 +66,14 @@ class _SpeakPageState extends State<SpeakPage> {
   @override
   Widget build(BuildContext context) => BlocProvider.value(
     value: _cubit,
-    child: BlocBuilder<SpeakCubit, SpeakState>(
+    child: BlocConsumer<SpeakCubit, SpeakState>(
+      // The old line must not sound over the next one, or give away the text
+      // that was just hidden.
+      listenWhen: (a, b) =>
+          a.mode != b.mode ||
+          a.index != b.index ||
+          a.step != b.step && b.step == .say,
+      listener: (_, _) => di<SpeechService>().stop(),
       builder: (context, state) => IosPage(
         title: Words.speak.str,
         status: state.loadStatus,
@@ -73,7 +81,12 @@ class _SpeakPageState extends State<SpeakPage> {
         slivers: [
           SliverPadding(
             padding: const .all(20),
-            sliver: SliverToBoxAdapter(child: _Round(state: state)),
+            sliver: SliverToBoxAdapter(
+              // Without it in another tab, so that its mic goes off.
+              child: TickerMode.valuesOf(context).enabled
+                  ? _Round(state: state)
+                  : const SizedBox(),
+            ),
           ),
         ],
       ),

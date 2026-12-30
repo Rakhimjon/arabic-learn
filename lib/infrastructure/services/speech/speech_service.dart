@@ -91,6 +91,10 @@ class SpeechService {
   /// Completed by [stop]: iOS and browsers never answer a cut off speak.
   var _stopped = Completer<void>();
   var _ready = false;
+
+  /// A mic is on: [speak] stays silent, or the app's own words are taken for
+  /// the learner's. Set before [stop], and always cleared with the mic.
+  var micOn = false;
   var _waitedForVoices = false;
   List<ArabicVoice>? _voices;
 
@@ -176,6 +180,7 @@ class SpeechService {
   /// Speaks [text] at the speed from Settings; [slower] for a second listen.
   /// Completes when the speech ends or is stopped.
   Future<void> speak(String text, {bool slower = false}) async {
+    if (micOn) return;
     // Take the turn before any wait: a slow engine must not let an older word
     // play over the one tapped after it.
     final run = ++_run;

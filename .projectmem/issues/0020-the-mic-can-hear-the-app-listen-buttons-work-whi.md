@@ -1,0 +1,4 @@
+# #0020 The mic can hear the app: listen buttons work while Speaker listens or HearYourself records, and a word tapped while the engine starts can begin after the mic went on. Its words are then scored or recorded as the learner's.
+
+- 2026-12-30T10:13:17Z `issue`: The mic can hear the app: listen buttons work while Speaker listens or HearYourself records, and a word tapped while the engine starts can begin after the mic went on. Its words are then scored or recorded as the learner's. [lib/infrastructure/services/speech/speech_service.dart:174]
+- 2026-12-30T10:17:05Z `fix`: SpeechService.micOn: speak() does nothing while a mic is on. Speaker, HearYourself and the tutor mic set it before stop() and clear it when their mic goes off. Proven by test/voice_and_mic_test.dart; not tried on a real iPhone yet.

@@ -123,6 +123,7 @@ class _SpeakerState extends State<Speaker> {
   void _release() {
     if (!_active) return;
     _active = false;
+    di<SpeechService>().micOn = false;
     _ending?.cancel();
     _ending = null;
     _stt.cancel();
@@ -149,7 +150,8 @@ class _SpeakerState extends State<Speaker> {
     }
     _active = true;
     // The mic must not hear the app's own voice.
-    await di<SpeechService>().stop();
+    final speech = di<SpeechService>()..micOn = true;
+    await speech.stop();
     if (!mounted || !_active) return;
     // The whole app shares one recognizer, and its initialize() keeps only
     // the first callbacks: take them over on every listen.

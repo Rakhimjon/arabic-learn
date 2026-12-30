@@ -31,6 +31,9 @@ class _Speech extends Fake implements SpeechService {
   var stops = 0;
 
   @override
+  var micOn = false;
+
+  @override
   Future<void> stop() async => stops++;
 
   final compared = <(String, String)>[];
@@ -97,6 +100,11 @@ void main() {
       await Future<void>.delayed(const Duration(milliseconds: 30));
       await Future.wait([first, speech.speak('نص ثان')]);
     });
+    expect(spoken, ['نص ثان']);
+
+    // Nothing sounds into an open mic.
+    speech.micOn = true;
+    await tester.runAsync(() => speech.speak('نص ثالث'));
     expect(spoken, ['نص ثان']);
   });
 
@@ -203,10 +211,12 @@ void main() {
       await open(tester);
       expect(speech.stops, 1, reason: 'the mic hears the app itself');
       expect(calls, contains('start'));
+      expect(speech.micOn, isTrue);
       expect(speech.compared, isEmpty);
       await tester.tap(find.text(Words.recordStop));
       await tester.pumpAndSettle();
       expect(speech.compared, [('بيت', '/tmp/hear_yourself.wav')]);
+      expect(speech.micOn, isFalse);
       await tester.tap(find.text(Words.hearBoth));
       expect(speech.compared.length, 2);
       expect(find.text(Words.recordAgain), findsOneWidget);
@@ -225,12 +235,14 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await tester.pumpAndSettle();
       expect(calls, contains('cancel'));
+      expect(speech.micOn, isFalse);
       expect(speech.compared, isEmpty);
     });
 
     testWidgets('no permission: says so', (tester) async {
       await open(tester, allowed: false);
       expect(calls, isNot(contains('start')));
+      expect(speech.micOn, isFalse);
       expect(find.text(Words.micUnavailable), findsOneWidget);
     });
   });
@@ -274,10 +286,12 @@ void main() {
 
     testWidgets('all words heard: scored at once, mic off', (tester) async {
       await start(tester);
+      expect(di<SpeechService>().micOn, isTrue);
       await hear('هذا');
       expect(scores, isEmpty);
       await hear('هذا بيت');
       expect(scores, [1]);
+      expect(di<SpeechService>().micOn, isFalse);
       expect(calls.last, 'cancel');
       await send('notifyStatus', 'done');
       await tester.pump(const Duration(seconds: 3));

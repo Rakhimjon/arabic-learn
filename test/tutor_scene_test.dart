@@ -152,6 +152,13 @@ void main() {
     expect(speech.spoken.single, 'مَعَ السَّلَامَةِ!');
   });
 
+  test('an answer that comes in another tab is not read aloud', () async {
+    cubit.isShown = false;
+    await cubit.startScene(.bookshop);
+    expect(cubit.state.messages.last.isUser, isFalse);
+    expect(speech.spoken, isEmpty);
+  });
+
   test('a normal chat in the app language is not read aloud', () async {
     await cubit.ask('Salom');
     expect(speech.spoken, isEmpty);

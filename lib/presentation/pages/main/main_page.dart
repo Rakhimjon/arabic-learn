@@ -14,6 +14,7 @@ import 'package:arabic_learn/common/words/words.dart';
 import 'package:arabic_learn/di.dart';
 import 'package:arabic_learn/domain/models/progress/progress.dart';
 import 'package:arabic_learn/infrastructure/services/cache/app_cache.dart';
+import 'package:arabic_learn/infrastructure/services/speech/speech_service.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -45,6 +46,15 @@ class _MainPageState extends State<MainPage> {
     if (today == _day) return;
     _day = today;
     di<AppCache>().announceNewDay();
+  }
+
+  @override
+  void didUpdateWidget(MainPage old) {
+    super.didUpdateWidget(old);
+    // The old tab stays alive, and its sound with it.
+    if (old.shell.currentIndex != shell.currentIndex) {
+      di<SpeechService>().stop();
+    }
   }
 
   @override

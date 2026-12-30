@@ -193,8 +193,20 @@ class _ChatState extends State<_Chat> {
   var _listening = false;
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // The router turns the ticker off for the tabs that are not open.
+    final shown = TickerMode.valuesOf(context).enabled;
+    context.read<TutorCubit>().isShown = shown;
+    if (shown || !_listening) return;
+    _stt.cancel();
+    _listening = di<SpeechService>().micOn = false;
+  }
+
+  @override
   void dispose() {
     _stt.cancel();
+    if (_listening) di<SpeechService>().micOn = false;
     _input.dispose();
     super.dispose();
   }
@@ -231,7 +243,7 @@ class _ChatState extends State<_Chat> {
         .where((l) => l.localeId.toLowerCase().startsWith(want))
         .firstOrNull
         ?.localeId;
-    setState(() => _listening = true);
+    setState(() => _listening = di<SpeechService>().micOn = true);
     try {
       await _stt.listen(
         listenOptions: SpeechListenOptions(localeId: locale),
@@ -248,6 +260,7 @@ class _ChatState extends State<_Chat> {
   }
 
   void _micOff() {
+    if (_listening) di<SpeechService>().micOn = false;
     if (mounted) setState(() => _listening = false);
   }
 
