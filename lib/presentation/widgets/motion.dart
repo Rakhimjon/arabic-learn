@@ -33,7 +33,8 @@ class SlideSwitcher extends StatelessWidget {
     layoutBuilder: (current, previous) => Stack(
       alignment: Alignment.topCenter,
       children: [
-        ...previous.map((w) => Positioned.fill(child: w)),
+        // No bottom: it keeps its own height, also when the new one is shorter.
+        ...previous.map((w) => Positioned(top: 0, left: 0, right: 0, child: w)),
         ?current,
       ],
     ),

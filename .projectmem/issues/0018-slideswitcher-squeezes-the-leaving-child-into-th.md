@@ -1,0 +1,4 @@
+# #0018 SlideSwitcher squeezes the leaving child into the height of the new one: "RenderFlex overflowed" for 0.28 s when a taller question or step gives way to a shorter one. Found by integration_test/pages_test.dart on an iPhone SE simulator (128 px).
+
+- 2026-12-30T09:33:51Z `issue`: SlideSwitcher squeezes the leaving child into the height of the new one: "RenderFlex overflowed" for 0.28 s when a taller question or step gives way to a shorter one. Found by integration_test/pages_test.dart on an iPhone SE simulator (128 px). [lib/presentation/widgets/motion.dart:36]
+- 2026-12-30T09:55:26Z `fix`: The leaving child of SlideSwitcher is Positioned without a bottom, so it keeps its own height. Proven by integration_test/pages_test.dart on an iPhone SE simulator: it failed before the change and passes after it; all 86 unit tests pass. [lib/presentation/widgets/motion.dart:37]
