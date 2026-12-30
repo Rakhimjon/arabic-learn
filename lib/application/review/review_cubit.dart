@@ -52,5 +52,6 @@ class ReviewCubit extends Cubit<ReviewState> {
     if (card == null || !state.isFlipped) return;
     // The deck stream then reloads; an "Again" card is due now, so it comes back last.
     await _cache.saveCard(card.answered(knewIt: knewIt, now: DateTime.now()));
+    await _cache.logToday(.review);
   }
 }

@@ -56,6 +56,7 @@ assets/books (46 MB) and open from each lesson ("Kitob sahifalari": text, key, a
 - [x] Lesson steps (words, explanation, examples, practice) with saved step.
 - [x] Practice: listen, pick, build-the-sentence; missed words back to review.
 - [x] Continue card, day streak, due count on the first tab.
+- [x] History (2026-12-30): what was practised each day, newest first, opened from the first tab; synced between devices. Tried on the web build. Left: try it on the iPhone, and sync between two signed-in devices.
 - [x] One-minute Arabic: 20 listening texts in 3 levels with text, translation and questions (assets/content/minutes.json).
 - [x] Review: 10 new words a day, two-way cards (even boxes show the meaning first), 8 boxes up to 120 days, sync keeps the latest answer.
 - [ ] Root families: link words with the same root.

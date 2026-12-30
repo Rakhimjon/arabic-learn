@@ -48,6 +48,12 @@ abstract class Words {
   static const String hard = 'hard';
   static const String hearBoth = 'hear_both';
   static const String hideAndSay = 'hide_and_say';
+  static const String history = 'history';
+  static const String historyCards = 'history_cards';
+  static const String historyDesc = 'history_desc';
+  static const String historyEmpty = 'history_empty';
+  static const String historyEmptyDesc = 'history_empty_desc';
+  static const String historyPractised = 'history_practised';
   static const String howSay = 'how_say';
   static const String howWasIt = 'how_was_it';
   static const String inNotebook = 'in_notebook';

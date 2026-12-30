@@ -1,5 +1,8 @@
+import 'dart:math';
+
 import 'package:hive_ce/hive.dart';
 
+import '../../../domain/models/progress/history.dart';
 import '../../../domain/models/progress/progress.dart';
 import '../../../domain/models/progress/progress_merge.dart';
 import '../../../domain/models/progress/word_card.dart';
@@ -35,7 +38,7 @@ class AppCache {
 
   /// Keeps only the best result.
   Future<void> saveLessonScore(int lessonId, int percent) async {
-    await markActiveToday();
+    await logToday(.quiz, lessonId: lessonId, percent: percent);
     if (percent > (lessonScore(lessonId) ?? -1)) {
       await _box.put('score_$lessonId', percent);
     }
@@ -80,6 +83,20 @@ class AppCache {
     // Keep the last year only: enough for any streak shown.
     await _box.put('days', [...days.skip(days.length > 365 ? 1 : 0), today]);
   }
+
+  /// Adds to today's history: the best [percent] of the day, else one more.
+  Future<void> logToday(HistoryKind kind, {int? lessonId, int? percent}) async {
+    await markActiveToday();
+    final day = 'log_${Progress.dayKey(DateTime.now())}';
+    final log = {...?(_box.get(day) as Map?)};
+    final key = kind.key(lessonId);
+    final before = log[key] as int? ?? 0;
+    log[key] = percent == null ? before + 1 : max(percent, before);
+    await _box.put(day, log);
+  }
+
+  /// What was done on each day, newest first.
+  List<HistoryDay> get history => historyOf(activeDays, _byKey('log_'));
 
   /// Last lesson opened, for the Continue card.
   int? get lastLessonId => _box.get('last_lesson');
@@ -127,7 +144,7 @@ class AppCache {
   int notebookTimes(int lessonId) => _box.get('notebook_$lessonId') ?? 0;
 
   Future<void> countNotebook(int lessonId) async {
-    await markActiveToday();
+    await logToday(.notebook, lessonId: lessonId);
     await _box.put('notebook_$lessonId', notebookTimes(lessonId) + 1);
   }
 
@@ -135,7 +152,7 @@ class AppCache {
   int typingTimes(int lessonId) => _box.get('typing_$lessonId') ?? 0;
 
   Future<void> countTyping(int lessonId) async {
-    await markActiveToday();
+    await logToday(.typing, lessonId: lessonId);
     await _box.put('typing_$lessonId', typingTimes(lessonId) + 1);
   }
 
@@ -165,10 +182,11 @@ class AppCache {
         '${e.key}'.startsWith('score_') ||
         '${e.key}'.startsWith('step_') ||
         '${e.key}'.startsWith('notebook_') ||
-        '${e.key}'.startsWith('typing_'),
+        '${e.key}'.startsWith('typing_') ||
+        '${e.key}'.startsWith('log_'),
   );
 
-  /// Deletes quiz scores and flashcards; theme and language stay.
+  /// Deletes quiz scores, flashcards and history; theme and language stay.
   Future<void> resetProgress() => _box.deleteAll([
     'deck',
     'new_words',
@@ -179,33 +197,52 @@ class AppCache {
           '$k'.startsWith('score_') ||
           '$k'.startsWith('step_') ||
           '$k'.startsWith('notebook_') ||
-          '$k'.startsWith('typing_'),
+          '$k'.startsWith('typing_') ||
+          '$k'.startsWith('log_'),
     ),
   ]);
 
-  /// All progress as plain JSON, for sync between devices.
-  ProgressJson exportProgress() => {
-    'scores': _byLesson('score_'),
-    'steps': _byLesson('step_'),
+  /// All progress as plain JSON, for sync with the account [uid]. Its reset
+  /// time is the last one seen here; null = never synced with this account.
+  ProgressJson exportProgress(String uid) => {
+    'scores': _byKey('score_'),
+    'steps': _byKey('step_'),
     'deck': {for (final c in deck) c.arabic: c.toJson()},
     'days': activeDays,
+    'history': _byKey<Map>('log_'),
     'last_lesson': lastLessonId,
+    'reset_at': _box.get('reset_at_$uid'),
   };
 
+  /// Merges in what the account [uid] has saved. Returns what to save there,
+  /// or null when it already has everything.
+  Future<ProgressJson?> mergeRemote(String uid, ProgressJson remote) async {
+    final local = exportProgress(uid);
+    final merged = mergeProgress(local, remote);
+    if (!sameProgress(merged, local)) await importProgress(uid, merged);
+    return shouldSendBack(merged, remote) ? merged : null;
+  }
+
   /// Replaces local progress with [p] (already merged with this device's).
-  Future<void> importProgress(ProgressJson p) async {
+  Future<void> importProgress(String uid, ProgressJson p) async {
+    final seen = _box.get('reset_at_$uid');
+    // Reset on another device: what is only here has to go too.
+    if (seen != null && seen != p['reset_at']) await resetProgress();
     await _box.putAll({
       for (final e in (p['scores'] as Map? ?? const {}).entries)
         'score_${e.key}': e.value,
       for (final e in (p['steps'] as Map? ?? const {}).entries)
         'step_${e.key}': e.value,
+      for (final e in (p['history'] as Map? ?? const {}).entries)
+        'log_${e.key}': e.value,
       'deck': p['deck'] ?? const {},
       'days': [...?(p['days'] as List?)?.cast<int>()],
       if (p['last_lesson'] != null) 'last_lesson': p['last_lesson'],
+      'reset_at_$uid': p['reset_at'],
     });
   }
 
-  Map<String, int> _byLesson(String prefix) => {
+  Map<String, T> _byKey<T>(String prefix) => {
     for (final k in _box.keys)
       if ('$k'.startsWith(prefix)) '$k'.substring(prefix.length): _box.get(k),
   };

@@ -4,6 +4,7 @@ abstract final class RoutesPath {
   static const lesson = '/lessons/:lessonId';
   static const quiz = '/lessons/:lessonId/quiz';
   static const minutes = '/minutes';
+  static const history = '/history';
   static const review = '/review';
   static const speak = '/speak';
   static const tutor = '/tutor';

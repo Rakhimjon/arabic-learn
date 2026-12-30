@@ -47,6 +47,13 @@ class CoursesPage extends StatelessWidget {
                   trailing: const CupertinoListTileChevron(),
                   onTap: () => context.push(RoutesPath.minutes),
                 ),
+                CupertinoListTile(
+                  leading: const Icon(CupertinoIcons.calendar),
+                  title: Text(Words.history.str),
+                  subtitle: Text(Words.historyDesc.str),
+                  trailing: const CupertinoListTileChevron(),
+                  onTap: () => context.push(RoutesPath.history),
+                ),
               ],
             ),
           ),

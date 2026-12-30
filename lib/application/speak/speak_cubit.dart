@@ -152,7 +152,7 @@ class SpeakCubit extends Cubit<SpeakState> {
         match: null,
       ),
     );
-    await _cache.markActiveToday();
+    await _cache.logToday(.speak);
     if (!line.isWord) return;
     if (rating == .hard) return _cache.markMissed([line.arabic]);
     if (rating != .easy) return;

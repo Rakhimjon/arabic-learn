@@ -19,6 +19,10 @@ void main() {
     'steps': {'1': 3},
     'deck': {'بَيْتٌ': card(3, 10), 'بَابٌ': card(1, 50)},
     'days': [20261216, 20261218],
+    'history': {
+      '20261216': {'quiz_1': 60, 'review': 5},
+      '20261218': {'review': 3},
+    },
     'last_lesson': 2,
   };
   final web = {
@@ -26,6 +30,10 @@ void main() {
     'steps': {'1': 1, '101': 2},
     'deck': {'بَيْتٌ': card(2, 99), 'بَابٌ': card(1, 70), 'قَلَمٌ': card(1, 5)},
     'days': [20261217, 20261218],
+    'history': {
+      '20261217': {'speak': 4},
+      '20261218': {'review': 7, 'quiz_1': 90},
+    },
     'last_lesson': 101,
   };
 
@@ -37,6 +45,11 @@ void main() {
     expect((m['deck'] as Map)['بَابٌ'], card(1, 70)); // same box, later due
     expect((m['deck'] as Map).length, 3);
     expect(m['days'], [20261216, 20261217, 20261218]);
+    expect(m['history'], {
+      '20261216': {'quiz_1': 60, 'review': 5},
+      '20261217': {'speak': 4},
+      '20261218': {'review': 7, 'quiz_1': 90},
+    });
     expect(m['last_lesson'], 2);
   });
 
@@ -51,8 +64,20 @@ void main() {
     expect(sameProgress({'a': 1}, {'a': 2}), isFalse);
   });
 
+  test('new history is sent, but not back to an older app version', () {
+    final m = mergeProgress(phone, web);
+    expect(shouldSendBack(m, m), isFalse);
+    expect(shouldSendBack(m, {...m, 'history': {}}), isTrue);
+    final old = {...m}..remove('history');
+    expect(shouldSendBack(m, old), isFalse);
+    expect(shouldSendBack(m, {...old, 'days': []}), isTrue);
+  });
+
   test('an empty remote document takes all local progress', () {
-    expect(sameProgress(mergeProgress(phone, {}), {...phone}), isTrue);
+    expect(
+      sameProgress(mergeProgress(phone, {}), {...phone, 'reset_at': 0}),
+      isTrue,
+    );
   });
 
   test('a word forgotten later stays in box 1 after sync', () {

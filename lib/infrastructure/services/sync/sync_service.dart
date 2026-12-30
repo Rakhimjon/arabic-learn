@@ -10,6 +10,7 @@
 //
 
 import 'dart:async';
+import 'dart:math';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_app_check/firebase_app_check.dart';
@@ -98,8 +99,9 @@ class SyncService {
   /// Progress stays on this device after sign-out.
   Future<void> signOut() => _auth.signOut();
 
-  /// Deletes progress here and, when signed in, on every device; otherwise
-  /// the other devices would bring it straight back.
+  /// Deletes progress here and, when signed in, on every device: the account
+  /// keeps the time of the reset, so a device that still has the old progress
+  /// deletes it instead of bringing it back.
   Future<void> resetProgress() async {
     if (!_enabled.value) {
       // Clear this device now; the account's copy as soon as we can reach it.
@@ -110,16 +112,24 @@ class SyncService {
     }
     final user = currentUser;
     _onUser(null);
-    // Not awaited: offline it finishes only when the internet is back.
-    // Firestore keeps the deletion and applies it here at once.
+    await _cache.resetProgress();
     if (user != null) {
+      final seen = _cache.exportProgress(user.uid)['reset_at'] as int? ?? 0;
+      final reset = {
+        // Later than the last reset, even when this device's clock is behind.
+        'reset_at': max(DateTime.now().millisecondsSinceEpoch, seen + 1),
+      };
+      await _cache.importProgress(user.uid, reset);
+      // Not awaited: offline it finishes only when the internet is back.
+      // Firestore keeps the write and applies it here at once.
       unawaited(
-        _doc(user).delete().catchError(
-          (Object e) => debugPrint('Progress was not deleted online: $e'),
-        ),
+        _doc(user)
+            .set(reset)
+            .catchError(
+              (Object e) => debugPrint('Progress was not deleted online: $e'),
+            ),
       );
     }
-    await _cache.resetProgress();
     _onUser(user);
   }
 
@@ -141,10 +151,8 @@ class SyncService {
     _remote = doc.snapshots().listen((snap) async {
       final remote = snap.data() ?? const {};
       _lastRemote = remote;
-      final local = _cache.exportProgress();
-      final merged = mergeProgress(local, remote);
-      if (!sameProgress(merged, local)) await _cache.importProgress(merged);
-      if (!sameProgress(merged, remote)) await doc.set(merged);
+      final back = await _cache.mergeRemote(user.uid, remote);
+      if (back != null) await doc.set(back);
     });
     // This device learned something: save it after a short pause.
     _local = _cache.progressChanges.listen((_) {
@@ -152,7 +160,7 @@ class SyncService {
       _debounce = Timer(const Duration(seconds: 2), () async {
         final remote = _lastRemote;
         if (remote == null) return; // first snapshot not here yet
-        final merged = mergeProgress(_cache.exportProgress(), remote);
+        final merged = mergeProgress(_cache.exportProgress(user.uid), remote);
         if (!sameProgress(merged, remote)) await doc.set(merged);
       });
     });

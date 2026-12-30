@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../pages/book/book_page.dart';
 import '../pages/courses/courses_page.dart';
+import '../pages/history/history_page.dart';
 import '../pages/lesson/lesson_page.dart';
 import '../pages/lessons/lessons_page.dart';
 import '../pages/main/main_page.dart';
@@ -55,6 +56,10 @@ final router = GoRouter(
                   ),
                 ),
               ],
+            ),
+            GoRoute(
+              path: RoutesPath.history,
+              builder: (_, _) => const HistoryPage(),
             ),
             GoRoute(
               path: RoutesPath.lesson,

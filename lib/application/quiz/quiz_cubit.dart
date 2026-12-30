@@ -138,10 +138,15 @@ class QuizCubit extends Cubit<QuizState> {
 
   /// Listening does not count as the lesson's quiz: it opens no lesson.
   Future<void> _finish() async {
-    if (!state.listening) {
-      await _cache.saveLessonScore(state.lesson!.id, state.percent);
+    // Read before the first wait: a restart clears them.
+    final lessonId = state.lesson!.id, percent = state.percent;
+    final missed = state.missed;
+    if (state.listening) {
+      await _cache.logToday(.listening, lessonId: lessonId, percent: percent);
+    } else {
+      await _cache.saveLessonScore(lessonId, percent);
     }
-    await _cache.markMissed(state.missed);
+    await _cache.markMissed(missed);
   }
 
   void restart(String lang) => emit(

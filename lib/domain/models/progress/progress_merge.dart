@@ -10,24 +10,38 @@
 import 'dart:convert';
 
 /// Progress as plain JSON: {scores: {id: %}, steps: {id: step},
-/// deck: {arabic: card json}, days: [day keys], last_lesson: id}.
+/// deck: {arabic: card json}, days: [day keys],
+/// history: {day key: {what: number}}, last_lesson: id,
+/// reset_at: time of the account's last reset, 0 = never}.
 typedef ProgressJson = Map<String, dynamic>;
 
 /// Best score and furthest step win, days are joined, and for a word the
 /// card answered last wins, so a forgotten word stays in box 1. Cards without
-/// an answer time: the higher box wins (same box: the later due date). The
-/// last lesson comes from [a] (this device) when it has one.
+/// an answer time: the higher box wins (same box: the later due date). In the
+/// history the higher number wins: adding both would count again on each sync.
+/// The last lesson comes from [a] (this device) when it has one.
+///
+/// A side that has not seen the other's reset is dropped whole. A side without
+/// a reset time is merged: this device was never synced with the account, or
+/// an older app version saved the account's copy.
 ProgressJson mergeProgress(ProgressJson a, ProgressJson b) {
+  final resetA = a['reset_at'] as int?, resetB = b['reset_at'] as int?;
+  if (resetA != null && resetB != null && resetA != resetB) {
+    return resetA > resetB ? a : b;
+  }
+
   Map<String, dynamic> map(ProgressJson p, String key) =>
       Map<String, dynamic>.from(p[key] as Map? ?? const {});
 
-  Map<String, int> maxOf(String key) {
-    final result = map(a, key).map((k, v) => MapEntry(k, v as int));
-    map(b, key).forEach((k, v) {
+  Map<String, int> maxOf(Map<String, dynamic> a, Map<String, dynamic> b) {
+    final result = a.map((k, v) => MapEntry(k, v as int));
+    b.forEach((k, v) {
       if ((v as int) > (result[k] ?? -1)) result[k] = v;
     });
     return result;
   }
+
+  final history = map(a, 'history'), otherHistory = map(b, 'history');
 
   final deck = map(a, 'deck');
   map(b, 'deck').forEach((word, card) {
@@ -36,14 +50,19 @@ ProgressJson mergeProgress(ProgressJson a, ProgressJson b) {
   });
 
   return {
-    'scores': maxOf('scores'),
-    'steps': maxOf('steps'),
+    'scores': maxOf(map(a, 'scores'), map(b, 'scores')),
+    'steps': maxOf(map(a, 'steps'), map(b, 'steps')),
     'deck': deck,
     'days': ({
       ...?(a['days'] as List?)?.cast<int>(),
       ...?(b['days'] as List?)?.cast<int>(),
     }.toList()..sort()),
+    'history': {
+      for (final day in {...history.keys, ...otherHistory.keys})
+        day: maxOf(map(history, day), map(otherHistory, day)),
+    },
     'last_lesson': a['last_lesson'] ?? b['last_lesson'],
+    'reset_at': resetA ?? resetB ?? 0,
   };
 }
 
@@ -60,6 +79,18 @@ bool _newer(Map card, Map than) {
 /// Same progress, whatever the key order (to skip needless writes).
 bool sameProgress(ProgressJson a, ProgressJson b) =>
     _canonical(a) == _canonical(b);
+
+/// Whether [merged] has something that the saved [remote] progress lacks.
+/// Two differences alone are not sent, or two open devices would overwrite
+/// each other without end; they go with the next thing learned here:
+/// another last lesson, because each device keeps its own, and the keys that
+/// an older app version leaves out when it saves.
+bool shouldSendBack(ProgressJson merged, ProgressJson remote) => !sameProgress({
+  for (final e in merged.entries)
+    if (remote.containsKey(e.key) ||
+        !const {'history', 'reset_at'}.contains(e.key))
+      e.key: e.key == 'last_lesson' ? remote[e.key] ?? e.value : e.value,
+}, remote);
 
 String _canonical(Object? v) => switch (v) {
   final Map m =>
